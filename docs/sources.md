@@ -40,3 +40,10 @@ COSD 第55页图4-5把系统相机列在应用与工具层，将相机框架列�
 ## 编写与视觉参照
 
 编写组以所给《开源通识读本》三级目录、《中国特色的开源之路》研讨材料和鸿蒙样章为编写依据。公开报告提供逐页核对入口，基金会的历史称谓按资料发生时使用。[基金会简介](https://www.openatom.org/about) · [COSD 编制宪法](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/docs/report-constitution.md) · [COSD 视觉基线](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/brand/README.md) · [COSD 归档版本](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/README.md)
+
+
+## 封面与署名
+
+主封的三层图是编写组根据本页“章首页”所列 COSD 图4-5和项目材料绘制的软件分工示意。基金会全称与中英文横标据[品牌使用指南](https://openatom.org/brand-guide)，原始矢量来自[本轮 COSD 已采用的横标](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/brand/partners/openatom.svg)。COSP 字标由编写组独立设计。
+
+通识呈现参考 DK [Simply Artificial Intelligence](https://dk.com/en-us/products/9780744076820-simply-artificial-intelligence) 把图和短定义放在一起的读法。开源鸿蒙图解按中国案例重新绘制。

@@ -1,46 +1,211 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 792 1120" role="img" aria-labelledby="title desc">
-<title id="title">第一章　开源为什么成为重要议题</title>
-<desc id="desc">章首页示例。由手机拍照引出开源定义，再用系统相机、相机框架与驱动框架说明不同团队的分工。</desc>
-<style id="cosp-style">
-/* COSP v0.1. SVG masters embed this stylesheet so that each one travels by itself. */
-.paper { fill: #F8F5EB; }
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="198mm" height="280mm" viewBox="0 0 792 1120" role="img" aria-labelledby="title desc">
+  <title id="title">按下快门，谁在工作？</title>
+  <desc id="desc">开源鸿蒙的系统相机、相机框架和驱动框架分别承担不同工作。三层图表示软件分工。</desc>
+  <style id="cosp-style">
+/* COSP v0.3 – editable book masters. Institutional artwork retains its own colors. */
+.jade { fill: #153E37; }
 .white { fill: #FFFFFF; }
-.ink { fill: #21352F; }
-.jade { fill: #183F38; }
-.leaf { fill: #365D50; }
-.muted { fill: #4C6259; }
-.verm { fill: #983F30; }
-.mint { fill: #DDE9DE; }
-.faint { fill: #F0F4ED; }
-.sand { fill: #EEE6D4; }
-.gold { fill: #DABB88; }
-.salmon { fill: #EFAB91; }
-.wire { fill: none; stroke: #365D50; }
-.rule { fill: none; stroke: #A7B9AD; }
-.wirelight { fill: none; stroke: #DDE9DE; }
-.wirepaper { fill: none; stroke: #F8F5EB; }
-.wiregold { fill: none; stroke: #DABB88; }
-.wireverm { fill: none; stroke: #983F30; }
-.serif { font-family: "Playfair Display", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; }
-.sans { font-family: Inter, "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; }
+.paper { fill: #FAF8F0; }
+.ink { fill: #142D29; }
+.leaf { fill: #286458; }
+.muted { fill: #4B5F57; }
+.verm { fill: #A6422E; }
+.mint { fill: #CEE9D9; }
+.faint { fill: #EAF4EA; }
+.sand { fill: #F6E9CC; }
+.gold { fill: #F6C275; }
+.salmon { fill: #F0A188; }
+.stroke-paper { stroke: #FAF8F0; }
+.stroke-white { stroke: #FFFFFF; }
+.stroke-ink { stroke: #142D29; }
+.stroke-jade { stroke: #153E37; }
+.teal { fill: #286458; }
+.stroke-teal { stroke: #286458; }
+.line { fill: #A8BAB1; }
+.stroke-line { stroke: #A8BAB1; }
+.stroke-mint { stroke: #CEE9D9; }
+.light { fill: #EAF4EA; }
+.stroke-light { stroke: #EAF4EA; }
+.orange { fill: #F6C275; }
+.stroke-orange { stroke: #F6C275; }
+.pale { fill: #F6E9CC; }
+.stroke-pale { stroke: #F6E9CC; }
+.cinn { fill: #A6422E; }
+.stroke-cinn { stroke: #A6422E; }
+.coral { fill: #F0A188; }
+.stroke-coral { stroke: #F0A188; }
+.gray { fill: #4B5F57; }
+.stroke-gray { stroke: #4B5F57; }
+.metal { fill: #819C91; }
+.stroke-metal { stroke: #819C91; }
+.cream { fill: #F4F1E4; }
+.stroke-cream { stroke: #F4F1E4; }
+.board { fill: #41796A; }
+.stroke-board { stroke: #41796A; }
+.wire { fill: none; stroke: #286458; }
+.rule { fill: none; stroke: #A8BAB1; }
+.wirelight { fill: none; stroke: #CEE9D9; }
+.wirepaper { fill: none; stroke: #FAF8F0; }
+.wiregold { fill: none; stroke: #F6C275; }
+.wireverm { fill: none; stroke: #A6422E; }
+.han { font-family: Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif; }
+.sans { font-family: Inter, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif; }
+.serif { font-family: Playfair Display, Noto Serif CJK SC, Source Han Serif SC, Songti SC, SimSun, serif; }
+.latin { font-family: Inter, IBM Plex Sans, Arial, sans-serif; }
 .display { font-family: "Playfair Display", Georgia, "Noto Serif CJK SC", serif; }
 .bold { font-weight: 700; }
 .medium { font-weight: 500; }
 .heavy { font-weight: 800; }
 </style>
-<g id="running-head" inkscape:groupmode="layer" inkscape:label="版心与栏头">
-<rect x="0" y="0" width="792" height="1120" class="paper"/><g transform="translate(70,41) scale(0.47)"><path d="M5 13 C14 11 23 13 30 20 L30 48 C22 42 14 40 5 41 Z" class="jade"/><path d="M33 20 Q37 16 41 14 L41 32 L46.8 27.7 L52.5 30 V12.2 L58 11.6 V40.4 Q44.5 40.6 33 48.8 Z" class="jade"/><path d="M43.4 8.4 L50.1 7.2 V25.3 L46.8 23.5 L43.4 26.4 Z" class="verm"/></g><text x="108" y="66" class="display jade bold" font-size="26">COSP</text><text x="720" y="65" class="sans muted medium" font-size="15" text-anchor="end">第一篇　认识开源</text><path d="M72 87 L720 87" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-</g><g id="chapter-title" inkscape:groupmode="layer" inkscape:label="篇章与阅读问题">
-<path d="M73 148 L97 148" class="wireverm" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="111" y="153" class="sans verm bold" font-size="17" letter-spacing="0.5">第一章</text><text x="69" y="231" class="serif jade bold" font-size="49">开源为什么成为重要议题</text><text x="73" y="288" class="serif leaf medium" font-size="25">拍照时，哪些工作可以由另一家企业接着做？</text>
-</g><g id="opening" inkscape:groupmode="layer" inkscape:label="开篇与正式定义">
-<text x="73" y="357" class="serif ink" font-size="19">打开手机相机，按一下快门。屏幕上的按钮要听懂你的操作，</text><text x="73" y="388" class="serif ink" font-size="19">系统要把拍摄请求交给摄像头。COSD 在开源鸿蒙的项目中</text><text x="73" y="419" class="serif ink" font-size="19">找到了这两类工作。它们分别由系统相机和相机框架承接。</text><rect x="72" y="456" width="648" height="112" class="faint"/><rect x="72" y="456" width="4" height="112" class="leaf"/><text x="93" y="486" class="sans leaf bold" font-size="16">术语　开源软件</text><text x="93" y="519" class="serif ink" font-size="19">软件的源代码可以取得，权利人通过许可证允许他人使用、研究、</text><text x="93" y="547" class="serif ink" font-size="19">修改和再分发，包括分发修改后的版本，也允许商业使用。</text>
-</g><g id="camera-figure" inkscape:groupmode="layer" inkscape:label="摄像功能的三个层次">
-<text x="72" y="647" class="serif jade bold" font-size="22">图 1-1　顺着快门，往下找三层工作</text>
-</g><g id="camera-nodes" inkscape:groupmode="layer" inkscape:label="相机关系与标签">
-<rect x="72" y="688" width="182" height="128" class="sand"/><text x="88" y="719" class="sans muted medium" font-size="14">应用</text><text x="88" y="761" class="serif jade bold" font-size="27">系统相机</text><text x="88" y="793" class="sans muted" font-size="17">显示拍照界面</text><rect x="305" y="688" width="182" height="128" class="mint"/><text x="321" y="719" class="sans muted medium" font-size="14">系统</text><text x="321" y="761" class="serif jade bold" font-size="27">相机框架</text><text x="321" y="793" class="sans muted" font-size="17">提供拍摄接口</text><rect x="538" y="688" width="182" height="128" class="sand"/><text x="554" y="719" class="sans muted medium" font-size="14">设备</text><text x="554" y="761" class="serif jade bold" font-size="27">驱动框架</text><text x="554" y="793" class="sans muted" font-size="17">支持硬件适配</text><path d="M260 753 h35 m-7 -5 7 5 -7 5" class="wire" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M493 753 h35 m-7 -5 7 5 -7 5" class="wire" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><g id="reading" inkscape:groupmode="layer" inkscape:label="读图与承接">
-<text x="73" y="887" class="serif ink" font-size="19">应用开发者可以调用共同接口，设备团队可以适配不同的硬件。</text><text x="73" y="918" class="serif ink" font-size="19">一款手机如何把这些能力组合成产品，由交付手机的厂商说明。</text>
-</g><g id="running-foot" inkscape:groupmode="layer" inkscape:label="出处与页码">
-<path d="M72 1007 L720 1007" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><a xlink:href="https://github.com/will-ww/COSP-Book/blob/main/docs/sources.md#camera"><text x="72" y="1036" class="sans muted" font-size="13">据 COSD 第55页图4-5选绘  ·  系统相机、相机框架项目说明</text></a><text x="72" y="1070" class="sans muted" font-size="13">开源通识读本  /  章首页</text><text x="720" y="1071" class="display jade bold" font-size="18" text-anchor="end">02</text>
-</g>
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="纸张">
+    <rect x="0" y="0" width="792" height="1120" class="paper"/>
+  </g>
+  <g id="head" inkscape:groupmode="layer" inkscape:label="篇章定位">
+    <g transform="translate(67 49) scale(0.3333333333333333)">
+      <path d="M53.1 11.2C47.4 4.2 39.2 1 28.5 1 12.7 1 1 13.4 1 30s11.3 29 27.7 29c11.3 0 19.7-4.7 25-12.5L42.9 39c-3.3 4.7-7.8 7.5-13.8 7.5-8.1 0-14-6.7-14-16.8 0-9.6 6-16.3 14.4-16.3 5.3 0 9.8 2.2 13.2 6.7z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+      <path d="M95.3 1.65C108.8 4.1 118.5 15.6 118.5 30c0 16.2-12.5 29-29 29s-29-12.5-29-29C60.5 14.6 71.5 2.2 86.7 1.15l-4.6 14.55c-4.5 2.8-7.4 8-7.4 14.3 0 9.2 6 16.5 14.8 16.5s14.9-7.1 14.9-16.5c0-9.1-6-16.4-14.9-16.4h-.3z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+      <path d="M169.4 9.1C163.4 3.7 155.8 1 147.3 1c-13.3 0-22.2 7.1-22.2 18.1 0 9.4 7.5 14.1 18.3 16.6l6.3 1.5c4.8 1.2 7 2.6 7 5.4 0 3.1-3.4 4.9-8.4 4.9-6.6 0-12.5-2.5-17.5-7.2l-8.9 9.1c6.7 6.4 15.9 9.7 26 9.7 15.2 0 23.3-7.8 23.3-18.4 0-9.5-7-14.4-18.4-17.2l-6.4-1.5c-4.5-1-6.9-2.3-6.9-4.9 0-2.9 2.9-4.7 7.4-4.7 5.3 0 10.2 1.8 14.2 5.2z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+      <path d="M180 2.5h24.8c13.5 0 22.5 7.6 22.5 19.1 0 11.8-8.8 19.6-22.7 19.6h-10.8v16.5H180zm13.8 12v14.8h10.3c5.9 0 9.4-2.7 9.4-7.4s-3.5-7.4-9.4-7.4z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+    </g>
+    <path d="M160 51 L160 71" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="stroke-line"/>
+    <text x="177" y="69" font-size="15" font-weight="400" xml:space="preserve" class="gray han">第一章　开源为什么成为重要议题</text>
+    <text x="724" y="69" font-size="15" font-weight="400" text-anchor="end" xml:space="preserve" class="gray han">从一部手机开始</text>
+    <path d="M68 92 L724 92" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="stroke-line"/>
+  </g>
+  <g id="question" inkscape:groupmode="layer" inkscape:label="问题与引入">
+    <text x="65" y="186" font-size="52" font-weight="800" xml:space="preserve" class="jade han">按下快门，谁在工作？</text>
+    <text x="69" y="247" font-size="22" font-weight="400" xml:space="preserve" class="ink han">你轻点一下，手机就存下一张照片。在开源鸿蒙的代码里，</text>
+    <text x="69" y="282" font-size="22" font-weight="400" xml:space="preserve" class="ink han">可以找到负责显示界面、安排拍摄和连接设备的不同组件。</text>
+  </g>
+  <g id="figure-ground" inkscape:groupmode="layer" inkscape:label="拍照示意图底色">
+    <circle cx="249" cy="560" r="192" class="light"/>
+  </g>
+  <g id="camera-stack" inkscape:groupmode="layer" inkscape:label="拍照的三层分工">
+    <g transform="translate(43 362) scale(0.99)">
+      <ellipse cx="210" cy="404" rx="173" ry="23" class="mint"/>
+      <path d="M197 47 L197 209" fill="none" stroke-width="1.6" stroke-dasharray="3 6" stroke-linecap="round" stroke-linejoin="round" class="stroke-metal"/>
+      <path d="M391 105 L391 267" fill="none" stroke-width="1.6" stroke-dasharray="3 6" stroke-linecap="round" stroke-linejoin="round" class="stroke-metal"/>
+      <path d="M31 205 L31 367" fill="none" stroke-width="1.6" stroke-dasharray="3 6" stroke-linecap="round" stroke-linejoin="round" class="stroke-metal"/>
+      <path d="M225 264 L225 426" fill="none" stroke-width="1.6" stroke-dasharray="3 6" stroke-linecap="round" stroke-linejoin="round" class="stroke-metal"/>
+      <g transform="matrix(1.26 .38 -.69 .66 195 196)">
+        <rect x="0" y="0" width="154" height="240" rx="15" stroke-width="2.3" class="ink stroke-jade"/>
+      </g>
+      <g transform="matrix(1.26 .38 -.69 .66 195 185)">
+        <rect x="0" y="0" width="154" height="240" rx="13" stroke-width="3" class="board stroke-jade"/>
+        <rect x="17" y="23" width="65" height="57" rx="5" stroke-width="1.6" class="mint stroke-jade"/>
+        <circle cx="49" cy="52" r="22" class="ink"/>
+        <circle cx="49" cy="52" r="14" class="metal"/>
+        <circle cx="49" cy="52" r="8" class="jade"/>
+        <circle cx="45" cy="47" r="3" class="white"/>
+        <path d="M91 29 h29 v38 l10 10 v36" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="stroke-orange"/>
+        <path d="M91 37 h26 v34 l10 10 v36" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="stroke-orange"/>
+        <path d="M91 45 h23 v30 l10 10 v36" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="stroke-orange"/>
+        <path d="M91 53 h20 v26 l10 10 v36" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" class="stroke-orange"/>
+        <rect x="23" y="111" width="77" height="66" rx="3" stroke-width="1.3" class="jade stroke-mint"/>
+        <rect x="34" y="121" width="55" height="46" rx="3" class="metal"/>
+        <path d="M25 178 L25 192" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="stroke-mint"/>
+        <rect x="20" y="209" width="8" height="17" rx="1" class="orange"/>
+        <path d="M40 178 L40 192" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="stroke-mint"/>
+        <rect x="33" y="209" width="8" height="17" rx="1" class="orange"/>
+        <path d="M55 178 L55 192" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="stroke-mint"/>
+        <rect x="46" y="209" width="8" height="17" rx="1" class="orange"/>
+        <path d="M70 178 L70 192" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="stroke-mint"/>
+        <rect x="59" y="209" width="8" height="17" rx="1" class="orange"/>
+        <path d="M85 178 L85 192" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="stroke-mint"/>
+        <rect x="72" y="209" width="8" height="17" rx="1" class="orange"/>
+        <path d="M103 143h14v36h9v24 M102 152h7v37h11v14" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="stroke-pale"/>
+        <circle cx="9" cy="11" r="3" class="paper"/>
+        <circle cx="145" cy="12" r="3" class="paper"/>
+        <circle cx="10" cy="230" r="3" class="paper"/>
+        <circle cx="145" cy="230" r="3" class="paper"/>
+      </g>
+      <g transform="matrix(1.26 .38 -.69 .66 195 106)">
+        <rect x="0" y="0" width="154" height="240" rx="15" stroke-width="2.3" class="cinn stroke-jade"/>
+      </g>
+      <g transform="matrix(1.26 .38 -.69 .66 195 95)">
+        <rect x="0" y="0" width="154" height="240" rx="14" stroke-width="2.5" class="orange stroke-jade"/>
+        <rect x="8" y="8" width="138" height="224" rx="10" stroke-width="1.1" class="pale stroke-jade"/>
+        <path d="M30 195v18 l6 8h6" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+        <path d="M55 195v18 l6 8h6" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+        <path d="M80 195v18 l6 8h6" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+        <path d="M105 195v18 l6 8h6" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+        <path d="M130 195v18 l6 8h6" fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+        <rect x="27" y="55" width="100" height="120" rx="9" stroke-width="1.7" class="orange stroke-jade"/>
+        <rect x="49" y="80" width="58" height="62" rx="6" stroke-width="2" class="paper stroke-teal"/>
+        <path d="M71 95 L61 110 L70 125 M86 95 L96 110 L87 125" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+        <path d="M19 73 L27 73" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M127 73 L137 73" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M19 92 L27 92" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M127 92 L137 92" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M19 111 L27 111" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M127 111 L137 111" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M19 130 L27 130" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M127 130 L137 130" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M19 149 L27 149" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <path d="M127 149 L137 149" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-jade"/>
+        <circle cx="15" cy="18" r="2.1" class="jade"/>
+        <circle cx="138" cy="18" r="2.1" class="jade"/>
+        <circle cx="15" cy="220" r="2.1" class="jade"/>
+        <circle cx="138" cy="220" r="2.1" class="jade"/>
+      </g>
+      <g transform="matrix(1.26 .38 -.69 .66 195 11)">
+        <rect x="0" y="0" width="154" height="240" rx="15" stroke-width="2.3" class="teal stroke-jade"/>
+      </g>
+      <g transform="matrix(1.26 .38 -.69 .66 195 0)">
+        <g transform="translate(0 0) scale(1)">
+          <rect x="0" y="0" width="154" height="240" rx="18" class="ink"/>
+          <rect x="6" y="6" width="142" height="228" rx="13" class="white"/>
+          <rect x="13" y="27" width="128" height="151" rx="7" class="mint"/>
+          <circle cx="108" cy="66" r="18" class="orange"/>
+          <path d="M13 140 L43 97 Q47 92 51 97 L83 137 L108 112 Q111 108 115 113 L141 142 V172 Q141 178 135 178 H19 Q13 178 13 172Z" stroke-linecap="round" stroke-linejoin="round" class="teal"/>
+          <path d="M13 157 L47 129 L77 145 L101 126 L141 159 V172 Q141 178 135 178 H19 Q13 178 13 172Z" stroke-linecap="round" stroke-linejoin="round" class="jade"/>
+          <path d="M33 55V47H42 M112 47H121V55 M33 149V158H42 M112 158H121V149" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="stroke-white"/>
+          <rect x="61" y="12" width="32" height="5" rx="2.5" class="ink"/>
+          <circle cx="77" cy="204" r="15" stroke-width="2.8" class="white stroke-jade"/>
+          <circle cx="77" cy="204" r="10" class="jade"/>
+          <rect x="25" y="198" width="14" height="14" rx="2" class="mint"/>
+          <path d="M115 204a5 5 0 1 0 6-5m-2-3 3 3-4 2" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="callouts" inkscape:groupmode="layer" inkscape:label="图中注释">
+    <path d="M414 431 H428 L450 403 H465" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+    <circle cx="414" cy="431" r="3" class="teal"/>
+    <circle cx="485" cy="403" r="14" class="jade"/>
+    <text x="485" y="408" font-size="14" font-weight="700" text-anchor="middle" xml:space="preserve" class="white latin">1</text>
+    <text x="510" y="411" font-size="25" font-weight="720" xml:space="preserve" class="jade han">系统相机</text>
+    <text x="471" y="450" font-size="17" font-weight="400" xml:space="preserve" class="ink han">提供取景和快门界面。</text>
+    <text x="471" y="477" font-size="17" font-weight="400" xml:space="preserve" class="ink han">按下快门，应用发出拍摄请求。</text>
+    <path d="M414 517 H428 L450 526 H465" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+    <circle cx="414" cy="517" r="3" class="teal"/>
+    <circle cx="485" cy="526" r="14" class="jade"/>
+    <text x="485" y="531" font-size="14" font-weight="700" text-anchor="middle" xml:space="preserve" class="white latin">2</text>
+    <text x="510" y="534" font-size="25" font-weight="720" xml:space="preserve" class="jade han">相机框架</text>
+    <text x="471" y="573" font-size="17" font-weight="400" xml:space="preserve" class="ink han">给应用提供统一的拍摄接口。</text>
+    <text x="471" y="600" font-size="17" font-weight="400" xml:space="preserve" class="ink han">接口约定了应用怎样调用相机。</text>
+    <path d="M414 607 H428 L450 653 H465" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="stroke-teal"/>
+    <circle cx="414" cy="607" r="3" class="teal"/>
+    <circle cx="485" cy="653" r="14" class="jade"/>
+    <text x="485" y="658" font-size="14" font-weight="700" text-anchor="middle" xml:space="preserve" class="white latin">3</text>
+    <text x="510" y="661" font-size="25" font-weight="720" xml:space="preserve" class="jade han">驱动框架</text>
+    <text x="471" y="700" font-size="17" font-weight="400" xml:space="preserve" class="ink han">为设备适配提供公共框架。</text>
+    <text x="471" y="727" font-size="17" font-weight="400" xml:space="preserve" class="ink han">厂商在这里接入具体相机硬件。</text>
+  </g>
+  <g id="figure-caption" inkscape:groupmode="layer" inkscape:label="示意范围">
+    <text x="70" y="794" font-size="15" font-weight="400" xml:space="preserve" class="gray han">图示选取开源鸿蒙的三项软件分工。具体机型的实现由厂商决定。</text>
+  </g>
+  <g id="definition" inkscape:groupmode="layer" inkscape:label="开源软件的含义">
+    <rect x="68" y="836" width="656" height="156" class="white"/>
+    <rect x="68" y="836" width="5" height="156" class="teal"/>
+    <text x="93" y="878" font-size="25" font-weight="720" xml:space="preserve" class="jade han">怎样才算开源？</text>
+    <text x="94" y="919" font-size="18" font-weight="400" xml:space="preserve" class="ink han">使用者能够取得源代码，并依据开源许可证使用、研究、修改和</text>
+    <text x="94" y="951" font-size="18" font-weight="400" xml:space="preserve" class="ink han">再分发软件。判断手机上的哪些部分开源，可以逐项查看组件和许可。</text>
+  </g>
+  <g id="footer" inkscape:groupmode="layer" inkscape:label="出处与页码">
+    <path d="M68 1023 L724 1023" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="stroke-line"/>
+    <text x="68" y="1047" font-size="13" font-weight="400" xml:space="preserve" class="gray han">资料　COSD 第55页图4-5　／　开源鸿蒙相机框架　／　OSI 开源定义</text>
+    <text x="68" y="1081" font-size="13" font-weight="500" xml:space="preserve" class="gray han">《开源通识读本》　第一篇</text>
+    <text x="724" y="1082" font-size="18" font-weight="650" text-anchor="end" xml:space="preserve" class="jade latin">03</text>
+  </g>
 </svg>

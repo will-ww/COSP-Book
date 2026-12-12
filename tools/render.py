@@ -1,4 +1,4 @@
-"""Render the four editable COSP plates for print and repository review."""
+"""Render the approved COSP cover and five editable interior plates for print and repository review."""
 import argparse
 import re
 import subprocess
@@ -11,15 +11,17 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 BRAND = ROOT / "brand"
-MASTERS = [
-    "01-cover.svg",
-    "02-chapter.svg",
-    "03-evidence.svg",
-    "04-policy.svg",
+PLATES = [
+    ("templates/01-cover.svg", "封面"),
+    ("templates/title-page.svg", "扉页"),
+    ("templates/02-chapter.svg", "拍照时的三层分工"),
+    ("templates/03-evidence.svg", "从开源鸿蒙到两类产品"),
+    ("templates/04-policy.svg", "公共投入与成果复用"),
+    ("identity/specimen.svg", "机构署名与图解规范"),
 ]
 STYLE = re.compile(r'(<style id="cosp-style">).*?(</style>)', re.DOTALL)
 SOURCE_URL = "https://github.com/will-ww/COSP-Book/blob/main/docs/sources.md"
-SOURCE_ANCHORS = {1: "camera", 2: "harmony", 3: "policy"}
+SOURCE_ANCHORS = {2: "camera", 3: "harmony", 4: "policy"}
 
 
 def sync_styles():
@@ -67,8 +69,8 @@ def build(out):
     out.mkdir(parents=True, exist_ok=True)
     thumbs = []
     with tempfile.TemporaryDirectory() as tmp, fitz.open() as book:
-        for idx, name in enumerate(MASTERS):
-            svg = BRAND / "templates" / name
+        for idx, (name, title) in enumerate(PLATES):
+            svg = BRAND / name
             export = Path(tmp) / f"plate-{idx}.pdf"
             subprocess.run(
                 ["inkscape", str(svg), "--export-area-page", f"--export-filename={export}"],
@@ -82,23 +84,29 @@ def build(out):
             if idx in SOURCE_ANCHORS:
                 url = f"{SOURCE_URL}#{SOURCE_ANCHORS[idx]}"
                 if not any(link.get("uri") == url for link in page.get_links()):
-                    area = fitz.Rect(50, 719, 512, 741)
+                    area = fitz.Rect(47, 727 if idx != 4 else 718, 514, 747 if idx != 4 else 740)
                     page.insert_link({"kind": fitz.LINK_URI, "from": area, "uri": url})
             pix = page.get_pixmap(matrix=fitz.Matrix(1.25, 1.25), alpha=False)
             image = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
-            image.thumbnail((520, 736), Image.Resampling.LANCZOS)
+            if idx == 0:
+                cover = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
+                Image.frombytes("RGB", (cover.width, cover.height), cover.samples).save(
+                    out / "cover.jpg", quality=92, optimize=True, subsampling=0
+                )
+            image.thumbnail((420, 594), Image.Resampling.LANCZOS)
             thumbs.append(image)
         normalize_reader_text(book)
+        book.set_toc([[1, title, n] for n, (_, title) in enumerate(PLATES, 1)])
         book.set_metadata({"title": "COSP · 开源通识读本视觉样页", "author": "COSP 编写组"})
         pdf = out / "COSP-visual-proof.pdf"
         temporary_pdf = Path(tmp) / "book.pdf"
         book.save(temporary_pdf, garbage=4, deflate=True)
         pdf.write_bytes(temporary_pdf.read_bytes())
 
-    gallery = Image.new("RGB", (1094, 1526), "#D9DFD5")
+    gallery = Image.new("RGB", (1324, 1236), "#D9DFD5")
     for idx, image in enumerate(thumbs):
-        x = 18 + (idx % 2) * 538
-        y = 18 + (idx // 2) * 754
+        x = 16 + (idx % 3) * 436
+        y = 16 + (idx // 3) * 610
         gallery.paste(image, (x, y))
     gallery.save(out / "preview.jpg", quality=88, optimize=True, subsampling=0)
 

@@ -71,8 +71,13 @@ def charter_page(intro, sections, number, font):
     })
     element(sheet, "style").text = (BRAND / "tokens.css").read_text(encoding="utf-8")
     element(sheet, "rect", width=792, height=1120, **{"class": "paper"})
-    put(sheet, 72, 66, 25, "display jade bold", "COSP")
-    put(sheet, 720, 65, 15, "sans muted", "编写工作基线  /  v0.1", "end")
+    mark = ET.parse(BRAND / "identity" / "mark.svg").getroot()
+    mark.set("x", "70")
+    mark.set("y", "43")
+    mark.set("width", "84")
+    mark.set("height", "27")
+    sheet.append(mark)
+    put(sheet, 720, 65, 15, "sans muted", "编写工作基线  /  v0.3", "end")
     element(sheet, "path", d="M72 87 H720", **{"class": "rule"})
     span = "、".join(section[0].split("　")[0] for section in sections)
     put(sheet, 72, 145, 17, "sans verm bold", span)
@@ -115,10 +120,7 @@ def add_review(out):
     font = load_body_face()
     with tempfile.TemporaryDirectory() as directory, fitz.open(out / "COSP-visual-proof.pdf") as book:
         tmp = Path(directory)
-        append_svg(book, BRAND / "identity" / "specimen.svg", tmp)
-        toc = [[1, title, index] for index, title in enumerate(
-            ["封面", "章首页", "产业关系与读数", "政策对读", "标识、色表与版心"], 1
-        )]
+        toc = book.get_toc()
         for start in range(0, len(sections), 2):
             number = len(book) + 1
             group = sections[start:start + 2]
