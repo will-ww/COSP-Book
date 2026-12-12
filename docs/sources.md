@@ -1,49 +1,23 @@
-# 样页出处与统计口径
+# 第 1 章资料与核查方法
 
-样页按最初发表日期讲故事。书上的“第55页”等号码是报告印刷页码，仓库中的 SVG 顺序包括卷首。以下链接固定到本轮采用的 COSD 精要版评审稿 v1.0，资料核至2026-12-12。
+**样书 v1.0　核对日期 2026 年 12 月 12 日**
 
-<a id="camera"></a>
+全章按 31 组文献编号。书中用上标提示，读者可由文献号在[原件表](../book/v1.0/data/参考文献与原件.csv)找到同一条下的多份材料。后续修订请保留发布日期、观察期、适用版本和具体条款，特别是已变更的机构名称和只在某一阶段适用的政策。早期参考书、研究报告和教学设计只供选题，不替代具体事实的直接证据。
 
-## 章首页　从快门往下找
+## 一次读对一张图
 
-COSD 第55页图4-5把系统相机列在应用与工具层，将相机框架列在系统服务层，并列出硬件驱动框架。样页选择相机界面、系统能力和硬件适配三项工作，重画为阅读示意。某一品牌终端实际采用的组件和商业增强还需产品资料。[COSD 第55页](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/04.md#p-55) · [系统相机仓库](https://atomgit.com/openharmony/applications_camera) · [相机框架仓库](https://atomgit.com/openharmony/multimedia_camera_framework)
-
-<a id="harmony"></a>
-
-## 产业关系页　同一底座走向不同产品
-
-| 书中材料 | 日期与统计范围 | 本图用途 | 出处 |
-| --- | --- | --- | --- |
-| 华为公布终端超过1亿台 | 2026-11-24，搭载 HarmonyOS 5、6、7 的手机、平板和电脑 | 说明华为商用发行版的终端覆盖 | [华为公告](https://www.huawei.com/cn/news/2026/11/harmonyos-system) |
-| 开源鸿蒙形成120余个行业发行版 | 同日同份公告，计数单位为行业发行版 | 说明共同软件基础可被再次开发。与终端数分别阅读 | [华为公告](https://www.huawei.com/cn/news/2026/11/harmonyos-system) |
-| 上述几代 HarmonyOS 终端数超过1.03亿台 | 2026-12-02 更新。公告问答同时说明商用发行版与开源项目的关系 | 标注期后更新，保留11月同一公告的两项读数 | [华为公告及问答](https://www.huawei.com/cn/news/2026/12/harmonyos-collective-achievement-award) |
-| 电鸿与华润电力企业发行版 | 开放原子电鸿社区由南方电网牵头。2026-04-03 基金会公布华润电力基于开放原子电鸿发布企业发行版 | 指明另一家企业如何继续开发。电鸿涉及开源鸿蒙和开源欧拉，按各自层次叙述 | [基金会公告](https://www.openatom.org/journalism/detail/rjj5Szfl82z8) · [COSD 第57页图4-7](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/04.md#p-57) |
-
-<a id="policy"></a>
-
-## 政策对读页　三类成果如何交付
-
-所据报告页为 [COSD 卷首第xv页](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/front.md#p-xv)。样页重新组织了比较维度与提问。三行标题为编写组归纳。
-
-| 对象 | 原始政策 | 读图时保留的限定 |
+| 印刷页 | 从哪里复核 | 最容易误写的地方 |
 | --- | --- | --- |
-| 公共数据 | [中共中央办公厅、国务院办公厅《关于加快公共数据资源开发利用的意见》](https://www.mee.gov.cn/zcwj/zyygwj/202410/t20241010_1087779.shtml)，2024年 | 共享、开放、授权运营分别查对象和用途 |
-| 政务软件 | [国务院《关于加强数字政府建设的指导意见》](https://app.www.gov.cn/govdata/gov/202206/23/486412/article.html)，2022年。[《党政机关厉行节约反对浪费条例》](https://www.samr.gov.cn/jjz/ywdt/art/2025/art_e8096b6082cd4c8894b5d16a66dad017.html)，2025年修订，第五十条 | 统筹建设、避免重复投入。向社会发布代码时另查权属和授权 |
-| 政务大模型 | [中央网信办、国家发展改革委《政务领域人工智能大模型部署应用指引》](https://www.cac.gov.cn/2025-10/10/c_1761819469929310.htm)，2025年 | 县级及以下原则上复用上级算力和模型资源。服务、权重和训练材料分别判断 |
+| vii | [三幅图的数据和单位](../book/v1.0/data/数说开源_三张地图.csv)与《2026 全球开源发展报告》中文精要版 v1.10，文献 29 | 时间为 2025.07—2026.06。地区分布图与单项目榜分列。账号和自然人、开发者所在地和项目归属地分别判断。 |
+| 1、15 | [计量对象表](../book/v1.0/data/开篇与章末案例_计量对象.csv)，文献 1、2、26 | 装机设备、行业发行版和行业产品应用套数不互换。保留“超过”“余”等原始限定词。 |
+| 2—4 | 文献 3—8，定义、许可、项目文档、发行版关系 | 系统与内核不在同一层次。“可以提出改进”和“改进已经获采纳”是两个不同的判断。 |
+| 5—6 | 文献 9、12 与[两组程序的维护记录](../book/v1.0/data/图1-5_维护记录.csv) | 第 6 页统计期为 2026 年 1—11 月。只在组内去重，两组账号可能重叠。 |
+| 7—11、13—14 | [政策和项目核查表](../book/v1.0/data/政策与实践_核查要点.csv)与文献 13、15—20、25、28、30—31 | 标明适用对象、地域、期间、资助方式、上限和实际记录。政策目标与成效分列。 |
+| 12 | 文献 23—24 与[Open R1 复用记录](../book/v1.0/data/第12页_Open-R1复用记录.csv) | 默认组的题目数、生成的解法数、用于训练的样本数逐项核对。按材料实际许可说明可以继续做什么。 |
 
-<a id="definitions"></a>
+## 如何回查
 
-## 章节工作单　定义与许可入口
-
-书中首次出现“开源”时，说明可取得源代码，许可允许使用、研究、修改和再分发。进入具体组件，精确到版本和 LICENSE。自由软件四项自由、OSI 的开源定义和某项许可证是三个层次的材料。[GNU 的自由软件定义](https://www.gnu.org/philosophy/free-sw.html) · [OSI 开源定义](https://opensource.org/osd) · [开源鸿蒙项目概述](https://github.com/openharmony/docs/blob/master/zh-cn/OpenHarmony-Overview_zh.md) · [木兰宽松许可证第2版](https://opensource.org/license/MulanPSL-2.0) · [Ubuntu 上下游说明](https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/upstream-and-downstream/) · [Ubuntu Pro](https://ubuntu.com/pro)
-
-## 编写与视觉参照
-
-编写组以所给《开源通识读本》三级目录、《中国特色的开源之路》研讨材料和鸿蒙样章为编写依据。公开报告提供逐页核对入口，基金会的历史称谓按资料发生时使用。[基金会简介](https://www.openatom.org/about) · [COSD 编制宪法](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/docs/report-constitution.md) · [COSD 视觉基线](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/brand/README.md) · [COSD 归档版本](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/README.md)
-
-
-## 封面与署名
-
-主封的三层图是编写组根据本页“章首页”所列 COSD 图4-5和项目材料绘制的软件分工示意。基金会全称与中英文横标据[品牌使用指南](https://openatom.org/brand-guide)，原始矢量来自[本轮 COSD 已采用的横标](https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/brand/partners/openatom.svg)。COSP 字标由编写组独立设计。
-
-通识呈现参考 DK [Simply Artificial Intelligence](https://dk.com/en-us/products/9780744076820-simply-artificial-intelligence) 把图和短定义放在一起的读法。开源鸿蒙图解按中国案例重新绘制。
+- 全球数据核对 [GOSD](https://www.x-lab.info/2026-Global-Open-Source-Development-Report/) 以及原件表中的版次与页次。采用关系核对到具体项目说明，不能从分值推断质量或市场份额。
+- 中国数据在 [COSD v1.0 资料](https://github.com/will-ww/2026-COSD-Report/tree/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0)定位。第 41 页与本册第 6 页对读。政策原文和企业披露优先核对发文机关或发布者记录。
+- [实拍照片、标识与图版使用说明](../book/v1.0/rights/使用说明.md)保留原始署名、许可和处理记录。图注描述照片可以证明的内容。正式出版使用地图与机构标识前由出版方复核。
+- 新增文献时把相关链接放在同一编号下。修订完成后重建末页、检查对应页码与链接，并在教学手册内复算题解。

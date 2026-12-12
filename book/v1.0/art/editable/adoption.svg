@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="340" viewBox="0 0 1300 340">
+<title>两条从开源鸿蒙出发的路径</title>
+<defs><marker id="h" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#246651"/></marker></defs>
+<rect width="1300" height="340" fill="#f6f8f5"/>
+<g fill="#143e37"><rect x="22" y="64" width="298" height="108"/><rect x="22" y="209" width="298" height="108"/></g>
+<g fill="#dbe9df"><rect x="486" y="64" width="347" height="108"/><rect x="486" y="209" width="347" height="108"/></g>
+<rect fill="#f3e5cd" x="960" y="209" width="318" height="108"/>
+<g font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#50665c" text-anchor="middle"><text x="171" y="43">共同基础</text><text x="659" y="43">面向不同用户的系统</text><text x="1119" y="43">在行业基础上再开发</text>
+<g fill="white" font-size="34"><text x="171" y="111">开源鸿蒙</text><text x="171" y="256">开源欧拉</text></g>
+<g fill="#e2eee6" font-weight="400" font-size="24"><text x="171" y="149">OpenHarmony</text><text x="171" y="294">openEuler</text></g>
+<g fill="#153e37" font-size="33"><text x="659" y="111">鸿蒙操作系统</text><text x="659" y="256">电鸿</text><text x="1119" y="256">润电鸿</text></g>
+<g fill="#243f36" font-weight="400" font-size="24"><text x="659" y="149">华为 · 手机、平板和电脑</text><text x="659" y="294">南方电网 · 电力物联</text><text x="1119" y="294">华润电力 · 发电场景</text></g>
+<g fill="#9c3823"><text x="1119" y="105">14 万余套</text><text x="1119" y="145" font-size="23" font-weight="400">指电鸿系列产品在南网的应用</text></g></g>
+<g stroke="#246651" stroke-width="4.5" fill="none" marker-end="url(#h)"><path d="M320 117H475"/><path d="M320 117H389Q405 117 405 133V217Q405 233 421 233H475"/><path d="M320 281H475"/><path d="M833 263H949"/></g></svg>

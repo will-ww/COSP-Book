@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198mm" height="280mm" viewBox="0 0 1980 2800">
+<title>开源通识读本　半扉</title>
+<g text-anchor="middle" fill="#103b33">
+<text x="1005" y="946" font-size="120" font-weight="700" letter-spacing="20" font-family="Noto Serif CJK SC">开源通识读本</text>
+<text x="997" y="1058" font-size="47" letter-spacing="2" font-family="Liberation Serif">China’s Open Source Primer</text>
+<path d="M779 1187H961M1019 1187H1201" stroke="#b08343" stroke-width="4"/>
+<circle cx="990" cy="1187" r="12" fill="#af3827"/>
+<text x="995" y="2546" font-size="34" letter-spacing="7" font-family="Noto Sans CJK SC">全球视野下的中国开源之路</text>
+</g></svg>

@@ -1,0 +1,12 @@
+﻿环节,对象或指标,数值或结论,计量与范围,固定版本或时间,一手记录
+提供示范,上游模型,deepseek-ai/DeepSeek-R1,DeepSeek 原版 R1,a157fa3d494497a54586a333a23df6c2143e7697,https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/a157fa3d494497a54586a333a23df6c2143e7697/README.md
+实施团队,第三方是谁,Hugging Face Open R1,团队自行运行原版 R1,2025-02-10,https://huggingface.co/blog/open-r1/update-2
+生成解法,每题候选解法,2 或 4,份，通常 2 份，有些题 4 份,e4e141ec9dea9f8326f4d347be56105859b2bd68,https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/blob/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md
+筛选训练题,核对对象,最终答案,每题至少有一份解法的最终答案经核对正确。多数用 Math-Verify，约 12% 用评判模型。,e4e141ec9dea9f8326f4d347be56105859b2bd68,https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/blob/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md
+默认训练子集,OpenR1-Math-220k / default,93733,道。首篇项目记录约 9.4 万，精确数取 2 月 18 日数据卡。,e4e141ec9dea9f8326f4d347be56105859b2bd68,https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/blob/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md
+区分全集,OpenR1-Math-220k / all,225129,行，含默认与扩展两个子集,e4e141ec9dea9f8326f4d347be56105859b2bd68,https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/blob/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md
+继续训练,基础模型,Qwen/Qwen2.5-Math-7B-Instruct,在千问数学模型基础上继续训练,ae96ffba622dede862815c00d64270028a9ee8e4,https://huggingface.co/open-r1/OpenR1-Qwen-7B/blob/ae96ffba622dede862815c00d64270028a9ee8e4/README.md
+成果开放,发布的新模型,open-r1/OpenR1-Qwen-7B,Open R1 团队发布,ae96ffba622dede862815c00d64270028a9ee8e4,https://huggingface.co/open-r1/OpenR1-Qwen-7B/blob/ae96ffba622dede862815c00d64270028a9ee8e4/README.md
+团队自报评测,MATH-500,90.6,百分比。由项目团队评测，报告未独立复测。,ae96ffba622dede862815c00d64270028a9ee8e4,https://huggingface.co/open-r1/OpenR1-Qwen-7B/blob/ae96ffba622dede862815c00d64270028a9ee8e4/README.md
+测试范围,MATH-500,500,道数学题；与训练数据集独立计数,MATH-500 benchmark,https://huggingface.co/datasets/HuggingFaceH4/MATH-500
+模型授权,原版 R1 模型卡,MIT，允许用模型输出训练其他模型,原版代码及权重的许可说明,a157fa3d494497a54586a333a23df6c2143e7697,https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/a157fa3d494497a54586a333a23df6c2143e7697/README.md

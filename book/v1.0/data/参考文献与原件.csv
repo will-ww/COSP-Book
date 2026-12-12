@@ -1,0 +1,59 @@
+﻿编号,出处,定位,原件链接
+1,华为．鸿蒙终端突破 1 亿台及生态回顾，2026．,11 月 24 日,https://www.huawei.com/cn/news/2026/11/harmonyos-system
+1,华为．鸿蒙终端突破 1 亿台及生态回顾，2026．,12 月 2 日,https://www.huawei.com/cn/news/2026/12/harmonyos-collective-achievement-award
+2,开放原子国际开源基金会．沿革及首批项目毕业公告．,简介,https://www.openatom.org/about
+2,开放原子国际开源基金会．沿革及首批项目毕业公告．,项目概述,https://github.com/openharmony/docs/blob/master/zh-cn/OpenHarmony-Overview_zh.md
+2,开放原子国际开源基金会．沿革及首批项目毕业公告．,毕业,https://www.openatom.org/journalism/detail/L0BmdtLsbEg9
+3,Open Source Initiative．The Open Source Definition，1.9 版．,十项条件,https://opensource.org/osd
+4,T/CESA 1269—2023《信息技术 开源 术语与综述》及 GB/T 44272—2024《信息技术 开源 开源许可证框架》．,术语,https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsODY2MTg%28eq%29#page=9
+4,T/CESA 1269—2023《信息技术 开源 术语与综述》及 GB/T 44272—2024《信息技术 开源 开源许可证框架》．,许可框架,https://std.samr.gov.cn/gb/search/gbDetailed?id=208E903AB63279F3E06397BE0A0AB2B9
+5,开源鸿蒙．系统相机与相机框架，7.0 分支快照 a421fc5b．,相机,https://atomgit.com/openharmony/applications_camera
+5,开源鸿蒙．系统相机与相机框架，7.0 分支快照 a421fc5b．,框架,https://github.com/openharmony/multimedia_camera_framework/blob/a421fc5b11593deb06a1b3928ebdf81b2655870b/README_zh.md
+5,开源鸿蒙．系统相机与相机框架，7.0 分支快照 a421fc5b．,许可,https://github.com/openharmony/multimedia_camera_framework/blob/a421fc5b11593deb06a1b3928ebdf81b2655870b/LICENSE
+6,Apache 软件基金会．Apache License 2.0，2004，第 2、4、6 条．,全文,https://www.apache.org/licenses/LICENSE-2.0
+7,Linux 内核及 Ubuntu 项目资料．,内核,https://www.kernel.org/doc/html/latest/admin-guide/README.html
+7,Linux 内核及 Ubuntu 项目资料．,Debian 与 Ubuntu,https://ubuntu.com/community/docs/governance/debian
+7,Linux 内核及 Ubuntu 项目资料．,上下游,https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/upstream-and-downstream/
+7,Linux 内核及 Ubuntu 项目资料．,订阅,https://ubuntu.com/pro
+8,Eclipse Foundation．Oniro for OpenHarmony．,项目,https://projects.eclipse.org/projects/oniro.oniro4openharmony
+8,Eclipse Foundation．Oniro for OpenHarmony．,构建指南,https://docs.oniroproject.org/device-development/building-oniro/
+8,Eclipse Foundation．Oniro for OpenHarmony．,上下游协作,https://docs.oniroproject.org/eclipse-oniro-project/openharmony-relationship/
+9,陶金沛．修改示例代码．开源鸿蒙文档项目，2025-03-26．,第 79261 号记录,https://gitee.com/openharmony/docs/pulls/79261
+10,王莹、黎立、王伟、朱志良．开源软件构建技术：理论与实践．电子工业出版社，第 3—5 章．,出版社目录,https://phei.com.cn/module/goods/wssd_content.jsp?bookid=69535
+11,刘宇航、董国位．开源生产模式与新质生产力发展：机制逻辑与政策建议．中国科学院院刊，2026．,DOI,https://doi.org/10.3724/j.issn.1000-3045.20250515004
+12,《2026 中国开源发展报告》精要版，v1.0，第 xv、41、54—57、91—96 页．,公共投入,https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/front.md#p-xv
+12,《2026 中国开源发展报告》精要版，v1.0，第 xv、41、54—57、91—96 页．,维护,https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/03.md#p-41
+12,《2026 中国开源发展报告》精要版，v1.0，第 xv、41、54—57、91—96 页．,协作,https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/04.md#p-54
+12,《2026 中国开源发展报告》精要版，v1.0，第 xv、41、54—57、91—96 页．,版本,https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/04.md#p-55
+12,《2026 中国开源发展报告》精要版，v1.0，第 xv、41、54—57、91—96 页．,产业,https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/04.md#p-57
+12,《2026 中国开源发展报告》精要版，v1.0，第 xv、41、54—57、91—96 页．,模型,https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/report/v1.0/reading/05.md#p-91
+13,华为．欧拉捐赠公告，2021-11-09．欧拉社区．移动云发布操作系统迁移工具，2023-03-20．,捐赠,https://www.huawei.com/cn/news/2021/11/huawei-openeuler-openatom-foundation
+13,华为．欧拉捐赠公告，2021-11-09．欧拉社区．移动云发布操作系统迁移工具，2023-03-20．,迁移实录,https://www.openeuler.org/zh/news/20230320-BCLinux/20230320-BCLinux.html
+14,朱其罡、张国锋、竺彩华等．开源的中国机会．中国科学院院刊，2025，40（3），441—445．,DOI,https://doi.org/10.16418/j.issn.1000-3045.20250225006
+15,国务院《“十三五”国家信息化规划》专栏 2 及国家“十四五”“十五五”规划纲要．,2016,https://www.ndrc.gov.cn/fggz/fzzlgh/gjjzxgh/201705/t20170502_1196729_ext.html
+15,国务院《“十三五”国家信息化规划》专栏 2 及国家“十四五”“十五五”规划纲要．,第十五章,https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2021/2021_zt01/yw/202103/t20210315_519738.html
+15,国务院《“十三五”国家信息化规划》专栏 2 及国家“十四五”“十五五”规划纲要．,第十三章,https://www.12371.cn/2026/03/13/ARTI1773410307876581.shtml
+16,国务院．关于深入实施“人工智能+”行动的意见，国发〔2025〕11 号，三（十一）．,原文,https://www.nda.gov.cn/sjj/swdt/xwfb/0826/20250826173046592282838_pc.html
+17,国务院．关于加强数字政府建设的指导意见，2022，六（三）．中共中央、国务院．党政机关厉行节约反对浪费条例，2025 年修订．,意见,https://app.www.gov.cn/govdata/gov/202206/23/486412/article.html
+17,国务院．关于加强数字政府建设的指导意见，2022，六（三）．中共中央、国务院．党政机关厉行节约反对浪费条例，2025 年修订．,第五十条,https://www.samr.gov.cn/jjz/ywdt/art/2025/art_e8096b6082cd4c8894b5d16a66dad017.html
+18,欧盟．Regulation (EU) 2024/903，2024，Article 4．,互操作欧洲法案,https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024R0903
+19,国务院．计算机软件保护条例，2013 年修订，第十一、十二条．,全文,https://tfs.mofcom.gov.cn/fgsjk/flfg/zscq/zzq/art/2024/art_d071637de09e4ca88b627f924a7280c3.html
+20,公共数据资源开发利用意见，2024．政务数据共享条例，2025，第二十五条．,意见,https://www.mee.gov.cn/zcwj/zyygwj/202410/t20241010_1087779.shtml
+20,公共数据资源开发利用意见，2024．政务数据共享条例，2025，第二十五条．,条例,https://www.mee.gov.cn/zcwj/gwywj/202506/t20250604_1120657.shtml
+21,隆云滔、刘海波、许哲平等．关于构建我国人工智能开源创新生态体系的建议．中国科学院院刊，2025，40（3），453—458．,DOI,https://doi.org/10.16418/j.issn.1000-3045.20250228001
+22,隆云滔、刘海波、朱其罡等．我国人工智能开源创新生态的模式研究与思考．中国科学院院刊，2026，41（3），543—554．,DOI,https://doi.org/10.3724/j.issn.1000-3045.20241130004
+23,Hugging Face．Open R1，2025 年 2 月．,实验,https://huggingface.co/blog/open-r1/update-2
+23,Hugging Face．Open R1，2025 年 2 月．,数据集,https://huggingface.co/datasets/open-r1/OpenR1-Math-220k/blob/e4e141ec9dea9f8326f4d347be56105859b2bd68/README.md
+23,Hugging Face．Open R1，2025 年 2 月．,模型卡,https://huggingface.co/open-r1/OpenR1-Qwen-7B/blob/ae96ffba622dede862815c00d64270028a9ee8e4/README.md
+23,Hugging Face．Open R1，2025 年 2 月．,R1,https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/a157fa3d494497a54586a333a23df6c2143e7697/README.md
+24,OSI．Open Source AI Definition 1.0，2024．,定义及适用说明,https://opensource.org/ai/open-source-ai-definition
+25,上海市加强开源体系建设实施方案，四（七）．上海市软件和信息服务业发展“十五五”规划，二（三）3．,原文,https://www.shanghai.gov.cn/nw12344/20251225/7ccd262a2d094d5792a13fa896a892a2.html
+25,上海市加强开源体系建设实施方案，四（七）．上海市软件和信息服务业发展“十五五”规划，二（三）3．,上海软件业规划,https://www.shanghai.gov.cn/gwk/search/content/7ff732b1c470421c86e46d14c0270ead
+26,南网数字．2026 年半年度报告，第 12 页．开放原子国际开源基金会．润电鸿发布报道．,半年报,https://static.cninfo.com.cn/finalpage/2026-08-28/1225517237.PDF#page=12
+26,南网数字．2026 年半年度报告，第 12 页．开放原子国际开源基金会．润电鸿发布报道．,报道,https://www.openatom.org/journalism/detail/rjj5Szfl82z8
+27,开源鸿蒙技术大会，新华网报道，2026-11-30．,报道,https://www.xinhuanet.com/tech/20261130/ed06c00684f340dbbb653e1e6442724f/c.html
+28,深圳市支持开源鸿蒙原生应用发展 2024 年行动计划，主要任务第 2 项．,原文,https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_11171745.html
+29,《2026 全球开源发展报告》中文精要版，v1.10，第 x、14—15、18、21—22、24、34、49、128 页．,项目网站,https://www.x-lab.info/2026-Global-Open-Source-Development-Report/
+30,武汉市人民政府．促进软件和信息技术服务业高质量发展的若干政策措施，武政规〔2024〕13 号．,六、八、九项,https://www.wuhan.gov.cn/zwgk/xxgk/zfwj/gfxwj/202410/t20241014_2468551.shtml
+31,Sovereign Tech Fund．curl，2022—2023．Daniel Stenberg．Funded curl improvements，2022．,资助记录,https://www.sovereign.tech/tech/curl
+31,Sovereign Tech Fund．curl，2022—2023．Daniel Stenberg．Funded curl improvements，2022．,维护计划,https://daniel.haxx.se/blog/2022/10/19/funded-curl-improvements/

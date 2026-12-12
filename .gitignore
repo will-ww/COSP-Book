@@ -1,3 +1,11 @@
 /build/
 __pycache__/
 *.py[cod]
+/book/out/
+/book/qa/
+/book/press/
+*.docx
+*.pdf
+*.zip
+**/build/
+.DS_Store
