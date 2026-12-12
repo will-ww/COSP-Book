@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 792 1120" role="img" aria-labelledby="title desc">
+<title id="title">COSP 标识、色板与字号</title>
+<desc id="desc">标准、反白、单色识别图形，深青绿、墨色、印朱、纸白四个印刷色及中文字体、页面规格。</desc>
+<style id="cosp-style">
+/* COSP v0.1. SVG masters embed this stylesheet so that each one travels by itself. */
+.paper { fill: #F8F5EB; }
+.white { fill: #FFFFFF; }
+.ink { fill: #21352F; }
+.jade { fill: #183F38; }
+.leaf { fill: #365D50; }
+.muted { fill: #4C6259; }
+.verm { fill: #983F30; }
+.mint { fill: #DDE9DE; }
+.faint { fill: #F0F4ED; }
+.sand { fill: #EEE6D4; }
+.gold { fill: #DABB88; }
+.salmon { fill: #EFAB91; }
+.wire { fill: none; stroke: #365D50; }
+.rule { fill: none; stroke: #A7B9AD; }
+.wirelight { fill: none; stroke: #DDE9DE; }
+.wirepaper { fill: none; stroke: #F8F5EB; }
+.wiregold { fill: none; stroke: #DABB88; }
+.wireverm { fill: none; stroke: #983F30; }
+.serif { font-family: "Playfair Display", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; }
+.sans { font-family: Inter, "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; }
+.display { font-family: "Playfair Display", Georgia, "Noto Serif CJK SC", serif; }
+.bold { font-weight: 700; }
+.medium { font-weight: 500; }
+.heavy { font-weight: 800; }
+</style>
+<g id="running-head" inkscape:groupmode="layer" inkscape:label="版心与栏头">
+<rect x="0" y="0" width="792" height="1120" class="paper"/><g transform="translate(70,41) scale(0.47)"><path d="M5 13 C14 11 23 13 30 20 L30 48 C22 42 14 40 5 41 Z" class="jade"/><path d="M33 20 Q37 16 41 14 L41 32 L46.8 27.7 L52.5 30 V12.2 L58 11.6 V40.4 Q44.5 40.6 33 48.8 Z" class="jade"/><path d="M43.4 8.4 L50.1 7.2 V25.3 L46.8 23.5 L43.4 26.4 Z" class="verm"/></g><text x="108" y="66" class="display jade bold" font-size="26">COSP</text><text x="720" y="65" class="sans muted medium" font-size="15" text-anchor="end">COSP　视觉规范</text><path d="M72 87 L720 87" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g id="title-layout" inkscape:groupmode="layer" inkscape:label="视觉基线">
+<path d="M73 144 L97 144" class="wireverm" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="111" y="149" class="sans verm bold" font-size="17" letter-spacing="0.5">视觉基线　v0.1</text><text x="70" y="216" class="serif jade bold" font-size="41">书页、书脊与一枚书签</text><text x="73" y="272" class="serif ink" font-size="18">把报告里的证据带进读者手中的书。COSP 延续家族的绿与朱，</text><text x="73" y="301" class="serif ink" font-size="18">用右页书签识别读本，用宽版心和宋体排连续的叙述。</text>
+</g><g id="marks" inkscape:groupmode="layer" inkscape:label="三种标识用法">
+<rect x="72" y="341" width="200" height="151" class="faint"/><g transform="translate(133,352) scale(1.22)"><path d="M5 13 C14 11 23 13 30 20 L30 48 C22 42 14 40 5 41 Z" class="jade"/><path d="M33 20 Q37 16 41 14 L41 32 L46.8 27.7 L52.5 30 V12.2 L58 11.6 V40.4 Q44.5 40.6 33 48.8 Z" class="jade"/><path d="M43.4 8.4 L50.1 7.2 V25.3 L46.8 23.5 L43.4 26.4 Z" class="verm"/></g><text x="172" y="469" class="sans muted" font-size="16" text-anchor="middle">浅底标准</text><rect x="296" y="341" width="200" height="151" class="jade"/><g transform="translate(357,352) scale(1.22)"><path d="M5 13 C14 11 23 13 30 20 L30 48 C22 42 14 40 5 41 Z" class="paper"/><path d="M33 20 Q37 16 41 14 L41 32 L46.8 27.7 L52.5 30 V12.2 L58 11.6 V40.4 Q44.5 40.6 33 48.8 Z" class="paper"/><path d="M43.4 8.4 L50.1 7.2 V25.3 L46.8 23.5 L43.4 26.4 Z" class="salmon"/></g><text x="396" y="469" class="sans paper" font-size="16" text-anchor="middle">深底反白</text><rect x="520" y="341" width="200" height="151" class="sand"/><g transform="translate(581,352) scale(1.22)"><path d="M5 13 C14 11 23 13 30 20 L30 48 C22 42 14 40 5 41 Z" class="ink"/><path d="M33 20 Q37 16 41 14 L41 32 L46.8 27.7 L52.5 30 V12.2 L58 11.6 V40.4 Q44.5 40.6 33 48.8 Z" class="ink"/><path d="M43.4 8.4 L50.1 7.2 V25.3 L46.8 23.5 L43.4 26.4 Z" class="ink"/></g><text x="620" y="469" class="sans muted" font-size="16" text-anchor="middle">单色印刷</text>
+</g><g id="palette" inkscape:groupmode="layer" inkscape:label="印刷色板">
+<text x="72" y="558" class="serif jade bold" font-size="24">印刷用色</text><rect x="72" y="586" width="156" height="73" class="jade"/><text x="84" y="615" class="sans paper bold" font-size="17">深青绿</text><text x="84" y="642" class="sans paper" font-size="15">#183F38</text><rect x="236" y="586" width="156" height="73" class="ink"/><text x="248" y="615" class="sans paper bold" font-size="17">墨色</text><text x="248" y="642" class="sans paper" font-size="15">#21352F</text><rect x="400" y="586" width="156" height="73" class="verm"/><text x="412" y="615" class="sans paper bold" font-size="17">印朱</text><text x="412" y="642" class="sans paper" font-size="15">#983F30</text><rect x="564" y="586" width="156" height="73" class="paper"/><path d="M564 586 h155 v73 h-155 Z" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><text x="576" y="615" class="sans ink bold" font-size="17">纸白</text><text x="576" y="642" class="sans ink" font-size="15">#F8F5EB</text>
+</g><g id="type" inkscape:groupmode="layer" inkscape:label="文字与页面">
+<text x="72" y="732" class="serif jade bold" font-size="24">字体与版心</text><path d="M72 754 L720 754" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><text x="74" y="787" class="sans leaf bold" font-size="16">中文叙述</text><text x="201" y="787" class="sans ink" font-size="16">思源宋体 / Noto Serif CJK SC</text><text x="464" y="787" class="sans muted" font-size="15">正文约12磅，行距约19磅</text><text x="74" y="830" class="sans leaf bold" font-size="16">图表标注</text><text x="201" y="830" class="sans ink" font-size="16">思源黑体 / Noto Sans CJK SC</text><text x="464" y="830" class="sans muted" font-size="15">单位和直接标注紧邻数据</text><text x="74" y="873" class="sans leaf bold" font-size="16">拉丁字体</text><text x="201" y="873" class="sans ink" font-size="16">Playfair Display / Inter</text><text x="464" y="873" class="sans muted" font-size="15">英文题名用衬线，数字注释用无衬线</text><text x="74" y="916" class="sans leaf bold" font-size="16">印刷页面</text><text x="201" y="916" class="sans ink" font-size="16">198 × 280 毫米</text><text x="464" y="916" class="sans muted" font-size="15">左右页边各18毫米</text>
+</g><g id="foot" inkscape:groupmode="layer" inkscape:label="来源与页码">
+<path d="M72 1007 L720 1007" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><a xlink:href="https://github.com/will-ww/COSP-Book/tree/main/brand"><text x="72" y="1036" class="sans muted" font-size="13">视觉规范、色表与可编辑标识见仓库 brand 目录。</text></a><text x="72" y="1070" class="sans muted" font-size="13">开源通识读本  /  视觉规范</text><text x="720" y="1071" class="display jade bold" font-size="18" text-anchor="end">05</text>
+</g>
+</svg>

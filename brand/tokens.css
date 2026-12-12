@@ -1,0 +1,25 @@
+/* COSP v0.1. SVG masters embed this stylesheet so that each one travels by itself. */
+.paper { fill: #F8F5EB; }
+.white { fill: #FFFFFF; }
+.ink { fill: #21352F; }
+.jade { fill: #183F38; }
+.leaf { fill: #365D50; }
+.muted { fill: #4C6259; }
+.verm { fill: #983F30; }
+.mint { fill: #DDE9DE; }
+.faint { fill: #F0F4ED; }
+.sand { fill: #EEE6D4; }
+.gold { fill: #DABB88; }
+.salmon { fill: #EFAB91; }
+.wire { fill: none; stroke: #365D50; }
+.rule { fill: none; stroke: #A7B9AD; }
+.wirelight { fill: none; stroke: #DDE9DE; }
+.wirepaper { fill: none; stroke: #F8F5EB; }
+.wiregold { fill: none; stroke: #DABB88; }
+.wireverm { fill: none; stroke: #983F30; }
+.serif { font-family: "Playfair Display", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; }
+.sans { font-family: Inter, "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; }
+.display { font-family: "Playfair Display", Georgia, "Noto Serif CJK SC", serif; }
+.bold { font-weight: 700; }
+.medium { font-weight: 500; }
+.heavy { font-weight: 800; }

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 60" role="img" aria-labelledby="title desc">
+<title id="title">COSP 反白标识</title>
+<desc id="desc">两张书页在书脊相接，一枚书签位于右页。</desc>
+<style id="cosp-style">
+/* COSP v0.1. SVG masters embed this stylesheet so that each one travels by itself. */
+.paper { fill: #F8F5EB; }
+.white { fill: #FFFFFF; }
+.ink { fill: #21352F; }
+.jade { fill: #183F38; }
+.leaf { fill: #365D50; }
+.muted { fill: #4C6259; }
+.verm { fill: #983F30; }
+.mint { fill: #DDE9DE; }
+.faint { fill: #F0F4ED; }
+.sand { fill: #EEE6D4; }
+.gold { fill: #DABB88; }
+.salmon { fill: #EFAB91; }
+.wire { fill: none; stroke: #365D50; }
+.rule { fill: none; stroke: #A7B9AD; }
+.wirelight { fill: none; stroke: #DDE9DE; }
+.wirepaper { fill: none; stroke: #F8F5EB; }
+.wiregold { fill: none; stroke: #DABB88; }
+.wireverm { fill: none; stroke: #983F30; }
+.serif { font-family: "Playfair Display", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; }
+.sans { font-family: Inter, "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; }
+.display { font-family: "Playfair Display", Georgia, "Noto Serif CJK SC", serif; }
+.bold { font-weight: 700; }
+.medium { font-weight: 500; }
+.heavy { font-weight: 800; }
+</style>
+<path d="M5 13 C14 11 23 13 30 20 L30 48 C22 42 14 40 5 41 Z" class="paper"/><path d="M33 20 Q37 16 41 14 L41 32 L46.8 27.7 L52.5 30 V12.2 L58 11.6 V40.4 Q44.5 40.6 33 48.8 Z" class="paper"/><path d="M43.4 8.4 L50.1 7.2 V25.3 L46.8 23.5 L43.4 26.4 Z" class="salmon"/>
+</svg>

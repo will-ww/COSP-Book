@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 792 1120" role="img" aria-labelledby="title desc">
+<title id="title">第一章　开源为什么成为重要议题</title>
+<desc id="desc">章首页示例。由手机拍照引出开源定义，再用系统相机、相机框架与驱动框架说明不同团队的分工。</desc>
+<style id="cosp-style">
+/* COSP v0.1. SVG masters embed this stylesheet so that each one travels by itself. */
+.paper { fill: #F8F5EB; }
+.white { fill: #FFFFFF; }
+.ink { fill: #21352F; }
+.jade { fill: #183F38; }
+.leaf { fill: #365D50; }
+.muted { fill: #4C6259; }
+.verm { fill: #983F30; }
+.mint { fill: #DDE9DE; }
+.faint { fill: #F0F4ED; }
+.sand { fill: #EEE6D4; }
+.gold { fill: #DABB88; }
+.salmon { fill: #EFAB91; }
+.wire { fill: none; stroke: #365D50; }
+.rule { fill: none; stroke: #A7B9AD; }
+.wirelight { fill: none; stroke: #DDE9DE; }
+.wirepaper { fill: none; stroke: #F8F5EB; }
+.wiregold { fill: none; stroke: #DABB88; }
+.wireverm { fill: none; stroke: #983F30; }
+.serif { font-family: "Playfair Display", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; }
+.sans { font-family: Inter, "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; }
+.display { font-family: "Playfair Display", Georgia, "Noto Serif CJK SC", serif; }
+.bold { font-weight: 700; }
+.medium { font-weight: 500; }
+.heavy { font-weight: 800; }
+</style>
+<g id="running-head" inkscape:groupmode="layer" inkscape:label="版心与栏头">
+<rect x="0" y="0" width="792" height="1120" class="paper"/><g transform="translate(70,41) scale(0.47)"><path d="M5 13 C14 11 23 13 30 20 L30 48 C22 42 14 40 5 41 Z" class="jade"/><path d="M33 20 Q37 16 41 14 L41 32 L46.8 27.7 L52.5 30 V12.2 L58 11.6 V40.4 Q44.5 40.6 33 48.8 Z" class="jade"/><path d="M43.4 8.4 L50.1 7.2 V25.3 L46.8 23.5 L43.4 26.4 Z" class="verm"/></g><text x="108" y="66" class="display jade bold" font-size="26">COSP</text><text x="720" y="65" class="sans muted medium" font-size="15" text-anchor="end">第一篇　认识开源</text><path d="M72 87 L720 87" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g id="chapter-title" inkscape:groupmode="layer" inkscape:label="篇章与阅读问题">
+<path d="M73 148 L97 148" class="wireverm" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="111" y="153" class="sans verm bold" font-size="17" letter-spacing="0.5">第一章</text><text x="69" y="231" class="serif jade bold" font-size="49">开源为什么成为重要议题</text><text x="73" y="288" class="serif leaf medium" font-size="25">拍照时，哪些工作可以由另一家企业接着做？</text>
+</g><g id="opening" inkscape:groupmode="layer" inkscape:label="开篇与正式定义">
+<text x="73" y="357" class="serif ink" font-size="19">打开手机相机，按一下快门。屏幕上的按钮要听懂你的操作，</text><text x="73" y="388" class="serif ink" font-size="19">系统要把拍摄请求交给摄像头。COSD 在开源鸿蒙的项目中</text><text x="73" y="419" class="serif ink" font-size="19">找到了这两类工作。它们分别由系统相机和相机框架承接。</text><rect x="72" y="456" width="648" height="112" class="faint"/><rect x="72" y="456" width="4" height="112" class="leaf"/><text x="93" y="486" class="sans leaf bold" font-size="16">术语　开源软件</text><text x="93" y="519" class="serif ink" font-size="19">软件的源代码可以取得，权利人通过许可证允许他人使用、研究、</text><text x="93" y="547" class="serif ink" font-size="19">修改和再分发，包括分发修改后的版本，也允许商业使用。</text>
+</g><g id="camera-figure" inkscape:groupmode="layer" inkscape:label="摄像功能的三个层次">
+<text x="72" y="647" class="serif jade bold" font-size="22">图 1-1　顺着快门，往下找三层工作</text>
+</g><g id="camera-nodes" inkscape:groupmode="layer" inkscape:label="相机关系与标签">
+<rect x="72" y="688" width="182" height="128" class="sand"/><text x="88" y="719" class="sans muted medium" font-size="14">应用</text><text x="88" y="761" class="serif jade bold" font-size="27">系统相机</text><text x="88" y="793" class="sans muted" font-size="17">显示拍照界面</text><rect x="305" y="688" width="182" height="128" class="mint"/><text x="321" y="719" class="sans muted medium" font-size="14">系统</text><text x="321" y="761" class="serif jade bold" font-size="27">相机框架</text><text x="321" y="793" class="sans muted" font-size="17">提供拍摄接口</text><rect x="538" y="688" width="182" height="128" class="sand"/><text x="554" y="719" class="sans muted medium" font-size="14">设备</text><text x="554" y="761" class="serif jade bold" font-size="27">驱动框架</text><text x="554" y="793" class="sans muted" font-size="17">支持硬件适配</text><path d="M260 753 h35 m-7 -5 7 5 -7 5" class="wire" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M493 753 h35 m-7 -5 7 5 -7 5" class="wire" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g id="reading" inkscape:groupmode="layer" inkscape:label="读图与承接">
+<text x="73" y="887" class="serif ink" font-size="19">应用开发者可以调用共同接口，设备团队可以适配不同的硬件。</text><text x="73" y="918" class="serif ink" font-size="19">一款手机如何把这些能力组合成产品，由交付手机的厂商说明。</text>
+</g><g id="running-foot" inkscape:groupmode="layer" inkscape:label="出处与页码">
+<path d="M72 1007 L720 1007" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><a xlink:href="https://github.com/will-ww/COSP-Book/blob/main/docs/sources.md#camera"><text x="72" y="1036" class="sans muted" font-size="13">据 COSD 第55页图4-5选绘  ·  系统相机、相机框架项目说明</text></a><text x="72" y="1070" class="sans muted" font-size="13">开源通识读本  /  章首页</text><text x="720" y="1071" class="display jade bold" font-size="18" text-anchor="end">02</text>
+</g>
+</svg>

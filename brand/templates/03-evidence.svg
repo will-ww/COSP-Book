@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 792 1120" role="img" aria-labelledby="title desc">
+<title id="title">一份底座，两种产品路径</title>
+<desc id="desc">2026年11月的两个不同口径为超过1亿台终端和120余个行业发行版。关系图从开源鸿蒙分别指向华为消费系统和开放原子电鸿，后者被华润电力用于企业发行版。</desc>
+<style id="cosp-style">
+/* COSP v0.1. SVG masters embed this stylesheet so that each one travels by itself. */
+.paper { fill: #F8F5EB; }
+.white { fill: #FFFFFF; }
+.ink { fill: #21352F; }
+.jade { fill: #183F38; }
+.leaf { fill: #365D50; }
+.muted { fill: #4C6259; }
+.verm { fill: #983F30; }
+.mint { fill: #DDE9DE; }
+.faint { fill: #F0F4ED; }
+.sand { fill: #EEE6D4; }
+.gold { fill: #DABB88; }
+.salmon { fill: #EFAB91; }
+.wire { fill: none; stroke: #365D50; }
+.rule { fill: none; stroke: #A7B9AD; }
+.wirelight { fill: none; stroke: #DDE9DE; }
+.wirepaper { fill: none; stroke: #F8F5EB; }
+.wiregold { fill: none; stroke: #DABB88; }
+.wireverm { fill: none; stroke: #983F30; }
+.serif { font-family: "Playfair Display", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif; }
+.sans { font-family: Inter, "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; }
+.display { font-family: "Playfair Display", Georgia, "Noto Serif CJK SC", serif; }
+.bold { font-weight: 700; }
+.medium { font-weight: 500; }
+.heavy { font-weight: 800; }
+</style>
+<g id="running-head" inkscape:groupmode="layer" inkscape:label="版心与栏头">
+<rect x="0" y="0" width="792" height="1120" class="paper"/><g transform="translate(70,41) scale(0.47)"><path d="M5 13 C14 11 23 13 30 20 L30 48 C22 42 14 40 5 41 Z" class="jade"/><path d="M33 20 Q37 16 41 14 L41 32 L46.8 27.7 L52.5 30 V12.2 L58 11.6 V40.4 Q44.5 40.6 33 48.8 Z" class="jade"/><path d="M43.4 8.4 L50.1 7.2 V25.3 L46.8 23.5 L43.4 26.4 Z" class="verm"/></g><text x="108" y="66" class="display jade bold" font-size="26">COSP</text><text x="720" y="65" class="sans muted medium" font-size="15" text-anchor="end">第一章　开源为什么成为重要议题</text><path d="M72 87 L720 87" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g id="evidence-title" inkscape:groupmode="layer" inkscape:label="图题与范围">
+<path d="M73 144 L97 144" class="wireverm" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="111" y="149" class="sans verm bold" font-size="17" letter-spacing="0.5">产业案例　开源鸿蒙</text><text x="70" y="218" class="serif jade bold" font-size="45">一份底座，两种产品路径</text><text x="73" y="277" class="serif ink" font-size="19">2026年11月24日，华为在同一份公告里给出了两项读数。</text><text x="73" y="307" class="serif ink" font-size="19">终端数限于搭载 HarmonyOS 5、6、7 的手机、平板和电脑。</text>
+</g><g id="numbers" inkscape:groupmode="layer" inkscape:label="数字与单位">
+<rect x="72" y="347" width="314" height="152" class="mint"/><rect x="406" y="347" width="314" height="152" class="sand"/><text x="94" y="378" class="sans leaf bold" font-size="16">华为鸿蒙商用系统</text><text x="93" y="443" class="serif jade bold" font-size="43">超 1 亿台</text><text x="94" y="476" class="sans muted" font-size="16">手机、平板和电脑</text><text x="428" y="378" class="sans verm bold" font-size="16">开源鸿蒙</text><text x="427" y="443" class="serif ink bold" font-size="43">120 余个</text><text x="428" y="476" class="sans muted" font-size="16">行业发行版</text>
+</g><g id="relationship" inkscape:groupmode="layer" inkscape:label="项目、产品与企业发行版">
+<text x="72" y="561" class="serif jade bold" font-size="22">图 1-2　谁在共同技术上继续开发？</text><rect x="274" y="592" width="244" height="65" class="jade"/><text x="396" y="635" class="sans paper bold" font-size="19" text-anchor="middle">开源鸿蒙  OpenHarmony</text><path d="M396 657 V685 H217 V714 M396 685 H575 V714" class="wire" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M212 707 L217 714 L222 707" class="wire" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M570 707 L575 714 L580 707" class="wire" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="72" y="718" width="290" height="86" class="faint"/><rect x="430" y="718" width="290" height="86" class="faint"/><text x="217" y="753" class="serif jade bold" font-size="23" text-anchor="middle">华为 HarmonyOS</text><text x="217" y="783" class="sans muted" font-size="16" text-anchor="middle">面向消费者整合与交付</text><text x="575" y="753" class="serif jade bold" font-size="23" text-anchor="middle">开放原子电鸿</text><text x="575" y="783" class="sans muted" font-size="16" text-anchor="middle">南方电网牵头，面向电力行业</text><path d="M575 805 V836 M570 828 L575 836 L580 828" class="wire" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="430" y="840" width="290" height="53" class="sand"/><text x="575" y="875" class="serif ink bold" font-size="19" text-anchor="middle">华润电力企业发行版</text><text x="73" y="851" class="sans muted" font-size="16">电鸿还采用开源欧拉。箭头标出</text><text x="73" y="876" class="sans muted" font-size="16">本例中的开发关系。</text>
+</g><g id="reading" inkscape:groupmode="layer" inkscape:label="更新与口径">
+<text x="73" y="942" class="serif ink" font-size="17">华为12月2日更新，同范围终端超过1.03亿台。行业发行版的数量</text><text x="73" y="969" class="serif ink" font-size="17">须查项目和产业记录，不能从设备数换算。</text>
+</g><g id="running-foot" inkscape:groupmode="layer" inkscape:label="出处与页码">
+<path d="M72 1007 L720 1007" class="rule" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><a xlink:href="https://github.com/will-ww/COSP-Book/blob/main/docs/sources.md#harmony"><text x="72" y="1036" class="sans muted" font-size="13">华为2026年11月24日、12月2日公告  ·  基金会2026年4月3日公告  ·  COSD 第57页</text></a><text x="72" y="1070" class="sans muted" font-size="13">开源通识读本  /  产业关系与读数</text><text x="720" y="1071" class="display jade bold" font-size="18" text-anchor="end">03</text>
+</g>
+</svg>
