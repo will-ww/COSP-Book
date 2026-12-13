@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>正文样页　概念主讲</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">第一篇　认识开源　 /　主讲样页</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">大榕书</text>
+<text x="1696.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">05</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">《开源通识读本》　/　样书 3.1</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">视觉规范　 /　目录</text>
+<rect x="1913" y="177" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="271" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">01</text>
+<text x="145" y="256" font-family="Liberation Serif" text-anchor="start" font-size="64" font-weight="700" letter-spacing="0" fill="#A23824">1.1</text>
+<text x="308" y="259" font-family="Noto Serif CJK SC" text-anchor="start" font-size="64" font-weight="700" letter-spacing="0" fill="#173D33">软件、模型与数据成为产业基础能力</text>
+<text x="235" y="409" font-family="Noto Serif CJK SC" text-anchor="start" font-size="45" font-weight="400" letter-spacing="0" fill="#192E29">你换了一台平板，第一次打开阅读软件，屏幕上还是昨天读到的那一页。新旧设</text>
+<text x="145" y="485" font-family="Noto Serif CJK SC" text-anchor="start" font-size="45" font-weight="400" letter-spacing="0" fill="#192E29">备大小不同，书页的排法也变了。软件怎样认出上一次读到的那句话？</text>
+<text x="235" y="680" font-family="Noto Serif CJK SC" text-anchor="start" font-size="45" font-weight="400" letter-spacing="0" fill="#192E29">设想两家厂商约定，书签记下章节和文字的位置。两家就能合写一套读写书签的</text>
+<text x="145" y="756" font-family="Noto Serif CJK SC" text-anchor="start" font-size="45" font-weight="400" letter-spacing="0" fill="#192E29">程序。至于在手表上显示一行字，还是在平板上还原整页，各家可以分别设计。</text>
+<rect x="145" y="957" width="1690" height="364" fill="#EFF4F0" rx="0" stroke="none" stroke-width="2"/>
+<rect x="145" y="957" width="226" height="364" fill="#216246" rx="0" stroke="none" stroke-width="2"/>
+<svg x="193" y="1029" width="130" height="130" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 24.5H5Q3 24.5 3 22.5V6.5Q3 4.5 5 4.5H25Q27 4.5 27 6.5V10 M3 10H19 M17 19H29V28H17Z M20 19V16A4 4 0 0 1 28 16 M23 23V24.4"/><circle cx="7" cy="7.3" r="1" stroke="none" fill="#FFFFFF"/><circle cx="10.6" cy="7.3" r="1" stroke="none" fill="#FFFFFF"/></g></svg>
+<text x="258" y="1255" font-family="Liberation Sans" text-anchor="middle" font-size="48" font-weight="700" letter-spacing="0" fill="white">01-1</text>
+<text x="441" y="1060" font-family="Noto Serif CJK SC" text-anchor="start" font-size="54" font-weight="700" letter-spacing="0" fill="#216246">开源软件</text>
+<text x="1764" y="1056" font-family="Noto Sans CJK SC" text-anchor="end" font-size="36" font-weight="700" letter-spacing="0" fill="#216246">主讲  1.1　　　应用  2.2</text>
+<text x="441" y="1174" font-family="Noto Serif CJK SC" text-anchor="start" font-size="45" font-weight="400" letter-spacing="0" fill="#192E29">任何人都能取得源代码，并可按许可使用、研究、修改和再分发</text>
+<text x="441" y="1247" font-family="Noto Serif CJK SC" text-anchor="start" font-size="45" font-weight="400" letter-spacing="0" fill="#192E29">的软件。</text>
+<text x="145" y="1485" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">两家共用的程序，一定是开源软件吗？</text>
+<path d="M145 1518 L1835 1518" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="233" y="1614" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">假如两家公司只约定彼此交换代码，第三家公司想加入，可能还要另谈条件。判断</text>
+<text x="145" y="1688" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">一份软件是否开源，要看任何人能否取得源代码，还要看许可给了大家哪些权利。</text>
+<path d="M145 1861 L1835 1861" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="1950" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#356F69">共同开发</text>
+<text x="510" y="1950" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">两家分工写程序</text>
+<text x="1835" y="1950" font-family="Noto Sans CJK SC" text-anchor="end" font-size="39" font-weight="400" letter-spacing="0" fill="#48645A">查分工约定和修改记录</text>
+<path d="M145 2002 L1835 2002" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="2092" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#356F69">开源发布</text>
+<text x="510" y="2092" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">其他人也能使用和改进</text>
+<text x="1835" y="2092" font-family="Noto Sans CJK SC" text-anchor="end" font-size="39" font-weight="400" letter-spacing="0" fill="#48645A">查源代码、版本与许可条款</text>
+<path d="M145 2144 L1835 2144" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="2234" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#356F69">产品服务</text>
+<text x="510" y="2234" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">用户更换设备，书签能否恢复</text>
+<text x="1835" y="2234" font-family="Noto Sans CJK SC" text-anchor="end" font-size="39" font-weight="400" letter-spacing="0" fill="#48645A">查产品说明和服务承诺</text>
+<path d="M145 2286 L1835 2286" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="2409" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">资料　书签是帮助辨认问题的假设情境。开源软件的判据见开放源代码促进会《开源定义》第 1、2、3 条，完</text>
+<text x="145" y="2466" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">整条件请查原文。</text>
+<text x="145" y="2584" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#173D33">带着 01-1 到第 2.2 节，试读一份下载说明。　→</text></svg>

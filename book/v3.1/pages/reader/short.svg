@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>全书简目</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">目录</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">iii</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">导言十问　 /　按问题选读</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="79" font-weight="700" letter-spacing="0" fill="#173D33">全书简目</text>
+<text x="1835" y="279" font-family="Noto Sans CJK SC" text-anchor="end" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">六篇　·　二十章　·　一百一十九节</text>
+<text x="145" y="398" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">前言　ii</text>
+<text x="420" y="398" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">详细目录　iv—vi</text>
+<text x="865" y="398" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">导言　vii</text>
+<text x="1157" y="398" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">开源知识树　x</text>
+<text x="1550" y="398" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">概念矩阵　xi</text>
+<path d="M145 470 L1835 470" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<svg x="145" y="525" width="142" height="142.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="43" cy="32" r="25"/>
+      <path d="M61 50 73 62" stroke-width="7.6"/>
+      <path d="M42 47V39"/>
+      <path d="M43 40 Q28 40 26 25 Q42 25 43 40Z" fill="#173D33" stroke="none"/>
+      <path d="M43 38 Q41 21 58 18 Q59 34 43 38Z" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="328" y="571" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第一篇</text>
+<text x="328" y="651" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">认识开源</text>
+<text x="329" y="727" font-family="Noto Sans CJK SC" text-anchor="start" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">读本篇导读</text>
+<text x="854" y="551" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">01</text>
+<text x="956" y="551" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">开源为什么成为重要议题</text>
+<text x="854" y="629" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">02</text>
+<text x="956" y="629" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">开源是什么，又不是什么</text>
+<text x="854" y="707" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">03</text>
+<text x="956" y="707" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">全球开源的演进与中国开源的成长</text>
+<text x="854" y="785" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">04</text>
+<text x="956" y="785" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">谁在开源生态中发挥作用</text>
+<path d="M145 839 L1835 839" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<svg x="145" y="894" width="142" height="142.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 79 V48 Q50 23 24 23 V34 M50 48 Q50 23 76 23 V34"/>
+      <path d="M24 23 Q25 9 42 6 Q41 22 24 23Z M76 23 Q75 9 58 6 Q59 22 76 23Z" fill="#173D33" stroke="none"/>
+      <circle cx="24" cy="45" r="11"/>
+      <circle cx="76" cy="45" r="13.1" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="328" y="940" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第二篇</text>
+<text x="328" y="1020" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">理解价值</text>
+<text x="329" y="1096" font-family="Noto Sans CJK SC" text-anchor="start" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">读本篇导读</text>
+<text x="854" y="920" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">05</text>
+<text x="956" y="920" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">开源创造价值的内在机制</text>
+<text x="854" y="998" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">06</text>
+<text x="956" y="998" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">开源如何形成可持续商业模式</text>
+<text x="854" y="1076" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">07</text>
+<text x="956" y="1076" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">开源如何进入重点产业</text>
+<text x="854" y="1154" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">08</text>
+<text x="956" y="1154" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">如何正确衡量开源价值</text>
+<path d="M145 1208 L1835 1208" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<svg x="145" y="1263" width="142" height="142.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 21 V62 M38 62H62 M15 19H85 M23 19 10 46 H36 Z M77 19 64 46 H90 Z"/>
+      <path d="M10 46a13 13 0 0 0 26 0 M64 46a13 13 0 0 0 26 0" fill="#173D33"/>
+      <circle cx="50" cy="18" r="10" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="328" y="1309" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第三篇</text>
+<text x="328" y="1389" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">读懂治理</text>
+<text x="329" y="1465" font-family="Noto Sans CJK SC" text-anchor="start" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">读本篇导读</text>
+<text x="854" y="1289" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">09</text>
+<text x="956" y="1289" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">社区不是无组织：开源项目如何治理</text>
+<text x="854" y="1367" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">10</text>
+<text x="956" y="1367" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">开源的法律基础与知识产权</text>
+<text x="854" y="1445" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">11</text>
+<text x="956" y="1445" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">为什么需要开源基金会</text>
+<path d="M145 1527 L1835 1527" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<svg x="145" y="1582" width="142" height="142.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 79 V47 M50 57 Q38 46 32 44 M50 59 Q61 46 69 44 M23 44 V69 M78 44 V69 M32 44 V56 M69 44 V57"/>
+      <path d="M11 45Q15 24 34 24 Q36 11 52 10 Q66 10 71 24 Q87 25 91 45 Q70 40 50 47 Q29 40 11 45Z"/>
+      <path d="M48 36 Q43 20 61 18 Q63 34 48 36Z" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="328" y="1628" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第四篇</text>
+<text x="328" y="1708" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">中国实践</text>
+<text x="329" y="1784" font-family="Noto Sans CJK SC" text-anchor="start" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">读本篇导读</text>
+<text x="854" y="1608" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">12</text>
+<text x="956" y="1608" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">中国开源发展的政策与产业路径</text>
+<text x="854" y="1686" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">13</text>
+<text x="956" y="1686" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">开放原子开源基金会：定位、治理与公共服务</text>
+<text x="854" y="1764" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">14</text>
+<text x="956" y="1764" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">企业为什么捐赠项目、资金与资源</text>
+<path d="M145 1846 L1835 1846" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<svg x="145" y="1901" width="142" height="142.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <rect x="25" y="14" width="50" height="45" rx="5"/>
+      <path d="M34 14V6 M50 14V6 M66 14V6 M34 59V66 M50 59V68 M66 59V66 M25 22H17 M25 36.5H17 M25 51H17 M75 22H83 M75 36.5H83 M75 51H83"/>
+      <path d="M38 47 50 26 62 47Z" stroke-width="3.5"/>
+      <g fill="#173D33" stroke="none"><circle cx="38" cy="47" r="5.5"/><circle cx="62" cy="47" r="5.5"/><circle cx="50" cy="26" r="7" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="328" y="1947" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第五篇</text>
+<text x="328" y="2027" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">人工智能与开放创新</text>
+<text x="329" y="2103" font-family="Noto Sans CJK SC" text-anchor="start" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">读本篇导读</text>
+<text x="854" y="1927" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">15</text>
+<text x="956" y="1927" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">AI 开源究竟开放什么</text>
+<text x="854" y="2005" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">16</text>
+<text x="956" y="2005" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">AI + 开源如何形成产业生态</text>
+<text x="854" y="2083" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">17</text>
+<text x="956" y="2083" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">AI 普惠怎样让更多人用得起、用得好</text>
+<path d="M145 2165 L1835 2165" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<svg x="145" y="2220" width="142" height="142.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="50" cy="35.5" r="29"/>
+      <path d="M21 35.5H27 M73 35.5H79 M50 6.5V12.5 M50 58.5V64.5"/>
+      <g stroke="none"><path d="M33 52.5 43 28.5 57 42.5Z" fill="#173D33"/><path d="M67 18.5 43 28.5 57 42.5Z" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="328" y="2266" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第六篇</text>
+<text x="328" y="2346" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">公共政策与行动</text>
+<text x="329" y="2422" font-family="Noto Sans CJK SC" text-anchor="start" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">读本篇导读</text>
+<text x="854" y="2246" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">18</text>
+<text x="956" y="2246" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">国家战略与公共服务</text>
+<text x="854" y="2324" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">19</text>
+<text x="956" y="2324" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">怎样评价开源成效</text>
+<text x="854" y="2402" font-family="Liberation Sans" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#A23824">20</text>
+<text x="956" y="2402" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">把开源纳入组织决策</text>
+<path d="M145 2484 L1835 2484" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<text x="145" y="2569" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="400" letter-spacing="0" fill="#48645A">点篇名读导读，点章名查节题。</text>
+<text x="775" y="2569" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#356F69">学习辅导  ix</text>
+<text x="1108" y="2569" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#356F69">概念速查  xii—xiii</text>
+<text x="1540" y="2569" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#356F69">图表与资料来源</text></svg>

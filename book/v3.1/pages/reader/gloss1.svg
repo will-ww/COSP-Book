@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>核心概念速查　01—03</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">知识导览</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">xii</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">概念矩阵　 /　按章查阅</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="72" font-weight="700" letter-spacing="0" fill="#173D33">核心概念速查</text>
+<text x="1835" y="278" font-family="Noto Sans CJK SC" text-anchor="end" font-size="36" font-weight="700" letter-spacing="0" fill="#A23824">分枝 01—03</text>
+<text x="145" y="403" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#216246">01　开放成果</text>
+<text x="543" y="401" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">能拿到什么？</text>
+<text x="1573" y="401" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#A23824">主讲节</text>
+<text x="1758" y="401" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#356F69">应用节</text>
+<path d="M145 431 L1835 431" stroke="#216246" stroke-width="3.5" fill="none"/>
+<svg x="145" y="450" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 24.5H5Q3 24.5 3 22.5V6.5Q3 4.5 5 4.5H25Q27 4.5 27 6.5V10 M3 10H19 M17 19H29V28H17Z M20 19V16A4 4 0 0 1 28 16 M23 23V24.4"/><circle cx="7" cy="7.3" r="1" stroke="none" fill="#216246"/><circle cx="10.6" cy="7.3" r="1" stroke="none" fill="#216246"/></g></svg>
+<text x="235" y="474" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">开源软件</text>
+<text x="236" y="515" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">01-1</text>
+<text x="543" y="473" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">任何人都能取得源代码，并可按许可使用、研究、修改和</text>
+<text x="543" y="519" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">再分发的软件。</text>
+<text x="1573" y="496" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">1.1</text>
+<text x="1758" y="496" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">2.2</text>
+<path d="M145 535 L1835 535" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="554" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 9L3 16L10 23 M22 9L29 16L22 23 M19 5L13 27"/></g></svg>
+<text x="235" y="578" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">源代码</text>
+<text x="236" y="619" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">01-2</text>
+<text x="543" y="577" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">开发者用编程语言写成的程序文本，便于阅读、理解和修</text>
+<text x="543" y="623" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">改程序。</text>
+<text x="1573" y="600" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">2.2</text>
+<text x="1758" y="600" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">10.2</text>
+<path d="M145 639 L1835 639" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="658" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M16 8C12 5 7 5 3 6V25Q10 23.5 16 27Q22 23.5 29 25V6Q22 4 16 8V27 M7 11L11.8 12 M7 16L11.8 17 M20.2 12L25 11 M20.2 17L25 16"/></g></svg>
+<text x="235" y="682" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">开放内容</text>
+<text x="236" y="723" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">01-3</text>
+<text x="543" y="681" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">允许公众按开放条件使用、改编和分享的文字、图片、音</text>
+<text x="543" y="727" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">视频等作品。</text>
+<text x="1573" y="704" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">2.4</text>
+<text x="1758" y="704" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">17.3</text>
+<path d="M145 743 L1835 743" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="762" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M5 8A11 4.5 0 1 0 27 8A11 4.5 0 1 0 5 8V24A11 4.5 0 0 0 27 24V8 M5 16A11 4.5 0 0 0 27 16"/></g></svg>
+<text x="235" y="786" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">开放数据</text>
+<text x="236" y="827" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">01-4</text>
+<text x="543" y="785" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">任何人都能获取、使用、重新组合并分享的数据，可能需</text>
+<text x="543" y="831" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">要注明来源。</text>
+<text x="1573" y="808" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">15.6</text>
+<text x="1758" y="808" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">16.3</text>
+<path d="M145 847 L1835 847" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="866" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M7 7H25V25H7Z M12 12H20V20H12Z M10 3V7M16 3V7M22 3V7 M10 25V29M16 25V29M22 25V29 M3 10H7M3 16H7M3 22H7 M25 10H29M25 16H29M25 22H29"/></g></svg>
+<text x="235" y="890" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">开放硬件</text>
+<text x="236" y="931" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">01-5</text>
+<text x="543" y="889" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">公开可编辑的设计文件，允许他人研究、修改、制造和销</text>
+<text x="543" y="935" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">售的硬件。</text>
+<text x="1573" y="912" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">7.3</text>
+<text x="1758" y="912" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">16.6</text>
+<path d="M145 951 L1835 951" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="970" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 7H28M4 16H28M4 25H28"/><circle cx="10" cy="7" r="3.5" stroke="none" fill="#216246"/><circle cx="22" cy="16" r="3.5" stroke="none" fill="#216246"/><circle cx="14" cy="25" r="3.5" stroke="none" fill="#216246"/></g></svg>
+<text x="235" y="994" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">模型权重</text>
+<text x="236" y="1035" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">01-6</text>
+<text x="543" y="993" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">模型在训练中学到的一组数值，影响它怎样处理输入、生</text>
+<text x="543" y="1039" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">成结果。</text>
+<text x="1573" y="1016" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">15.4</text>
+<text x="1758" y="1016" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">17.2</text>
+<path d="M145 1055 L1835 1055" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<text x="145" y="1158" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#36548B">02　权利与许可</text>
+<text x="543" y="1156" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">可以怎样用？</text>
+<text x="1573" y="1156" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#A23824">主讲节</text>
+<text x="1758" y="1156" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#356F69">应用节</text>
+<path d="M145 1186 L1835 1186" stroke="#36548B" stroke-width="3.5" fill="none"/>
+<svg x="145" y="1205" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M29 16A13 13 0 1 1 3 16A13 13 0 1 1 29 16Z M20.5 11.5A6.35 6.35 0 1 0 20.5 20.5"/></g></svg>
+<text x="235" y="1229" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">著作权</text>
+<text x="236" y="1270" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">02-1</text>
+<text x="543" y="1228" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">作者或其他权利人依法对作品享有的权利，包括署名权、</text>
+<text x="543" y="1274" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">复制权等。</text>
+<text x="1573" y="1251" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">10.1</text>
+<text x="1758" y="1251" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">14.4</text>
+<path d="M145 1290 L1835 1290" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="1309" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 25H5V3H25V10M10 9H19M10 14H14 M27.5 17.5A5.5 5.5 0 1 1 16.5 17.5A5.5 5.5 0 1 1 27.5 17.5Z M18 21.5V29L22 26L26 29V21.5"/></g></svg>
+<text x="235" y="1333" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">开源许可证</text>
+<text x="236" y="1374" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">02-2</text>
+<text x="543" y="1332" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">允许任何人使用、研究、修改和再分发软件，并列明相应</text>
+<text x="543" y="1378" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">条件的授权文本。</text>
+<text x="1573" y="1355" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">2.5</text>
+<text x="1758" y="1355" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">10.6</text>
+<path d="M145 1394 L1835 1394" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="1413" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 21L20 5Q22.5 2.5 25 5L27 7Q29.5 9.5 27 12L11 28L3 29Z M17 8L24 15M4 21L11 28M17 28H29"/></g></svg>
+<text x="235" y="1437" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">使用与修改</text>
+<text x="236" y="1478" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">02-3</text>
+<text x="543" y="1436" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">前者指运行软件来完成任务，后者指改动程序以适应新的</text>
+<text x="543" y="1482" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">需要。</text>
+<text x="1573" y="1459" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">2.1</text>
+<text x="1758" y="1459" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">7.6</text>
+<path d="M145 1498 L1835 1498" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="1517" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 14L21 8M10 18L21 24 M3 16A4 4 0 1 0 11 16A4 4 0 1 0 3 16 M21 7A4 4 0 1 0 29 7A4 4 0 1 0 21 7 M21 25A4 4 0 1 0 29 25A4 4 0 1 0 21 25"/></g></svg>
+<text x="235" y="1541" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">再分发</text>
+<text x="236" y="1582" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">02-4</text>
+<text x="543" y="1540" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">把取得的软件原样或修改后再交给他人，包括随产品一同</text>
+<text x="543" y="1586" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">交付。</text>
+<text x="1573" y="1563" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">2.1</text>
+<text x="1758" y="1563" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">10.2</text>
+<path d="M145 1602 L1835 1602" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="1621" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 6H29V26H3Z M16 6V13A4 4 0 1 1 16 19V26"/></g></svg>
+<text x="235" y="1645" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">许可兼容</text>
+<text x="236" y="1686" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">02-5</text>
+<text x="543" y="1644" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">按特定方式组合并分发多个组件时，各项许可条件能够同</text>
+<text x="543" y="1690" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">时得到满足。</text>
+<text x="1573" y="1667" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">10.2</text>
+<text x="1758" y="1667" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">20.4</text>
+<path d="M145 1706 L1835 1706" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="1725" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M22 3A7 7 0 1 1 19 16.3L15.5 20H11.5V24H8V28H3V22L15.6 9.5Q16.3 3 22 3Z"/><circle cx="23.5" cy="8.5" r="2.2" stroke="none" fill="#36548B"/></g></svg>
+<text x="235" y="1749" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">模型许可</text>
+<text x="236" y="1790" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">02-6</text>
+<text x="543" y="1748" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">说明模型可以怎样使用、修改和分享的条款，适用范围要</text>
+<text x="543" y="1794" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">看具体版本。</text>
+<text x="1573" y="1771" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">15.2</text>
+<text x="1758" y="1771" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">16.4</text>
+<path d="M145 1810 L1835 1810" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<text x="145" y="1913" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#006B72">03　参与者</text>
+<text x="543" y="1911" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">谁在一起做？</text>
+<text x="1573" y="1911" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#A23824">主讲节</text>
+<text x="1758" y="1911" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#356F69">应用节</text>
+<path d="M145 1941 L1835 1941" stroke="#006B72" stroke-width="3.5" fill="none"/>
+<svg x="145" y="1960" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13.4 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M19 15L29 19L25 21.5L28.8 26.8L25.5 29L22 23.5L18.5 26Z"/></g></svg>
+<text x="235" y="1984" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">使用者</text>
+<text x="236" y="2025" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">03-1</text>
+<text x="543" y="1983" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">将开源成果用于学习、工作或生产的个人或组织，也可能</text>
+<text x="543" y="2029" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">参与改进。</text>
+<text x="1573" y="2006" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">5.4</text>
+<text x="1758" y="2006" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">17.6</text>
+<path d="M145 2045 L1835 2045" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="2064" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M14.6 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M24 14V26M18 20H29"/></g></svg>
+<text x="235" y="2088" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">贡献者</text>
+<text x="236" y="2129" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">03-2</text>
+<text x="543" y="2087" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.31" font-weight="400" letter-spacing="0" fill="#192E29">为项目提供帮助的人或组织，既可以写代码，也可以报错、</text>
+<text x="543" y="2133" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">翻译或答疑。</text>
+<text x="1573" y="2110" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">4.1</text>
+<text x="1758" y="2110" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">19.3</text>
+<path d="M145 2149 L1835 2149" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="2168" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M12 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M23 13L29 16V20Q29 26 23 29Q17 26 17 20V16Z M20.5 20L22.5 22L25.8 18.7"/></g></svg>
+<text x="235" y="2192" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">维护者</text>
+<text x="236" y="2233" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">03-3</text>
+<text x="543" y="2191" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">持续照料项目、处理问题并审查改动的人，具体权限由项</text>
+<text x="543" y="2237" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">目规则确定。</text>
+<text x="1573" y="2214" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">9.1</text>
+<text x="1758" y="2214" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">11.6</text>
+<path d="M145 2253 L1835 2253" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="2272" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 23V21Q3 16 9 16 M29 23V21Q29 16 23 16 M8.5 28V26C8.5 18 23.5 18 23.5 26V28Z M11.8 12.5A4.2 4.2 0 1 1 20.2 12.5A4.2 4.2 0 1 1 11.8 12.5Z"/><circle cx="6" cy="9" r="3.2" stroke="none" fill="#006B72"/><circle cx="26" cy="9" r="3.2" stroke="none" fill="#006B72"/></g></svg>
+<text x="235" y="2296" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">开源社区</text>
+<text x="236" y="2337" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">03-4</text>
+<text x="543" y="2295" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">因使用、维护或改进开源成果而聚在一起，持续交流与协</text>
+<text x="543" y="2341" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">作的群体。</text>
+<text x="1573" y="2318" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">3.3</text>
+<text x="1758" y="2318" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">9.2</text>
+<path d="M145 2357 L1835 2357" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="2376" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 28H29 M5 28V4H19V28 M19 11H27V28 M10 28V22H14V28"/><circle cx="10" cy="9" r="1.35" stroke="none" fill="#006B72"/><circle cx="14" cy="9" r="1.35" stroke="none" fill="#006B72"/><circle cx="10" cy="14" r="1.35" stroke="none" fill="#006B72"/><circle cx="14" cy="14" r="1.35" stroke="none" fill="#006B72"/><circle cx="23" cy="16" r="1.35" stroke="none" fill="#006B72"/><circle cx="23" cy="21" r="1.35" stroke="none" fill="#006B72"/></g></svg>
+<text x="235" y="2400" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">参与企业</text>
+<text x="236" y="2441" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">03-5</text>
+<text x="543" y="2399" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">通过使用、改进、资助或发起开源项目等方式参与开放协</text>
+<text x="543" y="2445" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">作的企业。</text>
+<text x="1573" y="2422" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">4.2</text>
+<text x="1758" y="2422" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">14.2</text>
+<path d="M145 2461 L1835 2461" stroke="#D3DFD8" stroke-width="1.6" fill="none"/>
+<svg x="145" y="2480" width="65" height="65" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 11L16 3L29 11V13H3Z M7 13V23M13 13V23M19 13V23M25 13V23M4 23H28M3 28H29"/><circle cx="16" cy="8.8" r="1.4" stroke="none" fill="#006B72"/></g></svg>
+<text x="235" y="2504" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">开源基金会</text>
+<text x="236" y="2545" font-family="Liberation Sans" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">03-6</text>
+<text x="543" y="2503" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.31" font-weight="400" letter-spacing="0" fill="#192E29">为开源项目提供资产托管、治理支持等服务的非营利组织，</text>
+<text x="543" y="2549" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35.7" font-weight="400" letter-spacing="0" fill="#192E29">职责因项目而异。</text>
+<text x="1573" y="2526" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">11.2</text>
+<text x="1758" y="2526" font-family="Liberation Sans" text-anchor="middle" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">13.2</text>
+<path d="M145 2565 L1835 2565" stroke="#D3DFD8" stroke-width="1.6" fill="none"/></svg>

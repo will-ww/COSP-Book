@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>第四篇　电脑已经发布，项目为何才“毕业”？</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">第四篇导读</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">中国实践</text>
+<text x="1664.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Noto Sans CJK SC" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">篇 04</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">第 12—14 章</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">本篇目录　/　中国实践</text>
+<rect x="1913" y="1242" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="1336" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">04</text>
+<svg x="145" y="193" width="125" height="125" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 79 V47 M50 57 Q38 46 32 44 M50 59 Q61 46 69 44 M23 44 V69 M78 44 V69 M32 44 V56 M69 44 V57"/>
+      <path d="M11 45Q15 24 34 24 Q36 11 52 10 Q66 10 71 24 Q87 25 91 45 Q70 40 50 47 Q29 40 11 45Z"/>
+      <path d="M48 36 Q43 20 61 18 Q63 34 48 36Z" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="312" y="238" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第四篇　 /　中国实践</text>
+<text x="313" y="342" font-family="Noto Serif CJK SC" text-anchor="start" font-size="76" font-weight="700" letter-spacing="0" fill="#173D33">电脑已经发布，项目为何才“毕业”？</text>
+<text x="145" y="451" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43.78" font-weight="400" letter-spacing="0" fill="#192E29">2025 年 5 月，华为发布了两款鸿蒙电脑。半年后，开源鸿蒙才成为基金会首批“毕业”</text>
+<text x="145" y="520" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">的项目。把两份公告并排看，先找出每次接受评审的对象。</text>
+<text x="145" y="621" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">从开源项目到终端产品</text>
+<text x="1835" y="621" font-family="Noto Sans CJK SC" text-anchor="end" font-size="33" font-weight="400" letter-spacing="0" fill="#48645A">开源鸿蒙　 /　OpenHarmony</text>
+<path d="M145 648 L1835 648" stroke="#173D33" stroke-width="4" fill="none"/>
+<circle cx="173" cy="708" r="27" fill="#425B97" stroke="none" stroke-width="2"/>
+<text x="173" y="721.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">1</text>
+<text x="223" y="721" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#425B97">共同开发</text>
+<text x="615" y="721" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">同一项技术，如何走进电脑？</text>
+<text x="1835" y="720" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">从左往右读</text>
+<text x="145" y="844" font-family="Noto Sans CJK SC" text-anchor="start" font-size="52" font-weight="700" letter-spacing="0" fill="#173D33">开源鸿蒙</text>
+<text x="145" y="921" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">社区版本 5.0.2 Release</text>
+<path d="M604 824 L693 824" stroke="#425B97" stroke-width="4" fill="none"/>
+<path d="M668 806 l25 18 -25 18" stroke="#425B97" fill="none" stroke-width="5"/>
+<text x="729" y="844" font-family="Noto Sans CJK SC" text-anchor="start" font-size="52" font-weight="700" letter-spacing="0" fill="#173D33">HarmonyOS 5</text>
+<text x="729" y="921" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">华为在此基础上开发的系统</text>
+<path d="M1188 824 L1277 824" stroke="#425B97" stroke-width="4" fill="none"/>
+<path d="M1252 806 l25 18 -25 18" stroke="#425B97" fill="none" stroke-width="5"/>
+<text x="1313" y="844" font-family="Noto Sans CJK SC" text-anchor="start" font-size="52" font-weight="700" letter-spacing="0" fill="#173D33">两款鸿蒙电脑</text>
+<text x="1313" y="921" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">搭载该系统的终端产品</text>
+<text x="145" y="1014" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">2020 年 9 月，开源鸿蒙进入开放原子开源基金会。不同企业可以在共同成果上开发产品。</text>
+<path d="M145 1081 L1835 1081" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1132" r="27" fill="#356F69" stroke="none" stroke-width="2"/>
+<text x="173" y="1145.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">2</text>
+<text x="223" y="1145" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#356F69">产品测评</text>
+<text x="615" y="1145" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">多少款产品通过了兼容性测评？</text>
+<text x="1835" y="1144" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">公告披露时的累计数</text>
+<text x="145" y="1243" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">2024 年 12 月</text>
+<rect x="457" y="1204" width="392.4" height="38" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1311" y="1243" font-family="Noto Sans CJK SC" text-anchor="end" font-size="38" font-weight="700" letter-spacing="0" fill="#356F69">900 余款</text>
+<text x="145" y="1336" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">2025 年 5 月</text>
+<rect x="457" y="1297" width="479.6" height="38" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1311" y="1336" font-family="Noto Sans CJK SC" text-anchor="end" font-size="38" font-weight="700" letter-spacing="0" fill="#356F69">1,100 余款</text>
+<text x="145" y="1429" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">2025 年 11 月</text>
+<rect x="457" y="1390" width="610.4" height="38" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1311" y="1429" font-family="Noto Sans CJK SC" text-anchor="end" font-size="38" font-weight="700" letter-spacing="0" fill="#356F69">1,400 余款</text>
+<text x="1370" y="1238" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">5 月 19 日发布的两款电脑</text>
+<text x="1370" y="1295" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">均已通过测评。测评看具体</text>
+<text x="1370" y="1352" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">产品是否符合技术规范。</text>
+<path d="M145 1517 L1835 1517" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1568" r="27" fill="#906127" stroke="none" stroke-width="2"/>
+<text x="173" y="1581.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">3</text>
+<text x="223" y="1581" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#906127">项目毕业</text>
+<text x="615" y="1581" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">基金会评审的又是什么？</text>
+<text x="1835" y="1580" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">2025 年 11 月 21 日</text>
+<text x="145" y="1701" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#48645A">首批毕业项目</text>
+<text x="145" y="1797" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#906127">开源鸿蒙、开源欧拉</text>
+<path d="M807 1646 L807 1831" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<text x="879" y="1684" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">技术监督委员会评审项目的技术、治理和社区发展。项目</text>
+<text x="879" y="1741" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">毕业之后，基金会与社区仍然继续合作。</text>
+<path d="M145 1878 L1835 1878" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<text x="145" y="1930" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#A23824">读图</text>
+<text x="241" y="1930" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">三次公告都说的是累计通过测评的产品款数，公布的是概数。不能用它们精确推算新增款数，更不能据此推</text>
+<text x="241" y="1979" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">算销量。  〔11—13〕</text>
+<text x="145" y="2090" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">学校要添置一批电脑，该看哪份材料？</text>
+<path d="M145 2123 L1835 2123" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="230" y="2207" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">毕业公告说明，基金会评审了项目的技术与治理。兼容性测评记录说明，哪些型号符</text>
+<text x="145" y="2275" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">合相应的技术规范。至于旧投影仪能否接上、教学软件能否照常使用，还得拿同一款机器</text>
+<text x="145" y="2343" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">到教室试一试。出了问题谁来修，要看供货商签下的服务承诺。</text>
+<path d="M145 2523 L1835 2523" stroke="#9BAFA3" stroke-width="2.7" fill="none"/>
+<text x="145" y="2602" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">接着读</text>
+<text x="336.0" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">12</text>
+<text x="405.0" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">从使用走向共建</text>
+<text x="832.6666666666667" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">13</text>
+<text x="901.6666666666667" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">项目如何成长</text>
+<text x="1329.3333333333335" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">14</text>
+<text x="1398.3333333333335" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">企业为何捐赠</text></svg>

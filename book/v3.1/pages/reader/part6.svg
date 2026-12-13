@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>第六篇　投了 19.5 万欧元，怎样看成效？</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">第六篇导读</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">公共政策与行动</text>
+<text x="1568.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Noto Sans CJK SC" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">篇 06</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">第 18—20 章</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">本篇目录　/　公共政策与行动</text>
+<rect x="1913" y="1952" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="2046" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">06</text>
+<svg x="145" y="193" width="125" height="125" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="50" cy="35.5" r="29"/>
+      <path d="M21 35.5H27 M73 35.5H79 M50 6.5V12.5 M50 58.5V64.5"/>
+      <g stroke="none"><path d="M33 52.5 43 28.5 57 42.5Z" fill="#173D33"/><path d="M67 18.5 43 28.5 57 42.5Z" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="312" y="238" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第六篇　 /　公共政策与行动</text>
+<text x="313" y="342" font-family="Noto Serif CJK SC" text-anchor="start" font-size="76" font-weight="700" letter-spacing="0" fill="#173D33">投了 19.5 万欧元，怎样看成效？</text>
+<text x="145" y="451" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">许多应用要从网上取回文件，会用到开源工具 curl 或它的程序库。既然大家都能免费</text>
+<text x="145" y="520" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">取得这套工具，德国的公共资金为什么还要投进去？试着把三份记录接起来读。</text>
+<text x="145" y="621" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">公共投入的去向　 /　curl 项目</text>
+<text x="1835" y="621" font-family="Noto Sans CJK SC" text-anchor="end" font-size="33" font-weight="400" letter-spacing="0" fill="#48645A">德国主权技术基金　·　2022—2023 年</text>
+<path d="M145 648 L1835 648" stroke="#173D33" stroke-width="4" fill="none"/>
+<circle cx="173" cy="708" r="27" fill="#425B97" stroke="none" stroke-width="2"/>
+<text x="173" y="721.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">1</text>
+<text x="223" y="721" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#425B97">出资记录</text>
+<text x="615" y="721" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">这笔钱支持了多少工作？</text>
+<text x="1835" y="720" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">基金项目档案与开发者计划</text>
+<text x="145" y="855" font-family="Noto Sans CJK SC" text-anchor="start" font-size="58" font-weight="700" letter-spacing="0" fill="#425B97">195,000 欧元</text>
+<text x="145" y="923" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">2022—2023 年合计投入</text>
+<text x="730" y="855" font-family="Noto Sans CJK SC" text-anchor="start" font-size="58" font-weight="700" letter-spacing="0" fill="#425B97">2 名开发者</text>
+<text x="730" y="923" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">计划参与工作的人员</text>
+<path d="M664 784 L664 953" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<text x="1315" y="855" font-family="Noto Sans CJK SC" text-anchor="start" font-size="58" font-weight="700" letter-spacing="0" fill="#425B97">6 个月</text>
+<text x="1315" y="923" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">公布的工作周期</text>
+<path d="M1249 784 L1249 953" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<path d="M145 1010 L1835 1010" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1061" r="27" fill="#356F69" stroke="none" stroke-width="2"/>
+<text x="173" y="1074.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">2</text>
+<text x="223" y="1074" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#356F69">工作计划</text>
+<text x="615" y="1074" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">开发者准备做什么？</text>
+<text x="1835" y="1073" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">2022 年 10 月 19 日</text>
+<text x="145" y="1186" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#356F69">01</text>
+<text x="258" y="1186" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#173D33">清理积压问题</text>
+<text x="715" y="1186" font-family="Noto Serif CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">给 122 项已知问题分类、核实，按需修复。</text>
+<path d="M145 1239 L1835 1239" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1302" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#356F69">02</text>
+<text x="258" y="1302" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#173D33">支持新协议</text>
+<text x="715" y="1302" font-family="Noto Serif CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">改进对 HTTP/3 的支持，让程序适应新的传输方式。</text>
+<path d="M145 1355 L1835 1355" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1418" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#356F69">03</text>
+<text x="258" y="1418" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#173D33">改进中转连接</text>
+<text x="715" y="1418" font-family="Noto Serif CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">让 curl 可以用 HTTP/2 与中转服务器通信。</text>
+<path d="M145 1506 L1835 1506" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1557" r="27" fill="#906127" stroke="none" stroke-width="2"/>
+<text x="173" y="1570.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">3</text>
+<text x="223" y="1570" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#906127">版本记录</text>
+<text x="615" y="1570" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">哪一项能在发布清单中找到？</text>
+<text x="1835" y="1569" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">2023 年 5 月 17 日</text>
+<text x="145" y="1728" font-family="Noto Sans CJK SC" text-anchor="start" font-size="58" font-weight="700" letter-spacing="0" fill="#906127">curl 8.1.0</text>
+<text x="145" y="1796" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">新增选项  --proxy-http2</text>
+<path d="M765 1639 L765 1832" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<text x="823" y="1684" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">对照第三项计划，可以查到一项已发布的功能。开启这个选</text>
+<text x="823" y="1741" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">项，curl 能与支持相应协议的加密代理服务器协商使用</text>
+<text x="823" y="1798" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">HTTP/2。</text>
+<path d="M145 1877 L1835 1877" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<text x="145" y="1929" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#A23824">读图</text>
+<text x="241" y="1929" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">122 是立项时列出的问题数，不能当作修复数。总金额覆盖多项工作，用它除以 122 算不出单项修复成本。</text>
+<text x="241" y="1978" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">这里只有一项功能的核对示范。  〔16—18〕</text>
+<text x="145" y="2090" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">如果明年再投一笔钱，你还想看什么？</text>
+<path d="M145 2123 L1835 2123" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="230" y="2207" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">假设目标是让文件传输更可靠，先查哪些公共服务用到了这个版本。再选业务量相近</text>
+<text x="145" y="2275" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">的时段，比较升级前后每万次传输失败几次、恢复需要多久。还要问同期有没有换过网络</text>
+<text x="145" y="2343" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">或设备。这些记录会影响下一次决定，也值得在拨款前约定由谁收集。</text>
+<path d="M145 2523 L1835 2523" stroke="#9BAFA3" stroke-width="2.7" fill="none"/>
+<text x="145" y="2602" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">接着读</text>
+<text x="336.0" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">18</text>
+<text x="405.0" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">选择公共支持方式</text>
+<text x="832.6666666666667" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">19</text>
+<text x="901.6666666666667" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">评估成效</text>
+<text x="1329.3333333333335" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">20</text>
+<text x="1398.3333333333335" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">形成决策建议</text></svg>

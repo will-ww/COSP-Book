@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>详细目录　第五、六篇</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">详细目录</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">vi</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">全书简目　 /　查看六篇</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="72" font-weight="700" letter-spacing="0" fill="#173D33">详细目录</text>
+<text x="1835" y="274" font-family="Liberation Sans" text-anchor="end" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">03　/　03</text>
+<path d="M990 380 L990 2490" stroke="#D3DFD8" stroke-width="2.2" fill="none"/>
+<svg x="145" y="386" width="133" height="133.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <rect x="25" y="14" width="50" height="45" rx="5"/>
+      <path d="M34 14V6 M50 14V6 M66 14V6 M34 59V66 M50 59V68 M66 59V66 M25 22H17 M25 36.5H17 M25 51H17 M75 22H83 M75 36.5H83 M75 51H83"/>
+      <path d="M38 47 50 26 62 47Z" stroke-width="3.5"/>
+      <g fill="#173D33" stroke="none"><circle cx="38" cy="47" r="5.5"/><circle cx="62" cy="47" r="5.5"/><circle cx="50" cy="26" r="7" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="320" y="425" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第五篇</text>
+<text x="320" y="507" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#173D33">人工智能与开放创新</text>
+<text x="145" y="612" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">从模型开放、产业采用到实际受益</text>
+<path d="M145 671 L947 671" stroke="#173D33" stroke-width="4" fill="none"/>
+<text x="145" y="773" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">15</text>
+<text x="235" y="773" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">AI 开源究竟开放什么</text>
+<text x="145" y="854" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">15.1</text>
+<text x="238" y="854" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从软件系统到机器学习系统</text>
+<text x="145" y="933.6875" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">15.2</text>
+<text x="238" y="933.6875" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开放权重、开放模型与开源 AI</text>
+<text x="145" y="1013.375" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">15.3</text>
+<text x="238" y="1013.375" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">OSI 开源 AI 定义的四项自由</text>
+<text x="145" y="1093.0625" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">15.4</text>
+<text x="238" y="1093.0625" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">代码、模型参数与数据说明</text>
+<text x="145" y="1172.75" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">15.5</text>
+<text x="238" y="1172.75" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">Model Openness Framework 的组件视角</text>
+<text x="145" y="1252.4375" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">15.6</text>
+<text x="238" y="1252.4375" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开放数据、开放评测与智能体工具链</text>
+<path d="M145 1299.4375 L947 1299.4375" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1345.4375" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">16</text>
+<text x="235" y="1345.4375" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">AI + 开源如何形成产业生态</text>
+<text x="145" y="1426.4375" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">16.1</text>
+<text x="238" y="1426.4375" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">国产模型的开放传播与产业采用</text>
+<text x="145" y="1506.125" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">16.2</text>
+<text x="238" y="1506.125" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">模型、算力与软硬件适配</text>
+<text x="145" y="1585.8125" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">16.3</text>
+<text x="238" y="1585.8125" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">行业数据、知识与场景共创</text>
+<text x="145" y="1665.5" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">16.4</text>
+<text x="238" y="1665.5" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开源模型与商业模式</text>
+<text x="145" y="1745.1875" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">16.5</text>
+<text x="238" y="1745.1875" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">智能体与工具调用的开放生态</text>
+<text x="145" y="1824.875" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">16.6</text>
+<text x="238" y="1824.875" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">具身智能的数据、仿真与硬件生态</text>
+<text x="145" y="1904.5625" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">16.7</text>
+<text x="238" y="1904.5625" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从模型热度到真实生产力</text>
+<path d="M145 1951.5625 L947 1951.5625" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1997.5625" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">17</text>
+<text x="235" y="1997.5625" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">AI 普惠怎样让更多人用得起、用得好</text>
+<text x="145" y="2078.5625" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">17.1</text>
+<text x="238" y="2078.5625" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">AI 普惠的对象与判断标准</text>
+<text x="145" y="2158.25" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">17.2</text>
+<text x="238" y="2158.25" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">用得起，算清获取和持续使用的成本</text>
+<text x="145" y="2237.9375" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">17.3</text>
+<text x="238" y="2237.9375" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">用得好，从学习使用到独立创造</text>
+<text x="145" y="2317.625" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">17.4</text>
+<text x="238" y="2317.625" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从开放成果到数字公共品</text>
+<text x="145" y="2397.3125" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">17.5</text>
+<text x="238" y="2397.3125" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">全球南方的语言、资源与本地能力</text>
+<text x="145" y="2477.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">17.6</text>
+<text x="238" y="2477.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">谁真正受益，谁仍在门槛之外</text>
+<text x="145" y="2585" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">本篇导读　 /　模型能下载，手头的设备带得动吗？</text>
+<svg x="1032" y="386" width="133" height="133.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="50" cy="35.5" r="29"/>
+      <path d="M21 35.5H27 M73 35.5H79 M50 6.5V12.5 M50 58.5V64.5"/>
+      <g stroke="none"><path d="M33 52.5 43 28.5 57 42.5Z" fill="#173D33"/><path d="M67 18.5 43 28.5 57 42.5Z" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="1207" y="425" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第六篇</text>
+<text x="1207" y="507" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#173D33">公共政策与行动</text>
+<text x="1032" y="612" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">从公共目标、成效评价到组织决策</text>
+<path d="M1032 671 L1834 671" stroke="#173D33" stroke-width="4" fill="none"/>
+<text x="1032" y="773" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">18</text>
+<text x="1122" y="773" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">国家战略与公共服务</text>
+<text x="1032" y="854" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">18.1</text>
+<text x="1125" y="854" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">国家战略与公共政策目标</text>
+<text x="1032" y="939.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">18.2</text>
+<text x="1125" y="939.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">中立平台与公共基础设施</text>
+<text x="1032" y="1024.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">18.3</text>
+<text x="1125" y="1024.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">公共投入的方式与预算安排</text>
+<text x="1032" y="1109.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">18.4</text>
+<text x="1125" y="1109.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">公共采购与供应商评价</text>
+<text x="1032" y="1194.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">18.5</text>
+<text x="1125" y="1194.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">公共成果的开放、复用与持续服务</text>
+<text x="1032" y="1279.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">18.6</text>
+<text x="1125" y="1279.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">跨部门协同与公共问责</text>
+<path d="M1032 1326.0 L1834 1326.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="1032" y="1372.0" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">19</text>
+<text x="1122" y="1372.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">怎样评价开源成效</text>
+<text x="1032" y="1453.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">19.1</text>
+<text x="1125" y="1453.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从政策目标到成效评价</text>
+<text x="1032" y="1538.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">19.2</text>
+<text x="1125" y="1538.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">比较基线、观察周期与证据质量</text>
+<text x="1032" y="1623.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">19.3</text>
+<text x="1125" y="1623.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">个人、团队与组织的贡献评价</text>
+<text x="1032" y="1708.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">19.4</text>
+<text x="1125" y="1708.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">产业采用与业务成效</text>
+<text x="1032" y="1793.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">19.5</text>
+<text x="1125" y="1793.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">公共价值与普惠成效</text>
+<text x="1032" y="1878.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">19.6</text>
+<text x="1125" y="1878.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">评价结果怎样改变资源配置</text>
+<path d="M1032 1925.0 L1834 1925.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="1032" y="1971.0" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">20</text>
+<text x="1122" y="1971.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">把开源纳入组织决策</text>
+<text x="1032" y="2052.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">20.1</text>
+<text x="1125" y="2052.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从组织使命到开源战略</text>
+<text x="1032" y="2137.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">20.2</text>
+<text x="1125" y="2137.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开源项目办公室与跨部门流程</text>
+<text x="1032" y="2222.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">20.3</text>
+<text x="1125" y="2222.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">使用、贡献、发布与捐赠的路径选择</text>
+<text x="1032" y="2307.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">20.4</text>
+<text x="1125" y="2307.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">合规、安全与供应链责任</text>
+<text x="1032" y="2392.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">20.5</text>
+<text x="1125" y="2392.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">人才培养、贡献认定与绩效机制</text>
+<text x="1032" y="2477.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">20.6</text>
+<text x="1125" y="2477.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">形成决策建议与实施计划</text>
+<text x="1032" y="2585" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">本篇导读　 /　投了 19.5 万欧元，怎样看成效？</text></svg>

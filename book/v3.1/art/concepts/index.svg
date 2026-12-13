@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1660" width="1200" height="1660" role="img"><title>开源通识读本 · 核心概念图标索引</title><rect width="1200" height="1660" fill="#fff"/>
+<text x="57" y="61" font-family="Noto Sans CJK SC,sans-serif" font-size="18" font-weight="700" fill="#203A31" text-anchor="start">COSP　开源通识读本</text>
+<text x="1143" y="61" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="400" fill="#49655A" text-anchor="end">大榕书　／　视觉资产　　v3.0</text>
+<path d="M57 80L1143 80" stroke="#A7BBAF" stroke-width="1.5"/>
+<text x="57" y="159" font-family="Noto Serif CJK SC,sans-serif" font-size="50" font-weight="700" fill="#203A31" text-anchor="start">核心概念图标索引</text>
+<text x="1143" y="156" font-family="Noto Sans CJK SC,sans-serif" font-size="24" font-weight="700" fill="#AA392B" text-anchor="end">六个问题　／　三十六个概念</text>
+<text x="57" y="207" font-family="Noto Sans CJK SC,sans-serif" font-size="21" font-weight="400" fill="#456257" text-anchor="start">按知识树编号查找图标。主讲节解释概念，应用节请读者在另一个场景中作出判断。</text>
+<g id="branch-01">
+<text x="57" y="275" font-family="Noto Sans CJK SC,sans-serif" font-size="28" font-weight="700" fill="#216246" text-anchor="start">01   开放成果</text>
+<text x="256" y="274" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#216246" text-anchor="start">#216246</text>
+<text x="579" y="275" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="400" fill="#3C594F" text-anchor="end">能拿到什么？</text>
+<path d="M57 293L579 293" stroke="#216246" stroke-width="2"/>
+<text x="117" y="325" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">编号</text>
+<text x="190" y="325" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">概念</text>
+<text x="438" y="325" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">主讲节</text>
+<text x="538" y="325" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">应用节</text>
+<path d="M57 339L579 339" stroke="#CDD7D1" stroke-width="1"/>
+<g id="concept-01-1"><g transform="translate(60 348.5)"><g fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 24.5H5Q3 24.5 3 22.5V6.5Q3 4.5 5 4.5H25Q27 4.5 27 6.5V10 M3 10H19 M17 19H29V28H17Z M20 19V16A4 4 0 0 1 28 16 M23 23V24.4"/><circle cx="7" cy="7.3" r="1" stroke="none" fill="#216246"/><circle cx="10.6" cy="7.3" r="1" stroke="none" fill="#216246"/></g></g>
+<text x="117" y="372" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#216246" text-anchor="start">01-1</text>
+<text x="190" y="372" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源软件</text>
+<text x="438" y="372" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">1.1</text>
+<text x="538" y="372" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">2.2</text>
+<path d="M57 390L579 390" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-01-2"><g transform="translate(60 399.5)"><g fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 9L3 16L10 23 M22 9L29 16L22 23 M19 5L13 27"/></g></g>
+<text x="117" y="423" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#216246" text-anchor="start">01-2</text>
+<text x="190" y="423" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">源代码</text>
+<text x="438" y="423" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">2.2</text>
+<text x="538" y="423" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">10.2</text>
+<path d="M57 441L579 441" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-01-3"><g transform="translate(60 450.5)"><g fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M16 8C12 5 7 5 3 6V25Q10 23.5 16 27Q22 23.5 29 25V6Q22 4 16 8V27 M7 11L11.8 12 M7 16L11.8 17 M20.2 12L25 11 M20.2 17L25 16"/></g></g>
+<text x="117" y="474" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#216246" text-anchor="start">01-3</text>
+<text x="190" y="474" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开放内容</text>
+<text x="438" y="474" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">2.4</text>
+<text x="538" y="474" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">17.3</text>
+<path d="M57 492L579 492" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-01-4"><g transform="translate(60 501.5)"><g fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M5 8A11 4.5 0 1 0 27 8A11 4.5 0 1 0 5 8V24A11 4.5 0 0 0 27 24V8 M5 16A11 4.5 0 0 0 27 16"/></g></g>
+<text x="117" y="525" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#216246" text-anchor="start">01-4</text>
+<text x="190" y="525" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开放数据</text>
+<text x="438" y="525" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">15.6</text>
+<text x="538" y="525" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">16.3</text>
+<path d="M57 543L579 543" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-01-5"><g transform="translate(60 552.5)"><g fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M7 7H25V25H7Z M12 12H20V20H12Z M10 3V7M16 3V7M22 3V7 M10 25V29M16 25V29M22 25V29 M3 10H7M3 16H7M3 22H7 M25 10H29M25 16H29M25 22H29"/></g></g>
+<text x="117" y="576" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#216246" text-anchor="start">01-5</text>
+<text x="190" y="576" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开放硬件</text>
+<text x="438" y="576" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">7.3</text>
+<text x="538" y="576" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">16.6</text>
+<path d="M57 594L579 594" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-01-6"><g transform="translate(60 603.5)"><g fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 7H28M4 16H28M4 25H28"/><circle cx="10" cy="7" r="3.5" stroke="none" fill="#216246"/><circle cx="22" cy="16" r="3.5" stroke="none" fill="#216246"/><circle cx="14" cy="25" r="3.5" stroke="none" fill="#216246"/></g></g>
+<text x="117" y="627" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#216246" text-anchor="start">01-6</text>
+<text x="190" y="627" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">模型权重</text>
+<text x="438" y="627" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">15.4</text>
+<text x="538" y="627" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">17.2</text>
+<path d="M57 645L579 645" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+</g>
+<g id="branch-02">
+<text x="621" y="275" font-family="Noto Sans CJK SC,sans-serif" font-size="28" font-weight="700" fill="#36548B" text-anchor="start">02   权利与许可</text>
+<text x="820" y="274" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#36548B" text-anchor="start">#36548B</text>
+<text x="1143" y="275" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="400" fill="#3C594F" text-anchor="end">可以怎样用？</text>
+<path d="M621 293L1143 293" stroke="#36548B" stroke-width="2"/>
+<text x="681" y="325" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">编号</text>
+<text x="754" y="325" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">概念</text>
+<text x="1002" y="325" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">主讲节</text>
+<text x="1102" y="325" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">应用节</text>
+<path d="M621 339L1143 339" stroke="#CDD7D1" stroke-width="1"/>
+<g id="concept-02-1"><g transform="translate(624 348.5)"><g fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M29 16A13 13 0 1 1 3 16A13 13 0 1 1 29 16Z M20.5 11.5A6.35 6.35 0 1 0 20.5 20.5"/></g></g>
+<text x="681" y="372" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#36548B" text-anchor="start">02-1</text>
+<text x="754" y="372" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">著作权</text>
+<text x="1002" y="372" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">10.1</text>
+<text x="1102" y="372" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">14.4</text>
+<path d="M621 390L1143 390" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-02-2"><g transform="translate(624 399.5)"><g fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 25H5V3H25V10M10 9H19M10 14H14 M27.5 17.5A5.5 5.5 0 1 1 16.5 17.5A5.5 5.5 0 1 1 27.5 17.5Z M18 21.5V29L22 26L26 29V21.5"/></g></g>
+<text x="681" y="423" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#36548B" text-anchor="start">02-2</text>
+<text x="754" y="423" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源许可证</text>
+<text x="1002" y="423" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">2.5</text>
+<text x="1102" y="423" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">10.6</text>
+<path d="M621 441L1143 441" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-02-3"><g transform="translate(624 450.5)"><g fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 21L20 5Q22.5 2.5 25 5L27 7Q29.5 9.5 27 12L11 28L3 29Z M17 8L24 15M4 21L11 28M17 28H29"/></g></g>
+<text x="681" y="474" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#36548B" text-anchor="start">02-3</text>
+<text x="754" y="474" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">使用与修改</text>
+<text x="1002" y="474" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">2.1</text>
+<text x="1102" y="474" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">7.6</text>
+<path d="M621 492L1143 492" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-02-4"><g transform="translate(624 501.5)"><g fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 14L21 8M10 18L21 24 M3 16A4 4 0 1 0 11 16A4 4 0 1 0 3 16 M21 7A4 4 0 1 0 29 7A4 4 0 1 0 21 7 M21 25A4 4 0 1 0 29 25A4 4 0 1 0 21 25"/></g></g>
+<text x="681" y="525" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#36548B" text-anchor="start">02-4</text>
+<text x="754" y="525" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">再分发</text>
+<text x="1002" y="525" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">2.1</text>
+<text x="1102" y="525" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">10.2</text>
+<path d="M621 543L1143 543" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-02-5"><g transform="translate(624 552.5)"><g fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 6H29V26H3Z M16 6V13A4 4 0 1 1 16 19V26"/></g></g>
+<text x="681" y="576" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#36548B" text-anchor="start">02-5</text>
+<text x="754" y="576" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">许可兼容</text>
+<text x="1002" y="576" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">10.2</text>
+<text x="1102" y="576" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">20.4</text>
+<path d="M621 594L1143 594" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-02-6"><g transform="translate(624 603.5)"><g fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M22 3A7 7 0 1 1 19 16.3L15.5 20H11.5V24H8V28H3V22L15.6 9.5Q16.3 3 22 3Z"/><circle cx="23.5" cy="8.5" r="2.2" stroke="none" fill="#36548B"/></g></g>
+<text x="681" y="627" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#36548B" text-anchor="start">02-6</text>
+<text x="754" y="627" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">模型许可</text>
+<text x="1002" y="627" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">15.2</text>
+<text x="1102" y="627" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">16.4</text>
+<path d="M621 645L1143 645" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+</g>
+<g id="branch-03">
+<text x="57" y="717" font-family="Noto Sans CJK SC,sans-serif" font-size="28" font-weight="700" fill="#006B72" text-anchor="start">03   参与者</text>
+<text x="256" y="716" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#006B72" text-anchor="start">#006B72</text>
+<text x="579" y="717" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="400" fill="#3C594F" text-anchor="end">谁在一起做？</text>
+<path d="M57 735L579 735" stroke="#006B72" stroke-width="2"/>
+<text x="117" y="767" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">编号</text>
+<text x="190" y="767" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">概念</text>
+<text x="438" y="767" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">主讲节</text>
+<text x="538" y="767" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">应用节</text>
+<path d="M57 781L579 781" stroke="#CDD7D1" stroke-width="1"/>
+<g id="concept-03-1"><g transform="translate(60 790.5)"><g fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13.4 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M19 15L29 19L25 21.5L28.8 26.8L25.5 29L22 23.5L18.5 26Z"/></g></g>
+<text x="117" y="814" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#006B72" text-anchor="start">03-1</text>
+<text x="190" y="814" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">使用者</text>
+<text x="438" y="814" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">5.4</text>
+<text x="538" y="814" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">17.6</text>
+<path d="M57 832L579 832" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-03-2"><g transform="translate(60 841.5)"><g fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M14.6 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M24 14V26M18 20H29"/></g></g>
+<text x="117" y="865" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#006B72" text-anchor="start">03-2</text>
+<text x="190" y="865" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">贡献者</text>
+<text x="438" y="865" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">4.1</text>
+<text x="538" y="865" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">19.3</text>
+<path d="M57 883L579 883" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-03-3"><g transform="translate(60 892.5)"><g fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M12 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M23 13L29 16V20Q29 26 23 29Q17 26 17 20V16Z M20.5 20L22.5 22L25.8 18.7"/></g></g>
+<text x="117" y="916" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#006B72" text-anchor="start">03-3</text>
+<text x="190" y="916" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">维护者</text>
+<text x="438" y="916" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">9.1</text>
+<text x="538" y="916" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">11.6</text>
+<path d="M57 934L579 934" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-03-4"><g transform="translate(60 943.5)"><g fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 23V21Q3 16 9 16 M29 23V21Q29 16 23 16 M8.5 28V26C8.5 18 23.5 18 23.5 26V28Z M11.8 12.5A4.2 4.2 0 1 1 20.2 12.5A4.2 4.2 0 1 1 11.8 12.5Z"/><circle cx="6" cy="9" r="3.2" stroke="none" fill="#006B72"/><circle cx="26" cy="9" r="3.2" stroke="none" fill="#006B72"/></g></g>
+<text x="117" y="967" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#006B72" text-anchor="start">03-4</text>
+<text x="190" y="967" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源社区</text>
+<text x="438" y="967" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">3.3</text>
+<text x="538" y="967" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">9.2</text>
+<path d="M57 985L579 985" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-03-5"><g transform="translate(60 994.5)"><g fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 28H29 M5 28V4H19V28 M19 11H27V28 M10 28V22H14V28"/><circle cx="10" cy="9" r="1.35" stroke="none" fill="#006B72"/><circle cx="14" cy="9" r="1.35" stroke="none" fill="#006B72"/><circle cx="10" cy="14" r="1.35" stroke="none" fill="#006B72"/><circle cx="14" cy="14" r="1.35" stroke="none" fill="#006B72"/><circle cx="23" cy="16" r="1.35" stroke="none" fill="#006B72"/><circle cx="23" cy="21" r="1.35" stroke="none" fill="#006B72"/></g></g>
+<text x="117" y="1018" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#006B72" text-anchor="start">03-5</text>
+<text x="190" y="1018" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">参与企业</text>
+<text x="438" y="1018" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">4.2</text>
+<text x="538" y="1018" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">14.2</text>
+<path d="M57 1036L579 1036" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-03-6"><g transform="translate(60 1045.5)"><g fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 11L16 3L29 11V13H3Z M7 13V23M13 13V23M19 13V23M25 13V23M4 23H28M3 28H29"/><circle cx="16" cy="8.8" r="1.4" stroke="none" fill="#006B72"/></g></g>
+<text x="117" y="1069" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#006B72" text-anchor="start">03-6</text>
+<text x="190" y="1069" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源基金会</text>
+<text x="438" y="1069" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">11.2</text>
+<text x="538" y="1069" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">13.2</text>
+<path d="M57 1087L579 1087" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+</g>
+<g id="branch-04">
+<text x="621" y="717" font-family="Noto Sans CJK SC,sans-serif" font-size="28" font-weight="700" fill="#955312" text-anchor="start">04   协作过程</text>
+<text x="820" y="716" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#955312" text-anchor="start">#955312</text>
+<text x="1143" y="717" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="400" fill="#3C594F" text-anchor="end">改动怎样被采纳？</text>
+<path d="M621 735L1143 735" stroke="#955312" stroke-width="2"/>
+<text x="681" y="767" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">编号</text>
+<text x="754" y="767" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">概念</text>
+<text x="1002" y="767" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">主讲节</text>
+<text x="1102" y="767" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">应用节</text>
+<path d="M621 781L1143 781" stroke="#CDD7D1" stroke-width="1"/>
+<g id="concept-04-1"><g transform="translate(624 790.5)"><g fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M15 12H13L10 8H3V27H29V15H25 M19 22V4H29L26 7.5L29 11H19 M8 22H13"/></g></g>
+<text x="681" y="814" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#955312" text-anchor="start">04-1</text>
+<text x="754" y="814" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源项目</text>
+<text x="1002" y="814" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">1.2</text>
+<text x="1102" y="814" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">14.1</text>
+<path d="M621 832L1143 832" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-04-2"><g transform="translate(624 841.5)"><g fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 5H29V11H3Z M5 11V28H27V11 M13 16L9.5 19.5L13 23 M19 16L22.5 19.5L19 23"/></g></g>
+<text x="681" y="865" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#955312" text-anchor="start">04-2</text>
+<text x="754" y="865" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">代码仓库</text>
+<text x="1002" y="865" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">4.5</text>
+<text x="1102" y="865" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">13.3</text>
+<path d="M621 883L1143 883" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-04-3"><g transform="translate(624 892.5)"><g fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M6 4H26Q29 4 29 7V20Q29 23 26 23H16L8 29V23H6Q3 23 3 20V7Q3 4 6 4Z M10.5 13L14.5 17L22 9.5"/></g></g>
+<text x="681" y="916" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#955312" text-anchor="start">04-3</text>
+<text x="754" y="916" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">同行评审</text>
+<text x="1002" y="916" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">9.4</text>
+<text x="1102" y="916" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">19.3</text>
+<path d="M621 934L1143 934" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-04-4"><g transform="translate(624 943.5)"><g fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 3H22M12 3V12L4 25Q2.5 28 6 28H26Q29.5 28 28 25L20 12V3M8 18H24"/><circle cx="13" cy="23" r="1.45" stroke="none" fill="#955312"/><circle cx="19" cy="21.5" r="1.25" stroke="none" fill="#955312"/></g></g>
+<text x="681" y="967" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#955312" text-anchor="start">04-4</text>
+<text x="754" y="967" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">测试与评测</text>
+<text x="1002" y="967" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">16.7</text>
+<text x="1102" y="967" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">19.4</text>
+<path d="M621 985L1143 985" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-04-5"><g transform="translate(624 994.5)"><g fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 14L29 3L19 29L14 18Z M14 18L29 3 M10 21L5 26 M5.2 19L3 21.2 M13 26L10.5 28.5"/></g></g>
+<text x="681" y="1018" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#955312" text-anchor="start">04-5</text>
+<text x="754" y="1018" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">版本发布</text>
+<text x="1002" y="1018" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">9.4</text>
+<text x="1102" y="1018" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">13.3</text>
+<path d="M621 1036L1143 1036" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-04-6"><g transform="translate(624 1045.5)"><g fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M16 11V16 M7 27V16H25V27 M3 23L7 27L11 23 M21 23L25 27L29 23 M20 7A4 4 0 1 1 12 7A4 4 0 1 1 20 7Z"/></g></g>
+<text x="681" y="1069" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#955312" text-anchor="start">04-6</text>
+<text x="754" y="1069" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">上游与下游</text>
+<text x="1002" y="1069" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">4.6</text>
+<text x="1102" y="1069" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">6.6</text>
+<path d="M621 1087L1143 1087" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+</g>
+<g id="branch-05">
+<text x="57" y="1159" font-family="Noto Sans CJK SC,sans-serif" font-size="28" font-weight="700" fill="#5D691F" text-anchor="start">05   持续维护</text>
+<text x="256" y="1158" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#5D691F" text-anchor="start">#5D691F</text>
+<text x="579" y="1159" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="400" fill="#3C594F" text-anchor="end">怎样长久运转？</text>
+<path d="M57 1177L579 1177" stroke="#5D691F" stroke-width="2"/>
+<text x="117" y="1209" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">编号</text>
+<text x="190" y="1209" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">概念</text>
+<text x="438" y="1209" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">主讲节</text>
+<text x="538" y="1209" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">应用节</text>
+<path d="M57 1223L579 1223" stroke="#CDD7D1" stroke-width="1"/>
+<g id="concept-05-1"><g transform="translate(60 1232.5)"><g fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M9 15V3H23V15 M13 9L15.5 11.5L20 7 M5 13L3 19V28H29V19L27 13 M3 19H29 M12 23.5H20"/></g></g>
+<text x="117" y="1256" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#5D691F" text-anchor="start">05-1</text>
+<text x="190" y="1256" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">社区治理</text>
+<text x="438" y="1256" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">9.2</text>
+<text x="538" y="1256" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">14.5</text>
+<path d="M57 1274L579 1274" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-05-2"><g transform="translate(60 1283.5)"><g fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 3H19L20 7L22 8L26 7L29 12L26 15V17L29 20L26 25L22 24L20 25L19 29H13L12 25L10 24L6 25L3 20L6 17V15L3 12L6 7L10 8L12 7Z M21 16A5 5 0 1 1 11 16A5 5 0 1 1 21 16Z"/></g></g>
+<text x="117" y="1307" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#5D691F" text-anchor="start">05-2</text>
+<text x="190" y="1307" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源运行机制</text>
+<text x="438" y="1307" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">13.3</text>
+<text x="538" y="1307" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">18.2</text>
+<path d="M57 1325L579 1325" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-05-3"><g transform="translate(60 1334.5)"><g fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 4H28V14H4Z M4 18H28V28H4Z M14 9H23 M14 23H23"/><circle cx="9" cy="9" r="1.6" stroke="none" fill="#5D691F"/><circle cx="9" cy="23" r="1.6" stroke="none" fill="#5D691F"/></g></g>
+<text x="117" y="1358" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#5D691F" text-anchor="start">05-3</text>
+<text x="190" y="1358" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">社区基础设施</text>
+<text x="438" y="1358" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">11.4</text>
+<text x="538" y="1358" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">18.2</text>
+<path d="M57 1376L579 1376" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-05-4"><g transform="translate(60 1385.5)"><g fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 11L18 6C24 0 33 9 27 15L22 20 M19 21L14 26C8 32 -1 23 5 17L10 12 M10 22L22 10"/></g></g>
+<text x="117" y="1409" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#5D691F" text-anchor="start">05-4</text>
+<text x="190" y="1409" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源软件供应链</text>
+<text x="438" y="1409" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">7.6</text>
+<text x="538" y="1409" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">20.4</text>
+<path d="M57 1427L579 1427" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-05-5"><g transform="translate(60 1436.5)"><g fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 11L16 5L29 11L16 17Z M8 14V22Q16 28 24 22V14 M29 11V21"/></g></g>
+<text x="117" y="1460" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#5D691F" text-anchor="start">05-5</text>
+<text x="190" y="1460" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">人才培养</text>
+<text x="438" y="1460" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">4.3</text>
+<text x="538" y="1460" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">20.5</text>
+<path d="M57 1478L579 1478" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-05-6"><g transform="translate(60 1487.5)"><g fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M6 4H26L29 13C29 19 20 19 20 13C20 19 12 19 12 13C12 19 3 19 3 13Z M6 18V28H26V18M13 28V22H19V28 M13 4L12 13 M19 4L20 13"/></g></g>
+<text x="117" y="1511" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#5D691F" text-anchor="start">05-6</text>
+<text x="190" y="1511" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源商业模式</text>
+<text x="438" y="1511" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">6.2</text>
+<text x="538" y="1511" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">16.4</text>
+<path d="M57 1529L579 1529" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+</g>
+<g id="branch-06">
+<text x="621" y="1159" font-family="Noto Sans CJK SC,sans-serif" font-size="28" font-weight="700" fill="#AA392B" text-anchor="start">06   公共价值</text>
+<text x="820" y="1158" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#AA392B" text-anchor="start">#AA392B</text>
+<text x="1143" y="1159" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="400" fill="#3C594F" text-anchor="end">谁从中受益？</text>
+<path d="M621 1177L1143 1177" stroke="#AA392B" stroke-width="2"/>
+<text x="681" y="1209" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">编号</text>
+<text x="754" y="1209" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="start">概念</text>
+<text x="1002" y="1209" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">主讲节</text>
+<text x="1102" y="1209" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="500" fill="#456257" text-anchor="middle">应用节</text>
+<path d="M621 1223L1143 1223" stroke="#CDD7D1" stroke-width="1"/>
+<g id="concept-06-1"><g transform="translate(624 1232.5)"><g fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M29 16A13 13 0 1 1 3 16A13 13 0 1 1 29 16Z M16 3C8 10 8 22 16 29C24 22 24 10 16 3Z M3 16H29"/></g></g>
+<text x="681" y="1256" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#AA392B" text-anchor="start">06-1</text>
+<text x="754" y="1256" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">数字公共品</text>
+<text x="1002" y="1256" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">17.4</text>
+<text x="1102" y="1256" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">18.5</text>
+<path d="M621 1274L1143 1274" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-06-2"><g transform="translate(624 1283.5)"><g fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M11 3H21V13H11Z M3 19H13V29H3Z M19 19H29V29H19Z M16 13V16M8 19V16H24V19"/></g></g>
+<text x="681" y="1307" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#AA392B" text-anchor="start">06-2</text>
+<text x="754" y="1307" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源体系建设</text>
+<text x="1002" y="1307" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">12.2</text>
+<text x="1102" y="1307" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">18.1</text>
+<path d="M621 1325L1143 1325" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-06-3"><g transform="translate(624 1334.5)"><g fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 5H7L11 21H26L29 10H9M15 15.5H23"/><circle cx="13" cy="26.5" r="2.5" stroke="none" fill="#AA392B"/><circle cx="24" cy="26.5" r="2.5" stroke="none" fill="#AA392B"/></g></g>
+<text x="681" y="1358" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#AA392B" text-anchor="start">06-3</text>
+<text x="754" y="1358" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">公共投入与采购</text>
+<text x="1002" y="1358" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">18.3</text>
+<text x="1102" y="1358" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">20.1</text>
+<path d="M621 1376L1143 1376" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-06-4"><g transform="translate(624 1385.5)"><g fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M11.5 13L4 3H12L16 8L20 3H28L20.5 13 M25 20A9 9 0 1 1 7 20A9 9 0 1 1 25 20Z M12 20L15 23L20 17"/></g></g>
+<text x="681" y="1409" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#AA392B" text-anchor="start">06-4</text>
+<text x="754" y="1409" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">开源贡献评价</text>
+<text x="1002" y="1409" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">19.3</text>
+<text x="1102" y="1409" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">20.5</text>
+<path d="M621 1427L1143 1427" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-06-5"><g transform="translate(624 1436.5)"><g fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M11 11A7 7 0 0 0 11 21 M21 11A7 7 0 0 1 21 21 M7 7A13 13 0 0 0 7 25 M25 7A13 13 0 0 1 25 25"/><circle cx="16" cy="16" r="3.2" stroke="none" fill="#AA392B"/></g></g>
+<text x="681" y="1460" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#AA392B" text-anchor="start">06-5</text>
+<text x="754" y="1460" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">项目影响力</text>
+<text x="1002" y="1460" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">8.6</text>
+<text x="1102" y="1460" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">12.6</text>
+<path d="M621 1478L1143 1478" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+<g id="concept-06-6"><g transform="translate(624 1487.5)"><g fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M27 13A12 12 0 1 1 19 5 M21.5 17A6.5 6.5 0 1 1 15 10.5 M15 17L28 4 M22 10V5 M22 10H27"/><circle cx="15" cy="17" r="1.9" stroke="none" fill="#AA392B"/></g></g>
+<text x="681" y="1511" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="700" fill="#AA392B" text-anchor="start">06-6</text>
+<text x="754" y="1511" font-family="Noto Sans CJK SC,sans-serif" font-size="22" font-weight="500" fill="#203A31" text-anchor="start">成效评价</text>
+<text x="1002" y="1511" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">19.1</text>
+<text x="1102" y="1511" font-family="Noto Sans CJK SC,sans-serif" font-size="20" font-weight="400" fill="#203A31" text-anchor="middle">20.6</text>
+<path d="M621 1529L1143 1529" stroke="#CDD7D1" stroke-width="1"/>
+</g>
+</g>
+<path d="M57 1593L1143 1593" stroke="#A7BBAF" stroke-width="1.5"/>
+<text x="57" y="1631" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="400" fill="#456257" text-anchor="start">32 × 32　／　线宽 2.1　／　圆角与圆头</text>
+<text x="1143" y="1631" font-family="Noto Sans CJK SC,sans-serif" font-size="17" font-weight="400" fill="#456257" text-anchor="end">全球视野下的中国开源之路</text>
+</svg>

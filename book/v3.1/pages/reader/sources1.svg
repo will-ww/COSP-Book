@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>图表与资料来源　1</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">图表与资料来源</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Noto Sans CJK SC" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">资料 01</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">全书简目</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="71" font-weight="700" letter-spacing="0" fill="#173D33">图表与资料来源</text>
+<text x="1835" y="281" font-family="Noto Sans CJK SC" text-anchor="end" font-size="36" font-weight="700" letter-spacing="0" fill="#A23824">卷首、导言与第一至三篇</text>
+<text x="145" y="404" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">点击标题可查原件。规划和项目文件按公布时的名称著录，引用数字以所列观察期为准。</text>
+<path d="M145 486 L1835 486" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="566" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">01</text>
+<text x="145" y="628" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">卷首</text>
+<text x="380" y="569" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">开源鸿蒙文档项目，第 79261 号修订</text>
+<text x="380" y="635" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">陶金沛，2025 年 3 月 26 日。查示例变更、检查及合入记录。</text>
+<path d="M1774 569l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 688 L1835 688" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="768" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">02</text>
+<text x="145" y="830" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">卷首</text>
+<text x="380" y="771" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">《开源定义》与开源软件的权利范围</text>
+<text x="380" y="837" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">Open Source Initiative，第 1.9 版。查再分发、源代码及衍生作品条目。</text>
+<path d="M1774 771l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 890 L1835 890" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="970" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">03</text>
+<text x="145" y="1032" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">导言</text>
+<text x="380" y="973" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">《“十四五”规划和 2035 年远景目标纲要》</text>
+<text x="380" y="1039" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">2021 年，第十五章第一节。查开源社区发展与知识产权。</text>
+<path d="M1774 973l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 1092 L1835 1092" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="1172" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">04</text>
+<text x="145" y="1234" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">导言</text>
+<text x="380" y="1175" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">《“十五五”规划纲要》</text>
+<text x="380" y="1241" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">2026 年，第十三章第一节。查开源体系建设与开源运行机制。</text>
+<path d="M1774 1175l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 1294 L1835 1294" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="1374" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">05</text>
+<text x="145" y="1436" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">第一篇</text>
+<text x="380" y="1377" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">《2026 全球开源发展报告》中文精要版</text>
+<text x="380" y="1443" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">图 2-1、2-4、2-8。核对活跃账号、开发者贡献、项目影响力及地理归属。</text>
+<path d="M1774 1377l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 1496 L1835 1496" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="1576" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">06</text>
+<text x="145" y="1638" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">第二篇</text>
+<text x="380" y="1579" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">《2026 全球开源发展报告》公开资产统计</text>
+<text x="380" y="1645" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">第 2.5 节及数据表 assets.json。快照日期与仓库类型分列。</text>
+<path d="M1774 1579l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 1698 L1835 1698" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="1778" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">07</text>
+<text x="145" y="1840" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">第二篇</text>
+<text x="380" y="1781" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">《2026 全球开源发展报告》行业分类与 AI 提及</text>
+<text x="380" y="1847" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">第 2.6 节，图 2-17 至 2-19。分行业的项目说明总数与 AI 提及数。</text>
+<path d="M1774 1781l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 1900 L1835 1900" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="1980" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">08</text>
+<text x="145" y="2042" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">第三篇</text>
+<text x="380" y="1983" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">Apache Iceberg Rust 0.11.0 第三个候选版</text>
+<text x="380" y="2049" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">2026 年 10 月 29 日，发布表决发起信。查第三方署名和核验要求。</text>
+<path d="M1774 1983l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 2102 L1835 2102" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="2182" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">09</text>
+<text x="145" y="2244" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">第三篇</text>
+<text x="380" y="2185" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">Apache Iceberg 发布表决结果</text>
+<text x="380" y="2251" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">2026 年 11 月 3 日。查两组赞成票、弃权票和反对票。</text>
+<path d="M1774 2185l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 2304 L1835 2304" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="2384" font-family="Liberation Serif" text-anchor="start" font-size="46" font-weight="700" letter-spacing="0" fill="#A23824">10</text>
+<text x="145" y="2446" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#48645A">第三篇</text>
+<text x="380" y="2387" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">Apache 软件基金会的发布政策</text>
+<text x="380" y="2453" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">查 Release approval 与 Licensing Documentation，注意适用对象。</text>
+<path d="M1774 2387l36 -36 m-33 0h33v33" stroke="#356F69" stroke-width="4" fill="none"/>
+<path d="M145 2506 L1835 2506" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="2595" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#48645A">导读中的医院、学校与图书馆情境供读者练习判断。引用的项目数据与假设情境分别标明。</text></svg>

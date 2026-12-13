@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>导言　为什么今天需要重新理解开源</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">导言</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">vii</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">十个问题，十条阅读路线</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="79" font-weight="700" letter-spacing="0" fill="#173D33">为什么今天需要重新理解开源</text>
+<text x="233" y="423" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">过去，挑一套软件，常常从比较产品开始。现在，放在桌上的两套产品可能用了同</text>
+<text x="145" y="495" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">一个数据库，两家供应商也可能依赖同一支维护团队。多选一家供应商，究竟分散了多</text>
+<text x="145" y="567" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">少风险？光看报价单，很难回答。</text>
+<text x="145" y="716" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">先把产品拆开看</text>
+<path d="M145 749 L1835 749" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="145" y="835" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#48645A">设想一家医院在比较两套预约系统。</text>
+<rect x="145" y="904" width="806" height="180" fill="#EFF4F0" rx="0" stroke="none" stroke-width="2"/>
+<text x="548" y="978" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="44" font-weight="700" letter-spacing="0" fill="#173D33">甲公司的预约系统</text>
+<text x="548" y="1046" font-family="Noto Serif CJK SC" text-anchor="middle" font-size="38" font-weight="400" letter-spacing="0" fill="#192E29">与院内排班系统连接</text>
+<path d="M548 1084 L548 1152" stroke="#356F69" stroke-width="4" fill="none"/>
+<rect x="1028" y="904" width="806" height="180" fill="#EFF4F0" rx="0" stroke="none" stroke-width="2"/>
+<text x="1431" y="978" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="44" font-weight="700" letter-spacing="0" fill="#173D33">乙公司的预约系统</text>
+<text x="1431" y="1046" font-family="Noto Serif CJK SC" text-anchor="middle" font-size="38" font-weight="400" letter-spacing="0" fill="#192E29">提供多种语言的界面</text>
+<path d="M1431 1084 L1431 1152" stroke="#356F69" stroke-width="4" fill="none"/>
+<rect x="145" y="1150" width="1689" height="137" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="990" y="1237" font-family="Noto Serif CJK SC" text-anchor="middle" font-size="48" font-weight="700" letter-spacing="0" fill="white">共同依赖　 /　同一个开源数据库</text>
+<text x="231" y="1383" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">开源软件允许人们按许可取得源代码、使用、修改和再分发。〔2〕假如数据库停止</text>
+<text x="145" y="1453" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">维护，谁有能力修正问题，谁能把修改送回共同项目，谁保证医院明天还能正常挂号？</text>
+<text x="145" y="1658" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">再把视线从一家单位移到整个行业</text>
+<path d="M145 1691 L1835 1691" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="231" y="1775" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">当许多机构都需要同一种能力，共同维护就有了公共意义。把两份规划放在一起读，</text>
+<text x="145" y="1844" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">可以看到，除了支持人们聚在一起开发，还要考虑合作怎样长久运转。</text>
+<path d="M145 2021 L964 2021" stroke="#356F69" stroke-width="3" fill="none"/>
+<text x="145" y="2102" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#173D33">“十四五”规划纲要</text>
+<text x="145" y="2160" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">第十五章第一节　〔3〕</text>
+<text x="145" y="2252" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">支持数字技术开源社区等创新联合体发展，</text>
+<text x="145" y="2320" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">完善开源知识产权和法律体系。</text>
+<path d="M1015 2021 L1834 2021" stroke="#356F69" stroke-width="3" fill="none"/>
+<text x="1015" y="2102" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#173D33">“十五五”规划纲要</text>
+<text x="1015" y="2160" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">第十三章第一节　〔4〕</text>
+<text x="1015" y="2252" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">推进开源体系建设，完善开源运行机制。</text>
+<rect x="145" y="2442" width="1690" height="166" fill="#F7F2E7" rx="0" stroke="none" stroke-width="2"/>
+<text x="182" y="2510" font-family="Noto Sans CJK SC" text-anchor="start" font-size="38" font-weight="400" letter-spacing="0" fill="#173D33">读到“支持”，还可以追问一句。假如只能多安排一笔经费，是采购本院的服务，还是和其他医</text>
+<text x="182" y="2570" font-family="Noto Sans CJK SC" text-anchor="start" font-size="38" font-weight="400" letter-spacing="0" fill="#173D33">院一起支持数据库维护？两种选择要核对的结果有什么不同？</text></svg>

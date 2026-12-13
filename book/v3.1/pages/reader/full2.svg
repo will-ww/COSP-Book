@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>详细目录　第三、四篇</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">详细目录</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">v</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">全书简目　 /　查看六篇</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="72" font-weight="700" letter-spacing="0" fill="#173D33">详细目录</text>
+<text x="1835" y="274" font-family="Liberation Sans" text-anchor="end" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">02　/　03</text>
+<path d="M990 380 L990 2490" stroke="#D3DFD8" stroke-width="2.2" fill="none"/>
+<svg x="145" y="386" width="133" height="133.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 21 V62 M38 62H62 M15 19H85 M23 19 10 46 H36 Z M77 19 64 46 H90 Z"/>
+      <path d="M10 46a13 13 0 0 0 26 0 M64 46a13 13 0 0 0 26 0" fill="#173D33"/>
+      <circle cx="50" cy="18" r="10" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="320" y="425" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第三篇</text>
+<text x="320" y="507" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#173D33">读懂治理</text>
+<text x="145" y="612" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">开放背后的规则、组织与信任</text>
+<path d="M145 671 L947 671" stroke="#173D33" stroke-width="4" fill="none"/>
+<text x="145" y="773" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">09</text>
+<text x="235" y="773" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">社区不是无组织：开源项目如何治理</text>
+<text x="145" y="854" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">9.1</text>
+<text x="238" y="854" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">技术方向、决策权与责任</text>
+<text x="145" y="929.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">9.2</text>
+<text x="238" y="929.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">精英治理、代表治理与混合模式</text>
+<text x="145" y="1004.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">9.3</text>
+<text x="238" y="1004.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">行为准则、议事规则与争议处理</text>
+<text x="145" y="1079.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">9.4</text>
+<text x="238" y="1079.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">版本、发布、质量与长期维护</text>
+<text x="145" y="1154.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">9.5</text>
+<text x="238" y="1154.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">分叉、竞争与社区分裂</text>
+<text x="145" y="1229.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">9.6</text>
+<text x="238" y="1229.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">项目沉寂、交接与归档</text>
+<path d="M145 1276.0 L947 1276.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1322.0" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">10</text>
+<text x="235" y="1322.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">开源的法律基础与知识产权</text>
+<text x="145" y="1403.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">10.1</text>
+<text x="238" y="1403.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">著作权、许可证与合同责任</text>
+<text x="145" y="1478.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">10.2</text>
+<text x="238" y="1478.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">宽松型与著佐权型许可证</text>
+<text x="145" y="1553.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">10.3</text>
+<text x="238" y="1553.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">专利、商标与品牌使用</text>
+<text x="145" y="1628.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">10.4</text>
+<text x="238" y="1628.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">贡献者协议与开发者来源声明</text>
+<text x="145" y="1703.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">10.5</text>
+<text x="238" y="1703.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">中国司法实践带来的认识</text>
+<text x="145" y="1778.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">10.6</text>
+<text x="238" y="1778.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">木兰许可证族与中国制度探索</text>
+<text x="145" y="1853.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">10.7</text>
+<text x="238" y="1853.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">AI 时代的版权、数据与模型许可</text>
+<path d="M145 1900.0 L947 1900.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1946.0" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">11</text>
+<text x="235" y="1946.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">为什么需要开源基金会</text>
+<text x="145" y="2027.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">11.1</text>
+<text x="238" y="2027.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">单一企业主导社区的局限</text>
+<text x="145" y="2102.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">11.2</text>
+<text x="238" y="2102.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">中立治理与跨主体信任</text>
+<text x="145" y="2177.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">11.3</text>
+<text x="238" y="2177.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">知识产权、商标与公共资产承载</text>
+<text x="145" y="2252.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">11.4</text>
+<text x="238" y="2252.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">资金、基础设施与社区公共服务</text>
+<text x="145" y="2327.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">11.5</text>
+<text x="238" y="2327.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="30.43" font-weight="400" letter-spacing="0" fill="#192E29">Apache、Eclipse、Linux Foundation 等模式比较</text>
+<text x="145" y="2402.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">11.6</text>
+<text x="238" y="2402.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">项目准入、孵化、毕业与归档</text>
+<text x="145" y="2477.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">11.7</text>
+<text x="238" y="2477.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">基金会不能替代什么</text>
+<text x="145" y="2585" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">本篇导读　 /　十个人赞成，为什么要分两栏记票？</text>
+<svg x="1032" y="386" width="133" height="133.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 79 V47 M50 57 Q38 46 32 44 M50 59 Q61 46 69 44 M23 44 V69 M78 44 V69 M32 44 V56 M69 44 V57"/>
+      <path d="M11 45Q15 24 34 24 Q36 11 52 10 Q66 10 71 24 Q87 25 91 45 Q70 40 50 47 Q29 40 11 45Z"/>
+      <path d="M48 36 Q43 20 61 18 Q63 34 48 36Z" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="1207" y="425" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第四篇</text>
+<text x="1207" y="507" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#173D33">中国实践</text>
+<text x="1032" y="612" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">开放原子与产业级开源</text>
+<path d="M1032 671 L1834 671" stroke="#173D33" stroke-width="4" fill="none"/>
+<text x="1032" y="773" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">12</text>
+<text x="1122" y="773" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">中国开源发展的政策与产业路径</text>
+<text x="1032" y="854" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">12.1</text>
+<text x="1125" y="854" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">国家战略中的开源定位</text>
+<text x="1032" y="939.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">12.2</text>
+<text x="1125" y="939.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从用户大国到贡献与治理能力建设</text>
+<text x="1032" y="1024.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">12.3</text>
+<text x="1125" y="1024.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">中国产业场景与开源生态</text>
+<text x="1032" y="1109.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">12.4</text>
+<text x="1125" y="1109.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">企业、社区、高校与政府协同</text>
+<text x="1032" y="1194.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">12.5</text>
+<text x="1125" y="1194.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">中文许可证、行业规则与公共服务</text>
+<text x="1032" y="1279.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">12.6</text>
+<text x="1125" y="1279.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">面向全球的中国开源贡献</text>
+<path d="M1032 1326.0 L1834 1326.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="1032" y="1372.0" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">13</text>
+<text x="1122" y="1372.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35.5" font-weight="700" letter-spacing="0" fill="#173D33">开放原子开源基金会：定位、治理与公共服务</text>
+<text x="1032" y="1453.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">13.1</text>
+<text x="1125" y="1453.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">成立背景与使命</text>
+<text x="1032" y="1538.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">13.2</text>
+<text x="1125" y="1538.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">基金会在开源生态中的角色</text>
+<text x="1032" y="1623.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">13.3</text>
+<text x="1125" y="1623.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">项目孵化与全生命周期管理</text>
+<text x="1032" y="1708.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">13.4</text>
+<text x="1125" y="1708.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">法务、知识产权、商标与许可证服务</text>
+<text x="1032" y="1793.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">13.5</text>
+<text x="1125" y="1793.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">资金托管、审计与资源支持</text>
+<text x="1032" y="1878.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">13.6</text>
+<text x="1125" y="1878.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">社区运营、人才与品牌活动</text>
+<text x="1032" y="1963.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">13.7</text>
+<text x="1125" y="1963.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开放原子开源基金会项目介绍</text>
+<path d="M1032 2010.0 L1834 2010.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="1032" y="2056.0" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">14</text>
+<text x="1122" y="2056.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">企业为什么捐赠项目、资金与资源</text>
+<text x="1032" y="2137.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">14.1</text>
+<text x="1125" y="2137.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">项目捐赠、资金捐赠与多元资源投入</text>
+<text x="1032" y="2222.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">14.2</text>
+<text x="1125" y="2222.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">企业开放的战略收益</text>
+<text x="1032" y="2307.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">14.3</text>
+<text x="1125" y="2307.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">中立基金会带来的增量</text>
+<text x="1032" y="2392.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">14.4</text>
+<text x="1125" y="2392.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">捐赠不等于放弃一切知识产权与商业利益</text>
+<text x="1032" y="2477.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">14.5</text>
+<text x="1125" y="2477.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">捐赠方、基金会与社区的权责边界</text>
+<text x="1032" y="2585" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">本篇导读　 /　电脑已经发布，项目为何才“毕业”？</text></svg>

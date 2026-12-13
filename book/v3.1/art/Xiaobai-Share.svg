@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1000" height="900" viewBox="0 0 1000 900" role="img" aria-labelledby="title desc">
+  <title id="title">源小白 · 分享</title>
+  <desc id="desc">大榕书的共读伙伴。白头鹎小白有黑冠、白色眉羽和青绿色的翅膀，展开双翅，带着红叶书签飞去。</desc>
+  <defs>
+    <linearGradient id="b-plume" x1=".18" y1=".05" x2=".8" y2="1">
+      <stop stop-color="#514A42"/>
+      <stop offset="1" stop-color="#212825"/>
+    </linearGradient>
+    <linearGradient id="b-tail" x1=".25" y1=".18" x2=".7" y2="1">
+      <stop stop-color="#9AA554"/>
+      <stop offset=".56" stop-color="#586F39"/>
+      <stop offset="1" stop-color="#334A33"/>
+    </linearGradient>
+    <linearGradient id="b-wing" x1=".1" y1=".18" x2=".8" y2=".95">
+      <stop stop-color="#B4B754"/>
+      <stop offset="1" stop-color="#768B40"/>
+    </linearGradient>
+    <radialGradient id="b-warm" cx=".72" cy=".46" r=".55">
+      <stop stop-color="#FFFAEA"/>
+      <stop offset=".74" stop-color="#FFF0D3"/>
+      <stop offset="1" stop-color="#F1CA94"/>
+    </radialGradient>
+    <linearGradient id="b-paper" x1="0" y1=".2" x2=".44" y2="1">
+      <stop stop-color="#FFFDF4"/>
+      <stop offset="1" stop-color="#FBD8A3"/>
+    </linearGradient>
+    <linearGradient id="b-red" x1=".3" y1="0" x2=".65" y2="1">
+      <stop stop-color="#E85530"/>
+      <stop offset="1" stop-color="#B23223"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(80 52) scale(.92) rotate(5 516 427)" stroke-linecap="round" stroke-linejoin="round">
+    <g inkscape:groupmode="layer" inkscape:label="01　尾羽" id="b-tail-group" transform="rotate(13 324 550)">
+      <path d="M360 486Q266 562 98 690C69 711 53 735 63 752C40 773 29 797 49 811Q64 823 115 794C119 812 137 816 162 801C231 762 327 662 432 557Z" fill="url(#b-tail)" stroke="#253329" stroke-width="10"/>
+      <path d="M62 752Q207 636 344 539Q206 644 62 752ZM113 794Q268 658 397 559Q227 716 113 794Z" fill="#EFCA71" stroke="none"/>
+      <path d="M128 785C181 800 347 605 397 569Q180 799 143 802Z" fill="#425137" stroke="none"/>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="02　远翼" id="b-far">
+      <path d="M407 387Q273 210 294 101Q302 43 335 110Q363 145 388 189Q386 104 434 205L509 396Z" fill="url(#b-tail)" stroke="#253329" stroke-width="9"/>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="03　双足" id="b-feet">
+      <path d="M393 612Q400 671 363 675Q335 676 327 691Q322 707 343 700Q329 718 348 716L365 712Q365 728 389 717Q415 710 427 657ZM542 625Q548 674 513 689Q476 701 485 714Q489 721 500 716Q497 735 524 725Q529 738 550 724Q580 710 582 637Z" fill="#6E5E46" stroke="#253329" stroke-width="8"/>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="04　米白胸羽" id="b-breast">
+      <path d="M424 322C361 343 322 463 289 524C253 576 286 624 360 632C475 703 637 681 694 611C746 548 733 481 713 410Q738 365 715 308L553 238Z" fill="url(#b-warm)" stroke="#253329" stroke-width="10"/>
+      <path d="M335 593C404 685 572 683 648 610Q522 681 465 592L472 552Z" fill="none" stroke="none"/>
+      <path d="M348 600Q412 640 517 533L571 439Q514 616 394 634Z" fill="none" stroke="none"/>
+      <path d="M625 465Q647 497 678 475Q645 492 625 465ZM603 497Q621 517 648 510Q621 526 603 497Z" fill="#F3D3A5" stroke="none"/>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="05　青绿翼羽" id="b-wings">
+      <path d="M433 390C314 356 214 241 120 121C94 90 68 129 105 214C53 161 33 214 110 307C59 280 58 346 149 394C105 411 163 473 293 470C375 502 445 445 433 390Z" fill="url(#b-tail)" stroke="#253329" stroke-width="10"/>
+      <path d="M106 211Q153 292 254 355M109 305Q166 365 262 390M149 394Q202 423 258 418" fill="none" stroke="#F9C568" stroke-width="7"/>
+      <path d="M418 375Q356 356 301 303Q260 279 290 347C245 320 228 349 282 389Q211 378 246 420C306 494 461 466 418 375Z" fill="url(#b-wing)" stroke="#465936" stroke-width="8"/>
+      <path d="M296 350Q330 382 349 380M287 393Q321 410 338 407" fill="none" stroke="#F9C568" stroke-width="5"/>
+    </g>
+    <g transform="rotate(-3 543 339)">
+      <g inkscape:groupmode="layer" inkscape:label="06　黑冠" id="b-crest">
+        <path d="M390 355C369 284 390 215 439 178C381 189 386 160 447 145C416 139 381 107 392 90C402 76 451 108 493 100C468 87 455 51 476 54C512 60 524 85 572 89C654 96 715 144 733 231L714 305C647 312 611 391 455 378Z" fill="url(#b-plume)" stroke="#282C25" stroke-width="10"/>
+        <path d="M426 112Q449 142 525 118Q455 132 426 112ZM488 77Q514 109 603 112Q544 104 488 77ZM415 169Q431 156 482 146Q447 161 415 169Z" fill="#777263" stroke="none"/>
+        <path d="M509 344C559 378 643 260 707 273Q674 263 650 198C557 157 522 243 509 344Z" fill="#242925" stroke="none"/>
+      </g>
+      <g inkscape:groupmode="layer" inkscape:label="07　白色眉羽" id="b-brow">
+        <path d="M650 210C554 103 478 269 389 265Q367 263 363 252Q351 273 381 295Q350 290 329 268C306 316 399 394 474 363C557 330 535 182 650 210Z" fill="url(#b-paper)" stroke="#2C352B" stroke-width="9"/>
+        <path d="M380 294C470 321 490 173 614 193C496 192 480 332 380 294Z" fill="#D7B480" stroke="none"/>
+        <path d="M365 316Q434 364 500 269Q458 367 365 316Z" fill="#F0C584" stroke="none"/>
+      </g>
+      <g inkscape:groupmode="layer" inkscape:label="08　眼睛" id="b-eye">
+        <circle cx="626" cy="253" r="54" fill="#765530" stroke="#1E221D" stroke-width="9"/>
+        <circle cx="629" cy="250" r="46" fill="#17211D" stroke="none" stroke-width="1"/>
+        <path d="M592 265Q618 306 668 264Q633 322 592 265Z" fill="#654C2C" stroke="none"/>
+        <circle cx="645" cy="233" r="15" fill="#FFFDF6" stroke="none" stroke-width="1"/>
+        <circle cx="605" cy="261" r="6" fill="#E7C784" stroke="none" stroke-width="1"/>
+      </g>
+      <g inkscape:groupmode="layer" inkscape:label="09　鸟喙" id="b-beak">
+        <path d="M683 270L793 228Q773 263 718 287Z" fill="#605348" stroke="#292E29" stroke-width="8"/>
+        <path d="M682 269Q724 182 804 227Q809 234 798 234Q752 237 682 269Z" fill="#544E47" stroke="#242722" stroke-width="8"/>
+        <path d="M712 237Q756 211 787 227Q762 216 712 237Z" fill="#A69A86" stroke="none"/>
+        <circle cx="730" cy="232" r="5" fill="#211D18" stroke="none" stroke-width="1"/>
+      </g>
+      <g inkscape:groupmode="layer" inkscape:label="10　红叶书签" id="b-bookmark">
+        <path d="M763 245Q790 262 788 318C784 444 893 434 928 535C963 421 938 303 808 245L781 236Z" fill="url(#b-red)" stroke="#862D1D" stroke-width="9"/>
+        <path d="M793 251Q911 333 925 507Q886 312 793 251Z" fill="#FFDA7B" stroke="none"/>
+        <path d="M793 274Q798 374 857 405Q791 364 793 274Z" fill="#F67A41" stroke="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>第 16 章　AI + 开源如何形成产业生态</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">第五篇　人工智能与开放创新</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">下一章　17</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">全球视野下的中国开源之路</text>
+<rect x="1913" y="1597" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="1691" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">05</text>
+<text x="145" y="2724" font-family="Noto Sans CJK SC" text-anchor="start" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">上一章　15</text>
+<svg x="145" y="204" width="186" height="186" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <rect x="25" y="14" width="50" height="45" rx="5"/>
+      <path d="M34 14V6 M50 14V6 M66 14V6 M34 59V66 M50 59V68 M66 59V66 M25 22H17 M25 36.5H17 M25 51H17 M75 22H83 M75 36.5H83 M75 51H83"/>
+      <path d="M38 47 50 26 62 47Z" stroke-width="3.5"/>
+      <g fill="#173D33" stroke="none"><circle cx="38" cy="47" r="5.5"/><circle cx="62" cy="47" r="5.5"/><circle cx="50" cy="26" r="7" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="383" y="258" font-family="Noto Sans CJK SC" text-anchor="start" font-size="48" font-weight="700" letter-spacing="0" fill="#A23824">第 16 章</text>
+<path d="M610 219 L610 265" stroke="#D3DFD8" stroke-width="4" fill="none"/>
+<text x="650" y="255" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">AI 产业　·　模型生态　·　智能体　·　具身智能</text>
+<text x="380" y="390" font-family="Noto Serif CJK SC" text-anchor="start" font-size="86" font-weight="700" letter-spacing="0" fill="#173D33">AI + 开源如何形成产业生态</text>
+<text x="145" y="545" font-family="Noto Serif CJK SC" text-anchor="start" font-size="55" font-weight="700" letter-spacing="0" fill="#192E29">模型、算力、数据和工具怎样共同形成产业能力？</text>
+<text x="145" y="643" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">假设图书馆用国产模型回答借阅咨询。模型给出答案之后，还可能需要查询</text>
+<text x="145" y="713" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">馆藏、核对规则、请馆员纠错。哪一步真正节省了时间？</text>
+<g transform="translate(3420,0) scale(-1,1)">
+<svg x="1580" y="488" width="260" height="234" viewBox="0 0 1000 900" preserveAspectRatio="xMidYMid meet"><defs xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <linearGradient id="k2-b-plume" x1=".18" y1=".05" x2=".8" y2="1">
+      <stop stop-color="#514A42"/>
+      <stop offset="1" stop-color="#212825"/>
+    </linearGradient>
+    <linearGradient id="k2-b-tail" x1=".25" y1=".18" x2=".7" y2="1">
+      <stop stop-color="#9AA554"/>
+      <stop offset=".56" stop-color="#586F39"/>
+      <stop offset="1" stop-color="#334A33"/>
+    </linearGradient>
+    <linearGradient id="k2-b-wing" x1=".1" y1=".18" x2=".8" y2=".95">
+      <stop stop-color="#B4B754"/>
+      <stop offset="1" stop-color="#768B40"/>
+    </linearGradient>
+    <radialGradient id="k2-b-warm" cx=".72" cy=".46" r=".55">
+      <stop stop-color="#FFFAEA"/>
+      <stop offset=".74" stop-color="#FFF0D3"/>
+      <stop offset="1" stop-color="#F1CA94"/>
+    </radialGradient>
+    <linearGradient id="k2-b-paper" x1="0" y1=".2" x2=".44" y2="1">
+      <stop stop-color="#FFFDF4"/>
+      <stop offset="1" stop-color="#FBD8A3"/>
+    </linearGradient>
+    <linearGradient id="k2-b-red" x1=".3" y1="0" x2=".65" y2="1">
+      <stop stop-color="#E85530"/>
+      <stop offset="1" stop-color="#B23223"/>
+    </linearGradient>
+  </defs>
+  <g xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" transform="translate(54 6)" stroke-linecap="round" stroke-linejoin="round">
+    <g inkscape:groupmode="layer" inkscape:label="01　尾羽" id="k2-b-tail-group">
+      <path d="M360 486Q266 562 98 690C69 711 53 735 63 752C40 773 29 797 49 811Q64 823 115 794C119 812 137 816 162 801C231 762 327 662 432 557Z" fill="url(#k2-b-tail)" stroke="#253329" stroke-width="10"/>
+      <path d="M62 752Q207 636 344 539Q206 644 62 752ZM113 794Q268 658 397 559Q227 716 113 794Z" fill="#EFCA71" stroke="none"/>
+      <path d="M128 785C181 800 347 605 397 569Q180 799 143 802Z" fill="#425137" stroke="none"/>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="03　双足" id="k2-b-feet">
+      <g transform="translate(572 723)">
+        <path d="M-16 -66Q-15 -38 -4 -16C-30 -21 -47 -10 -49 9Q-48 21 -39 15Q-27 3 -11 7Q5 12 17 20Q29 25 28 10Q41 24 47 17L46 6Q60 16 61 5C59 -14 46 -20 25 -18Q14 -34 10 -69Z" fill="#665442" stroke="#302F28" stroke-width="7"/>
+        <path d="M4 -7Q20 -7 28 10M25 -9Q42 -8 46 6" fill="none" stroke="#352F27" stroke-width="5"/>
+        <path d="M-31 -4Q-25 -8 -18 -7M6 -36L11 -24" fill="none" stroke="#B18862" stroke-width="4"/>
+      </g>
+      <g transform="translate(447 723)">
+        <path d="M-16 -66Q-15 -38 -4 -16C-30 -21 -47 -10 -49 9Q-48 21 -39 15Q-27 3 -11 7Q5 12 17 20Q29 25 28 10Q41 24 47 17L46 6Q60 16 61 5C59 -14 46 -20 25 -18Q14 -34 10 -69Z" fill="#665442" stroke="#302F28" stroke-width="7"/>
+        <path d="M4 -7Q20 -7 28 10M25 -9Q42 -8 46 6" fill="none" stroke="#352F27" stroke-width="5"/>
+        <path d="M-31 -4Q-25 -8 -18 -7M6 -36L11 -24" fill="none" stroke="#B18862" stroke-width="4"/>
+      </g>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="04　米白胸羽" id="k2-b-breast">
+      <path d="M424 322C361 343 322 463 289 524C253 576 286 624 360 632C475 703 637 681 694 611C746 548 733 481 713 410Q738 365 715 308L553 238Z" fill="url(#k2-b-warm)" stroke="#253329" stroke-width="10"/>
+      <path d="M335 593C404 685 572 683 648 610Q522 681 465 592L472 552Z" fill="#E6BB85" stroke="none"/>
+      <path d="M348 600Q412 640 517 533L571 439Q514 616 394 634Z" fill="#D9AF74" stroke="none"/>
+      <path d="M625 465Q647 497 678 475Q645 492 625 465ZM603 497Q621 517 648 510Q621 526 603 497Z" fill="#F3D3A5" stroke="none"/>
+    </g>
+    <g inkscape:groupmode="layer" inkscape:label="05　青绿翼羽" id="k2-b-wings">
+      <path d="M455 339C377 330 348 397 303 447Q269 480 300 485C253 515 233 556 262 558C233 585 248 609 268 601Q246 625 302 624C451 621 550 536 577 441Q602 351 455 339Z" fill="url(#k2-b-tail)" stroke="#253329" stroke-width="10"/>
+      <path d="M269 600Q451 521 510 431M261 558Q408 480 439 420M293 486Q360 450 393 404" fill="none" stroke="#354833" stroke-width="11"/>
+      <path d="M269 598Q451 519 510 429M261 556Q408 478 439 418M293 484Q360 448 393 402" fill="none" stroke="#F9C568" stroke-width="5"/>
+      <path d="M291 608Q500 572 563 452Q503 587 291 608Z" fill="#E2B75A" stroke="none"/>
+      <path d="M441 327Q396 353 359 404C331 439 372 454 414 425C380 462 426 482 472 450C447 486 504 493 546 460C632 388 536 330 441 327Z" fill="url(#k2-b-wing)" stroke="#475A2F" stroke-width="7"/>
+      <path d="M356 427Q373 446 414 425M411 455Q435 474 473 450M470 474Q506 495 554 448" fill="none" stroke="#F9C568" stroke-width="6"/>
+      <path d="M381 396Q428 342 500 356Q435 360 381 396Z" fill="#D5D875" stroke="none"/>
+    </g>
+    <g transform="rotate(-13 543 339)">
+      <g inkscape:groupmode="layer" inkscape:label="06　黑冠" id="k2-b-crest">
+        <path d="M390 355C369 284 390 215 439 178C381 189 386 160 447 145C416 139 381 107 392 90C402 76 451 108 493 100C468 87 455 51 476 54C512 60 524 85 572 89C654 96 715 144 733 231L714 305C647 312 611 391 455 378Z" fill="url(#k2-b-plume)" stroke="#282C25" stroke-width="10"/>
+        <path d="M426 112Q449 142 525 118Q455 132 426 112ZM488 77Q514 109 603 112Q544 104 488 77ZM415 169Q431 156 482 146Q447 161 415 169Z" fill="#777263" stroke="none"/>
+        <path d="M509 344C559 378 643 260 707 273Q674 263 650 198C557 157 522 243 509 344Z" fill="#242925" stroke="none"/>
+      </g>
+      <g inkscape:groupmode="layer" inkscape:label="07　白色眉羽" id="k2-b-brow">
+        <path d="M650 210C554 103 478 269 389 265Q367 263 363 252Q351 273 381 295Q350 290 329 268C306 316 399 394 474 363C557 330 535 182 650 210Z" fill="url(#k2-b-paper)" stroke="#2C352B" stroke-width="9"/>
+        <path d="M380 294C470 321 490 173 614 193C496 192 480 332 380 294Z" fill="#D7B480" stroke="none"/>
+        <path d="M365 316Q434 364 500 269Q458 367 365 316Z" fill="#F0C584" stroke="none"/>
+      </g>
+      <g inkscape:groupmode="layer" inkscape:label="08　眼睛" id="k2-b-eye">
+        <circle cx="626" cy="253" r="54" fill="#765530" stroke="#1E221D" stroke-width="9"/>
+        <circle cx="629" cy="250" r="46" fill="#17211D" stroke="none" stroke-width="1"/>
+        <path d="M592 265Q618 306 668 264Q633 322 592 265Z" fill="#654C2C" stroke="none"/>
+        <circle cx="645" cy="233" r="15" fill="#FFFDF6" stroke="none" stroke-width="1"/>
+        <circle cx="605" cy="261" r="6" fill="#E7C784" stroke="none" stroke-width="1"/>
+      </g>
+      <g inkscape:groupmode="layer" inkscape:label="09　鸟喙" id="k2-b-beak">
+        <path d="M680 270L776 320C751 340 692 322 680 270Z" fill="#4A443A" stroke="#272B26" stroke-width="9"/>
+        <path d="M688 273Q708 257 762 308Q724 315 688 273Z" fill="#EE885D" stroke="#763F2E" stroke-width="5"/>
+        <path d="M678 271Q711 181 811 219Q819 228 803 229Q755 226 678 271Z" fill="#514B42" stroke="#272A25" stroke-width="9"/>
+        <path d="M715 232Q760 202 790 217Q758 211 715 232Z" fill="#BAA788" stroke="none"/>
+        <circle cx="729" cy="227" r="5" fill="#221F1A" stroke="none" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>
+</g>
+<rect x="145" y="790" width="1690" height="116" fill="#EFF4F0" rx="0" stroke="none" stroke-width="2"/>
+<rect x="145" y="790" width="10" height="116" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="192" y="864" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#356F69">读完本章</text>
+<path d="M390 818 L390 878" stroke="#B7CCC0" stroke-width="3" fill="none"/>
+<text x="438" y="865" font-family="Noto Sans CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#173D33">评估一个行业任务的实际改进</text>
+<path d="M145 2300 L1835 2300" stroke="#D3DFD8" stroke-width="3" fill="none"/>
+<svg x="144" y="2342" width="252" height="252" viewBox="0 0 1120 1400" preserveAspectRatio="xMidYMid meet"><defs xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+ <linearGradient id="k3-jade" x1="0" y1="0" x2="0.74" y2="1"><stop stop-color="#478361"/><stop offset="1" stop-color="#14513D"/></linearGradient>
+ <linearGradient id="k3-deep" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#245D46"/><stop offset="1" stop-color="#0B3A2F"/></linearGradient>
+ <linearGradient id="k3-new" x1="0" y1="0" x2="0.4" y2="1"><stop stop-color="#F46538"/><stop offset="1" stop-color="#C22B1F"/></linearGradient>
+ <radialGradient id="k3-warm" cx=".48" cy=".50" r=".58"><stop stop-color="#FFF5DE"/><stop offset=".85" stop-color="#FFEBC8"/><stop offset="1" stop-color="#F7D9AD"/></radialGradient>
+</defs>
+<g xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" stroke-linejoin="round" stroke-linecap="round" stroke="#0C382B" stroke-width="9">
+ <g id="k3-body" inkscape:groupmode="layer" inkscape:label="01　身体与双脚">
+  <path d="M217 934Q126 1207 566 1208Q919 1215 901 942Z" fill="url(#k3-deep)"/>
+  <path d="M691 1125C772 1115 841 1175 817 1252C796 1320 690 1345 662 1272C646 1231 653 1161 691 1125Z" fill="url(#k3-jade)"/>
+  <path d="M658 1246Q752 1260 816 1216Q826 1135 715 1130Q652 1125 658 1246Z" fill="#103E31" stroke="none"/>
+  <path d="M254 1040Q249 1253 543 1258Q792 1265 860 1051L540 800Z" fill="url(#k3-warm)"/>
+  <path d="M278 1107Q323 1212 419 1184Q473 1137 545 978Q627 1186 674 1201Q761 1189 823 1118L578 831Z" fill="#E9B77C" opacity=".65" stroke="none"/>
+  <path d="M349 1210C385 1173 479 1196 489 1245C502 1298 438 1351 388 1334C342 1317 310 1249 349 1210Z" fill="url(#k3-jade)"/>
+  <path d="M359 1228Q389 1194 446 1222" fill="none" stroke="#74AA7B" stroke-width="8"/>
+ </g>
+ <g id="k3-book-cloak" inkscape:groupmode="layer" inkscape:label="02　书页披风">
+  <path d="M175 935Q89 994 85 1071Q86 1128 203 1116Q271 1110 393 1164Q451 1189 551 946Q650 1173 718 1160Q841 1122 927 1140Q1002 1137 950 1044L854 828Z" fill="#FFEDC9"/>
+  <path d="M105 1103Q126 1084 211 1092Q288 1098 394 1145Q428 1158 490 1023M98 1083Q132 1043 240 1076Q316 1095 389 1123Q419 1134 458 1060M614 1030Q687 1152 719 1139Q866 1097 964 1123M651 1052Q692 1125 720 1115Q863 1072 968 1106" fill="none" stroke="#C99251" stroke-width="5"/>
+  <path d="M301 715Q223 752 184 877Q160 939 93 1011Q70 1039 85 1071C119 995 272 1058 389 1101Q450 1107 548 902Q644 1123 721 1098Q915 1046 964 1104Q983 1066 945 1016Q885 932 865 838Q847 759 738 722Z" fill="url(#k3-deep)"/>
+  <path d="M158 955Q328 912 492 856Q388 976 225 975Q144 977 103 1017Z" fill="#296148" stroke="none"/>
+  <path d="M114 990C196 962 306 1026 375 1040Q406 1052 506 897M585 899Q673 1065 730 1042Q836 1018 919 1034" fill="none" stroke="#EDBE65" stroke-width="9"/>
+  <path d="M292 718Q179 744 172 878Q178 938 225 945Q350 926 448 833Z" fill="#0A3529" stroke="none" opacity=".55"/>
+ </g>
+ <g id="k3-greeting" inkscape:groupmode="layer" inkscape:label="03　招手">
+  <path d="M336 807Q309 879 243 913Q180 934 159 874Q157 818 206 782Q236 765 285 766Z" fill="url(#k3-jade)"/>
+  <path d="M244 854C199 884 162 872 125 821C90 773 94 707 138 691Q172 678 209 719Q242 676 276 713C310 751 279 824 244 854Z" fill="url(#k3-warm)"/>
+  <path d="M197 719Q204 724 213 741" fill="none" stroke="#D89E68" stroke-width="6"/>
+  <path d="M183 876Q237 868 270 796" fill="none" stroke="#F3C469" stroke-width="10"/>
+ </g>
+ <g id="k3-hood" inkscape:groupmode="layer" inkscape:label="04　榕叶风帽">
+  <path d="M559 341C381 226 187 318 174 530C132 715 324 850 548 849C811 858 976 737 950 511C930 307 714 230 559 341Z" fill="url(#k3-jade)"/>
+  <path d="M226 509C208 657 368 770 540 798C737 792 890 699 887 543Q931 755 550 845C287 818 150 654 226 509Z" fill="#0C4031" stroke="none"/>
+  <path d="M191 560Q222 698 417 757Q512 786 559 833C382 829 201 755 191 560ZM934 571Q898 705 672 767Q605 788 569 833C777 827 928 726 934 571Z" fill="#397457" stroke="none"/>
+ </g>
+ <g id="k3-face" inkscape:groupmode="layer" inkscape:label="05　眉眼与笑容" transform="rotate(4 558 610)">
+  <path d="M553 464C428 295 287 457 282 579C275 706 381 790 554 804C718 795 849 729 841 598C831 441 672 310 553 464Z" fill="url(#k3-warm)" stroke-width="8"/>
+  <path d="M389 493Q413 458 451 476M660 474Q692 458 724 490" fill="none" stroke-width="14"/>
+  <g fill="#123C2D" stroke="none">
+   <ellipse cx="423" cy="570" rx="40" ry="56"/><ellipse cx="691" cy="570" rx="40" ry="56"/>
+   <path d="M393 590Q421 608 451 586Q439 617 421 616Q401 614 393 590ZM661 590Q689 608 719 586Q707 617 689 616Q669 614 661 590Z" fill="#286049"/>
+   <g fill="#FFFEF2"><ellipse cx="435" cy="546" rx="11.5" ry="14.5"/><ellipse cx="703" cy="546" rx="11.5" ry="14.5"/></g>
+   <g fill="#FA9670"><ellipse cx="361" cy="650" rx="46" ry="42"/><ellipse cx="754" cy="650" rx="46" ry="42"/></g>
+   <path d="M347 650l4 -9M365 653l4 -9M746 642l4 9M764 639l4 9" stroke="#FFF0D4" stroke-width="10" fill="none"/>
+  </g>
+  <path d="M527 637Q555 642 585 636Q595 635 592 651Q587 687 555 688Q520 685 519 650Q518 637 527 637Z" fill="#9C3522" stroke="#7A301D" stroke-width="5"/>
+  <path d="M529 668Q556 644 582 668Q559 702 529 668Z" stroke="none" fill="#F37550"/>
+ </g>
+ <g id="k3-leaves" inkscape:groupmode="layer" inkscape:label="06　五片青叶与一片新叶">
+  <path id="k3-lower-left" d="M391 311Q154 241 68 519Q62 536 81 527C180 487 295 517 391 311Z" fill="url(#k3-jade)"/>
+  <path id="k3-lower-right" d="M716 319Q966 266 1040 560Q1044 581 1023 567C912 503 846 530 716 319Z" fill="url(#k3-jade)"/>
+  <path id="k3-middle-left" d="M507 318C420 170 264 143 152 270Q144 280 158 280C278 277 304 390 507 318Z" fill="url(#k3-deep)"/>
+  <path id="k3-middle-right" d="M605 331C729 181 891 173 995 302Q1002 315 988 314C845 306 796 404 605 331Z" fill="url(#k3-deep)"/>
+  <path d="M112 487Q202 357 359 328Q206 377 112 487ZM999 520Q898 374 758 339Q913 356 999 520ZM196 258Q339 199 494 316Q341 219 196 258ZM944 286Q812 221 620 329Q808 206 944 286Z" stroke="none" fill="#A8BD81"/>
+  <path id="k3-top-left" d="M559 338C436 269 337 222 365 64Q367 45 384 54C544 119 582 209 559 338Z" fill="url(#k3-jade)"/>
+  <path d="M389 89Q529 194 558 331Q503 182 389 89Z" stroke="none" fill="#C3CB87"/>
+  <path id="k3-new-leaf" d="M558 336C570 156 659 71 830 44Q848 41 841 61C776 226 723 245 558 336Z" fill="url(#k3-new)" stroke="#983223"/>
+  <path d="M801 74Q616 237 562 337Q629 184 801 74Z" fill="#FFC67C" stroke="none"/>
+  <path d="M211 518C216 329 405 238 559 338C713 238 899 366 914 521Q915 588 846 636C859 485 693 298 565 458C442 279 260 453 279 593Q228 565 211 518Z" fill="#357454" stroke="none"/>
+  <path d="M218 496C246 353 401 245 559 338C724 237 876 369 906 488" fill="none" stroke-width="9"/>
+  <path d="M257 464C319 333 449 294 528 343Q358 330 257 464Z" fill="#699A6F" stroke="none"/>
+ </g>
+ <g id="k3-collar" inkscape:groupmode="layer" inkscape:label="07　披风领口">
+  <path d="M257 706C330 761 441 768 558 823Q405 794 367 815Q280 807 257 706Z" fill="url(#k3-jade)"/>
+  <path d="M865 730Q767 774 558 823Q699 811 760 844Q842 843 865 730Z" fill="url(#k3-jade)"/>
+ </g>
+ <g id="k3-badge" inkscape:groupmode="layer" inkscape:label="08　领扣 · 独立图层">
+  <circle cx="552" cy="848" r="85" fill="#F5C46D" stroke-width="8"/>
+  <circle cx="552" cy="848" r="75" fill="#FFFEFB" stroke="#C48C40" stroke-width="2.5"/>
+  <g id="k3-badge-art" stroke="none"><g transform="translate(491 796) scale(0.9)">
+<g transform="translate(4 4) scale(1)"><g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="k3-button-canopy">
+      <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#103B33"/>
+      <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#103B33"/>
+      <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#103B33"/>
+      <g transform="translate(128 0) scale(-1 1)">
+        <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#B13424"/>
+        <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#103B33"/>
+        <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#103B33"/>
+      </g>
+    </g><path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M64 88 C56 81 44 78 32 77 C19 76 13 76 6 77 L6 69 Q15 68 22 68 C23 63 23 59 23 57 C27 56 30 54 32 52 C31.5 58 31.5 63.5 32.5 68.3 Q47 69 56 75 C55 59 49 50 37.5 43 Q53 43 60 51 L60 38 L68 38 L68 51 Q75 43 90.5 43 C79 50 73 59 72 75 Q81 69 95.5 68.3 C96.5 63.5 96.5 58 96 52 C98 54 101 56 105 57 C105 59 105 63 106 68 Q113 68 122 69 L122 77 C115 76 109 76 96 77 C84 78 72 81 64 88Z" fill="#103B33" id="k3-button-pillars"/><path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M2 82 Q42 78 64 93 Q86 78 126 82 L126 91 Q84 88 64 104 Q44 88 2 91Z" fill="#103B33" id="k3-button-open-pages"/></g>
+</g></g>
+ </g>
+ <g id="k3-book" inkscape:groupmode="layer" inkscape:label="09　随身小书与红书签" transform="rotate(16 826 925)">
+  <path d="M705 803Q705 778 730 778H899Q924 778 924 803V1020Q924 1047 897 1047H723Q705 1044 705 1020Z" fill="#123F32"/>
+  <path d="M720 787H893Q911 787 911 806V1014Q911 1035 894 1035H721Q704 1035 704 1021V806Q704 787 720 787Z" fill="#FFF0C8" stroke-width="5"/>
+  <path d="M729 1009L895 1009M731 1023H893" fill="none" stroke="#D4A361" stroke-width="3"/>
+  <path d="M796 1017H831L842 1101L818 1088L803 1108Z" fill="#E24D32" stroke="#91311C" stroke-width="4"/>
+  <path d="M698 805Q698 780 719 780H871Q892 780 892 798V995Q892 1010 876 1010H713Q698 1010 698 1028Z" fill="#1E5842" stroke-width="8"/>
+  <path d="M721 786V1006" fill="none" stroke="#B89651" stroke-width="4"/>
+  <g id="k3-cosp" transform="translate(746 843) scale(.85)" stroke="none">
+<g transform="translate(4 4) scale(1)"><g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="k3-canopy">
+      <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#E9BD6A"/>
+      <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#E9BD6A"/>
+      <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#E9BD6A"/>
+      <g transform="translate(128 0) scale(-1 1)">
+        <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#FF9069"/>
+        <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#E9BD6A"/>
+        <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#E9BD6A"/>
+      </g>
+    </g><path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M64 88 C56 81 44 78 32 77 C19 76 13 76 6 77 L6 69 Q15 68 22 68 C23 63 23 59 23 57 C27 56 30 54 32 52 C31.5 58 31.5 63.5 32.5 68.3 Q47 69 56 75 C55 59 49 50 37.5 43 Q53 43 60 51 L60 38 L68 38 L68 51 Q75 43 90.5 43 C79 50 73 59 72 75 Q81 69 95.5 68.3 C96.5 63.5 96.5 58 96 52 C98 54 101 56 105 57 C105 59 105 63 106 68 Q113 68 122 69 L122 77 C115 76 109 76 96 77 C84 78 72 81 64 88Z" fill="#E9BD6A" id="k3-pillars"/><path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M2 82 Q42 78 64 93 Q86 78 126 82 L126 91 Q84 88 64 104 Q44 88 2 91Z" fill="#E9BD6A" id="k3-open-pages"/></g>
+</g>
+ </g>
+ <g id="k3-mitten" inkscape:groupmode="layer" inkscape:label="10　捧书">
+  <path d="M924 897Q990 910 970 984Q955 1057 868 1050Q842 996 875 921Z" fill="url(#k3-deep)"/>
+  <path d="M882 922C925 886 961 917 951 969Q928 1042 866 1022Q821 986 882 922Z" fill="url(#k3-warm)"/>
+ </g>
+</g>
+</svg>
+<text x="425" y="2408" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">源小榕提示</text>
+<text x="425" y="2490" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="400" letter-spacing="0" fill="#192E29">选一批相同的咨询，比较原来和现在的处理过程。把回答时间、人工复核和</text>
+<text x="425" y="2558" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="400" letter-spacing="0" fill="#192E29">错误更正一并记下，再算每次正确办结的成本。</text>
+<text x="145" y="1039" font-family="Noto Serif CJK SC" text-anchor="start" font-size="50" font-weight="700" letter-spacing="0" fill="#173D33">阅读路线</text>
+<path d="M145 1071 L1254 1071" stroke="#173D33" stroke-width="3" fill="none"/>
+<text x="145" y="1146.0" font-family="Liberation Serif" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#A23824">16.1</text>
+<text x="278" y="1144.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#192E29">国产模型的开放传播与产业采用</text>
+<text x="279" y="1207.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">从国产模型的衍生版本追踪到有记录的行业部署</text>
+<path d="M145 1239.0 L1254 1239.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1314.0" font-family="Liberation Serif" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#A23824">16.2</text>
+<text x="278" y="1312.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#192E29">模型、算力与软硬件适配</text>
+<text x="279" y="1375.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">在相同任务下比较模型适配不同芯片与软件环境的成本</text>
+<path d="M145 1407.0 L1254 1407.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1482.0" font-family="Liberation Serif" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#A23824">16.3</text>
+<text x="278" y="1480.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#192E29">行业数据、知识与场景共创</text>
+<text x="279" y="1543.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">追踪行业专家如何把场景知识变成样本和评测标准</text>
+<path d="M145 1575.0 L1254 1575.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1650.0" font-family="Liberation Serif" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#A23824">16.4</text>
+<text x="278" y="1648.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#192E29">开源模型与商业模式</text>
+<text x="279" y="1711.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">区分模型开放后托管推理、行业定制和技术支持的收入</text>
+<path d="M145 1743.0 L1254 1743.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1818.0" font-family="Liberation Serif" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#A23824">16.5</text>
+<text x="278" y="1816.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#192E29">智能体与工具调用的开放生态</text>
+<text x="279" y="1879.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">沿一次工具调用辨认智能体、接口提供方与使用者分工</text>
+<path d="M145 1911.0 L1254 1911.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1986.0" font-family="Liberation Serif" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#A23824">16.6</text>
+<text x="278" y="1984.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#192E29">具身智能的数据、仿真与硬件生态</text>
+<text x="279" y="2047.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">对照仿真与真机试验说明数据和硬件如何配合验证</text>
+<path d="M145 2079.0 L1254 2079.0" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="2154.0" font-family="Liberation Serif" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#A23824">16.7</text>
+<text x="278" y="2152.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#192E29">从模型热度到真实生产力</text>
+<text x="279" y="2215.0" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">从功能测试、任务评测追到生产质量、耗时和成本</text>
+<text x="1328" y="1039" font-family="Noto Serif CJK SC" text-anchor="start" font-size="48" font-weight="700" letter-spacing="0" fill="#173D33">本章主讲</text>
+<path d="M1328 1071 L1835 1071" stroke="#173D33" stroke-width="3" fill="none"/>
+<svg x="1328" y="1125" width="81" height="81" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 3H22M12 3V12L4 25Q2.5 28 6 28H26Q29.5 28 28 25L20 12V3M8 18H24"/><circle cx="13" cy="23" r="1.45" stroke="none" fill="#955312"/><circle cx="19" cy="21.5" r="1.25" stroke="none" fill="#955312"/></g></svg>
+<text x="1436" y="1160" font-family="Noto Sans CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#192E29">测试与评测</text>
+<text x="1436" y="1215" font-family="Liberation Sans" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#955312">04-4</text>
+<text x="1528" y="1215" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#A23824">主讲 16.7</text>
+<text x="1689" y="1215" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">应用 19.4</text>
+<text x="1328" y="1377" font-family="Noto Serif CJK SC" text-anchor="start" font-size="48" font-weight="700" letter-spacing="0" fill="#173D33">重点应用</text>
+<path d="M1328 1409 L1835 1409" stroke="#173D33" stroke-width="3" fill="none"/>
+<svg x="1328" y="1463" width="81" height="81" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M5 8A11 4.5 0 1 0 27 8A11 4.5 0 1 0 5 8V24A11 4.5 0 0 0 27 24V8 M5 16A11 4.5 0 0 0 27 16"/></g></svg>
+<text x="1436" y="1498" font-family="Noto Sans CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#192E29">开放数据</text>
+<text x="1436" y="1553" font-family="Liberation Sans" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#216246">01-4</text>
+<text x="1528" y="1553" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">主讲 15.6</text>
+<text x="1689" y="1553" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#356F69">应用 16.3</text>
+<svg x="1328" y="1654" width="81" height="81" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M22 3A7 7 0 1 1 19 16.3L15.5 20H11.5V24H8V28H3V22L15.6 9.5Q16.3 3 22 3Z"/><circle cx="23.5" cy="8.5" r="2.2" stroke="none" fill="#36548B"/></g></svg>
+<text x="1436" y="1689" font-family="Noto Sans CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#192E29">模型许可</text>
+<text x="1436" y="1744" font-family="Liberation Sans" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#36548B">02-6</text>
+<text x="1528" y="1744" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">主讲 15.2</text>
+<text x="1689" y="1744" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#356F69">应用 16.4</text>
+<svg x="1328" y="1845" width="81" height="81" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M6 4H26L29 13C29 19 20 19 20 13C20 19 12 19 12 13C12 19 3 19 3 13Z M6 18V28H26V18M13 28V22H19V28 M13 4L12 13 M19 4L20 13"/></g></svg>
+<text x="1436" y="1880" font-family="Noto Sans CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#192E29">开源商业模式</text>
+<text x="1436" y="1935" font-family="Liberation Sans" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#5D691F">05-6</text>
+<text x="1528" y="1935" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">主讲 6.2</text>
+<text x="1689" y="1935" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#356F69">应用 16.4</text>
+<svg x="1328" y="2036" width="81" height="81" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M7 7H25V25H7Z M12 12H20V20H12Z M10 3V7M16 3V7M22 3V7 M10 25V29M16 25V29M22 25V29 M3 10H7M3 16H7M3 22H7 M25 10H29M25 16H29M25 22H29"/></g></svg>
+<text x="1436" y="2071" font-family="Noto Sans CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#192E29">开放硬件</text>
+<text x="1436" y="2126" font-family="Liberation Sans" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#216246">01-5</text>
+<text x="1528" y="2126" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">主讲 7.3</text>
+<text x="1689" y="2126" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#356F69">应用 16.6</text></svg>

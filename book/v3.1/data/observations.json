@@ -1,0 +1,6 @@
+{
+  "vote": {"candidate":"Apache Iceberg Rust 0.11.0 RC3","date":"2026-11-03","binding":3,"community":7,"against":0,"abstain":0,"sources":[8,9,10]},
+  "compatibility":{"scope":"各公告披露时，累计通过开源鸿蒙兼容性测评的产品，单位为款，均为概数","dates":["2024 年 12 月","2025 年 5 月","2025 年 11 月"],"over":[900,1100,1400],"sources":[11,12,13]},
+  "models":{"unit":"MB","conditions":"H20 96GB × 1，Transformers 4.51.3，单请求，输入 6144，生成 2048 个词元","sizes":["0.6B","1.7B","4B","8B","14B","32B"],"BF16":[2066,4213,8860,16811,29495,64583],"8B":{"BF16":16811,"FP8":10187,"AWQ-INT4":7113},"sources":[14,15]},
+  "funding":{"subject":"curl","years":"2022—2023","EUR":195000,"developers":2,"months":6,"open_issues":122,"version":"8.1.0","release":"2023-05-17","sources":[16,17,18]}
+}

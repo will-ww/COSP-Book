@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>导言　十个问题，十条阅读路线</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">导言</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">viii</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">怎样使用这本书</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="79" font-weight="700" letter-spacing="0" fill="#173D33">十个问题，十条阅读路线</text>
+<text x="145" y="409" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">如果你正要作一项决定，可以从左栏选一个最接近的问题。沿着节号往下读，再试试能不</text>
+<text x="145" y="479" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">能交出右栏所列的结果。</text>
+<rect x="145" y="570" width="1690" height="99" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="179" y="635" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="white">问题</text>
+<text x="310" y="635" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="white">你需要判断什么</text>
+<text x="1112" y="635" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="white">选读节次</text>
+<text x="1457" y="635" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="white">读完可以做什么</text>
+<rect x="145" y="669" width="1690" height="167" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<text x="182" y="767" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">01</text>
+<text x="310" y="768" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">代码可以下载，能否改后交给客户？</text>
+<text x="1112" y="767" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">2.1</text>
+<text x="1220" y="767" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">2.5</text>
+<text x="1328" y="767" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">10.2</text>
+<text x="1457" y="736" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">分清获取、修改和再分</text>
+<text x="1457" y="791" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">发的条件</text>
+<path d="M145 836 L1835 836" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="182" y="934" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">02</text>
+<text x="310" y="935" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">谁决定项目方向，谁对产品交付负责？</text>
+<text x="1112" y="934" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">4.6</text>
+<text x="1220" y="934" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">9.1</text>
+<text x="1328" y="934" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">11.7</text>
+<text x="1457" y="903" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">列明项目与产品的责任</text>
+<text x="1457" y="958" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">分界</text>
+<path d="M145 1003 L1835 1003" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="145" y="1003" width="1690" height="167" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<text x="182" y="1101" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">03</text>
+<text x="310" y="1102" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">共性技术一起开发能省下什么？</text>
+<text x="1112" y="1101" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">5.2</text>
+<text x="1220" y="1101" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">5.5</text>
+<text x="1328" y="1101" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">8.4</text>
+<text x="1457" y="1070" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">给出可比的成本估算</text>
+<path d="M145 1170 L1835 1170" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="182" y="1268" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">04</text>
+<text x="310" y="1269" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">客户愿意付什么钱，试点如何走向生产？</text>
+<text x="1112" y="1268" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">6.2</text>
+<text x="1220" y="1268" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">7.6</text>
+<text x="1328" y="1268" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">8.2</text>
+<text x="1457" y="1237" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">核对服务承诺与实际采</text>
+<text x="1457" y="1292" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">用</text>
+<path d="M145 1337 L1835 1337" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="145" y="1337" width="1690" height="167" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<text x="182" y="1435" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">05</text>
+<text x="310" y="1436" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">中国参与开源的能力有哪些变化？</text>
+<text x="1112" y="1435" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">3.5</text>
+<text x="1220" y="1435" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">12.2</text>
+<text x="1328" y="1435" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">12.6</text>
+<text x="1457" y="1404" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">分辨使用、贡献与治理</text>
+<text x="1457" y="1459" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">证据</text>
+<path d="M145 1504 L1835 1504" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="182" y="1602" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">06</text>
+<text x="310" y="1603" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">企业为什么捐赠，基金会能做什么？</text>
+<text x="1112" y="1602" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">11.2</text>
+<text x="1220" y="1602" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">13.3</text>
+<text x="1328" y="1602" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">14.5</text>
+<text x="1457" y="1571" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">核对公共服务与捐赠后</text>
+<text x="1457" y="1626" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">权责</text>
+<path d="M145 1671 L1835 1671" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="145" y="1671" width="1690" height="167" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<text x="182" y="1769" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">07</text>
+<text x="310" y="1770" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">模型开放以后，能用于本单位业务吗？</text>
+<text x="1112" y="1769" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">15.2</text>
+<text x="1220" y="1769" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">15.4</text>
+<text x="1328" y="1769" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">16.7</text>
+<text x="1457" y="1738" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">按版本列明许可与验证</text>
+<text x="1457" y="1793" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">条件</text>
+<path d="M145 1838 L1835 1838" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="182" y="1936" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">08</text>
+<text x="310" y="1937" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">AI 费用下降，谁仍然用不上？</text>
+<text x="1112" y="1936" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">17.2</text>
+<text x="1220" y="1936" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">17.5</text>
+<text x="1328" y="1936" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">19.5</text>
+<text x="1457" y="1905" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">按群体查找尚存的使用</text>
+<text x="1457" y="1960" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">障碍</text>
+<path d="M145 2005 L1835 2005" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="145" y="2005" width="1690" height="167" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<text x="182" y="2103" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">09</text>
+<text x="310" y="2104" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">政府该支持平台还是购买服务？</text>
+<text x="1112" y="2103" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">18.2</text>
+<text x="1220" y="2103" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">18.4</text>
+<text x="1328" y="2103" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">19.1</text>
+<text x="1457" y="2072" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">列出目标、政策工具和</text>
+<text x="1457" y="2127" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">成效证据</text>
+<path d="M145 2172 L1835 2172" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="182" y="2270" font-family="Liberation Serif" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#A23824">10</text>
+<text x="310" y="2271" font-family="Noto Serif CJK SC" text-anchor="start" font-size="40" font-weight="400" letter-spacing="0" fill="#173D33">本单位下一步该怎样投入？</text>
+<text x="1112" y="2270" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">19.6</text>
+<text x="1220" y="2270" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">20.3</text>
+<text x="1328" y="2270" font-family="Liberation Sans" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">20.6</text>
+<text x="1457" y="2239" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">形成带复核条件的一页</text>
+<text x="1457" y="2294" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">决策建议</text>
+<path d="M145 2339 L1835 2339" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="229" y="2445" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="400" letter-spacing="0" fill="#192E29">例如，考虑把一款模型接入现有业务，可以先读第七问。核查能取得的材料和许可，做</text>
+<text x="145" y="2513" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="400" letter-spacing="0" fill="#192E29">一次接近真实工作的测试，再接上第八问，看看还有谁用不上这项服务。</text></svg>

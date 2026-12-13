@@ -1,0 +1,20 @@
+[
+["卷首","开源鸿蒙文档项目，第 79261 号修订","陶金沛，2025 年 3 月 26 日。查示例变更、检查及合入记录。","https://gitee.com/openharmony/docs/pulls/79261"],
+["卷首","《开源定义》与开源软件的权利范围","Open Source Initiative，第 1.9 版。查再分发、源代码及衍生作品条目。","https://opensource.org/osd"],
+["导言","《“十四五”规划和 2035 年远景目标纲要》","2021 年，第十五章第一节。查开源社区发展与知识产权。","https://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202103/t20210315_519738.html"],
+["导言","《“十五五”规划纲要》","2026 年，第十三章第一节。查开源体系建设与开源运行机制。","https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt03/yw/202603/t20260314_1430877.html"],
+["第一篇","《2026 全球开源发展报告》中文精要版","图 2-1、2-4、2-8。核对活跃账号、开发者贡献、项目影响力及地理归属。","https://www.x-lab.info/2026-Global-Open-Source-Development-Report/"],
+["第二篇","《2026 全球开源发展报告》公开资产统计","第 2.5 节及数据表 assets.json。快照日期与仓库类型分列。","https://github.com/will-ww/2026-GOSD-Report/blob/5ede243c4d024b63b85d7bfc06dcdd962eacade2/editions/insights/distributions/shared/chapter2/v0.2/source/data/assets.json"],
+["第二篇","《2026 全球开源发展报告》行业分类与 AI 提及","第 2.6 节，图 2-17 至 2-19。分行业的项目说明总数与 AI 提及数。","https://github.com/will-ww/2026-GOSD-Report/blob/5ede243c4d024b63b85d7bfc06dcdd962eacade2/editions/insights/distributions/shared/chapter2/v0.2/source/data/sector_ai_mentions_2025.csv"],
+["第三篇","Apache Iceberg Rust 0.11.0 第三个候选版","2026 年 10 月 29 日，发布表决发起信。查第三方署名和核验要求。","https://www.mail-archive.com/dev@iceberg.apache.org/msg15694.html"],
+["第三篇","Apache Iceberg 发布表决结果","2026 年 11 月 3 日。查两组赞成票、弃权票和反对票。","https://lists.apache.org/thread/rfc6bc7lq1xllv2hd4sy80qy39d1vlcc"],
+["第三篇","Apache 软件基金会的发布政策","查 Release approval 与 Licensing Documentation，注意适用对象。","https://www.apache.org/legal/release-policy.html"],
+["第四篇","开源鸿蒙的项目沿革与产品测评","开放原子，2024 年 12 月。查项目进入基金会的时间和通过测评的款数。","https://www.openatom.org/journalism/detail/tgCQguz9SeB0"],
+["第四篇","基于开源鸿蒙打造的华为“鸿蒙电脑”正式发布","开放原子，2025 年 5 月 21 日。查产品发布日期和系统版本。","https://www.openatom.org/journalism/detail/zcgc7t3K4HND"],
+["第四篇","开源鸿蒙和开源欧拉成为首批毕业项目","开放原子，2025 年 11 月 21 日。查项目评审经过及产品测评数。","https://www.openatom.org/journalism/detail/L0BmdtLsbEg9"],
+["第五篇","通义千问团队的 Qwen3 发布说明","2025 年 4 月 29 日。查模型结构、权重许可与多语种支持。","https://qwenlm.github.io/blog/qwen3/"],
+["第五篇","Qwen3 官方速度与显存测试","查各型号的 Transformers 表，取输入 6,144 个词元的显存值。","https://qwen.readthedocs.io/en/latest/getting_started/speed_benchmark.html"],
+["第六篇","德国主权技术基金对 curl 的投入","项目档案记录 2022 至 2023 年的合计金额与待梳理问题数。","https://www.sovereign.tech/tech/curl"],
+["第六篇","curl 开发者公布的工作计划","Daniel Stenberg，2022 年 10 月 19 日。查参与人数、周期和三项任务。","https://daniel.haxx.se/blog/2022/10/19/funded-curl-improvements/"],
+["第六篇","curl 8.1.0 发布记录","2023 年 5 月 17 日。查新增代理选项 --proxy-http2。","https://curl.se/ch/8.1.0.html"]
+]

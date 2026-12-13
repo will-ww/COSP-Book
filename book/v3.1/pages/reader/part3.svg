@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>第三篇　十个人赞成，为什么要分两栏记票？</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">第三篇导读</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">读懂治理</text>
+<text x="1664.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Noto Sans CJK SC" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">篇 03</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">第 9—11 章</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">本篇目录　/　读懂治理</text>
+<rect x="1913" y="887" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="981" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">03</text>
+<svg x="145" y="193" width="125" height="125" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 21 V62 M38 62H62 M15 19H85 M23 19 10 46 H36 Z M77 19 64 46 H90 Z"/>
+      <path d="M10 46a13 13 0 0 0 26 0 M64 46a13 13 0 0 0 26 0" fill="#173D33"/>
+      <circle cx="50" cy="18" r="10" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="312" y="238" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第三篇　 /　读懂治理</text>
+<text x="313" y="342" font-family="Noto Serif CJK SC" text-anchor="start" font-size="76" font-weight="700" letter-spacing="0" fill="#173D33">十个人赞成，为什么要分两栏记票？</text>
+<text x="145" y="451" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43.23" font-weight="400" letter-spacing="0" fill="#192E29">一款管理大型数据表的软件准备发布新版本。十个人都在邮件里写了“+1”，表示赞成。</text>
+<text x="145" y="520" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">结果公布时，项目把其中三票单独列出。另七人的意见起什么作用？</text>
+<text x="145" y="621" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">一次公开的发布表决</text>
+<text x="1835" y="621" font-family="Noto Sans CJK SC" text-anchor="end" font-size="33" font-weight="400" letter-spacing="0" fill="#48645A">Apache Iceberg Rust 0.11.0 RC3</text>
+<path d="M145 648 L1835 648" stroke="#173D33" stroke-width="4" fill="none"/>
+<circle cx="173" cy="708" r="27" fill="#425B97" stroke="none" stroke-width="2"/>
+<text x="173" y="721.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">1</text>
+<text x="223" y="721" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#425B97">发布材料</text>
+<text x="615" y="721" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">表决发起时，请大家核查什么？</text>
+<text x="1835" y="720" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">2026 年 10 月 29 日发起</text>
+<svg x="150" y="801" width="92" height="92.0" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 14L29 3L19 29L14 18Z M14 18L29 3 M10 21L5 26 M5.2 19L3 21.2 M13 26L10.5 28.5"/></g></svg>
+<text x="274" y="862" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#173D33">待发布的文件</text>
+<text x="150" y="952" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">确认测试的是哪一版</text>
+<path d="M689 794 L689 963" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<svg x="717" y="801" width="92" height="92.0" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 25H5V3H25V10M10 9H19M10 14H14 M27.5 17.5A5.5 5.5 0 1 1 16.5 17.5A5.5 5.5 0 1 1 27.5 17.5Z M18 21.5V29L22 26L26 29V21.5"/></g></svg>
+<text x="841" y="862" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#173D33">许可和署名</text>
+<text x="717" y="952" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">核对第三方材料的说明</text>
+<path d="M1256 794 L1256 963" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<svg x="1284" y="801" width="92" height="92.0" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 3H22M12 3V12L4 25Q2.5 28 6 28H26Q29.5 28 28 25L20 12V3M8 18H24"/><circle cx="13" cy="23" r="1.45" stroke="none" fill="#955312"/><circle cx="19" cy="21.5" r="1.25" stroke="none" fill="#955312"/></g></svg>
+<text x="1408" y="862" font-family="Noto Sans CJK SC" text-anchor="start" font-size="41" font-weight="700" letter-spacing="0" fill="#173D33">验证结果</text>
+<text x="1284" y="952" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">报告检查和测试情况</text>
+<text x="145" y="1048" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">发起人注明，这次提交的候选版已经补上第三方署名说明，请大家下载、核验和测试。</text>
+<path d="M145 1113 L1835 1113" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1164" r="27" fill="#356F69" stroke="none" stroke-width="2"/>
+<text x="173" y="1177.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">2</text>
+<text x="223" y="1177" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#356F69">表决结果</text>
+<text x="615" y="1177" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">同是赞成，哪些票决定结果？</text>
+<text x="1835" y="1176" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">2026 年 11 月 3 日</text>
+<rect x="145" y="1236" width="147" height="105" fill="#356F69" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="218.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="white">+1</text>
+<rect x="315" y="1236" width="147" height="105" fill="#356F69" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="388.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="white">+1</text>
+<rect x="485" y="1236" width="147" height="105" fill="#356F69" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="558.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="white">+1</text>
+<rect x="655" y="1236" width="147" height="105" fill="white" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="728.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="#356F69">+1</text>
+<rect x="825" y="1236" width="147" height="105" fill="white" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="898.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="#356F69">+1</text>
+<rect x="995" y="1236" width="147" height="105" fill="white" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="1068.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="#356F69">+1</text>
+<rect x="1165" y="1236" width="147" height="105" fill="white" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="1238.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="#356F69">+1</text>
+<rect x="1335" y="1236" width="147" height="105" fill="white" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="1408.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="#356F69">+1</text>
+<rect x="1505" y="1236" width="147" height="105" fill="white" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="1578.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="#356F69">+1</text>
+<rect x="1675" y="1236" width="147" height="105" fill="white" rx="6" stroke="#356F69" stroke-width="4"/>
+<text x="1748.5" y="1309" font-family="Liberation Sans" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="0" fill="#356F69">+1</text>
+<text x="145" y="1419" font-family="Noto Sans CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#356F69">委员赞成 3 票</text>
+<text x="657" y="1419" font-family="Noto Sans CJK SC" text-anchor="start" font-size="44" font-weight="700" letter-spacing="0" fill="#173D33">其他参与者赞成 7 票</text>
+<text x="1835" y="1417" font-family="Noto Sans CJK SC" text-anchor="end" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">反对 0 票　弃权 0 票</text>
+<text x="145" y="1496" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">项目管理委员会成员的票计入正式表决。其他人也能检验软件，把发现的问题带给委员。</text>
+<path d="M145 1556 L1835 1556" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1607" r="27" fill="#906127" stroke="none" stroke-width="2"/>
+<text x="173" y="1620.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">3</text>
+<text x="223" y="1620" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#906127">通过条件</text>
+<text x="615" y="1620" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">两项要求都满足了吗？</text>
+<text x="1835" y="1619" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">只算有表决权的票</text>
+<text x="145" y="1721" font-family="Noto Sans CJK SC" text-anchor="start" font-size="38" font-weight="400" letter-spacing="0" fill="#48645A">至少三票赞成</text>
+<text x="145" y="1816" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#906127">3 票达到最低要求</text>
+<text x="1006" y="1721" font-family="Noto Sans CJK SC" text-anchor="start" font-size="38" font-weight="400" letter-spacing="0" fill="#48645A">赞成票多于反对票</text>
+<text x="1006" y="1816" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#906127">3 票多于 0 票</text>
+<path d="M945 1682 L945 1841" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<path d="M145 1880 L1835 1880" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<text x="145" y="1932" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#A23824">读图</text>
+<text x="241" y="1932" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">这是 Apache 软件基金会对软件发布的表决规则。委员要核验发布材料。普通代码修改或其他社区的决定，</text>
+<text x="241" y="1981" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">须另查各自规则。  〔8—10〕</text>
+<text x="145" y="2090" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">换成两名委员和八名其他参与者赞成呢？</text>
+<path d="M145 2123 L1835 2123" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="230" y="2207" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">赞成的人还是十个，委员的赞成票却差一张，发布条件尚未满足。回到真实记录，发</text>
+<text x="145" y="2275" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41.86" font-weight="400" letter-spacing="0" fill="#192E29">起表决的丹尼·琼斯也投了赞成票，他的名字恰好列在另外七人中。组织表决和拥有表决权，</text>
+<text x="145" y="2343" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">是两回事。查一项决定时，先看谁做了核验，再看谁有权批准。</text>
+<path d="M145 2523 L1835 2523" stroke="#9BAFA3" stroke-width="2.7" fill="none"/>
+<text x="145" y="2602" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">接着读</text>
+<text x="336.0" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">09</text>
+<text x="405.0" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">社区怎样决策</text>
+<text x="832.6666666666667" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">10</text>
+<text x="901.6666666666667" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">发布要查哪些权利</text>
+<text x="1329.3333333333335" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">11</text>
+<text x="1398.3333333333335" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">基金会的职责</text></svg>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>篇图记与页边定位</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">全书视觉规范</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">大榕书</text>
+<text x="1696.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">02</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">《开源通识读本》　/　样书 3.1</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">视觉规范　 /　目录</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="79" font-weight="700" letter-spacing="0" fill="#173D33">篇图记与页边定位</text>
+<text x="145" y="406" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">六枚图记共用一本展开的书。上方图案提示本篇主题，书口深绿签随篇号下移。点本页任</text>
+<text x="145" y="473" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43" font-weight="400" letter-spacing="0" fill="#192E29">一行，可进入该篇的第一章。</text>
+<rect x="1913" y="177" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="271" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">01</text>
+<path d="M145 558 L1835 558" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<svg x="151" y="600" width="193" height="193.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="43" cy="32" r="25"/>
+      <path d="M61 50 73 62" stroke-width="7.6"/>
+      <path d="M42 47V39"/>
+      <path d="M43 40 Q28 40 26 25 Q42 25 43 40Z" fill="#173D33" stroke="none"/>
+      <path d="M43 38 Q41 21 58 18 Q59 34 43 38Z" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="410" y="638" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第一篇　　放大镜与新叶</text>
+<text x="1833" y="638" font-family="Noto Sans CJK SC" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">第 1—4 章</text>
+<text x="410" y="716" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">认识开源　/　数字时代的协作生产方式</text>
+<text x="410" y="789" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#192E29">先理解开源的意义、成立条件与历史演进，再辨认各类参与者的责任。</text>
+<rect x="1913" y="532" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="626" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">02</text>
+<path d="M145 843 L1835 843" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<svg x="151" y="885" width="193" height="193.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 79 V48 Q50 23 24 23 V34 M50 48 Q50 23 76 23 V34"/>
+      <path d="M24 23 Q25 9 42 6 Q41 22 24 23Z M76 23 Q75 9 58 6 Q59 22 76 23Z" fill="#173D33" stroke="none"/>
+      <circle cx="24" cy="45" r="11"/>
+      <circle cx="76" cy="45" r="13.1" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="410" y="923" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第二篇　　一枝双果</text>
+<text x="1833" y="923" font-family="Noto Sans CJK SC" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">第 5—8 章</text>
+<text x="410" y="1001" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">理解价值　/　开源如何组织创新与产业发展</text>
+<text x="410" y="1074" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#192E29">从价值形成、商业回报和产业采用，走到价值测量的方法与边界。</text>
+<rect x="1913" y="887" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="981" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">03</text>
+<path d="M145 1128 L1835 1128" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<svg x="151" y="1170" width="193" height="193.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 21 V62 M38 62H62 M15 19H85 M23 19 10 46 H36 Z M77 19 64 46 H90 Z"/>
+      <path d="M10 46a13 13 0 0 0 26 0 M64 46a13 13 0 0 0 26 0" fill="#173D33"/>
+      <circle cx="50" cy="18" r="10" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="410" y="1208" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第三篇　　天平</text>
+<text x="1833" y="1208" font-family="Noto Sans CJK SC" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">第 9—11 章</text>
+<text x="410" y="1286" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">读懂治理　/　开放背后的规则、组织与信任</text>
+<text x="410" y="1359" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#192E29">从社区决策、知识产权和中立组织三个角度理解长期合作的条件。</text>
+<rect x="1913" y="1242" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="1336" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">04</text>
+<path d="M145 1413 L1835 1413" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<svg x="151" y="1455" width="193" height="193.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 79 V47 M50 57 Q38 46 32 44 M50 59 Q61 46 69 44 M23 44 V69 M78 44 V69 M32 44 V56 M69 44 V57"/>
+      <path d="M11 45Q15 24 34 24 Q36 11 52 10 Q66 10 71 24 Q87 25 91 45 Q70 40 50 47 Q29 40 11 45Z"/>
+      <path d="M48 36 Q43 20 61 18 Q63 34 48 36Z" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="410" y="1493" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第四篇　　榕树与垂根</text>
+<text x="1833" y="1493" font-family="Noto Sans CJK SC" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">第 12—14 章</text>
+<text x="410" y="1571" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">中国实践　/　开放原子与产业级开源</text>
+<text x="410" y="1644" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#192E29">从中国发展路径、开放原子的公共服务和企业捐赠实践，检验治理机制。</text>
+<rect x="1913" y="1597" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="1691" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">05</text>
+<path d="M145 1698 L1835 1698" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<svg x="151" y="1740" width="193" height="193.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <rect x="25" y="14" width="50" height="45" rx="5"/>
+      <path d="M34 14V6 M50 14V6 M66 14V6 M34 59V66 M50 59V68 M66 59V66 M25 22H17 M25 36.5H17 M25 51H17 M75 22H83 M75 36.5H83 M75 51H83"/>
+      <path d="M38 47 50 26 62 47Z" stroke-width="3.5"/>
+      <g fill="#173D33" stroke="none"><circle cx="38" cy="47" r="5.5"/><circle cx="62" cy="47" r="5.5"/><circle cx="50" cy="26" r="7" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="410" y="1778" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第五篇　　芯片与节点</text>
+<text x="1833" y="1778" font-family="Noto Sans CJK SC" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">第 15—17 章</text>
+<text x="410" y="1856" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">人工智能与开放创新</text>
+<text x="410" y="1929" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#192E29">按开放了什么、怎样形成产业能力、谁能持续受益三个问题组织全篇。</text>
+<rect x="1913" y="1952" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="2046" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">06</text>
+<path d="M145 1983 L1835 1983" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<svg x="151" y="2025" width="193" height="193.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="50" cy="35.5" r="29"/>
+      <path d="M21 35.5H27 M73 35.5H79 M50 6.5V12.5 M50 58.5V64.5"/>
+      <g stroke="none"><path d="M33 52.5 43 28.5 57 42.5Z" fill="#173D33"/><path d="M67 18.5 43 28.5 57 42.5Z" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="410" y="2063" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第六篇　　指南针</text>
+<text x="1833" y="2063" font-family="Noto Sans CJK SC" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">第 18—20 章</text>
+<text x="410" y="2141" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">公共政策与行动</text>
+<text x="410" y="2214" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#192E29">依次选择政策工具、检验实际成效、制定本单位可以执行的方案。</text>
+<path d="M145 2268 L1835 2268" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<text x="145" y="2364" font-family="Noto Serif CJK SC" text-anchor="start" font-size="45" font-weight="700" letter-spacing="0" fill="#173D33">图记辨认篇章，图标辨认概念</text>
+<text x="145" y="2458" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">同一篇会用到多个知识分枝。比如第五篇讲模型权重，用绿色的 01-6，讲模型许可，用蓝色的</text>
+<text x="145" y="2526" font-family="Noto Serif CJK SC" text-anchor="start" font-size="41" font-weight="400" letter-spacing="0" fill="#192E29">02-6。两页都保留芯片图记和第 05 篇页边签。</text></svg>

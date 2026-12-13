@@ -1,0 +1,4 @@
+PyMuPDF>=1.24.5,<2
+fonttools>=4.53
+lxml>=5
+playwright>=1.47,<2

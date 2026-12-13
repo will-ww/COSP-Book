@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>第二篇　从项目说明看开源的价值</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">第二篇导读</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">理解价值</text>
+<text x="1664.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Noto Sans CJK SC" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">篇 02</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">第 5—8 章</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">本篇目录　/　理解价值</text>
+<rect x="1913" y="532" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="626" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">02</text>
+<svg x="145" y="193" width="125" height="125" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 79 V48 Q50 23 24 23 V34 M50 48 Q50 23 76 23 V34"/>
+      <path d="M24 23 Q25 9 42 6 Q41 22 24 23Z M76 23 Q75 9 58 6 Q59 22 76 23Z" fill="#173D33" stroke="none"/>
+      <circle cx="24" cy="45" r="11"/>
+      <circle cx="76" cy="45" r="13.1" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="312" y="238" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第二篇　 /　理解价值</text>
+<text x="313" y="342" font-family="Noto Serif CJK SC" text-anchor="start" font-size="76" font-weight="700" letter-spacing="0" fill="#173D33">从项目说明看开源的价值</text>
+<text x="145" y="451" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">教育和金融，哪一类项目更多？如果只看提到人工智能（AI）的项目，答案会变吗？先</text>
+<text x="145" y="520" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">看大家公开了哪些成果，再看项目说明里留下了什么线索。</text>
+<text x="145" y="621" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">从公开成果到行业用途</text>
+<text x="1835" y="621" font-family="Noto Sans CJK SC" text-anchor="end" font-size="33" font-weight="400" letter-spacing="0" fill="#48645A">第一图看平台，后两图读同一批项目说明</text>
+<path d="M145 648 L1835 648" stroke="#173D33" stroke-width="4" fill="none"/>
+<circle cx="173" cy="708" r="27" fill="#425B97" stroke="none" stroke-width="2"/>
+<text x="173" y="721.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">1</text>
+<text x="223" y="721" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#425B97">公开资产</text>
+<text x="615" y="721" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">平台上能找到哪些成果？</text>
+<text x="1835" y="720" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">按公开仓库计</text>
+<svg x="155" y="796" width="120" height="120.0" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 9L3 16L10 23 M22 9L29 16L22 23 M19 5L13 27"/></g></svg>
+<text x="313" y="827" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#425B97">代码</text>
+<text x="313" y="915" font-family="Noto Sans CJK SC" text-anchor="start" font-size="64" font-weight="700" letter-spacing="0" fill="#173D33">4.54 亿</text>
+<text x="155" y="982" font-family="Noto Sans CJK SC" text-anchor="start" font-size="30.8" font-weight="400" letter-spacing="0" fill="#48645A">GitHub · 2026 年第二季度</text>
+<svg x="721" y="796" width="120" height="120.0" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 7H28M4 16H28M4 25H28"/><circle cx="10" cy="7" r="3.5" stroke="none" fill="#216246"/><circle cx="22" cy="16" r="3.5" stroke="none" fill="#216246"/><circle cx="14" cy="25" r="3.5" stroke="none" fill="#216246"/></g></svg>
+<text x="879" y="827" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#425B97">模型</text>
+<text x="879" y="915" font-family="Noto Sans CJK SC" text-anchor="start" font-size="64" font-weight="700" letter-spacing="0" fill="#173D33">296 万</text>
+<text x="721" y="982" font-family="Noto Sans CJK SC" text-anchor="start" font-size="30.8" font-weight="400" letter-spacing="0" fill="#48645A">Hugging Face · 2026 年 8 月</text>
+<path d="M684 758 L684 992" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<svg x="1287" y="796" width="120" height="120.0" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M5 8A11 4.5 0 1 0 27 8A11 4.5 0 1 0 5 8V24A11 4.5 0 0 0 27 24V8 M5 16A11 4.5 0 0 0 27 16"/></g></svg>
+<text x="1445" y="827" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#425B97">数据集</text>
+<text x="1445" y="915" font-family="Noto Sans CJK SC" text-anchor="start" font-size="64" font-weight="700" letter-spacing="0" fill="#173D33">100 万</text>
+<text x="1287" y="982" font-family="Noto Sans CJK SC" text-anchor="start" font-size="30.8" font-weight="400" letter-spacing="0" fill="#48645A">Hugging Face · 2026 年 8 月</text>
+<path d="M1250 758 L1250 992" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<path d="M145 1029 L1835 1029" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1080" r="27" fill="#356F69" stroke="none" stroke-width="2"/>
+<text x="173" y="1093.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">2</text>
+<text x="223" y="1093" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#356F69">行业分布</text>
+<text x="615" y="1093" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">项目说明里，哪些行业最常见？</text>
+<text x="1835" y="1092" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">列前五类　/　份</text>
+<text x="151" y="1177" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">信息业</text>
+<rect x="468" y="1149" width="459.04" height="28" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1042" y="1177" font-family="Liberation Sans" text-anchor="end" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">604</text>
+<text x="151" y="1235" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">教育服务</text>
+<rect x="468" y="1207" width="324.52" height="28" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1042" y="1235" font-family="Liberation Sans" text-anchor="end" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">427</text>
+<text x="151" y="1293" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">专业科技服务 *</text>
+<rect x="468" y="1265" width="298.68" height="28" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1042" y="1293" font-family="Liberation Sans" text-anchor="end" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">393</text>
+<text x="151" y="1351" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">金融与保险</text>
+<rect x="468" y="1323" width="212.04" height="28" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1042" y="1351" font-family="Liberation Sans" text-anchor="end" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">279</text>
+<text x="151" y="1409" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">公用事业</text>
+<rect x="468" y="1381" width="206.72" height="28" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1042" y="1409" font-family="Liberation Sans" text-anchor="end" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">272</text>
+<text x="1100" y="1172" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">在 3,461 份英文说明中，信息业排第一，占</text>
+<text x="1100" y="1229" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">17.5%。教育服务比金融与保险多 148 份。</text>
+<text x="1100" y="1286" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">要看哪些项目提到了 AI，还得在每一类里重</text>
+<text x="1100" y="1343" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">新数。</text>
+<path d="M145 1455 L1835 1455" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1506" r="27" fill="#906127" stroke="none" stroke-width="2"/>
+<text x="173" y="1519.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">3</text>
+<text x="223" y="1519" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#906127">人工智能</text>
+<text x="615" y="1519" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">只看提到 AI 的项目，哪一类更多？</text>
+<text x="1835" y="1518" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">同一行业内的占比</text>
+<text x="151" y="1608" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">教育服务</text>
+<text x="1010" y="1608" font-family="Noto Sans CJK SC" text-anchor="end" font-size="33" font-weight="400" letter-spacing="0" fill="#48645A">86 份提及 / 共 427 份</text>
+<rect x="151" y="1636" width="691" height="30" fill="#EEE8DD" rx="0" stroke="none" stroke-width="2"/>
+<rect x="151" y="1636" width="138.891" height="30" fill="#906127" rx="0" stroke="none" stroke-width="2"/>
+<text x="1020" y="1669" font-family="Liberation Sans" text-anchor="end" font-size="41" font-weight="700" letter-spacing="0" fill="#906127">20.1%</text>
+<text x="151" y="1747" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">金融与保险</text>
+<text x="1010" y="1747" font-family="Noto Sans CJK SC" text-anchor="end" font-size="33" font-weight="400" letter-spacing="0" fill="#48645A">112 份提及 / 共 279 份</text>
+<rect x="151" y="1775" width="691" height="30" fill="#EEE8DD" rx="0" stroke="none" stroke-width="2"/>
+<rect x="151" y="1775" width="277.091" height="30" fill="#906127" rx="0" stroke="none" stroke-width="2"/>
+<text x="1020" y="1808" font-family="Liberation Sans" text-anchor="end" font-size="41" font-weight="700" letter-spacing="0" fill="#906127">40.1%</text>
+<text x="1100" y="1607" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">金融与保险类提到 AI 的说明反而多 26 份。</text>
+<text x="1100" y="1664" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">看比例，教育服务约每五份有一份，金融与</text>
+<text x="1100" y="1721" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">保险约每五份有两份。</text>
+<path d="M145 1848 L1835 1848" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<text x="145" y="1900" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#A23824">读图</text>
+<text x="241" y="1900" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">第一图是不同日期的平台快照。后两图按 2025 年创建的 GitHub 英文仓库说明、标签等自动分类，采集于</text>
+<text x="241" y="1949" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">2026 年 11 月 9 日。AI 用词含机器学习等。* 专业科技服务类尤其需要人工复核。  〔6、7〕</text>
+<text x="145" y="2090" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">从项目说明到一笔生意，还差什么？</text>
+<path d="M145 2123 L1835 2123" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="230" y="2207" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">一份说明写着“适用于零售”。哪家商店装上了它？收银高峰时出了问题，店主找谁</text>
+<text x="145" y="2275" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">处理？要判断有没有市场，可以接着找部署记录、服务合同和续费情况。许多商店可以共</text>
+<text x="145" y="2343" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.2" font-weight="400" letter-spacing="0" fill="#192E29">用一套程序。店主愿不愿为安装、适配和持续维护付费，还要看这些服务能解决什么问题。</text>
+<path d="M145 2523 L1835 2523" stroke="#9BAFA3" stroke-width="2.7" fill="none"/>
+<text x="145" y="2602" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">接着读</text>
+<text x="336.0" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">05</text>
+<text x="405.0" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">价值从何来</text>
+<text x="708.5" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">06</text>
+<text x="777.5" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">谁愿付费</text>
+<text x="1081.0" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">07</text>
+<text x="1150.0" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">产业怎样用</text>
+<text x="1453.5" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">08</text>
+<text x="1522.5" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">如何衡量</text></svg>

@@ -1,0 +1,551 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>核心概念与章节矩阵</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">知识导览</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">xi</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">核心概念速查　 /　释义与节号</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="73" font-weight="700" letter-spacing="0" fill="#173D33">核心概念与章节矩阵</text>
+<text x="1835" y="274" font-family="Noto Sans CJK SC" text-anchor="end" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">36 个概念　×　20 章</text>
+<text x="145" y="396" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">■　主讲</text>
+<text x="400" y="396" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#356F69">○　重点应用</text>
+<text x="749" y="396" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">·　简要提及</text>
+<text x="1835" y="396" font-family="Noto Serif CJK SC" text-anchor="end" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">横读查一个词，竖读查一章。</text>
+<rect x="145" y="465" width="1690" height="120" fill="#EFF4F0" rx="0" stroke="none" stroke-width="2"/>
+<text x="185" y="540" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="700" letter-spacing="0" fill="#173D33">枝</text>
+<text x="246" y="540" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#173D33">编号与名称</text>
+<text x="646" y="540" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">主讲节</text>
+<rect x="707.0" y="465" width="225.6" height="61" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="819.8" y="508" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="white">第一篇</text>
+<rect x="932.6" y="465" width="225.6" height="61" fill="#3A5F54" rx="0" stroke="none" stroke-width="2"/>
+<text x="1045.4" y="508" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="white">第二篇</text>
+<rect x="1158.2" y="465" width="169.2" height="61" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1242.8" y="508" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="white">第三篇</text>
+<rect x="1327.4" y="465" width="169.2" height="61" fill="#3A5F54" rx="0" stroke="none" stroke-width="2"/>
+<text x="1412.0" y="508" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="white">第四篇</text>
+<rect x="1496.6" y="465" width="169.2" height="61" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1581.1999999999998" y="508" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="white">第五篇</text>
+<rect x="1665.8" y="465" width="169.2" height="61" fill="#3A5F54" rx="0" stroke="none" stroke-width="2"/>
+<text x="1750.3999999999999" y="508" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="white">第六篇</text>
+<text x="735.2" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">1</text>
+<text x="791.6" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">2</text>
+<text x="848.0" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">3</text>
+<text x="904.4" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">4</text>
+<text x="960.8" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">5</text>
+<text x="1017.2" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">6</text>
+<text x="1073.6" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">7</text>
+<text x="1130.0" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">8</text>
+<text x="1186.4" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">9</text>
+<text x="1242.8" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">10</text>
+<text x="1299.1999999999998" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">11</text>
+<text x="1355.6" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">12</text>
+<text x="1412.0" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">13</text>
+<text x="1468.4" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">14</text>
+<text x="1524.8" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">15</text>
+<text x="1581.1999999999998" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">16</text>
+<text x="1637.6" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">17</text>
+<text x="1694.0" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">18</text>
+<text x="1750.3999999999999" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">19</text>
+<text x="1806.8" y="567" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="#173D33">20</text>
+<rect x="145" y="585" width="80" height="312" fill="#216246" rx="0" stroke="none" stroke-width="2"/>
+<text x="185" y="642" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="white">01</text>
+<text x="185" y="701" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">开</text>
+<text x="185" y="750" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">放</text>
+<text x="185" y="799" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">成</text>
+<text x="185" y="848" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">果</text>
+<svg x="231" y="592" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 24.5H5Q3 24.5 3 22.5V6.5Q3 4.5 5 4.5H25Q27 4.5 27 6.5V10 M3 10H19 M17 19H29V28H17Z M20 19V16A4 4 0 0 1 28 16 M23 23V24.4"/><circle cx="7" cy="7.3" r="1" stroke="none" fill="#216246"/><circle cx="10.6" cy="7.3" r="1" stroke="none" fill="#216246"/></g></svg>
+<text x="277" y="623" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#216246">01-1</text>
+<text x="347" y="623" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源软件</text>
+<text x="646" y="623" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">1.1</text>
+<rect x="723.2" y="599.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="791.6" cy="611.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="848.0" cy="611.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="960.8" cy="611.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1073.6" cy="611.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="611.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 585 L1835 585" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="225" y="637" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="644" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 9L3 16L10 23 M22 9L29 16L22 23 M19 5L13 27"/></g></svg>
+<text x="277" y="675" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#216246">01-2</text>
+<text x="347" y="675" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">源代码</text>
+<text x="646" y="675" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">2.2</text>
+<circle cx="735.2" cy="663.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="779.6" y="651.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="663.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="663.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="663.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1524.8" cy="663.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 637 L1835 637" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="696" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M16 8C12 5 7 5 3 6V25Q10 23.5 16 27Q22 23.5 29 25V6Q22 4 16 8V27 M7 11L11.8 12 M7 16L11.8 17 M20.2 12L25 11 M20.2 17L25 16"/></g></svg>
+<text x="277" y="727" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#216246">01-3</text>
+<text x="347" y="727" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开放内容</text>
+<text x="646" y="727" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">2.4</text>
+<rect x="779.6" y="703.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="715.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="715.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1524.8" cy="715.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1637.6" cy="715.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 689 L1835 689" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="741" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="748" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M5 8A11 4.5 0 1 0 27 8A11 4.5 0 1 0 5 8V24A11 4.5 0 0 0 27 24V8 M5 16A11 4.5 0 0 0 27 16"/></g></svg>
+<text x="277" y="779" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#216246">01-4</text>
+<text x="347" y="779" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开放数据</text>
+<text x="646" y="779" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">15.6</text>
+<circle cx="735.2" cy="767.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="791.6" cy="767.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="767.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1512.8" y="755.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="767.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1637.6" cy="767.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 741 L1835 741" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="800" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M7 7H25V25H7Z M12 12H20V20H12Z M10 3V7M16 3V7M22 3V7 M10 25V29M16 25V29M22 25V29 M3 10H7M3 16H7M3 22H7 M25 10H29M25 16H29M25 22H29"/></g></svg>
+<text x="277" y="831" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#216246">01-5</text>
+<text x="347" y="831" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开放硬件</text>
+<text x="646" y="831" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">7.3</text>
+<circle cx="791.6" cy="819.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1017.2" cy="819.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1061.6" y="807.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1524.8" cy="819.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="819.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 793 L1835 793" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="845" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="852" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#216246" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 7H28M4 16H28M4 25H28"/><circle cx="10" cy="7" r="3.5" stroke="none" fill="#216246"/><circle cx="22" cy="16" r="3.5" stroke="none" fill="#216246"/><circle cx="14" cy="25" r="3.5" stroke="none" fill="#216246"/></g></svg>
+<text x="277" y="883" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#216246">01-6</text>
+<text x="347" y="883" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">模型权重</text>
+<text x="646" y="883" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#216246">15.4</text>
+<circle cx="735.2" cy="871.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="791.6" cy="871.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="871.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1512.8" y="859.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="871.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1637.6" cy="871.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 845 L1835 845" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="145" y="897" width="80" height="312" fill="#36548B" rx="0" stroke="none" stroke-width="2"/>
+<text x="185" y="930" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="white">02</text>
+<text x="185" y="989" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">权</text>
+<text x="185" y="1038" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">利</text>
+<text x="185" y="1087" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">与</text>
+<text x="185" y="1136" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">许</text>
+<text x="185" y="1185" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">可</text>
+<svg x="231" y="904" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M29 16A13 13 0 1 1 3 16A13 13 0 1 1 29 16Z M20.5 11.5A6.35 6.35 0 1 0 20.5 20.5"/></g></svg>
+<text x="277" y="935" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#36548B">02-1</text>
+<text x="347" y="935" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">著作权</text>
+<text x="646" y="935" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">10.1</text>
+<circle cx="791.6" cy="923.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1230.8" y="911.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="923.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="923.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1468.4" cy="923.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1524.8" cy="923.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 897 L1835 897" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="225" y="949" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="956" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 25H5V3H25V10M10 9H19M10 14H14 M27.5 17.5A5.5 5.5 0 1 1 16.5 17.5A5.5 5.5 0 1 1 27.5 17.5Z M18 21.5V29L22 26L26 29V21.5"/></g></svg>
+<text x="277" y="987" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#36548B">02-2</text>
+<text x="347" y="987" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源许可证</text>
+<text x="646" y="987" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">2.5</text>
+<rect x="779.6" y="963.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="975.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1017.2" cy="975.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="975.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1412.0" cy="975.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1524.8" cy="975.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 949 L1835 949" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="1008" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 21L20 5Q22.5 2.5 25 5L27 7Q29.5 9.5 27 12L11 28L3 29Z M17 8L24 15M4 21L11 28M17 28H29"/></g></svg>
+<text x="277" y="1039" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#36548B">02-3</text>
+<text x="347" y="1039" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">使用与修改</text>
+<text x="646" y="1039" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">2.1</text>
+<rect x="779.6" y="1015.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="1027.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1073.6" cy="1027.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1186.4" cy="1027.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="1027.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1524.8" cy="1027.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1001 L1835 1001" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="1053" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1060" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 14L21 8M10 18L21 24 M3 16A4 4 0 1 0 11 16A4 4 0 1 0 3 16 M21 7A4 4 0 1 0 29 7A4 4 0 1 0 21 7 M21 25A4 4 0 1 0 29 25A4 4 0 1 0 21 25"/></g></svg>
+<text x="277" y="1091" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#36548B">02-4</text>
+<text x="347" y="1091" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">再分发</text>
+<text x="646" y="1091" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">2.1</text>
+<rect x="779.6" y="1067.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="1079.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1017.2" cy="1079.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1073.6" cy="1079.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="1079.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1468.4" cy="1079.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1053 L1835 1053" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="1112" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 6H29V26H3Z M16 6V13A4 4 0 1 1 16 19V26"/></g></svg>
+<text x="277" y="1143" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#36548B">02-5</text>
+<text x="347" y="1143" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">许可兼容</text>
+<text x="646" y="1143" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">10.2</text>
+<rect x="1230.8" y="1119.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="1131.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="1131.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1468.4" cy="1131.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1524.8" cy="1131.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1806.8" cy="1131.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1105 L1835 1105" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="1157" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1164" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#36548B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M22 3A7 7 0 1 1 19 16.3L15.5 20H11.5V24H8V28H3V22L15.6 9.5Q16.3 3 22 3Z"/><circle cx="23.5" cy="8.5" r="2.2" stroke="none" fill="#36548B"/></g></svg>
+<text x="277" y="1195" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#36548B">02-6</text>
+<text x="347" y="1195" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">模型许可</text>
+<text x="646" y="1195" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#36548B">15.2</text>
+<circle cx="791.6" cy="1183.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="1183.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1512.8" y="1171.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="1183.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1637.6" cy="1183.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1157 L1835 1157" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="145" y="1209" width="80" height="312" fill="#006B72" rx="0" stroke="none" stroke-width="2"/>
+<text x="185" y="1290" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="white">03</text>
+<text x="185" y="1349" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">参</text>
+<text x="185" y="1398" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">与</text>
+<text x="185" y="1447" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">者</text>
+<svg x="231" y="1216" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13.4 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M19 15L29 19L25 21.5L28.8 26.8L25.5 29L22 23.5L18.5 26Z"/></g></svg>
+<text x="277" y="1247" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#006B72">03-1</text>
+<text x="347" y="1247" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">使用者</text>
+<text x="646" y="1247" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">5.4</text>
+<circle cx="735.2" cy="1235.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="1235.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="948.8" y="1223.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1017.2" cy="1235.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1073.6" cy="1235.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1637.6" cy="1235.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1750.3999999999999" cy="1235.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1209 L1835 1209" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="225" y="1261" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1268" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M14.6 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M24 14V26M18 20H29"/></g></svg>
+<text x="277" y="1299" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#006B72">03-2</text>
+<text x="347" y="1299" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">贡献者</text>
+<text x="646" y="1299" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">4.1</text>
+<circle cx="735.2" cy="1287.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="1287.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="892.4" y="1275.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1130.0" cy="1287.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="1287.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1750.3999999999999" cy="1287.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1806.8" cy="1287.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1261 L1835 1261" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="1320" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M12 26H3V23C3 17 10 16 14.6 17.8 M16.5 9.5A5 5 0 1 1 6.5 9.5A5 5 0 1 1 16.5 9.5Z M23 13L29 16V20Q29 26 23 29Q17 26 17 20V16Z M20.5 20L22.5 22L25.8 18.7"/></g></svg>
+<text x="277" y="1351" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#006B72">03-3</text>
+<text x="347" y="1351" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">维护者</text>
+<text x="646" y="1351" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">9.1</text>
+<circle cx="848.0" cy="1339.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="1339.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1130.0" cy="1339.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1174.4" y="1327.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="1339.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1412.0" cy="1339.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1806.8" cy="1339.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1313 L1835 1313" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="1365" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1372" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 23V21Q3 16 9 16 M29 23V21Q29 16 23 16 M8.5 28V26C8.5 18 23.5 18 23.5 26V28Z M11.8 12.5A4.2 4.2 0 1 1 20.2 12.5A4.2 4.2 0 1 1 11.8 12.5Z"/><circle cx="6" cy="9" r="3.2" stroke="none" fill="#006B72"/><circle cx="26" cy="9" r="3.2" stroke="none" fill="#006B72"/></g></svg>
+<text x="277" y="1403" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#006B72">03-4</text>
+<text x="347" y="1403" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源社区</text>
+<text x="646" y="1403" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">3.3</text>
+<circle cx="735.2" cy="1391.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="836.0" y="1379.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="1391.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1130.0" cy="1391.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="1391.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1299.1999999999998" cy="1391.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1355.6" cy="1391.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1365 L1835 1365" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="1424" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 28H29 M5 28V4H19V28 M19 11H27V28 M10 28V22H14V28"/><circle cx="10" cy="9" r="1.35" stroke="none" fill="#006B72"/><circle cx="14" cy="9" r="1.35" stroke="none" fill="#006B72"/><circle cx="10" cy="14" r="1.35" stroke="none" fill="#006B72"/><circle cx="14" cy="14" r="1.35" stroke="none" fill="#006B72"/><circle cx="23" cy="16" r="1.35" stroke="none" fill="#006B72"/><circle cx="23" cy="21" r="1.35" stroke="none" fill="#006B72"/></g></svg>
+<text x="277" y="1455" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#006B72">03-5</text>
+<text x="347" y="1455" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">参与企业</text>
+<text x="646" y="1455" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">4.2</text>
+<circle cx="735.2" cy="1443.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="892.4" y="1431.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="960.8" cy="1443.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1017.2" cy="1443.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1073.6" cy="1443.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1355.6" cy="1443.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1468.4" cy="1443.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1417 L1835 1417" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="1469" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1476" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#006B72" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 11L16 3L29 11V13H3Z M7 13V23M13 13V23M19 13V23M25 13V23M4 23H28M3 28H29"/><circle cx="16" cy="8.8" r="1.4" stroke="none" fill="#006B72"/></g></svg>
+<text x="277" y="1507" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#006B72">03-6</text>
+<text x="347" y="1507" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源基金会</text>
+<text x="646" y="1507" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#006B72">11.2</text>
+<circle cx="904.4" cy="1495.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="1495.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1287.1999999999998" y="1483.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1355.6" cy="1495.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="1495.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1468.4" cy="1495.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1694.0" cy="1495.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1469 L1835 1469" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="145" y="1521" width="80" height="312" fill="#955312" rx="0" stroke="none" stroke-width="2"/>
+<text x="185" y="1578" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="white">04</text>
+<text x="185" y="1637" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">协</text>
+<text x="185" y="1686" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">作</text>
+<text x="185" y="1735" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">过</text>
+<text x="185" y="1784" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">程</text>
+<svg x="231" y="1528" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M15 12H13L10 8H3V27H29V15H25 M19 22V4H29L26 7.5L29 11H19 M8 22H13"/></g></svg>
+<text x="277" y="1559" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#955312">04-1</text>
+<text x="347" y="1559" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源项目</text>
+<text x="646" y="1559" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#955312">1.2</text>
+<rect x="723.2" y="1535.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="791.6" cy="1547.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="1547.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="1547.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="1547.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="1547.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="1547.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1468.4" cy="1547.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1521 L1835 1521" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="225" y="1573" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1580" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 5H29V11H3Z M5 11V28H27V11 M13 16L9.5 19.5L13 23 M19 16L22.5 19.5L19 23"/></g></svg>
+<text x="277" y="1611" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#955312">04-2</text>
+<text x="347" y="1611" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">代码仓库</text>
+<text x="646" y="1611" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#955312">4.5</text>
+<circle cx="735.2" cy="1599.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="1599.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="892.4" y="1587.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1130.0" cy="1599.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="1599.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="1599.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="1599.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1573 L1835 1573" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="1632" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M6 4H26Q29 4 29 7V20Q29 23 26 23H16L8 29V23H6Q3 23 3 20V7Q3 4 6 4Z M10.5 13L14.5 17L22 9.5"/></g></svg>
+<text x="277" y="1663" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#955312">04-3</text>
+<text x="347" y="1663" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">同行评审</text>
+<text x="646" y="1663" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#955312">9.4</text>
+<circle cx="848.0" cy="1651.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="1651.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1174.4" y="1639.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="1651.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="1651.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1750.3999999999999" cy="1651.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1625 L1835 1625" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="1677" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1684" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M10 3H22M12 3V12L4 25Q2.5 28 6 28H26Q29.5 28 28 25L20 12V3M8 18H24"/><circle cx="13" cy="23" r="1.45" stroke="none" fill="#955312"/><circle cx="19" cy="21.5" r="1.25" stroke="none" fill="#955312"/></g></svg>
+<text x="277" y="1715" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#955312">04-4</text>
+<text x="347" y="1715" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">测试与评测</text>
+<text x="646" y="1715" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#955312">16.7</text>
+<circle cx="1073.6" cy="1703.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="1703.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1524.8" cy="1703.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1569.1999999999998" y="1691.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1637.6" cy="1703.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1750.3999999999999" cy="1703.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1677 L1835 1677" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="1736" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 14L29 3L19 29L14 18Z M14 18L29 3 M10 21L5 26 M5.2 19L3 21.2 M13 26L10.5 28.5"/></g></svg>
+<text x="277" y="1767" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#955312">04-5</text>
+<text x="347" y="1767" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">版本发布</text>
+<text x="646" y="1767" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#955312">9.4</text>
+<circle cx="848.0" cy="1755.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1073.6" cy="1755.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1130.0" cy="1755.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1174.4" y="1743.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="1755.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="1755.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1729 L1835 1729" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="1781" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1788" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#955312" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M16 11V16 M7 27V16H25V27 M3 23L7 27L11 23 M21 23L25 27L29 23 M20 7A4 4 0 1 1 12 7A4 4 0 1 1 20 7Z"/></g></svg>
+<text x="277" y="1819" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#955312">04-6</text>
+<text x="347" y="1819" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">上游与下游</text>
+<text x="646" y="1819" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#955312">4.6</text>
+<circle cx="735.2" cy="1807.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="1807.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="892.4" y="1795.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="960.8" cy="1807.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1017.2" cy="1807.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1073.6" cy="1807.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="1807.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="1807.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 1781 L1835 1781" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="145" y="1833" width="80" height="312" fill="#5D691F" rx="0" stroke="none" stroke-width="2"/>
+<text x="185" y="1890" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="white">05</text>
+<text x="185" y="1949" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">持</text>
+<text x="185" y="1998" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">续</text>
+<text x="185" y="2047" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">维</text>
+<text x="185" y="2096" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">护</text>
+<svg x="231" y="1840" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M9 15V3H23V15 M13 9L15.5 11.5L20 7 M5 13L3 19V28H29V19L27 13 M3 19H29 M12 23.5H20"/></g></svg>
+<text x="277" y="1871" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#5D691F">05-1</text>
+<text x="347" y="1871" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">社区治理</text>
+<text x="646" y="1871" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#5D691F">9.2</text>
+<circle cx="848.0" cy="1859.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="1859.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1130.0" cy="1859.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1174.4" y="1847.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="1859.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="1859.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1468.4" cy="1859.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1833 L1835 1833" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="225" y="1885" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1892" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 3H19L20 7L22 8L26 7L29 12L26 15V17L29 20L26 25L22 24L20 25L19 29H13L12 25L10 24L6 25L3 20L6 17V15L3 12L6 7L10 8L12 7Z M21 16A5 5 0 1 1 11 16A5 5 0 1 1 21 16Z"/></g></svg>
+<text x="277" y="1923" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#5D691F">05-2</text>
+<text x="347" y="1923" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源运行机制</text>
+<text x="646" y="1923" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#5D691F">13.3</text>
+<circle cx="735.2" cy="1911.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="1911.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="1911.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1355.6" cy="1911.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1400.0" y="1899.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1468.4" cy="1911.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1694.0" cy="1911.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1885 L1835 1885" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="1944" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M4 4H28V14H4Z M4 18H28V28H4Z M14 9H23 M14 23H23"/><circle cx="9" cy="9" r="1.6" stroke="none" fill="#5D691F"/><circle cx="9" cy="23" r="1.6" stroke="none" fill="#5D691F"/></g></svg>
+<text x="277" y="1975" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#5D691F">05-3</text>
+<text x="347" y="1975" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">社区基础设施</text>
+<text x="646" y="1975" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#5D691F">11.4</text>
+<circle cx="848.0" cy="1963.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="1963.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="1963.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1287.1999999999998" y="1951.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="1963.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="1963.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1694.0" cy="1963.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1937 L1835 1937" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="1989" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="1996" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M13 11L18 6C24 0 33 9 27 15L22 20 M19 21L14 26C8 32 -1 23 5 17L10 12 M10 22L22 10"/></g></svg>
+<text x="277" y="2027" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#5D691F">05-4</text>
+<text x="347" y="2027" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源软件供应链</text>
+<text x="646" y="2027" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#5D691F">7.6</text>
+<circle cx="735.2" cy="2015.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1017.2" cy="2015.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1061.6" y="2003.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="2015.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1242.8" cy="2015.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="2015.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1694.0" cy="2015.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1806.8" cy="2015.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 1989 L1835 1989" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="2048" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 11L16 5L29 11L16 17Z M8 14V22Q16 28 24 22V14 M29 11V21"/></g></svg>
+<text x="277" y="2079" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#5D691F">05-5</text>
+<text x="347" y="2079" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">人才培养</text>
+<text x="646" y="2079" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#5D691F">4.3</text>
+<circle cx="848.0" cy="2067.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="892.4" y="2055.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1186.4" cy="2067.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="2067.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1637.6" cy="2067.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1750.3999999999999" cy="2067.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1806.8" cy="2067.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 2041 L1835 2041" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="2093" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="2100" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#5D691F" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M6 4H26L29 13C29 19 20 19 20 13C20 19 12 19 12 13C12 19 3 19 3 13Z M6 18V28H26V18M13 28V22H19V28 M13 4L12 13 M19 4L20 13"/></g></svg>
+<text x="277" y="2131" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#5D691F">05-6</text>
+<text x="347" y="2131" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源商业模式</text>
+<text x="646" y="2131" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#5D691F">6.2</text>
+<circle cx="960.8" cy="2119.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1005.2" y="2107.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1073.6" cy="2119.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1468.4" cy="2119.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="2119.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1806.8" cy="2119.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 2093 L1835 2093" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="145" y="2145" width="80" height="312" fill="#AA392B" rx="0" stroke="none" stroke-width="2"/>
+<text x="185" y="2202" font-family="Liberation Sans" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="0" fill="white">06</text>
+<text x="185" y="2261" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">公</text>
+<text x="185" y="2310" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">共</text>
+<text x="185" y="2359" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">价</text>
+<text x="185" y="2408" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">值</text>
+<svg x="231" y="2152" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M29 16A13 13 0 1 1 3 16A13 13 0 1 1 29 16Z M16 3C8 10 8 22 16 29C24 22 24 10 16 3Z M3 16H29"/></g></svg>
+<text x="277" y="2183" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#AA392B">06-1</text>
+<text x="347" y="2183" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">数字公共品</text>
+<text x="646" y="2183" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#AA392B">17.4</text>
+<circle cx="960.8" cy="2171.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1355.6" cy="2171.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1524.8" cy="2171.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1625.6" y="2159.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1694.0" cy="2171.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 2145 L1835 2145" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<rect x="225" y="2197" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="2204" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M11 3H21V13H11Z M3 19H13V29H3Z M19 19H29V29H19Z M16 13V16M8 19V16H24V19"/></g></svg>
+<text x="277" y="2235" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#AA392B">06-2</text>
+<text x="347" y="2235" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源体系建设</text>
+<text x="646" y="2235" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#AA392B">12.2</text>
+<circle cx="735.2" cy="2223.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="2223.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="2223.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1343.6" y="2211.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="2223.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1694.0" cy="2223.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1806.8" cy="2223.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 2197 L1835 2197" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="2256" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M3 5H7L11 21H26L29 10H9M15 15.5H23"/><circle cx="13" cy="26.5" r="2.5" stroke="none" fill="#AA392B"/><circle cx="24" cy="26.5" r="2.5" stroke="none" fill="#AA392B"/></g></svg>
+<text x="277" y="2287" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#AA392B">06-3</text>
+<text x="347" y="2287" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">公共投入与采购</text>
+<text x="646" y="2287" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#AA392B">18.3</text>
+<circle cx="735.2" cy="2275.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1017.2" cy="2275.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1299.1999999999998" cy="2275.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1355.6" cy="2275.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1682.0" y="2263.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1750.3999999999999" cy="2275.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1806.8" cy="2275.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 2249 L1835 2249" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="2301" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="2308" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M11.5 13L4 3H12L16 8L20 3H28L20.5 13 M25 20A9 9 0 1 1 7 20A9 9 0 1 1 25 20Z M12 20L15 23L20 17"/></g></svg>
+<text x="277" y="2339" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#AA392B">06-4</text>
+<text x="347" y="2339" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">开源贡献评价</text>
+<text x="646" y="2339" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#AA392B">19.3</text>
+<circle cx="904.4" cy="2327.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1130.0" cy="2327.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1355.6" cy="2327.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1412.0" cy="2327.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1637.6" cy="2327.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1738.3999999999999" y="2315.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1806.8" cy="2327.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 2301 L1835 2301" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<svg x="231" y="2360" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M11 11A7 7 0 0 0 11 21 M21 11A7 7 0 0 1 21 21 M7 7A13 13 0 0 0 7 25 M25 7A13 13 0 0 1 25 25"/><circle cx="16" cy="16" r="3.2" stroke="none" fill="#AA392B"/></g></svg>
+<text x="277" y="2391" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#AA392B">06-5</text>
+<text x="347" y="2391" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">项目影响力</text>
+<text x="646" y="2391" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#AA392B">8.6</text>
+<circle cx="735.2" cy="2379.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="848.0" cy="2379.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="904.4" cy="2379.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1118.0" y="2367.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1355.6" cy="2379.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<circle cx="1412.0" cy="2379.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1750.3999999999999" cy="2379.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<path d="M225 2353 L1835 2353" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<rect x="225" y="2405" width="1610" height="52" fill="#F3F6F3" rx="0" stroke="none" stroke-width="2"/>
+<svg x="231" y="2412" width="38" height="38" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#AA392B" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"><path d="M27 13A12 12 0 1 1 19 5 M21.5 17A6.5 6.5 0 1 1 15 10.5 M15 17L28 4 M22 10V5 M22 10H27"/><circle cx="15" cy="17" r="1.9" stroke="none" fill="#AA392B"/></g></svg>
+<text x="277" y="2443" font-family="Liberation Sans" text-anchor="start" font-size="30" font-weight="700" letter-spacing="0" fill="#AA392B">06-6</text>
+<text x="347" y="2443" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="400" letter-spacing="0" fill="#192E29">成效评价</text>
+<text x="646" y="2443" font-family="Liberation Sans" text-anchor="middle" font-size="32" font-weight="700" letter-spacing="0" fill="#AA392B">19.1</text>
+<circle cx="960.8" cy="2431.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1073.6" cy="2431.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1130.0" cy="2431.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1468.4" cy="2431.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1581.1999999999998" cy="2431.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1637.6" cy="2431.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<circle cx="1694.0" cy="2431.0" r="4.5" fill="#48645A" stroke="none" stroke-width="2"/>
+<rect x="1738.3999999999999" y="2419.0" width="24" height="24" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<circle cx="1806.8" cy="2431.0" r="11" fill="none" stroke="#356F69" stroke-width="3.6"/>
+<path d="M225 2405 L1835 2405" stroke="#D3DFD8" stroke-width="1.4" fill="none"/>
+<path d="M145 465 L145 2457" stroke="#9BAFA3" stroke-width="1.8" fill="none"/>
+<path d="M585 465 L585 2457" stroke="#9BAFA3" stroke-width="1.8" fill="none"/>
+<path d="M707 465 L707 2457" stroke="#9BAFA3" stroke-width="1.8" fill="none"/>
+<path d="M1835 465 L1835 2457" stroke="#9BAFA3" stroke-width="1.8" fill="none"/>
+<path d="M763.4 526 L763.4 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M819.8 526 L819.8 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M876.2 526 L876.2 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M932.6 526 L932.6 2457" stroke="#9BAFA3" stroke-width="2.1" fill="none"/>
+<path d="M989.0 526 L989.0 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1045.4 526 L1045.4 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1101.8 526 L1101.8 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1158.2 526 L1158.2 2457" stroke="#9BAFA3" stroke-width="2.1" fill="none"/>
+<path d="M1214.6 526 L1214.6 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1271.0 526 L1271.0 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1327.4 526 L1327.4 2457" stroke="#9BAFA3" stroke-width="2.1" fill="none"/>
+<path d="M1383.8 526 L1383.8 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1440.1999999999998 526 L1440.1999999999998 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1496.6 526 L1496.6 2457" stroke="#9BAFA3" stroke-width="2.1" fill="none"/>
+<path d="M1553.0 526 L1553.0 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1609.4 526 L1609.4 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1665.8 526 L1665.8 2457" stroke="#9BAFA3" stroke-width="2.1" fill="none"/>
+<path d="M1722.1999999999998 526 L1722.1999999999998 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M1778.6 526 L1778.6 2457" stroke="#D3DFD8" stroke-width="1.25" fill="none"/>
+<path d="M145 465 L1835 465" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<path d="M145 2457 L1835 2457" stroke="#9BAFA3" stroke-width="2" fill="none"/>
+<text x="145" y="2540" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">读一行</text>
+<text x="310" y="2540" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">05-4 开源软件供应链在 7.6 主讲，到 20.4 再用于审查本单位的依赖。</text>
+<text x="145" y="2600" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">读一列</text>
+<text x="310" y="2600" font-family="Noto Serif CJK SC" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#192E29">第 14 章的四个空心圆指向同一项任务，判断一项捐赠该怎样安排。</text></svg>

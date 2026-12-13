@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>第五篇　模型能下载，手头的设备带得动吗？</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">第五篇导读</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">人工智能与开放创新</text>
+<text x="1504.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Noto Sans CJK SC" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">篇 05</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">第 15—17 章</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">本篇目录　/　人工智能与开放创新</text>
+<rect x="1913" y="1597" width="67" height="162" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="1947" y="1691" font-family="Liberation Sans" text-anchor="middle" font-size="35" font-weight="700" letter-spacing="0" fill="white">05</text>
+<svg x="145" y="193" width="125" height="125" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <rect x="25" y="14" width="50" height="45" rx="5"/>
+      <path d="M34 14V6 M50 14V6 M66 14V6 M34 59V66 M50 59V68 M66 59V66 M25 22H17 M25 36.5H17 M25 51H17 M75 22H83 M75 36.5H83 M75 51H83"/>
+      <path d="M38 47 50 26 62 47Z" stroke-width="3.5"/>
+      <g fill="#173D33" stroke="none"><circle cx="38" cy="47" r="5.5"/><circle cx="62" cy="47" r="5.5"/><circle cx="50" cy="26" r="7" fill="#A23824"/></g>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="312" y="238" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">第五篇　 /　人工智能与开放创新</text>
+<text x="313" y="342" font-family="Noto Serif CJK SC" text-anchor="start" font-size="76" font-weight="700" letter-spacing="0" fill="#173D33">模型能下载，手头的设备带得动吗？</text>
+<text x="145" y="451" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">假如图书馆想在自己的设备上运行一款模型，为读者提供多语种咨询。技术人员找到了</text>
+<text x="145" y="520" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">六款都能下载的模型。选最大的那款，能让更多读者办成事吗？</text>
+<text x="145" y="621" font-family="Noto Sans CJK SC" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#173D33">通义千问 Qwen3　 /　一次同条件测试</text>
+<text x="1835" y="621" font-family="Noto Sans CJK SC" text-anchor="end" font-size="33" font-weight="400" letter-spacing="0" fill="#48645A">模型发布于 2025 年 4 月 29 日</text>
+<path d="M145 648 L1835 648" stroke="#173D33" stroke-width="4" fill="none"/>
+<circle cx="173" cy="708" r="27" fill="#425B97" stroke="none" stroke-width="2"/>
+<text x="173" y="721.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">1</text>
+<text x="223" y="721" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#425B97">开放范围</text>
+<text x="615" y="721" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">团队公开了哪些模型的权重？</text>
+<text x="1835" y="720" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">首批发布</text>
+<text x="145" y="861" font-family="Noto Sans CJK SC" text-anchor="start" font-size="58" font-weight="700" letter-spacing="0" fill="#425B97">6 款</text>
+<text x="145" y="929" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">稠密模型</text>
+<text x="523" y="861" font-family="Noto Sans CJK SC" text-anchor="start" font-size="58" font-weight="700" letter-spacing="0" fill="#425B97">2 款</text>
+<text x="523" y="929" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="400" letter-spacing="0" fill="#192E29">混合专家模型</text>
+<path d="M871 782 L871 954" stroke="#D3DFD8" stroke-width="2.7" fill="none"/>
+<text x="930" y="812" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">这是两种模型结构。权重是模型从训练中学到的一组数</text>
+<text x="930" y="869" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">值。团队按 Apache 2.0 许可发布权重。要重做训练，</text>
+<text x="930" y="926" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">还得查代码和数据。</text>
+<path d="M145 1010 L1835 1010" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1061" r="27" fill="#356F69" stroke="none" stroke-width="2"/>
+<text x="173" y="1074.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">2</text>
+<text x="223" y="1074" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#356F69">运行条件</text>
+<text x="615" y="1074" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">六款稠密模型要用多少显存？</text>
+<text x="1835" y="1073" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">显存占用　/　MB</text>
+<text x="145" y="1162" font-family="Liberation Sans" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">0.6B</text>
+<rect x="300" y="1133" width="22.232940557112553" height="30" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1155" y="1162" font-family="Liberation Sans" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#173D33">2,066</text>
+<text x="145" y="1222" font-family="Liberation Sans" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">1.7B</text>
+<rect x="300" y="1193" width="45.33755012929099" height="30" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1155" y="1222" font-family="Liberation Sans" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#173D33">4,213</text>
+<text x="145" y="1282" font-family="Liberation Sans" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">4B</text>
+<rect x="300" y="1253" width="95.3455243639967" height="30" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1155" y="1282" font-family="Liberation Sans" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#173D33">8,860</text>
+<text x="145" y="1342" font-family="Liberation Sans" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#906127">8B</text>
+<rect x="300" y="1313" width="180.90898533669852" height="30" fill="#906127" rx="0" stroke="none" stroke-width="2"/>
+<text x="1155" y="1342" font-family="Liberation Sans" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#906127">16,811</text>
+<text x="145" y="1402" font-family="Liberation Sans" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">14B</text>
+<rect x="300" y="1373" width="317.40589628849693" height="30" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1155" y="1402" font-family="Liberation Sans" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#173D33">29,495</text>
+<text x="145" y="1462" font-family="Liberation Sans" text-anchor="start" font-size="36" font-weight="700" letter-spacing="0" fill="#192E29">32B</text>
+<rect x="300" y="1433" width="695.0" height="30" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="1155" y="1462" font-family="Liberation Sans" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#173D33">64,583</text>
+<text x="1214" y="1160" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">显存是显卡工作时用的存储空间。型</text>
+<text x="1214" y="1217" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">号里的 B 表示十亿，8B 约有 80 亿个</text>
+<text x="1214" y="1274" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">参数。给六款模型同样长的输入，让</text>
+<text x="1214" y="1331" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">它们生成同样长的回答，所需显存相</text>
+<text x="1214" y="1388" font-family="Noto Serif CJK SC" text-anchor="start" font-size="37.5" font-weight="400" letter-spacing="0" fill="#192E29">差很大。</text>
+<path d="M145 1530 L1835 1530" stroke="#9BAFA3" stroke-width="2.4" fill="none"/>
+<circle cx="173" cy="1581" r="27" fill="#906127" stroke="none" stroke-width="2"/>
+<text x="173" y="1594.23" font-family="Liberation Sans" text-anchor="middle" font-size="36.720000000000006" font-weight="700" letter-spacing="0" fill="white">3</text>
+<text x="223" y="1594" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#906127">同一款模型</text>
+<text x="615" y="1594" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42" font-weight="700" letter-spacing="0" fill="#173D33">换一种方式存储数值呢？</text>
+<text x="1835" y="1593" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="400" letter-spacing="0" fill="#48645A">Qwen3-8B　/　MB</text>
+<text x="145" y="1698" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#48645A">BF16</text>
+<rect x="145" y="1742" width="492.0" height="29" fill="#906127" rx="0" stroke="none" stroke-width="2"/>
+<text x="145" y="1840" font-family="Liberation Sans" text-anchor="start" font-size="55" font-weight="700" letter-spacing="0" fill="#173D33">16,811</text>
+<text x="721" y="1698" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#48645A">FP8</text>
+<rect x="721" y="1742" width="298.1383617869252" height="29" fill="#906127" rx="0" stroke="none" stroke-width="2"/>
+<text x="721" y="1840" font-family="Liberation Sans" text-anchor="start" font-size="55" font-weight="700" letter-spacing="0" fill="#173D33">10,187</text>
+<text x="1297" y="1698" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#48645A">AWQ-INT4</text>
+<rect x="1297" y="1742" width="208.17298197608707" height="29" fill="#906127" rx="0" stroke="none" stroke-width="2"/>
+<text x="1297" y="1840" font-family="Liberation Sans" text-anchor="start" font-size="55" font-weight="700" letter-spacing="0" fill="#173D33">7,113</text>
+<path d="M145 1889 L1835 1889" stroke="#9BAFA3" stroke-width="2.5" fill="none"/>
+<text x="145" y="1941" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#A23824">读图</text>
+<text x="241" y="1941" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">单张 H20 96GB，Transformers 4.51.3，单个请求，输入 6,144、生成 2,048 个词元。词元是模型处理文字</text>
+<text x="241" y="1990" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33.5" font-weight="400" letter-spacing="0" fill="#48645A">的单位。第二图用 BF16，第三图比较三种数值表示方案。实测占用与最低配置有别。  〔14、15〕</text>
+<text x="145" y="2091" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">显存少用了约 58%，读者得到的回答呢？</text>
+<path d="M145 2124 L1835 2124" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="230" y="2208" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.41" font-weight="400" letter-spacing="0" fill="#192E29">用更少的位数存储权重，显存占用从 16,811 MB 降到 7,113 MB。回答质量还得另测。</text>
+<text x="145" y="2276" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">团队报告支持 119 种语言和方言。试着请读者用不同语言问“借书证丢了，今天还能借书</text>
+<text x="145" y="2344" font-family="Noto Serif CJK SC" text-anchor="start" font-size="42.5" font-weight="400" letter-spacing="0" fill="#192E29">吗？”再对照馆规，看看谁得到了正确答复，谁能独立办完手续，谁还得去柜台求助。</text>
+<path d="M145 2523 L1835 2523" stroke="#9BAFA3" stroke-width="2.7" fill="none"/>
+<text x="145" y="2602" font-family="Noto Sans CJK SC" text-anchor="start" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">接着读</text>
+<text x="336.0" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">15</text>
+<text x="405.0" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">核查开放条件</text>
+<text x="832.6666666666667" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">16</text>
+<text x="901.6666666666667" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">评估业务采用</text>
+<text x="1329.3333333333335" y="2603" font-family="Liberation Sans" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#A23824">17</text>
+<text x="1398.3333333333335" y="2601" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#173D33">辨认谁能受益</text></svg>

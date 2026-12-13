@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>详细目录　第一、二篇</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">详细目录</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">iv</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">全书简目　 /　查看六篇</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="72" font-weight="700" letter-spacing="0" fill="#173D33">详细目录</text>
+<text x="1835" y="274" font-family="Liberation Sans" text-anchor="end" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">01　/　03</text>
+<path d="M990 380 L990 2490" stroke="#D3DFD8" stroke-width="2.2" fill="none"/>
+<svg x="145" y="386" width="133" height="133.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="43" cy="32" r="25"/>
+      <path d="M61 50 73 62" stroke-width="7.6"/>
+      <path d="M42 47V39"/>
+      <path d="M43 40 Q28 40 26 25 Q42 25 43 40Z" fill="#173D33" stroke="none"/>
+      <path d="M43 38 Q41 21 58 18 Q59 34 43 38Z" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="320" y="425" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第一篇</text>
+<text x="320" y="507" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#173D33">认识开源</text>
+<text x="145" y="612" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">数字时代的协作生产方式</text>
+<path d="M145 671 L947 671" stroke="#173D33" stroke-width="4" fill="none"/>
+<text x="145" y="773" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">01</text>
+<text x="235" y="773" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">开源为什么成为重要议题</text>
+<text x="145" y="854" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">1.1</text>
+<text x="238" y="854" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">软件、模型与数据成为产业基础能力</text>
+<text x="145" y="918.7647058823529" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">1.2</text>
+<text x="238" y="918.7647058823529" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从单个组织研发到跨组织协作</text>
+<text x="145" y="983.5294117647059" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">1.3</text>
+<text x="238" y="983.5294117647059" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开源与关键数字技术创新</text>
+<text x="145" y="1048.2941176470588" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">1.4</text>
+<text x="238" y="1048.2941176470588" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开源与公共治理的新问题</text>
+<path d="M145 1095.2941176470588 L947 1095.2941176470588" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1141.2941176470588" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">02</text>
+<text x="235" y="1141.2941176470588" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">开源是什么，又不是什么</text>
+<text x="145" y="1222.2941176470588" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">2.1</text>
+<text x="238" y="1222.2941176470588" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从四项自由理解开源</text>
+<text x="145" y="1287.0588235294117" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">2.2</text>
+<text x="238" y="1287.0588235294117" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">自由软件、开源软件与开放源代码</text>
+<text x="145" y="1351.8235294117646" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">2.3</text>
+<text x="238" y="1351.8235294117646" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开源与免费、共享、自研、自主可控</text>
+<text x="145" y="1416.5882352941176" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">2.4</text>
+<text x="238" y="1416.5882352941176" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开放代码、开放数据、开放硬件与开放模型</text>
+<text x="145" y="1481.3529411764705" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">2.5</text>
+<text x="238" y="1481.3529411764705" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开源不等于无版权、无规则、无责任</text>
+<path d="M145 1528.3529411764705 L947 1528.3529411764705" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1574.3529411764705" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">03</text>
+<text x="235" y="1574.3529411764705" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">全球开源的演进与中国开源的成长</text>
+<text x="145" y="1655.3529411764705" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">3.1</text>
+<text x="238" y="1655.3529411764705" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">早期计算文化中的共享传统</text>
+<text x="145" y="1720.1176470588234" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">3.2</text>
+<text x="238" y="1720.1176470588234" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">GNU、自由软件运动与许可证创新</text>
+<text x="145" y="1784.8823529411764" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">3.3</text>
+<text x="238" y="1784.8823529411764" font-family="Noto Serif CJK SC" text-anchor="start" font-size="34.02" font-weight="400" letter-spacing="0" fill="#192E29">开源定义、Linux、Apache 与互联网基础设施</text>
+<text x="145" y="1849.6470588235293" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">3.4</text>
+<text x="238" y="1849.6470588235293" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">云计算、移动互联网与开源产业化</text>
+<text x="145" y="1914.4117647058822" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">3.5</text>
+<text x="238" y="1914.4117647058822" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">中国从学习使用到参与贡献</text>
+<text x="145" y="1979.1764705882351" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">3.6</text>
+<text x="238" y="1979.1764705882351" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">AI 与具身智能带来的新阶段</text>
+<path d="M145 2026.1764705882351 L947 2026.1764705882351" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="2072.176470588235" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">04</text>
+<text x="235" y="2072.176470588235" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">谁在开源生态中发挥作用</text>
+<text x="145" y="2153.176470588235" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">4.1</text>
+<text x="238" y="2153.176470588235" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开发者、维护者与贡献者</text>
+<text x="145" y="2217.9411764705883" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">4.2</text>
+<text x="238" y="2217.9411764705883" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">用户企业、技术企业与生态伙伴</text>
+<text x="145" y="2282.7058823529414" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">4.3</text>
+<text x="238" y="2282.7058823529414" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">高校、科研机构与人才培养</text>
+<text x="145" y="2347.4705882352946" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">4.4</text>
+<text x="238" y="2347.4705882352946" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">政府、公共机构与行业组织</text>
+<text x="145" y="2412.2352941176478" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">4.5</text>
+<text x="238" y="2412.2352941176478" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">基金会、代码平台与专业服务机构</text>
+<text x="145" y="2477.000000000001" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">4.6</text>
+<text x="238" y="2477.000000000001" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">上游、下游、社区版与商业产品</text>
+<text x="145" y="2585" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">本篇导读　 /　从三张地图认识开源</text>
+<svg x="1032" y="386" width="133" height="133.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <path d="M50 79 V48 Q50 23 24 23 V34 M50 48 Q50 23 76 23 V34"/>
+      <path d="M24 23 Q25 9 42 6 Q41 22 24 23Z M76 23 Q75 9 58 6 Q59 22 76 23Z" fill="#173D33" stroke="none"/>
+      <circle cx="24" cy="45" r="11"/>
+      <circle cx="76" cy="45" r="13.1" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="1207" y="425" font-family="Noto Sans CJK SC" text-anchor="start" font-size="35" font-weight="700" letter-spacing="0" fill="#A23824">第二篇</text>
+<text x="1207" y="507" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#173D33">理解价值</text>
+<text x="1032" y="612" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="400" letter-spacing="0" fill="#48645A">开源如何组织创新与产业发展</text>
+<path d="M1032 671 L1834 671" stroke="#173D33" stroke-width="4" fill="none"/>
+<text x="1032" y="773" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">05</text>
+<text x="1122" y="773" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">开源创造价值的内在机制</text>
+<text x="1032" y="854" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">5.1</text>
+<text x="1125" y="854" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">作为公共品与共同基础的开源</text>
+<text x="1032" y="911.9473684210526" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">5.2</text>
+<text x="1125" y="911.9473684210526" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">减少重复建设与加快技术扩散</text>
+<text x="1032" y="969.8947368421052" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">5.3</text>
+<text x="1125" y="969.8947368421052" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">网络效应与生态规模</text>
+<text x="1032" y="1027.842105263158" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">5.4</text>
+<text x="1125" y="1027.842105263158" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开放创新与组织边界</text>
+<text x="1032" y="1085.7894736842106" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">5.5</text>
+<text x="1125" y="1085.7894736842106" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开源的成本与失败风险</text>
+<path d="M1032 1132.7894736842106 L1834 1132.7894736842106" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="1032" y="1178.7894736842106" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">06</text>
+<text x="1122" y="1178.7894736842106" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">开源如何形成可持续商业模式</text>
+<text x="1032" y="1259.7894736842106" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">6.1</text>
+<text x="1125" y="1259.7894736842106" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">技术支持、培训与运维服务</text>
+<text x="1032" y="1317.7368421052633" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">6.2</text>
+<text x="1125" y="1317.7368421052633" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">商业发行版、订阅与开放核心</text>
+<text x="1032" y="1375.684210526316" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">6.3</text>
+<text x="1125" y="1375.684210526316" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">云服务、托管服务与解决方案</text>
+<text x="1032" y="1433.6315789473688" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">6.4</text>
+<text x="1125" y="1433.6315789473688" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">硬件、终端与软硬协同生态</text>
+<text x="1032" y="1491.5789473684215" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">6.5</text>
+<text x="1125" y="1491.5789473684215" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">用户企业的内部价值</text>
+<text x="1032" y="1549.5263157894742" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">6.6</text>
+<text x="1125" y="1549.5263157894742" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">商业反哺与社区可持续</text>
+<path d="M1032 1596.5263157894742 L1834 1596.5263157894742" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="1032" y="1642.5263157894742" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">07</text>
+<text x="1122" y="1642.5263157894742" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">开源如何进入重点产业</text>
+<text x="1032" y="1723.5263157894742" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">7.1</text>
+<text x="1125" y="1723.5263157894742" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">操作系统与基础软件</text>
+<text x="1032" y="1781.473684210527" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">7.2</text>
+<text x="1125" y="1781.473684210527" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">数据库、中间件与云平台</text>
+<text x="1032" y="1839.4210526315796" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">7.3</text>
+<text x="1125" y="1839.4210526315796" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">芯片、开放指令集与硬件设计</text>
+<text x="1032" y="1897.3684210526324" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">7.4</text>
+<text x="1125" y="1897.3684210526324" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">工业、能源、金融、医疗与交通</text>
+<text x="1032" y="1955.315789473685" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">7.5</text>
+<text x="1125" y="1955.315789473685" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">智能终端、物联网与机器人</text>
+<text x="1032" y="2013.2631578947378" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">7.6</text>
+<text x="1125" y="2013.2631578947378" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">从示范项目到规模化应用</text>
+<path d="M1032 2060.2631578947376 L1834 2060.2631578947376" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="1032" y="2106.2631578947376" font-family="Liberation Sans" text-anchor="start" font-size="40" font-weight="700" letter-spacing="0" fill="#A23824">08</text>
+<text x="1122" y="2106.2631578947376" font-family="Noto Sans CJK SC" text-anchor="start" font-size="40.5" font-weight="700" letter-spacing="0" fill="#173D33">如何正确衡量开源价值</text>
+<text x="1032" y="2187.2631578947376" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">8.1</text>
+<text x="1125" y="2187.2631578947376" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">开发者、贡献者与活跃社区不是同一概念</text>
+<text x="1032" y="2245.21052631579" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">8.2</text>
+<text x="1125" y="2245.21052631579" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">Star、下载量、装机量与生产部署</text>
+<text x="1032" y="2303.1578947368425" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">8.3</text>
+<text x="1125" y="2303.1578947368425" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">项目健康度与生态多样性</text>
+<text x="1032" y="2361.105263157895" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">8.4</text>
+<text x="1125" y="2361.105263157895" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">经济价值测算的方法与边界</text>
+<text x="1032" y="2419.0526315789475" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">8.5</text>
+<text x="1125" y="2419.0526315789475" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">中国开源数据的口径与使用</text>
+<text x="1032" y="2477.0" font-family="Liberation Sans" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">8.6</text>
+<text x="1125" y="2477.0" font-family="Noto Serif CJK SC" text-anchor="start" font-size="36" font-weight="400" letter-spacing="0" fill="#192E29">面向决策的分层评价框架</text>
+<text x="1032" y="2585" font-family="Noto Sans CJK SC" text-anchor="start" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">本篇导读　 /　从项目说明看开源的价值</text></svg>

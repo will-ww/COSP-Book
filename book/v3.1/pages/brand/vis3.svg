@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>版心、字体与用色</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">全书视觉规范</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">大榕书</text>
+<text x="1696.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">03</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">《开源通识读本》　/　样书 3.1</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">视觉规范　 /　目录</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="79" font-weight="700" letter-spacing="0" fill="#173D33">版心、字体与用色</text>
+<text x="1833" y="278" font-family="Noto Sans CJK SC" text-anchor="end" font-size="37" font-weight="700" letter-spacing="0" fill="#A23824">成品　198 × 280 mm</text>
+<rect x="148" y="415" width="577" height="815" fill="#FAF8F1" rx="0" stroke="#9BAFA3" stroke-width="3"/>
+<rect x="190" y="457" width="492" height="733" fill="white" rx="0" stroke="#D3DFD8" stroke-width="2"/>
+<path d="M190 457 L682 457" stroke="#173D33" stroke-width="3" fill="none"/>
+<path d="M190 1190 L682 1190" stroke="#173D33" stroke-width="3" fill="none"/>
+<svg x="199" y="501" width="66" height="66.0" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#173D33" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="43" cy="32" r="25"/>
+      <path d="M61 50 73 62" stroke-width="7.6"/>
+      <path d="M42 47V39"/>
+      <path d="M43 40 Q28 40 26 25 Q42 25 43 40Z" fill="#173D33" stroke="none"/>
+      <path d="M43 38 Q41 21 58 18 Q59 34 43 38Z" fill="#A23824" stroke="none"/>
+    </g>
+    <g>
+      <path d="M6 70 Q27 65 50 79 Q73 65 94 70 V86 Q72 82 50 94 Q28 82 6 86 Z M50 79 V94"/>
+    </g>
+  </g>
+</svg>
+<text x="289" y="549" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">章标题</text>
+<rect x="704" y="468" width="20" height="48" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<rect x="190" y="621" width="492" height="53" fill="#EFF4F0" rx="0" stroke="none" stroke-width="2"/>
+<path d="M190 737 L512 737" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M190 781 L512 781" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M190 825 L475 825" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M190 869 L512 869" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M190 913 L512 913" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M190 957 L475 957" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M190 1001 L512 1001" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M190 1045 L512 1045" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M190 1089 L475 1089" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 737 L682 737" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 781 L682 781" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 825 L645 825" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 869 L682 869" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 913 L682 913" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 957 L645 957" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 1001 L682 1001" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 1045 L682 1045" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<path d="M537 1089 L645 1089" stroke="#D3DFD8" stroke-width="8" fill="none"/>
+<text x="436" y="1166" font-family="Liberation Sans" text-anchor="middle" font-size="33" font-weight="700" letter-spacing="0" fill="#356F69">169 mm</text>
+<text x="817" y="448" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">单页与跨页</text>
+<text x="817" y="531" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">版心宽 169 mm，左右各留 14.5 mm。页眉、页脚横线距</text>
+<text x="817" y="591" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">上、下各 14 mm。装订前另校订口。</text>
+<text x="817" y="727" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">篇章定位</text>
+<text x="817" y="810" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">页边签宽 6.7 mm、高 16.2 mm。第一签距顶 17.7 mm，</text>
+<text x="817" y="870" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">逐篇下移 35.5 mm。双面印刷时翻到外口。</text>
+<text x="817" y="1006" font-family="Noto Serif CJK SC" text-anchor="start" font-size="47" font-weight="700" letter-spacing="0" fill="#173D33">章首页双栏</text>
+<text x="817" y="1089" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">节题与任务占 110.9 mm，概念索引占 50.7 mm。栏距 7.4</text>
+<text x="817" y="1149" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#192E29">mm。正文有长段落时恢复通栏。</text>
+<text x="145" y="1375" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">字号与字形</text>
+<path d="M145 1408 L1835 1408" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<text x="145" y="1505" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#173D33">篇、章标题</text>
+<text x="555" y="1505" font-family="Noto Serif CJK SC" text-anchor="start" font-size="38" font-weight="400" letter-spacing="0" fill="#192E29">思源宋体　粗体</text>
+<text x="1834" y="1505" font-family="Noto Sans CJK SC" text-anchor="end" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">21.5—24.4 磅</text>
+<path d="M145 1540 L1835 1540" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1611" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#173D33">正文与问题</text>
+<text x="555" y="1611" font-family="Noto Serif CJK SC" text-anchor="start" font-size="38" font-weight="400" letter-spacing="0" fill="#192E29">思源宋体　常规或粗体</text>
+<text x="1834" y="1611" font-family="Noto Sans CJK SC" text-anchor="end" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">正文 12.2—12.5 磅，行距约 20 磅</text>
+<path d="M145 1646 L1835 1646" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1717" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#173D33">表头、注释</text>
+<text x="555" y="1717" font-family="Noto Serif CJK SC" text-anchor="start" font-size="38" font-weight="400" letter-spacing="0" fill="#192E29">思源黑体　常规或粗体</text>
+<text x="1834" y="1717" font-family="Noto Sans CJK SC" text-anchor="end" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">注释 9.1—10.2 磅</text>
+<path d="M145 1752 L1835 1752" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1823" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="700" letter-spacing="0" fill="#173D33">数值与编号</text>
+<text x="555" y="1823" font-family="Noto Serif CJK SC" text-anchor="start" font-size="38" font-weight="400" letter-spacing="0" fill="#192E29">Liberation Sans / Serif</text>
+<text x="1834" y="1823" font-family="Noto Sans CJK SC" text-anchor="end" font-size="36" font-weight="400" letter-spacing="0" fill="#48645A">表中数值对齐，量纲写在图内</text>
+<path d="M145 1858 L1835 1858" stroke="#D3DFD8" stroke-width="2" fill="none"/>
+<text x="145" y="1971" font-family="Noto Serif CJK SC" text-anchor="start" font-size="51" font-weight="700" letter-spacing="0" fill="#173D33">正文与图表色</text>
+<path d="M145 2004 L1835 2004" stroke="#173D33" stroke-width="3.4" fill="none"/>
+<rect x="145" y="2071" width="103" height="96" fill="#173D33" rx="0" stroke="none" stroke-width="2"/>
+<text x="278" y="2102" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">篇章标题</text>
+<text x="278" y="2159" font-family="Liberation Sans" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">#173D33</text>
+<rect x="576" y="2071" width="103" height="96" fill="#A23824" rx="0" stroke="none" stroke-width="2"/>
+<text x="709" y="2102" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">篇章编号</text>
+<text x="709" y="2159" font-family="Liberation Sans" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">#A23824</text>
+<rect x="1007" y="2071" width="103" height="96" fill="#192E29" rx="0" stroke="none" stroke-width="2"/>
+<text x="1140" y="2102" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">正文</text>
+<text x="1140" y="2159" font-family="Liberation Sans" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">#192E29</text>
+<rect x="1438" y="2071" width="103" height="96" fill="#EFF4F0" rx="0" stroke="#9BAFA3" stroke-width="2"/>
+<text x="1571" y="2102" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">提示底纹</text>
+<text x="1571" y="2159" font-family="Liberation Sans" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">#EFF4F0</text>
+<rect x="145" y="2222" width="103" height="96" fill="#425B97" rx="0" stroke="none" stroke-width="2"/>
+<text x="278" y="2253" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">图组一</text>
+<text x="278" y="2310" font-family="Liberation Sans" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">#425B97</text>
+<rect x="576" y="2222" width="103" height="96" fill="#356F69" rx="0" stroke="none" stroke-width="2"/>
+<text x="709" y="2253" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">图组二</text>
+<text x="709" y="2310" font-family="Liberation Sans" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">#356F69</text>
+<rect x="1007" y="2222" width="103" height="96" fill="#906127" rx="0" stroke="none" stroke-width="2"/>
+<text x="1140" y="2253" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">图组三</text>
+<text x="1140" y="2310" font-family="Liberation Sans" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">#906127</text>
+<rect x="1438" y="2222" width="103" height="96" fill="#48645A" rx="0" stroke="none" stroke-width="2"/>
+<text x="1571" y="2253" font-family="Noto Sans CJK SC" text-anchor="start" font-size="37" font-weight="700" letter-spacing="0" fill="#192E29">资料注</text>
+<text x="1571" y="2310" font-family="Liberation Sans" text-anchor="start" font-size="35" font-weight="400" letter-spacing="0" fill="#48645A">#48645A</text>
+<text x="145" y="2450" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#48645A">标志保留原稿的深绿 #103B33 和朱红 #B13424。条形图同时标数字，票数另加实心与空心区别。</text>
+<text x="145" y="2512" font-family="Noto Sans CJK SC" text-anchor="start" font-size="39" font-weight="400" letter-spacing="0" fill="#48645A">黑白校样要能辨认每组数据。</text></svg>

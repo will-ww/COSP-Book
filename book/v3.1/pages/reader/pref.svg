@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" xml:lang="zh-CN"><title>前言　一次改动，谁能从中受益？</title>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF" rx="0" stroke="none" stroke-width="2"/>
+<text x="147" y="105" font-family="Noto Sans CJK SC" text-anchor="start" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">前言</text>
+<text x="1832" y="105" font-family="Noto Sans CJK SC" text-anchor="end" font-size="32" font-weight="700" letter-spacing="0" fill="#173D33">开源通识读本</text>
+<text x="1600.0" y="105" font-family="Liberation Sans" text-anchor="end" font-size="34" font-weight="700" letter-spacing="0" fill="#A23824">COSP</text>
+<path d="M145 140 L1835 140" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<path d="M145 2660 L1835 2660" stroke="#9BAFA3" stroke-width="3" fill="none"/>
+<text x="145" y="2727" font-family="Liberation Serif" text-anchor="start" font-size="43" font-weight="700" letter-spacing="0" fill="#173D33">ii</text>
+<text x="1835" y="2724" font-family="Noto Sans CJK SC" text-anchor="end" font-size="30" font-weight="400" letter-spacing="0" fill="#48645A">全球视野下的中国开源之路</text>
+<text x="990" y="2724" font-family="Noto Sans CJK SC" text-anchor="middle" font-size="31" font-weight="400" letter-spacing="0" fill="#356F69">导言　 /　为什么今天需要重新理解开源</text>
+<text x="145" y="287" font-family="Noto Serif CJK SC" text-anchor="start" font-size="79" font-weight="700" letter-spacing="0" fill="#173D33">一次改动，谁能从中受益？</text>
+<text x="233" y="435" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">照着说明书做，怎么也得不到书上写的结果。你回头逐行核对，终于发现，错在说</text>
+<text x="145" y="509" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">明书里的例子。拿笔在自己的书上改过来，今天的问题就解决了。明天，另一个人翻开</text>
+<text x="145" y="583" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">他手里那一本，又会怎样？</text>
+<text x="233" y="688" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">在开源鸿蒙项目里，我们能看到另一种改法。2025 年 3 月 26 日，陶金沛把改好的</text>
+<text x="145" y="762" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">示例交给了编写文档的团队。他还指出哪些旧写法已经不再推荐使用，附上了一张检查</text>
+<text x="145" y="836" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">结果的截图。后来，这份改动被收入项目的共同版本。〔1〕</text>
+<text x="233" y="941" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">改了几个地方，能省下多少时间？这取决于多少人读到新版，多少人原本会卡在这</text>
+<text x="145" y="1015" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">里。我们可以查到改动，也能核对谁检查过它。要知道读者后来是否少走了弯路，还得</text>
+<text x="145" y="1089" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">去看他们实际使用的情形。</text>
+<text x="145" y="1238" font-family="Noto Serif CJK SC" text-anchor="start" font-size="53" font-weight="700" letter-spacing="0" fill="#173D33">从看得见的改动，走到需要作出的决定</text>
+<path d="M145 1276 L1835 1276" stroke="#173D33" stroke-width="3" fill="none"/>
+<text x="233" y="1371" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">把一本说明书换成许多单位共用的基础软件，问题就更迫切了。某家企业付钱改好</text>
+<text x="145" y="1445" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">了一个功能。如果把改动送回共同项目，同行也能用。企业为什么还愿意做？如果一直</text>
+<text x="145" y="1519" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">留在内部，以后每次升级，谁来保证这个功能仍然管用？</text>
+<text x="233" y="1624" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">一家企业眼里的维护费，可能是另一家企业的服务收入，也可能支撑着许多机构依</text>
+<text x="145" y="1698" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">赖的一项公共服务。理解开源，需要同时看见这几本账，还要弄清由谁决定下一版改什</text>
+<text x="145" y="1772" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">么，谁为交到用户手里的产品负责。</text>
+<text x="233" y="1877" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">到了人工智能领域，同样的问题有了新的问法。模型可以下载，能否在自己的设备</text>
+<text x="145" y="1951" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">上运行？屏幕上出现了流利的回答，读者就能顺利办完一件事吗？我们把这些问题分开</text>
+<text x="145" y="2025" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">来看，因为每往前走一步，所要付出的成本和需要核对的证据都会改变。</text>
+<text x="233" y="2130" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">中国的团队在使用全球开发者共同创造的成果，也在发起项目、接受各地的改进。</text>
+<text x="145" y="2204" font-family="Noto Serif CJK SC" text-anchor="start" font-size="43.28" font-weight="400" letter-spacing="0" fill="#192E29">我们把这两种方向放在一起观察。读到最后，希望你能为自己所在的单位写下一页建议，</text>
+<text x="145" y="2278" font-family="Noto Serif CJK SC" text-anchor="start" font-size="44" font-weight="400" letter-spacing="0" fill="#192E29">说清怎样参与、值得付出什么代价，以及看到什么结果时愿意改变原来的决定。</text></svg>
