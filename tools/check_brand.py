@@ -68,6 +68,32 @@ def check_applications():
             img.verify()
 
 
+def check_mascot():
+    base = BRAND / 'mascot'
+    symbol = root(ID / 'symbol.svg')
+    emblem = root(BRAND / 'partners/openatom.svg').find('{*}path')
+    for variant in ('COSP', 'OpenAtom'):
+        stem = base / ('Xiaorong-' + variant)
+        doc = root(stem.with_suffix('.svg'))
+        assert doc.get('viewBox') == '0 0 1120 1400'
+        assert not doc.findall('.//{*}image')
+        badge, = doc.xpath('//*[@id="badge-art"]')
+        paths = badge.findall('.//{*}path')
+        if variant == 'OpenAtom':
+            assert len(paths) == 1 and paths[0].attrib == emblem.attrib
+        else:
+            for attr in ('d', 'fill'):
+                assert badge.xpath('.//@' + attr) == symbol.xpath('.//@' + attr)
+        with Image.open(stem.with_suffix('.png')) as image:
+            assert image.size == (2240, 2800)
+            assert image.getchannel('A').getextrema() == (0, 255)
+    layouts = sorted((base / 'proposal').glob('0*.svg'))
+    assert len(layouts) == 3
+    for path in layouts:
+        image, = root(path).findall('.//{*}image')
+        assert (path.parent / image.get(HREF)).is_file(), path
+
+
 def check_readers():
     for name in ('index', 'plan'):
         doc = html.parse(str(BOOK / f'{name}.html'))
@@ -78,7 +104,8 @@ def check_readers():
         content = path.read_text(encoding='utf-8')
         assert all(x in content for x in ['大榕书', 'art/cosp-mark.png', 'art/cover.png'])
         assert '书页和地球' not in content
-    for path in (BRAND / 'README.md', BOOK / 'README.md', BOOK / 'rights/使用说明.md'):
+    for path in (BRAND / 'README.md', BRAND / 'mascot/README.md',
+                 BOOK / 'README.md', BOOK / 'rights/使用说明.md'):
         md = path.read_text(encoding='utf-8')
         for href in re.findall(r'\]\(([^)]+)\)|(?:src|href|srcset)="([^"]+)"', md):
             url = ''.join(href).split('#')[0]
@@ -89,5 +116,6 @@ def check_readers():
 if __name__ == '__main__':
     check_covers()
     check_applications()
+    check_mascot()
     check_readers()
-    print('大榕书 · 封面与出血、机构原标、书签、阅读入口检查通过')
+    print('大榕书 · 封面与出血、机构原标、源小榕、书签、阅读入口检查通过')

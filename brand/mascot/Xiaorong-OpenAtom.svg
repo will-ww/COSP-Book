@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1120" height="1400" viewBox="0 0 1120 1400" role="img" aria-labelledby="name desc">
+<title id="name">源小榕 · 你好，读者</title>
+<desc id="desc">大榕书的共读伙伴。五片青叶、一片朱红新叶，披风下摆像翻开的书页。领扣上的图形取自开放原子原标。这是书籍角色设计提案。</desc>
+<defs>
+ <linearGradient id="jade" x1="0" y1="0" x2="0.74" y2="1"><stop stop-color="#478361"/><stop offset="1" stop-color="#14513D"/></linearGradient>
+ <linearGradient id="deep" x1="0" y1="0" x2="0.85" y2="1"><stop stop-color="#245D46"/><stop offset="1" stop-color="#0B3A2F"/></linearGradient>
+ <linearGradient id="new" x1="0" y1="0" x2="0.4" y2="1"><stop stop-color="#F46538"/><stop offset="1" stop-color="#C22B1F"/></linearGradient>
+ <radialGradient id="warm" cx=".48" cy=".50" r=".58"><stop stop-color="#FFF5DE"/><stop offset=".85" stop-color="#FFEBC8"/><stop offset="1" stop-color="#F7D9AD"/></radialGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round" stroke="#0C382B" stroke-width="9">
+ <g id="body" inkscape:groupmode="layer" inkscape:label="01　身体与双脚">
+  <path d="M217 934Q126 1207 566 1208Q919 1215 901 942Z" fill="url(#deep)"/>
+  <path d="M691 1125C772 1115 841 1175 817 1252C796 1320 690 1345 662 1272C646 1231 653 1161 691 1125Z" fill="url(#jade)"/>
+  <path d="M658 1246Q752 1260 816 1216Q826 1135 715 1130Q652 1125 658 1246Z" fill="#103E31" stroke="none"/>
+  <path d="M254 1040Q249 1253 543 1258Q792 1265 860 1051L540 800Z" fill="url(#warm)"/>
+  <path d="M278 1107Q323 1212 419 1184Q473 1137 545 978Q627 1186 674 1201Q761 1189 823 1118L578 831Z" fill="#E9B77C" opacity=".65" stroke="none"/>
+  <path d="M349 1210C385 1173 479 1196 489 1245C502 1298 438 1351 388 1334C342 1317 310 1249 349 1210Z" fill="url(#jade)"/>
+  <path d="M359 1228Q389 1194 446 1222" fill="none" stroke="#74AA7B" stroke-width="8"/>
+ </g>
+ <g id="book-cloak" inkscape:groupmode="layer" inkscape:label="02　书页披风">
+  <path d="M175 935Q89 994 85 1071Q86 1128 203 1116Q271 1110 393 1164Q451 1189 551 946Q650 1173 718 1160Q841 1122 927 1140Q1002 1137 950 1044L854 828Z" fill="#FFEDC9"/>
+  <path d="M105 1103Q126 1084 211 1092Q288 1098 394 1145Q428 1158 490 1023M98 1083Q132 1043 240 1076Q316 1095 389 1123Q419 1134 458 1060M614 1030Q687 1152 719 1139Q866 1097 964 1123M651 1052Q692 1125 720 1115Q863 1072 968 1106" fill="none" stroke="#C99251" stroke-width="5"/>
+  <path d="M301 715Q223 752 184 877Q160 939 93 1011Q70 1039 85 1071C119 995 272 1058 389 1101Q450 1107 548 902Q644 1123 721 1098Q915 1046 964 1104Q983 1066 945 1016Q885 932 865 838Q847 759 738 722Z" fill="url(#deep)"/>
+  <path d="M158 955Q328 912 492 856Q388 976 225 975Q144 977 103 1017Z" fill="#296148" stroke="none"/>
+  <path d="M114 990C196 962 306 1026 375 1040Q406 1052 506 897M585 899Q673 1065 730 1042Q836 1018 919 1034" fill="none" stroke="#EDBE65" stroke-width="9"/>
+  <path d="M292 718Q179 744 172 878Q178 938 225 945Q350 926 448 833Z" fill="#0A3529" stroke="none" opacity=".55"/>
+ </g>
+ <g id="greeting" inkscape:groupmode="layer" inkscape:label="03　招手">
+  <path d="M336 807Q309 879 243 913Q180 934 159 874Q157 818 206 782Q236 765 285 766Z" fill="url(#jade)"/>
+  <path d="M244 854C199 884 162 872 125 821C90 773 94 707 138 691Q172 678 209 719Q242 676 276 713C310 751 279 824 244 854Z" fill="url(#warm)"/>
+  <path d="M197 719Q204 724 213 741" fill="none" stroke="#D89E68" stroke-width="6"/>
+  <path d="M183 876Q237 868 270 796" fill="none" stroke="#F3C469" stroke-width="10"/>
+ </g>
+ <g id="hood" inkscape:groupmode="layer" inkscape:label="04　榕叶风帽">
+  <path d="M559 341C381 226 187 318 174 530C132 715 324 850 548 849C811 858 976 737 950 511C930 307 714 230 559 341Z" fill="url(#jade)"/>
+  <path d="M226 509C208 657 368 770 540 798C737 792 890 699 887 543Q931 755 550 845C287 818 150 654 226 509Z" fill="#0C4031" stroke="none"/>
+  <path d="M191 560Q222 698 417 757Q512 786 559 833C382 829 201 755 191 560ZM934 571Q898 705 672 767Q605 788 569 833C777 827 928 726 934 571Z" fill="#397457" stroke="none"/>
+ </g>
+ <g id="face" inkscape:groupmode="layer" inkscape:label="05　眉眼与笑容" transform="rotate(4 558 610)">
+  <path d="M553 464C428 295 287 457 282 579C275 706 381 790 554 804C718 795 849 729 841 598C831 441 672 310 553 464Z" fill="url(#warm)" stroke-width="8"/>
+  <path d="M389 493Q413 458 451 476M660 474Q692 458 724 490" fill="none" stroke-width="14"/>
+  <g fill="#123C2D" stroke="none">
+   <ellipse cx="423" cy="570" rx="40" ry="56"/><ellipse cx="691" cy="570" rx="40" ry="56"/>
+   <path d="M393 590Q421 608 451 586Q439 617 421 616Q401 614 393 590ZM661 590Q689 608 719 586Q707 617 689 616Q669 614 661 590Z" fill="#286049"/>
+   <g fill="#FFFEF2"><ellipse cx="435" cy="546" rx="11.5" ry="14.5"/><ellipse cx="703" cy="546" rx="11.5" ry="14.5"/></g>
+   <g fill="#FA9670"><ellipse cx="361" cy="650" rx="46" ry="42"/><ellipse cx="754" cy="650" rx="46" ry="42"/></g>
+   <path d="M347 650l4 -9M365 653l4 -9M746 642l4 9M764 639l4 9" stroke="#FFF0D4" stroke-width="10" fill="none"/>
+  </g>
+  <path d="M527 637Q555 642 585 636Q595 635 592 651Q587 687 555 688Q520 685 519 650Q518 637 527 637Z" fill="#9C3522" stroke="#7A301D" stroke-width="5"/>
+  <path d="M529 668Q556 644 582 668Q559 702 529 668Z" stroke="none" fill="#F37550"/>
+ </g>
+ <g id="leaves" inkscape:groupmode="layer" inkscape:label="06　五片青叶与一片新叶">
+  <path id="lower-left" d="M391 311Q154 241 68 519Q62 536 81 527C180 487 295 517 391 311Z" fill="url(#jade)"/>
+  <path id="lower-right" d="M716 319Q966 266 1040 560Q1044 581 1023 567C912 503 846 530 716 319Z" fill="url(#jade)"/>
+  <path id="middle-left" d="M507 318C420 170 264 143 152 270Q144 280 158 280C278 277 304 390 507 318Z" fill="url(#deep)"/>
+  <path id="middle-right" d="M605 331C729 181 891 173 995 302Q1002 315 988 314C845 306 796 404 605 331Z" fill="url(#deep)"/>
+  <path d="M112 487Q202 357 359 328Q206 377 112 487ZM999 520Q898 374 758 339Q913 356 999 520ZM196 258Q339 199 494 316Q341 219 196 258ZM944 286Q812 221 620 329Q808 206 944 286Z" stroke="none" fill="#A8BD81"/>
+  <path id="top-left" d="M559 338C436 269 337 222 365 64Q367 45 384 54C544 119 582 209 559 338Z" fill="url(#jade)"/>
+  <path d="M389 89Q529 194 558 331Q503 182 389 89Z" stroke="none" fill="#C3CB87"/>
+  <path id="new-leaf" d="M558 336C570 156 659 71 830 44Q848 41 841 61C776 226 723 245 558 336Z" fill="url(#new)" stroke="#983223"/>
+  <path d="M801 74Q616 237 562 337Q629 184 801 74Z" fill="#FFC67C" stroke="none"/>
+  <path d="M211 518C216 329 405 238 559 338C713 238 899 366 914 521Q915 588 846 636C859 485 693 298 565 458C442 279 260 453 279 593Q228 565 211 518Z" fill="#357454" stroke="none"/>
+  <path d="M218 496C246 353 401 245 559 338C724 237 876 369 906 488" fill="none" stroke-width="9"/>
+  <path d="M257 464C319 333 449 294 528 343Q358 330 257 464Z" fill="#699A6F" stroke="none"/>
+ </g>
+ <g id="collar" inkscape:groupmode="layer" inkscape:label="07　披风领口">
+  <path d="M257 706C330 761 441 768 558 823Q405 794 367 815Q280 807 257 706Z" fill="url(#jade)"/>
+  <path d="M865 730Q767 774 558 823Q699 811 760 844Q842 843 865 730Z" fill="url(#jade)"/>
+ </g>
+ <g id="badge" inkscape:groupmode="layer" inkscape:label="08　领扣 · 独立图层">
+  <circle cx="552" cy="848" r="85" fill="#F5C46D" stroke-width="8"/>
+  <circle cx="552" cy="848" r="75" fill="#FFFEFB" stroke="#C48C40" stroke-width="2.5"/>
+  <g id="badge-art" stroke="none"><g transform="translate(552 848) scale(1.15) translate(-51.125 -51.125)"><path fill="#bf0002" fill-rule="evenodd" d="m96.603 27.749c3.607 7.006 5.644 14.954 5.644 23.374 0 2.432-.17 4.82-.496 7.159-11.11-6.522-23.097-10.769-35.352-12.703l-7.403-17.83zm-53.896 16.993q4.199-.367 8.417-.37t8.417.37l-4.716-14.7c-.537-1.676-2.119-2.517-3.701-2.52-1.582.003-3.163.844-3.701 2.52zm-37.062-16.993h37.607l-7.403 17.83c-12.255 1.934-24.242 6.181-35.353 12.703-.325-2.339-.496-4.727-.496-7.159 0-8.42 2.037-16.368 5.645-23.374zm93.075 42.076c-8.968-9.438-19.335-15.801-30.187-19.098l14.338 34.535c1.308 3.15 2.985 3.492 4.983 1.426 4.653-4.808 8.376-10.526 10.866-16.863zm-95.192 0c2.49 6.337 6.213 12.055 10.865 16.863 1.999 2.066 3.677 1.724 4.985-1.426l14.336-34.535c-10.852 3.297-21.218 9.66-30.186 19.098zm72.405 26.012-15.052-46.913c-3.235-.548-6.496-.832-9.757-.852-3.261.02-6.522.304-9.758.852l-15.051 46.913c7.347 4.086 15.807 6.413 24.809 6.413s17.462-2.327 24.809-6.413zm-24.809-95.837c16.317 0 30.848 7.644 40.209 19.546-13.069 3.111-26.556 4.719-40.209 4.719s-27.141-1.608-40.21-4.719c9.361-11.902 23.893-19.546 40.21-19.546z"/></g></g>
+ </g>
+ <g id="book" inkscape:groupmode="layer" inkscape:label="09　随身小书与红书签" transform="rotate(16 826 925)">
+  <path d="M705 803Q705 778 730 778H899Q924 778 924 803V1020Q924 1047 897 1047H723Q705 1044 705 1020Z" fill="#123F32"/>
+  <path d="M720 787H893Q911 787 911 806V1014Q911 1035 894 1035H721Q704 1035 704 1021V806Q704 787 720 787Z" fill="#FFF0C8" stroke-width="5"/>
+  <path d="M729 1009L895 1009M731 1023H893" fill="none" stroke="#D4A361" stroke-width="3"/>
+  <path d="M796 1017H831L842 1101L818 1088L803 1108Z" fill="#E24D32" stroke="#91311C" stroke-width="4"/>
+  <path d="M698 805Q698 780 719 780H871Q892 780 892 798V995Q892 1010 876 1010H713Q698 1010 698 1028Z" fill="#1E5842" stroke-width="8"/>
+  <path d="M721 786V1006" fill="none" stroke="#B89651" stroke-width="4"/>
+  <g id="cosp" transform="translate(746 843) scale(.85)" stroke="none">
+<g transform="translate(4 4) scale(1)"><g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="canopy">
+      <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#E9BD6A"/>
+      <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#E9BD6A"/>
+      <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#E9BD6A"/>
+      <g transform="translate(128 0) scale(-1 1)">
+        <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#FF9069"/>
+        <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#E9BD6A"/>
+        <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#E9BD6A"/>
+      </g>
+    </g><path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M64 88 C56 81 44 78 32 77 C19 76 13 76 6 77 L6 69 Q15 68 22 68 C23 63 23 59 23 57 C27 56 30 54 32 52 C31.5 58 31.5 63.5 32.5 68.3 Q47 69 56 75 C55 59 49 50 37.5 43 Q53 43 60 51 L60 38 L68 38 L68 51 Q75 43 90.5 43 C79 50 73 59 72 75 Q81 69 95.5 68.3 C96.5 63.5 96.5 58 96 52 C98 54 101 56 105 57 C105 59 105 63 106 68 Q113 68 122 69 L122 77 C115 76 109 76 96 77 C84 78 72 81 64 88Z" fill="#E9BD6A" id="pillars"/><path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M2 82 Q42 78 64 93 Q86 78 126 82 L126 91 Q84 88 64 104 Q44 88 2 91Z" fill="#E9BD6A" id="open-pages"/></g>
+</g>
+ </g>
+ <g id="mitten" inkscape:groupmode="layer" inkscape:label="10　捧书">
+  <path d="M924 897Q990 910 970 984Q955 1057 868 1050Q842 996 875 921Z" fill="url(#deep)"/>
+  <path d="M882 922C925 886 961 917 951 969Q928 1042 866 1022Q821 986 882 922Z" fill="url(#warm)"/>
+ </g>
+</g>
+</svg>

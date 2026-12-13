@@ -35,6 +35,14 @@
 
 墨绿 `#103B33` 用于树干与字标，朱红 `#B13424` 用于一片新叶和书印，米白 `#FAF8F1` 用于封面与书签。标志须等比缩放，四周至少留出一片顶叶的高度。深色底上使用浅色字标，避免在树冠等细节密集处叠字。
 
+## 源小榕 · 大榕书的共读伙伴
+
+<a href="mascot/README.md"><img src="mascot/Xiaorong-COSP.png" width="176" alt="头戴六片榕叶、披着书页披风的源小榕，手捧大榕书，向读者招手。"></a>
+
+“我是源小榕，开源的源，大榕书的榕。哪句话最难懂？咱们一起改改。”
+
+[吉祥物素材与用法](mascot/README.md) · [教学版透明图](mascot/Xiaorong-COSP.png) · [联名评审版矢量图](mascot/Xiaorong-OpenAtom.svg) · [课堂动作示意](mascot/proposal/classroom.png)
+
 ## 我来添一叶
 
 <a href="applications/bookmark-front.svg"><img src="applications/bookmark-front.png" width="176" alt="书签正面，榕下共读和大榕书题字"></a>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="300mm" height="200mm" viewBox="0 0 3000 2000">
+  <title>源小榕 · 角色设计</title>
+  <rect x="0" y="0" width="3000" height="2000" fill="#FAF8F1"/>
+  <g transform="translate(72 114) scale(1.27)">
+    <image id="character" width="1120" height="1400" xlink:href="../Xiaorong-OpenAtom.svg"/>
+  </g>
+  <text x="2855" y="172" font-family="Liberation Sans" font-size="37" font-weight="500" letter-spacing="2" fill="#425D53" text-anchor="end">02    /    03</text>
+  <text x="1615" y="177" font-family="Noto Sans CJK SC" font-size="47" font-weight="500" letter-spacing="3" fill="#AC3325" text-anchor="start">源小榕    /    角色设计</text>
+  <text x="1610" y="369" font-family="Noto Serif CJK SC" font-size="118" font-weight="700" letter-spacing="0" fill="#103B33" text-anchor="start">从封面走来的小榕</text>
+  <rect x="1615" y="464" width="1240" height="2" fill="#A9BEB3"/>
+  <g transform="translate(1620 583) scale(1.45)">
+    <g transform="translate(4 4) scale(1)">
+      <g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="feature-canopy">
+        <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#103B33"/>
+        <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#103B33"/>
+        <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#103B33"/>
+        <g transform="translate(128 0) scale(-1 1)">
+          <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#B13424"/>
+          <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#103B33"/>
+          <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#103B33"/>
+        </g>
+      </g>
+      <path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M64 88 C56 81 44 78 32 77 C19 76 13 76 6 77 L6 69 Q15 68 22 68 C23 63 23 59 23 57 C27 56 30 54 32 52 C31.5 58 31.5 63.5 32.5 68.3 Q47 69 56 75 C55 59 49 50 37.5 43 Q53 43 60 51 L60 38 L68 38 L68 51 Q75 43 90.5 43 C79 50 73 59 72 75 Q81 69 95.5 68.3 C96.5 63.5 96.5 58 96 52 C98 54 101 56 105 57 C105 59 105 63 106 68 Q113 68 122 69 L122 77 C115 76 109 76 96 77 C84 78 72 81 64 88Z" fill="#103B33" id="feature-pillars"/>
+      <path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M2 82 Q42 78 64 93 Q86 78 126 82 L126 91 Q84 88 64 104 Q44 88 2 91Z" fill="#103B33" id="feature-open-pages"/>
+    </g>
+  </g>
+  <text x="1910" y="608" font-family="Noto Serif CJK SC" font-size="69" font-weight="700" letter-spacing="0" fill="#103B33" text-anchor="start">六片榕叶</text>
+  <text x="1910" y="713" font-family="Noto Sans CJK SC" font-size="50" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="start">五片青叶，一片朱红新叶。</text>
+  <text x="1910" y="794" font-family="Noto Sans CJK SC" font-size="50" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="start">六片叶子对应大榕书的六个问题。</text>
+  <rect x="1615" y="895" width="1240" height="2" fill="#A9BEB3"/>
+  <circle cx="1720" cy="1117" r="113" fill="#DCAB5A"/>
+  <circle cx="1720" cy="1117" r="106" fill="#FFFFFF"/>
+  <g transform="translate(1638 1035) scale(1.6)">
+    <path fill="#bf0002" fill-rule="evenodd" d="m96.603 27.749c3.607 7.006 5.644 14.954 5.644 23.374 0 2.432-.17 4.82-.496 7.159-11.11-6.522-23.097-10.769-35.352-12.703l-7.403-17.83zm-53.896 16.993q4.199-.367 8.417-.37t8.417.37l-4.716-14.7c-.537-1.676-2.119-2.517-3.701-2.52-1.582.003-3.163.844-3.701 2.52zm-37.062-16.993h37.607l-7.403 17.83c-12.255 1.934-24.242 6.181-35.353 12.703-.325-2.339-.496-4.727-.496-7.159 0-8.42 2.037-16.368 5.645-23.374zm93.075 42.076c-8.968-9.438-19.335-15.801-30.187-19.098l14.338 34.535c1.308 3.15 2.985 3.492 4.983 1.426 4.653-4.808 8.376-10.526 10.866-16.863zm-95.192 0c2.49 6.337 6.213 12.055 10.865 16.863 1.999 2.066 3.677 1.724 4.985-1.426l14.336-34.535c-10.852 3.297-21.218 9.66-30.186 19.098zm72.405 26.012-15.052-46.913c-3.235-.548-6.496-.832-9.757-.852-3.261.02-6.522.304-9.758.852l-15.051 46.913c7.347 4.086 15.807 6.413 24.809 6.413s17.462-2.327 24.809-6.413zm-24.809-95.837c16.317 0 30.848 7.644 40.209 19.546-13.069 3.111-26.556 4.719-40.209 4.719s-27.141-1.608-40.21-4.719c9.361-11.902 23.893-19.546 40.21-19.546z"/>
+  </g>
+  <text x="1910" y="1052" font-family="Noto Serif CJK SC" font-size="69" font-weight="700" letter-spacing="0" fill="#103B33" text-anchor="start">一枚领扣</text>
+  <text x="1910" y="1152" font-family="Noto Sans CJK SC" font-size="49" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="start">开放原子的红色图形落在白底圆扣上，</text>
+  <text x="1910" y="1233" font-family="Noto Sans CJK SC" font-size="49" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="start">两道金边从领口分开，像翻开的书。</text>
+  <rect x="1615" y="1335" width="1240" height="2" fill="#A9BEB3"/>
+  <g transform="translate(1672 1428) scale(0.91)">
+    <g transform="translate(6 6) scale(1)">
+      <g aria-label="大榕书">
+        <rect x="4" y="4" width="92" height="256" rx="6" stroke="#B13424" fill="none" stroke-width="5"/>
+        <path d="M584 829 416 845C416 741 417 641 410 547H39L46 519H408C386 291 308 93 29 -75L38 -90C401 51 501 254 532 492C560 292 635 50 866 -91C877 -22 914 14 975 25L977 37C698 150 581 333 546 519H941C954 519 965 524 968 534C919 579 836 639 836 639L763 547H538C545 628 546 713 548 801C572 804 581 814 584 829Z" fill="#B13424" transform="translate(13.920 79.389) scale(0.0717300 -0.0726496)"/>
+        <path d="M571 849 563 843C591 814 618 764 621 720C721 646 823 837 571 849ZM666 583 538 647C514 574 457 473 389 410L398 399C494 438 579 506 629 570C652 567 661 573 666 583ZM685 430C713 381 748 334 788 293L744 247H572L505 273C577 321 639 377 685 430ZM559 -52V-14H751V-76H770C805 -76 859 -55 860 -48V212C868 214 875 217 878 220L915 199C920 239 943 271 981 295L984 309C889 331 768 380 704 452L705 453C734 452 747 459 753 471L620 540C573 436 451 278 330 192L339 183C378 198 415 217 451 238V-85H471C525 -85 559 -60 559 -52ZM559 219H751V15H559ZM308 676 264 610V808C291 812 299 821 301 836L155 850V605H32L40 577H148C126 427 83 272 11 157L24 145C76 196 119 252 155 314V-91H177C218 -91 264 -66 264 -55V459C284 419 300 370 302 327C375 258 464 408 264 497V577H368H374C398 528 506 537 486 674H835L817 589C785 606 744 621 692 632L683 624C737 574 807 492 834 426C913 382 964 495 838 576C872 599 917 632 944 653C965 654 975 656 982 665L886 758L830 702H480C476 719 470 738 462 759L450 760C443 708 420 669 390 650C381 638 375 626 371 616Z" fill="#B13424" transform="translate(15.231 159.424) scale(0.0698869 -0.0722635)"/>
+        <path d="M675 812 667 805C728 760 803 684 838 617C966 562 1018 805 675 812ZM543 833 384 848V626H124L133 598H384V375H52L61 346H384V-88H409C455 -88 510 -57 510 -44V346H798C792 209 781 127 762 109C755 103 747 101 731 101C711 101 641 105 600 108L599 96C642 88 679 73 697 55C714 38 718 9 718 -25C778 -25 817 -14 847 9C895 45 912 139 920 327C941 329 952 336 960 344L851 434L788 375H765L780 582C799 585 808 589 815 597L703 681L656 626H510V807C534 811 541 820 543 833ZM510 375V598H663L647 375Z" fill="#B13424" transform="translate(12.106 239.607) scale(0.0748899 -0.0726496)"/>
+      </g>
+    </g>
+  </g>
+  <text x="1910" y="1493" font-family="Noto Serif CJK SC" font-size="69" font-weight="700" letter-spacing="0" fill="#103B33" text-anchor="start">一枚书签</text>
+  <text x="1910" y="1590" font-family="Noto Sans CJK SC" font-size="48" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="start">小榕随身带着一本书。读到难懂的地方，</text>
+  <text x="1910" y="1670" font-family="Noto Sans CJK SC" font-size="48" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="start">就用红书签记下这一页，约大家一起改。</text>
+  <rect x="140" y="1831" width="2710" height="2" fill="#A9BEB3"/>
+  <text x="140" y="1922" font-family="Noto Sans CJK SC" font-size="41" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="start">领扣可替换。左图采用开放原子图形，另备 COSP 榕树图形版。</text>
+  <text x="2850" y="1922" font-family="Noto Sans CJK SC" font-size="40" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="end">开放原子标志应用示意，供联名评审。</text>
+</svg>

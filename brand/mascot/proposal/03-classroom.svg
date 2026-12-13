@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="300mm" height="200mm" viewBox="0 0 3000 2000">
+  <title>源小榕 · 课堂试用</title>
+  <rect x="0" y="0" width="3000" height="2000" fill="#FFFFFF"/>
+  <text x="140" y="144" font-family="Noto Sans CJK SC" font-size="45" font-weight="500" letter-spacing="3" fill="#AC3325" text-anchor="start">源小榕    /    课堂试用</text>
+  <text x="2855" y="144" font-family="Liberation Sans" font-size="37" font-weight="500" letter-spacing="2" fill="#425D53" text-anchor="end">03    /    03</text>
+  <text x="133" y="327" font-family="Noto Serif CJK SC" font-size="110" font-weight="700" letter-spacing="0" fill="#103B33" text-anchor="start">改好一个示例，谁会受益？</text>
+  <text x="2850" y="323" font-family="Noto Sans CJK SC" font-size="45" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="end">第一章    /    开源实践 1.1</text>
+  <image x="300" y="362" width="2400" height="1200" xlink:href="classroom.png"/>
+  <text x="705" y="1630" font-family="Noto Serif CJK SC" font-size="74" font-weight="700" letter-spacing="6" fill="#103B33" text-anchor="middle">读一读</text>
+  <text x="705" y="1737" font-family="Noto Sans CJK SC" font-size="50" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="middle">按文档里的示例操作，</text>
+  <text x="705" y="1814" font-family="Noto Sans CJK SC" font-size="50" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="middle">出了错，你会先检查哪里？</text>
+  <text x="1490" y="1630" font-family="Noto Serif CJK SC" font-size="74" font-weight="700" letter-spacing="6" fill="#103B33" text-anchor="middle">想一想</text>
+  <text x="1490" y="1737" font-family="Noto Sans CJK SC" font-size="50" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="middle">你在自己电脑上改好了，</text>
+  <text x="1490" y="1814" font-family="Noto Sans CJK SC" font-size="50" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="middle">下一位读者能看到吗？</text>
+  <text x="2305" y="1630" font-family="Noto Serif CJK SC" font-size="74" font-weight="700" letter-spacing="6" fill="#AC3325" text-anchor="middle">添一叶</text>
+  <text x="2305" y="1737" font-family="Noto Sans CJK SC" font-size="50" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="middle">把原句和改法一起交给项目，</text>
+  <text x="2305" y="1814" font-family="Noto Sans CJK SC" font-size="50" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="middle">再说说你是怎么验证的。</text>
+  <rect x="140" y="1883" width="2710" height="2" fill="#A9BEB3"/>
+  <text x="127" y="1952" font-family="Noto Sans CJK SC" font-size="38" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="start">《开源通识读本》    第 5 页    /    开源鸿蒙文档项目第 79261 号修改</text>
+  <text x="2850" y="1952" font-family="Noto Sans CJK SC" font-size="38" font-weight="400" letter-spacing="0" fill="#425D53" text-anchor="end">插画为动作示意，正式制版以矢量领扣为准。</text>
+</svg>
