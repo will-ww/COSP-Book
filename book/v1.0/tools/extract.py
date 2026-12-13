@@ -9,6 +9,8 @@ def table(rows):
 def md(n):
  c=n.get('class','').strip().split(' ')[0]
  tg=n.tag
+ if tg=='img' and n.get('class')=='bookmark-logo':
+  return '\n\n<img src="art/cosp-mark.png" alt="COSP　大榕书" width="144"/>\n\n'
  if tg=='img':return '\n\n!['+n.get('alt','')+']('+n.get('src')+')\n\n'
  if tg=='table':return table([[t(c) for c in r] for r in n.xpath('.//tr')])
  if tg=='a':

@@ -2,9 +2,9 @@ from core import *
 f=[]
 def front(i,t,s,sty='',cl=''):
  f.append(section(i,t,'<i>COSP</i> 开源通识读本',t,'全球视野下的中国开源之路',['','i','ii','iii','iv','v','vi','vii'][len(f)],s,cl,sty))
-f.append(section('cover','封面','','','','','<img src="art/cover.png" alt="开源通识读本　全球视野下的中国开源之路"/>','cover'))
-front('title','扉页与版本说明',div('tag','COSP　 /　CHINA’S OPEN SOURCE PRIMER')+
-head('开源通识读本')+div('key','全球视野下的中国开源之路')+
+f.append(section('cover','封面','','','','','<img src="art/cover.png" alt="《开源通识读本》封面。榕树从书页间生长，两人坐在树下共读，右侧有“大榕书”朱印。"/>','cover'))
+front('title','扉页与版本说明','<img class="bookmark-logo" src="art/cosp-mark.png" alt="COSP　大榕书"/>'+
+head('开源通识读本')+div('tag','China’s Open Source Primer')+div('key','全球视野下的中国开源之路')+
 '<img class="edlogo" src="art/institutions.png" alt="开放原子国际开源基金会　奇点智能研究院"/>'+
 '<div style="margin-top:13mm">'+h('写给读者')+P("""手机拍出的夜景太暗，你会先找谁？手机厂商能帮你检查这款手机。如果几家厂商都遇到了同一个问题，他们能不能合力改一次，让大家都受益？
 开源让分属不同单位、甚至素未谋面的人，有机会一起改进同一份软件。要理解这样的合作，可以从读懂一份许可开始，也可以先认识一位修正了使用说明的贡献者。本书从身边的事讲起，无须编程基础。
@@ -13,7 +13,7 @@ div('edition',no("""**出版样张　v1.0**　　2026 年 12 月　　卷首与�
 **牵头单位**　开放原子国际开源基金会　　　**参与单位**　奇点智能研究院
 全书五篇十五章，目录中标有页码的部分已收入本册。卷首用罗马数字，正文从第 1 页起算。电子版可点按目录页码、文献序号和文献后的绿色链接。
 **资料说明**　事件按公开记录发生或公布的时间叙述。引述历史材料时保留机构当时的名称。资料核对至 2026 年 12 月 12 日。
-**图文说明**　封面以展开的书页和地球表现全球协作。照片署名及许可见图旁与第 16 页，机构标识和产品名称的权利归各权利人所有。""")))
+**图文说明**　本书昵称“大榕书”。封面上，榕树的气根落地生根，托起枝头。照片署名及许可见图旁与第 16 页，机构标识和产品名称的权利归各权利人所有。""")))
 def pg(t,n):return a('#'+('p'+str(n) if isinstance(n,int) else n[0]),str(n) if isinstance(n,int) else n[1])
 def row(t,r='',c=''):return div('tocrow '+c,'<span>'+t+'</span><b>'+r+'</b>')
 def short(i):

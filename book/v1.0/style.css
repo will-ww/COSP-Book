@@ -186,3 +186,13 @@ a:focus-visible{outline:1mm solid #dca767}
 #p6 .numtitle span{font-size:12.45pt;white-space:nowrap}
 #p6 .learnchart{padding-bottom:2.3mm}
 #p6{--lh:1.7}
+
+/* 大榕书 · 扉页 */
+#title main{top:24mm}
+#title .bookmark-logo{display:block;width:39mm;height:auto;margin:0 auto}
+#title h1,#title .tag,#title .key{text-align:center}
+#title h1{margin:6mm 0 1.6mm}
+#title .tag{font:normal 15pt/1.25 var(--n);letter-spacing:.04em;color:var(--j)}
+#title .key{margin:3.5mm 0 0;font:500 12pt/1.4 var(--f);letter-spacing:.16em;color:var(--r)}
+#title .edlogo{display:block;width:124.43mm;margin:9mm auto 0}
+#title .edition{margin-top:11mm}

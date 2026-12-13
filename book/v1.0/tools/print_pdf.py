@@ -11,7 +11,7 @@ def render(which,save):
  pg.goto(target.as_uri(),wait_until='load',timeout=100000)
  pg.emulate_media(media='print')
  if book:
-  pg.evaluate(r'''() => { for (const im of document.images) {const u=im.getAttribute('src'); if(/^art\/(cover|institutions|adoption|oniro|camera|linux)\.png$/.test(u)){im.src=u.replace('art/','art/editable/').replace('.png','.svg')}}}''')
+  pg.evaluate(r'''() => { for (const im of document.images) {const u=im.getAttribute('src'); if(/^art\/(cover|cosp-mark|institutions|adoption|oniro|camera|linux)\.png$/.test(u)){im.src=u.replace('art/','art/editable/').replace('.png','.svg')}}}''')
  pg.evaluate('document.fonts.ready')
  pg.evaluate('Promise.all([...document.images].map(i=>i.decode()))')
  marks=pg.eval_on_selector_all('section',"""els=>els.map(s=>{

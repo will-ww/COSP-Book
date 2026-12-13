@@ -4,6 +4,8 @@
 
 这里保存五篇十五章的编写规划和首章的可重建样书。纸本用印刷页码引用，批注稿保留对照页。样书可用于试读和打样。后续章节沿用写作原则、术语衔接与证据标准，篇幅按内容需要决定。
 
+封面与扉页采用[大榕书 · 榕下共读](../../brand/README.md)视觉方案。书稿仍为 v1.0，目录、教学手册和反馈表继续沿用原页码。
+
 ## 阅读和使用
 
 - [卷首与第一章](卷首与第一章.md)适合在 GitHub 直接阅读。也可以下载本目录后离线打开 `index.html`。为保证本地阅读，保留 `art/` 和 `style.css` 的相对位置。
@@ -27,11 +29,12 @@
 
 ## 构建与自检
 
-在本目录下执行。使用 Python 3.11 或更新版本、Noto Serif CJK SC、Noto Sans CJK SC、Liberation Sans 和 Liberation Serif。命令适用于装有对应字体的 Linux 环境。已有 Chromium 时可用环境变量 `CHROMIUM` 指定可执行文件。
+在本目录下执行。使用 Python 3.11 或更新版本、Noto Serif CJK SC、Noto Sans CJK SC、Liberation Sans 和 Liberation Serif。命令适用于装有对应字体的 Linux 环境。重建封面需要 Inkscape。已有 Chromium 时可用环境变量 `CHROMIUM` 指定可执行文件。
 
 ```sh
 python -m pip install -r requirements.txt
 python -m playwright install chromium
+python tools/cover.py
 python tools/book.py
 python tools/plan.py
 python tools/extract.py
@@ -44,7 +47,7 @@ python tools/audit.py
 
 ## 生成印前文件
 
-已附可编辑矢量原图与两款尺寸的封一。改封面时先修改 `tools/cover.py` 再运行 `python tools/cover.py`，以 Inkscape 重建 SVG 和 PNG。其他图版改动后同步更新同名预览图。生成阅读稿并核好页序后，在装有 Inkscape、Poppler 的 pdftocairo 和 pikepdf 的环境中执行以下命令。
+封一提供成品和带出血两个尺寸。书名、标志和书印可分别编辑，榕树插画是内嵌 PNG。修改时请使用[源图与生成程序](../../brand/README.md#编辑与检查)，保留 `art/banyan.png` 与 `art/editable/` 的相对位置。封面更新后先用 Inkscape 和上面的命令重建，再在仓库根目录执行 `python tools/sync.py` 和 `python tools/check_brand.py`。其他图版改动后同步更新同名预览图。生成阅读稿并核好页序后，在装有 Inkscape、Poppler 的 pdftocairo 和 pikepdf 的环境中执行以下命令。
 
 ```sh
 python -m pip install pikepdf

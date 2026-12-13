@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="55mm" height="168mm" viewBox="0 0 550 1680" role="img">
+<title>大榕书 · 共读书签背面</title>
+<rect width="550" height="1680" fill="#FAF8F1"/>
+<g transform="translate(55 68) scale(0.7)"><g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="canopy">
+      <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#103B33"/>
+      <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#103B33"/>
+      <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#103B33"/>
+      <g transform="translate(128 0) scale(-1 1)">
+        <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#B13424"/>
+        <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#103B33"/>
+        <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#103B33"/>
+      </g>
+    </g><path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M64 88 C56 81 44 78 32 77 C19 76 13 76 6 77 L6 69 Q15 68 22 68 C23 63 23 59 23 57 C27 56 30 54 32 52 C31.5 58 31.5 63.5 32.5 68.3 Q47 69 56 75 C55 59 49 50 37.5 43 Q53 43 60 51 L60 38 L68 38 L68 51 Q75 43 90.5 43 C79 50 73 59 72 75 Q81 69 95.5 68.3 C96.5 63.5 96.5 58 96 52 C98 54 101 56 105 57 C105 59 105 63 106 68 Q113 68 122 69 L122 77 C115 76 109 76 96 77 C84 78 72 81 64 88Z" fill="#103B33" id="pillars"/><path xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" d="M2 82 Q42 78 64 93 Q86 78 126 82 L126 91 Q84 88 64 104 Q44 88 2 91Z" fill="#103B33" id="open-pages"/></g>
+<g transform="translate(436 56) scale(0.54)"><g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-label="大榕书">
+      <rect x="4" y="4" width="92" height="256" rx="6" stroke="#B13424" fill="none" stroke-width="5"/>
+      <path d="M584 829 416 845C416 741 417 641 410 547H39L46 519H408C386 291 308 93 29 -75L38 -90C401 51 501 254 532 492C560 292 635 50 866 -91C877 -22 914 14 975 25L977 37C698 150 581 333 546 519H941C954 519 965 524 968 534C919 579 836 639 836 639L763 547H538C545 628 546 713 548 801C572 804 581 814 584 829Z" fill="#B13424" transform="translate(13.920 79.389) scale(0.0717300 -0.0726496)"/>
+      <path d="M571 849 563 843C591 814 618 764 621 720C721 646 823 837 571 849ZM666 583 538 647C514 574 457 473 389 410L398 399C494 438 579 506 629 570C652 567 661 573 666 583ZM685 430C713 381 748 334 788 293L744 247H572L505 273C577 321 639 377 685 430ZM559 -52V-14H751V-76H770C805 -76 859 -55 860 -48V212C868 214 875 217 878 220L915 199C920 239 943 271 981 295L984 309C889 331 768 380 704 452L705 453C734 452 747 459 753 471L620 540C573 436 451 278 330 192L339 183C378 198 415 217 451 238V-85H471C525 -85 559 -60 559 -52ZM559 219H751V15H559ZM308 676 264 610V808C291 812 299 821 301 836L155 850V605H32L40 577H148C126 427 83 272 11 157L24 145C76 196 119 252 155 314V-91H177C218 -91 264 -66 264 -55V459C284 419 300 370 302 327C375 258 464 408 264 497V577H368H374C398 528 506 537 486 674H835L817 589C785 606 744 621 692 632L683 624C737 574 807 492 834 426C913 382 964 495 838 576C872 599 917 632 944 653C965 654 975 656 982 665L886 758L830 702H480C476 719 470 738 462 759L450 760C443 708 420 669 390 650C381 638 375 626 371 616Z" fill="#B13424" transform="translate(15.231 159.424) scale(0.0698869 -0.0722635)"/>
+      <path d="M675 812 667 805C728 760 803 684 838 617C966 562 1018 805 675 812ZM543 833 384 848V626H124L133 598H384V375H52L61 346H384V-88H409C455 -88 510 -57 510 -44V346H798C792 209 781 127 762 109C755 103 747 101 731 101C711 101 641 105 600 108L599 96C642 88 679 73 697 55C714 38 718 9 718 -25C778 -25 817 -14 847 9C895 45 912 139 920 327C941 329 952 336 960 344L851 434L788 375H765L780 582C799 585 808 589 815 597L703 681L656 626H510V807C534 811 541 820 543 833ZM510 375V598H663L647 375Z" fill="#B13424" transform="translate(12.106 239.607) scale(0.0748899 -0.0726496)"/>
+    </g></g>
+<text x="53" y="313" font-family="Noto Serif CJK SC" font-weight="700" text-anchor="start" font-size="77" letter-spacing="1" fill="#103B33">我来添一叶</text>
+<text x="57" y="427" font-family="Noto Serif CJK SC" font-weight="700" text-anchor="start" font-size="41" letter-spacing="0" fill="#103B33">哪句话最难懂？</text>
+<text x="57" y="497" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start" font-size="34" letter-spacing="0" fill="#103B33">记下页码，试着换个说法。</text>
+<path d="M57 577H493 M119 703H254" stroke="#709586" stroke-width="2"/>
+<text x="55" y="700" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start" font-size="39" letter-spacing="0" fill="#103B33">第</text>
+<text x="277" y="700" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start" font-size="39" letter-spacing="0" fill="#103B33">页</text>
+<text x="57" y="850" font-family="Noto Serif CJK SC" font-weight="700" text-anchor="start" font-size="40" letter-spacing="0" fill="#B13424">原句</text>
+<text x="57" y="1150" font-family="Noto Serif CJK SC" font-weight="700" text-anchor="start" font-size="40" letter-spacing="0" fill="#B13424">我的改法</text>
+<path d="M57 943H493" stroke="#93ABA3" stroke-width="1.8"/>
+<path d="M57 1035H493" stroke="#93ABA3" stroke-width="1.8"/>
+<path d="M57 1243H493" stroke="#93ABA3" stroke-width="1.8"/>
+<path d="M57 1335H493" stroke="#93ABA3" stroke-width="1.8"/>
+<path d="M57 1427H493" stroke="#93ABA3" stroke-width="1.8"/>
+<text x="275" y="1575" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="middle" font-size="28" letter-spacing="0" fill="#103B33">与同伴交换，读一读彼此的改法。</text>
+</svg>

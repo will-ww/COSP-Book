@@ -203,7 +203,8 @@ class Book:
         pf.line_spacing=1.;pf.space_before=Pt(0 if cover else 3);pf.space_after=Pt(0 if cover else 2);pf.keep_with_next=caption
         wi=min(WIDTH-.8,ratio*(248 if cover else (73 if f.suffix.lower() in ('.jpg','.jpeg') else 82)))
         if 'cosp-openatom' in f.stem:wi=94
-        if f.stem=='institutions':wi=134
+        if f.stem=='cosp-mark':wi=40
+        if f.stem=='institutions':wi=124.43
         if size:wi=size
         sh=p.add_run().add_picture(str(f),width=Mm(wi));sh._inline.docPr.set('descr',z.get('alt',''))
         return p
@@ -520,7 +521,7 @@ class Book:
         if self.ident=='title':
             if name in ['h1'] or cls & {'key','tag'}:p.alignment=PA.CENTER
             if 'tag' in cls:
-                pf.space_before=Pt(46)
+                pf.space_before=Pt(0)
                 for r in p.runs:
                     r.font.name='Liberation Sans'
                     rf=r._r.get_or_add_rPr().rFonts

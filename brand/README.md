@@ -1,16 +1,66 @@
-# COSP 视觉与印前规范 · v1.0
+# 大榕书 · 榕下共读
 
-[封一](templates/01-cover.svg) · [出血版](templates/cover-bleed.svg) · [半扉](templates/half-title.svg) · [双标识](templates/institutions.svg) · [六张样页](preview.jpg)
+《开源通识读本》采用 A 版「榕下共读」。2026 年 12 月 13 日更新。昵称“大榕书”取“大榕树”的谐音，正式书名、英文名和副题保持不变。
 
-## 识别层次
+[![米白底上，书页化作树干，两人在榕树下读书。右下角盖有大榕书朱印。](applications/share.png)](applications/share.png)
 
-封面从上到下呈现 COSP 标志、中文书名、英文名、副题、插图与机构署名。书页和地球用连续曲线绘制，朱红节点标示协作关系。封面不放章内提问、技术标签、宣传语或编写角色标签。英文名为 China’s Open Source Primer。副题为“全球视野下的中国开源之路”。
+[查看封面](cover.jpg) · [下载封一母版](templates/01-cover.svg) · [四边出血版](templates/cover-bleed.svg) · [半扉](templates/half-title.svg) · [六张样页](preview.jpg)
 
-开放原子国际开源基金会居左，原始画幅宽 78.4 毫米。奇点智能研究院居右，原始画幅宽 46.8 毫米。两标保留各自的中英文全称、字形、比例和颜色，分隔线两侧留空。组合在封面下沿上方居中，宽 142.7 毫米。扉页用文字标明牵头单位与参与单位。以上是本书的排版规格，不能替代机构的通用品牌规范。
+## 从一棵树到六个问题
 
-- [开放原子原标](partners/openatom.svg)与[奇点智能研究院原标](partners/singularity.svg)沿用 COSD 的矢量文件。使用范围见[图版说明](../book/v1.0/rights/使用说明.md)。
-- [COSP 标志](identity/mark.svg)另有[单色](identity/mark-mono.svg)和[反白](identity/mark-reverse.svg)版本。机构标识和书籍标志分开使用。
-- 更新请改[封面生成程序](../book/v1.0/tools/cover.py)和原始图稿，经重建、比对后再同步到本目录。避免在两处分别更改同一部件。
+榕树垂下气根，落地后又能承托枝条。读者也可以从改好一句说明开始，逐渐承担维护工作。封面树下的两个人、书页间的树干和枝头的一片朱红新叶，讲的是同一个故事。
+
+标志把树冠收成六片叶。它们代表读者走进开源时常问的六个问题。这六问用于阅读导引，章节仍按五篇十五章组织。
+
+| 开放成果与许可 | 参与协作 | 持续维护与公共价值 |
+| --- | --- | --- |
+| 能拿到什么？ | 谁在一起做？ | 怎样长久运转？ |
+| 可以怎样用？ | 改动怎样被采纳？ | 谁从中受益？ |
+
+## 标志与书印
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="identity/mark-dark.png">
+  <img src="identity/mark.png" width="310" alt="六叶榕树、打开的书与 COSP 横式组合">
+</picture>
+
+| 应用 | 文件 | 用法 |
+| --- | --- | --- |
+| 书籍与课件 | [横标 SVG](identity/mark.svg) · [透明 PNG](identity/mark.png) · [中英组合](identity/lockup.svg) · [中英 PNG](identity/lockup.png) | 首次出现时带上正式书名。中英组合的文字可编辑。 |
+| 书脊、章节、头像 | [独立图形](identity/symbol.svg) · [透明 PNG](identity/symbol.png) · [深底图形](identity/symbol-dark.svg) | 保留两侧支柱根、翻开的书和六叶树冠。 |
+| 反白与单色 | [单色横标](identity/mark-mono.svg) · [反白横标](identity/mark-reverse.svg) · [单色图形](identity/symbol-mono.svg) · [反白图形](identity/symbol-reverse.svg) | 用于单色印刷或深色底面。 |
+| 深色屏幕 | [深底横标 SVG](identity/mark-dark.svg) · [深底 PNG](identity/mark-dark.png) | 米白字标配橙红新叶。 |
+| 浏览器页签 | [微型图标 SVG](identity/icon.svg) · [PNG](identity/icon.png) | 16 至 32 像素时使用简化的四叶轮廓。 |
+| 书印 | [朱文](identity/seal.svg) · [白文](identity/seal-inverse.svg) | 竖排“大榕书”，放在插画右下留白处，保留原字形。 |
+
+墨绿 `#103B33` 用于树干与字标，朱红 `#B13424` 用于一片新叶和书印，米白 `#FAF8F1` 用于封面与书签。标志须等比缩放，四周至少留出一片顶叶的高度。深色底上使用浅色字标，避免在树冠等细节密集处叠字。
+
+## 我来添一叶
+
+<a href="applications/bookmark-front.svg"><img src="applications/bookmark-front.png" width="176" alt="书签正面，榕下共读和大榕书题字"></a>
+<a href="applications/bookmark-back.svg"><img src="applications/bookmark-back.png" width="176" alt="书签背面，记下页码、原句和我的改法"></a>
+
+共读时，每人挑一句需要反复阅读的话，写下页码和自己的改法。把书签递给同伴，听听对方如何理解，再把更清晰的说法交给编写组。教师可用[试读反馈表](../book/v1.0/试读反馈.csv)归集意见。
+
+- 书签成品为 55 × 168 毫米。[正面 SVG](applications/bookmark-front.svg)与[背面 SVG](applications/bookmark-back.svg)等大，按原尺寸双面打样。
+- [横版分享图](applications/share.png)为 1200 × 630 像素，适合课程通知、读书会和文章分享。传播语为“乘凉的人，也能撑起一片树荫。”
+
+## 封面与署名
+
+封面从上到下依次为 COSP 横标、中文书名、英文名、副题、榕下共读插画与机构署名。英文名为 China’s Open Source Primer，副题为“全球视野下的中国开源之路”。宣传语留在书签和分享图上。
+
+[开放原子国际开源基金会](partners/openatom.svg)居左，[奇点智能研究院](partners/singularity.svg)居右。[双标组合](templates/institutions.svg)原画幅为 1427 × 134，封面缩放至 87.2%，整体宽约 124.43 毫米。保持两家机构的标识原色、比例、中英文全称及分隔线。扉页列明牵头单位和参与单位。图版来源见[使用说明](../book/v1.0/rights/使用说明.md)。
+
+## 编辑与检查
+
+- 封面、出血版和半扉由[封面程序](../book/v1.0/tools/cover.py)生成。编辑[横标原稿](../book/v1.0/art/editable/cosp-mark.svg)、[书印](../book/v1.0/art/editable/cosp-seal.svg)、[白文书印](../book/v1.0/art/editable/cosp-seal-inverse.svg)和[微型图标](../book/v1.0/art/editable/cosp-icon.svg)后再同步。书签、分享图和标志变体由[配套程序](../tools/brand.py)生成。
+- [插画原稿](../book/v1.0/art/banyan.png)为 AI 生成的透明 PNG，1536 × 1024 像素。按封面宽 173.7 毫米放置时约为 225 ppi。若印厂要求 300 ppi，需换用同构图、更高原生分辨率的原稿，或另作矢量刻绘。封一和书签 SVG 内嵌原画，可离线使用。
+- 在[书稿目录](../book/v1.0/README.md)完成重建后，回到仓库根目录运行下列命令。只更新矢量模板和索引可用 `python tools/sync.py --no-preview`，公开预览需在完整构建后刷新。
+
+```sh
+python tools/sync.py
+python tools/check_brand.py
+```
 
 ## 中文排版
 

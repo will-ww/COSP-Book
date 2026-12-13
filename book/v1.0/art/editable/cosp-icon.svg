@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="136px" height="136px" viewBox="0 0 136 136">
+  <title>大榕书 · 小尺寸专用</title>
+  <g transform="translate(4 17) scale(1)">
+    <path d="M60 35Q28 35 28 3 Q59 2 60 35Z" fill="#103B33"/>
+    <path d="M68 35Q100 35 100 3 Q69 2 68 35Z" fill="#B13424"/>
+    <path d="M43 42 Q22 23 0 50 Q22 61 43 42ZM85 42Q106 23 128 50Q106 61 85 42Z" fill="#103B33"/>
+    <path d="M8 70 Q34 68 56 78 Q56 58 41 49 Q54 49 64 56 Q74 49 87 49 Q72 58 72 78 Q94 68 120 70 L120 84 Q84 83 64 99 Q44 83 8 84Z" fill="#103B33"/>
+  </g>
+</svg>

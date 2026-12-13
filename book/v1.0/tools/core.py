@@ -35,7 +35,7 @@ def tbl(num,title,heads,rows,ws=None,cls=''):
  return x+f'<table class="{cls}">'+cols+'<thead>'+row(heads,'th')+'</thead><tbody>'+''.join(row(r,'td') for r in rows)+'</tbody></table>'
 def section(ident,title,top,side,foot,num,s,cls='',sty='',lv=1):
  return f'<section id="{ident}" class="{cls}" data-title="{title}" data-lv="{lv}" style="{sty}">'+(f'<header><b>{top}</b><span>{side}</span></header>' if top else '')+'<main>'+s+'</main>'+(f'<footer><span>{foot}</span><b>{num}</b></footer>' if foot else '')+'</section>\n'
-def document(t,body,other=''):return '<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+t+'</title><link rel="stylesheet" href="style.css"><style>'+other+'</style></head><body>'+body+'</body></html>'
+def document(t,body,other=''):return '<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+t+'</title><link rel="icon" type="image/svg+xml" href="art/editable/cosp-icon.svg"><link rel="stylesheet" href="style.css"><style>'+other+'</style></head><body>'+body+'</body></html>'
 parts=[
 ('认识开源','谁有权改进软件，谁来决定共同版本？'),
 ('产业与市场','企业在哪些环节合作，又靠什么竞争？'),

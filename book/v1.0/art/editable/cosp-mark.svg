@@ -1,66 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="236" height="68" viewBox="0 0 236 68" role="img" aria-labelledby="title desc">
-  <title id="title">COSP · 读本字标</title>
-  <desc id="desc">四个矢量字母，O 的顶部留有斜向开口。</desc>
-  <style id="cosp-style">
-/* COSP v0.3 – editable book masters. Institutional artwork retains its own colors. */
-.jade { fill: #153E37; }
-.white { fill: #FFFFFF; }
-.paper { fill: #FAF8F0; }
-.ink { fill: #142D29; }
-.leaf { fill: #286458; }
-.muted { fill: #4B5F57; }
-.verm { fill: #A6422E; }
-.mint { fill: #CEE9D9; }
-.faint { fill: #EAF4EA; }
-.sand { fill: #F6E9CC; }
-.gold { fill: #F6C275; }
-.salmon { fill: #F0A188; }
-.stroke-paper { stroke: #FAF8F0; }
-.stroke-white { stroke: #FFFFFF; }
-.stroke-ink { stroke: #142D29; }
-.stroke-jade { stroke: #153E37; }
-.teal { fill: #286458; }
-.stroke-teal { stroke: #286458; }
-.line { fill: #A8BAB1; }
-.stroke-line { stroke: #A8BAB1; }
-.stroke-mint { stroke: #CEE9D9; }
-.light { fill: #EAF4EA; }
-.stroke-light { stroke: #EAF4EA; }
-.orange { fill: #F6C275; }
-.stroke-orange { stroke: #F6C275; }
-.pale { fill: #F6E9CC; }
-.stroke-pale { stroke: #F6E9CC; }
-.cinn { fill: #A6422E; }
-.stroke-cinn { stroke: #A6422E; }
-.coral { fill: #F0A188; }
-.stroke-coral { stroke: #F0A188; }
-.gray { fill: #4B5F57; }
-.stroke-gray { stroke: #4B5F57; }
-.metal { fill: #819C91; }
-.stroke-metal { stroke: #819C91; }
-.cream { fill: #F4F1E4; }
-.stroke-cream { stroke: #F4F1E4; }
-.board { fill: #41796A; }
-.stroke-board { stroke: #41796A; }
-.wire { fill: none; stroke: #286458; }
-.rule { fill: none; stroke: #A8BAB1; }
-.wirelight { fill: none; stroke: #CEE9D9; }
-.wirepaper { fill: none; stroke: #FAF8F0; }
-.wiregold { fill: none; stroke: #F6C275; }
-.wireverm { fill: none; stroke: #A6422E; }
-.han { font-family: Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif; }
-.sans { font-family: Inter, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif; }
-.serif { font-family: Playfair Display, Noto Serif CJK SC, Source Han Serif SC, Songti SC, SimSun, serif; }
-.latin { font-family: Inter, IBM Plex Sans, Arial, sans-serif; }
-.display { font-family: "Playfair Display", Georgia, "Noto Serif CJK SC", serif; }
-.bold { font-weight: 700; }
-.medium { font-weight: 500; }
-.heavy { font-weight: 800; }
-</style>
-  <g transform="translate(4 4) scale(1)">
-    <path d="M53.1 11.2C47.4 4.2 39.2 1 28.5 1 12.7 1 1 13.4 1 30s11.3 29 27.7 29c11.3 0 19.7-4.7 25-12.5L42.9 39c-3.3 4.7-7.8 7.5-13.8 7.5-8.1 0-14-6.7-14-16.8 0-9.6 6-16.3 14.4-16.3 5.3 0 9.8 2.2 13.2 6.7z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
-    <path d="M95.3 1.65C108.8 4.1 118.5 15.6 118.5 30c0 16.2-12.5 29-29 29s-29-12.5-29-29C60.5 14.6 71.5 2.2 86.7 1.15l-4.6 14.55c-4.5 2.8-7.4 8-7.4 14.3 0 9.2 6 16.5 14.8 16.5s14.9-7.1 14.9-16.5c0-9.1-6-16.4-14.9-16.4h-.3z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
-    <path d="M169.4 9.1C163.4 3.7 155.8 1 147.3 1c-13.3 0-22.2 7.1-22.2 18.1 0 9.4 7.5 14.1 18.3 16.6l6.3 1.5c4.8 1.2 7 2.6 7 5.4 0 3.1-3.4 4.9-8.4 4.9-6.6 0-12.5-2.5-17.5-7.2l-8.9 9.1c6.7 6.4 15.9 9.7 26 9.7 15.2 0 23.3-7.8 23.3-18.4 0-9.5-7-14.4-18.4-17.2l-6.4-1.5c-4.5-1-6.9-2.3-6.9-4.9 0-2.9 2.9-4.7 7.4-4.7 5.3 0 10.2 1.8 14.2 5.2z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
-    <path d="M180 2.5h24.8c13.5 0 22.5 7.6 22.5 19.1 0 11.8-8.8 19.6-22.7 19.6h-10.8v16.5H180zm13.8 12v14.8h10.3c5.9 0 9.4-2.7 9.4-7.4s-3.5-7.4-9.4-7.4z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="401px" height="124px" viewBox="0 0 401 124">
+  <title>大榕书 · COSP 横式组合</title>
+  <g transform="translate(10 8) scale(1)">
+    <g id="canopy">
+      <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#103B33"/>
+      <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#103B33"/>
+      <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#103B33"/>
+      <g transform="translate(128 0) scale(-1 1)">
+        <path d="M60.5 33 C43 31 35 21 35 4 C51 5 60.5 14 60.5 33Z" fill="#B13424"/>
+        <path d="M49.5 37.5 C35 42 18.5 36 11 20 C26 16 38 22 49.5 37.5Z" fill="#103B33"/>
+        <path d="M37 45 C27 57 13 60 0 54 C8 41 21 39 37 45Z" fill="#103B33"/>
+      </g>
+    </g>
+    <path d="M64 88 C56 81 44 78 32 77 C19 76 13 76 6 77 L6 69 Q15 68 22 68 C23 63 23 59 23 57 C27 56 30 54 32 52 C31.5 58 31.5 63.5 32.5 68.3 Q47 69 56 75 C55 59 49 50 37.5 43 Q53 43 60 51 L60 38 L68 38 L68 51 Q75 43 90.5 43 C79 50 73 59 72 75 Q81 69 95.5 68.3 C96.5 63.5 96.5 58 96 52 C98 54 101 56 105 57 C105 59 105 63 106 68 Q113 68 122 69 L122 77 C115 76 109 76 96 77 C84 78 72 81 64 88Z" fill="#103B33" id="pillars"/>
+    <path d="M2 82 Q42 78 64 93 Q86 78 126 82 L126 91 Q84 88 64 104 Q44 88 2 91Z" fill="#103B33" id="open-pages"/>
+    <g transform="translate(150 25) scale(1.02)">
+      <g xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" transform="translate(-1 -1)" fill="#103B33">
+        <path d="M53.1 11.2C47.4 4.2 39.2 1 28.5 1 12.7 1 1 13.4 1 30s11.3 29 27.7 29c11.3 0 19.7-4.7 25-12.5L42.9 39c-3.3 4.7-7.8 7.5-13.8 7.5-8.1 0-14-6.7-14-16.8 0-9.6 6-16.3 14.4-16.3 5.3 0 9.8 2.2 13.2 6.7z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+        <path d="M95.3 1.65C108.8 4.1 118.5 15.6 118.5 30c0 16.2-12.5 29-29 29s-29-12.5-29-29C60.5 14.6 71.5 2.2 86.7 1.15l-4.6 14.55c-4.5 2.8-7.4 8-7.4 14.3 0 9.2 6 16.5 14.8 16.5s14.9-7.1 14.9-16.5c0-9.1-6-16.4-14.9-16.4h-.3z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+        <path d="M169.4 9.1C163.4 3.7 155.8 1 147.3 1c-13.3 0-22.2 7.1-22.2 18.1 0 9.4 7.5 14.1 18.3 16.6l6.3 1.5c4.8 1.2 7 2.6 7 5.4 0 3.1-3.4 4.9-8.4 4.9-6.6 0-12.5-2.5-17.5-7.2l-8.9 9.1c6.7 6.4 15.9 9.7 26 9.7 15.2 0 23.3-7.8 23.3-18.4 0-9.5-7-14.4-18.4-17.2l-6.4-1.5c-4.5-1-6.9-2.3-6.9-4.9 0-2.9 2.9-4.7 7.4-4.7 5.3 0 10.2 1.8 14.2 5.2z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+        <path d="M180 2.5h24.8c13.5 0 22.5 7.6 22.5 19.1 0 11.8-8.8 19.6-22.7 19.6h-10.8v16.5H180zm13.8 12v14.8h10.3c5.9 0 9.4-2.7 9.4-7.4s-3.5-7.4-9.4-7.4z" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" class="jade"/>
+      </g>
+    </g>
   </g>
 </svg>
