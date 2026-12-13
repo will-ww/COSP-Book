@@ -4,25 +4,27 @@
 
 [![大榕书开源游学记，七幅场景从榕荫书屋、平板和服务器，到投票信箱、邮路、热气球和集装箱船。](Cards/00-Gallery.png)](Cards/00-Gallery.png)
 
-[教材插图索引](教材插图索引.csv) · [课堂讨论参考与图版来源](使用说明与资料来源.md) · [基金会与项目总图](Cards/08-Overview.png) · [返回角色页](../README.md)
+[原版教材插图索引（旧章号）](教材插图索引.csv) · [课堂讨论参考与图版来源](使用说明与资料来源.md) · [基金会与项目总图](Cards/08-Overview.png) · [返回角色页](../README.md)
 
 ## 按章节选图
 
+下表按 [v3.0 编写基线](../../../book/v3.0/README.md)和[六篇二十章目录](../../../docs/outline.md)列出选图建议。原版索引、教学卡和离线课件保留旧章号，供回查。
+
 正文可以选一幅插图，接在原有的案例或讨论题后。课上可以先展示插图，请学生猜一猜两位伙伴在做什么，再打开教学卡，任选“小白问”“小榕说”“我来添一叶”中的一项展开。
 
-| 站次与对象 | 适用位置 | 教学卡 | 插图 |
+| 站次与对象 | v3.0 建议小节 | 教学卡 | 插图 |
 | --- | --- | --- | --- |
-| 01　开放原子国际开源基金会 | 第 8 章 · 项目评审 | [项目也会毕业吗？](Cards/01-OpenAtom.png) | [透明 PNG](PNG/01-OpenAtom.png) · [分层 SVG](SVG/01-OpenAtom.svg) |
-| 02　开源鸿蒙 OpenHarmony | 第 1 章 · 终端适配 | [换块小屏，书签怎么用？](Cards/02-OpenHarmony.png) | [透明 PNG](PNG/02-OpenHarmony.png) · [分层 SVG](SVG/02-OpenHarmony.svg) |
-| 03　开源欧拉 openEuler | 第 6 章 · 兼容性验证 | [换台服务器，还能用吗？](Cards/03-openEuler.png) | [透明 PNG](PNG/03-openEuler.png) · [分层 SVG](SVG/03-openEuler.svg) |
-| 04　Apache 软件基金会 | 第 7 章 · 发布表决 | [三封赞成信，够了吗？](Cards/04-Apache.png) | [透明 PNG](PNG/04-Apache.png) · [分层 SVG](SVG/04-Apache.svg) |
-| 05　Apache SkyWalking | 第 3 章 · 链路追踪 | [这封信慢在哪一站？](Cards/05-SkyWalking.png) | [透明 PNG](PNG/05-SkyWalking.png) · [分层 SVG](SVG/05-SkyWalking.svg) |
-| 06　云原生计算基金会 CNCF | 第 8 章 · 项目成长 | [项目是怎样长大的？](Cards/06-CNCF.png) | [透明 PNG](PNG/06-CNCF.png) · [分层 SVG](SVG/06-CNCF.svg) |
-| 07　Kubernetes | 第 5.3 节 · 副本管理 | [少了一箱，谁来补上？](Cards/07-Kubernetes.png) | [透明 PNG](PNG/07-Kubernetes.png) · [分层 SVG](SVG/07-Kubernetes.svg) |
+| 01　开放原子国际开源基金会 | 13.3　项目孵化与全生命周期管理 | [项目也会毕业吗？](Cards/01-OpenAtom.png) | [透明 PNG](PNG/01-OpenAtom.png) · [分层 SVG](SVG/01-OpenAtom.svg) |
+| 02　开源鸿蒙 OpenHarmony | 1.1　软件、模型与数据成为产业基础能力 | [换块小屏，书签怎么用？](Cards/02-OpenHarmony.png) | [透明 PNG](PNG/02-OpenHarmony.png) · [分层 SVG](SVG/02-OpenHarmony.svg) |
+| 03　开源欧拉 openEuler | 7.1　操作系统与基础软件 | [换台服务器，还能用吗？](Cards/03-openEuler.png) | [透明 PNG](PNG/03-openEuler.png) · [分层 SVG](SVG/03-openEuler.svg) |
+| 04　Apache 软件基金会 | 9.4　版本、发布、质量与长期维护 | [三封赞成信，够了吗？](Cards/04-Apache.png) | [透明 PNG](PNG/04-Apache.png) · [分层 SVG](SVG/04-Apache.svg) |
+| 05　Apache SkyWalking | 7.2　数据库、中间件与云平台 | [这封信慢在哪一站？](Cards/05-SkyWalking.png) | [透明 PNG](PNG/05-SkyWalking.png) · [分层 SVG](SVG/05-SkyWalking.svg) |
+| 06　云原生计算基金会 CNCF | 11.6　项目准入、孵化、毕业与归档 | [项目是怎样长大的？](Cards/06-CNCF.png) | [透明 PNG](PNG/06-CNCF.png) · [分层 SVG](SVG/06-CNCF.svg) |
+| 07　Kubernetes | 7.2　数据库、中间件与云平台 | [少了一箱，谁来补上？](Cards/07-Kubernetes.png) | [透明 PNG](PNG/07-Kubernetes.png) · [分层 SVG](SVG/07-Kubernetes.svg) |
 
 ## 三组关系图
 
-可以先看左侧的基金会名称，再看右侧项目解决的问题。箭头上是该基金会使用的项目称谓，下方年份标记项目毕业或成为顶级项目的时间。
+第 11.6 节可用三组图比较项目成长路径，第 13.3 节可单看开放原子的项目评审。先看左侧的基金会名称，再看右侧项目解决的问题。箭头上是该基金会使用的项目称谓，下方年份标记项目毕业或成为顶级项目的时间。
 
 | 基金会与项目 | 横版插图 | 核对依据 |
 | --- | --- | --- |

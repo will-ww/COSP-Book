@@ -1,0 +1,4 @@
+# 生成 PDF 和 PNG 的依赖。系统另需 Pango、Noto Sans CJK SC、
+# Noto Serif CJK SC 和 Liberation Sans。查阅离线手册不需要 Python。
+WeasyPrint==70.0
+PyMuPDF==1.26.6
