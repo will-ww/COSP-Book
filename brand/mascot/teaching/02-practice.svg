@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="198mm" height="280mm" viewBox="0 0 1980 2800" role="img" aria-labelledby="practice-title practice-desc">
+  <title id="practice-title">小榕和小白的共读练习 · 我来添一叶</title>
+  <desc id="practice-desc">小榕捧开书，小白衔来红叶书签。练习单留出原句、疑问、改法和同伴反馈的书写位置，供读者整理试读意见。</desc>
+  <rect width="1980" height="2800" fill="#FFFFFF"/>
+  <g font-family="Noto Sans CJK SC, sans-serif" fill="#103B33">
+    <g id="header" font-size="32">
+      <text x="155" y="120" fill="#973725" font-weight="700" letter-spacing="3">共读练习</text>
+      <text x="353" y="120">榕下共读　／　读者反馈单</text>
+      <text x="1795" y="120" text-anchor="end">COSP　开源通识读本</text>
+      <path d="M155 157H1795" stroke="#96AFA1" stroke-width="3"/>
+    </g>
+    <g id="opening">
+      <image id="duo" x="1192" y="186" width="594" height="462" xlink:href="../Duo-COSP.svg"/>
+      <text x="155" y="300" font-size="39" letter-spacing="4" fill="#973725" font-weight="700">和源小榕、源小白一起</text>
+      <text x="148" y="452" font-family="Noto Serif CJK SC, serif" font-size="101" font-weight="700" letter-spacing="6">我来添一叶</text>
+      <text x="155" y="570" font-family="Noto Serif CJK SC, serif" font-size="49">哪句话读了两遍才明白？咱们一起改改。</text>
+    </g>
+    <g id="location">
+      <path d="M155 692H1795" stroke="#103B33" stroke-width="5"/>
+      <g fill="#475E54" font-size="35">
+        <text x="155" y="813">书稿版本</text>
+        <text x="675" y="813">印刷页码</text>
+        <text x="1134" y="813">所在章节或栏目</text>
+      </g>
+      <path d="M333 823H590 M855 823H1047 M1418 823H1795" stroke="#839D8E" stroke-width="2.5"/>
+    </g>
+    <g id="original">
+      <text x="155" y="991" font-family="Liberation Serif, serif" font-size="59" font-weight="700" fill="#973725">01</text>
+      <text x="276" y="986" font-size="46" font-weight="700">记下原句</text>
+      <text x="155" y="1073" font-family="Noto Serif CJK SC, serif" font-size="40" fill="#192C26">抄下这句话，圈出让你停下来的地方，在旁边写下疑问。</text>
+      <path d="M155 1213H1795 M155 1343H1795" stroke="#93AA9B" stroke-width="2.5"/>
+    </g>
+    <g id="revision">
+      <text x="155" y="1503" font-family="Liberation Serif, serif" font-size="59" font-weight="700" fill="#973725">02</text>
+      <text x="276" y="1498" font-size="46" font-weight="700">换一种说法</text>
+      <text x="155" y="1585" font-family="Noto Serif CJK SC, serif" font-size="40" fill="#192C26">试着把这句话说得更清楚。对照原句，检查有没有漏掉重要的条件。</text>
+      <path d="M155 1725H1795 M155 1855H1795" stroke="#93AA9B" stroke-width="2.5"/>
+    </g>
+    <g id="peer-feedback">
+      <text x="155" y="2015" font-family="Liberation Serif, serif" font-size="59" font-weight="700" fill="#973725">03</text>
+      <text x="276" y="2010" font-size="46" font-weight="700">请同伴试读</text>
+      <text x="155" y="2097" font-family="Noto Serif CJK SC, serif" font-size="40" fill="#192C26">请同伴只看改写后的句子，用自己的话讲一遍。记下你们理解不同的地方。</text>
+      <path d="M155 2237H1795 M155 2367H1795" stroke="#93AA9B" stroke-width="2.5"/>
+    </g>
+    <g id="handoff">
+      <text x="155" y="2532" font-size="37" fill="#18584D" font-weight="700">把改法带回书里</text>
+      <text x="473" y="2532" font-size="36" fill="#344F43">根据试读结果再改一遍。把页码、原句、疑问和建议一起交给编写组。</text>
+      <path d="M155 2620H1795" stroke="#96AFA1" stroke-width="2.5"/>
+      <text x="155" y="2701" font-size="30" fill="#475E54">试读反馈　github.com/will-ww/COSP-Book/issues</text>
+      <text x="1795" y="2701" font-size="30" fill="#475E54" text-anchor="end">大榕书　／　榕下共读</text>
+    </g>
+  </g>
+</svg>

@@ -8,7 +8,7 @@
 
 我们把这本书叫作 **大榕书**。榕树的气根从枝头垂下，扎进土里，渐渐也能托住树枝。一个初次使用开源软件的人，也可以从改正一句说明开始，成为项目的贡献者。
 
-[榕下共读 · 封面与标志](brand/README.md) · [源小榕 · 吉祥物素材](brand/mascot/README.md) · [我来添一叶 · 共读书签](brand/README.md#我来添一叶) · [横版分享图](brand/applications/share.png)
+[榕下共读 · 封面与标志](brand/README.md) · [源小白与源小榕 · 教材素材](brand/mascot/README.md) · [我来添一叶 · 共读书签](brand/README.md#我来添一叶) · [横版分享图](brand/applications/share.png)
 
 [翻阅卷首与第一章](book/v1.0/卷首与第一章.md) · [看六张样页](brand/preview.jpg) · [教师手册](book/v1.0/第一章教学与评审手册.md) · [离线阅读与排版](book/v1.0/README.md)
 

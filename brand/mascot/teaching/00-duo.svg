@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198mm" height="280mm" viewBox="0 0 1980 2800" role="img" aria-labelledby="title desc">
+<title id="title">榕下共读 · 双人组合与领扣</title>
+<desc id="desc">两套组合使用相同的角色和打开的书，领扣分别采用榕树与开放原子图形。</desc>
+<rect x="0" y="0" width="1980" height="2800" fill="#FFFFFF"/>
+<text x="165" y="126" font-family="Noto Sans CJK SC" font-weight="700" font-size="35" fill="#A93121" letter-spacing="4" text-anchor="start">双人组合　 /　 榕下共读</text>
+<text x="1815" y="126" font-family="Noto Sans CJK SC" font-weight="500" font-size="34" fill="#48665A" letter-spacing="2" text-anchor="end">大榕书　 /　 角色视觉手册</text>
+<rect x="165" y="167" width="1650" height="2.5" fill="#9AB5A6"/>
+<text x="154" y="384" font-family="Noto Serif CJK SC" font-weight="700" font-size="108" fill="#103B33" letter-spacing="1" text-anchor="start">小白带来问题，小榕翻开书</text>
+<image x="380" y="442" width="1224" height="952" xlink:href="../Duo-COSP.svg"/>
+<text x="988" y="1522" font-family="Noto Serif CJK SC" font-weight="700" font-size="62" fill="#103B33" letter-spacing="0" text-anchor="middle">“我改好了一句话，怎样让下一位读者看到？”</text>
+<text x="988" y="1635" font-family="Noto Sans CJK SC" font-weight="400" font-size="49" fill="#48665A" letter-spacing="0" text-anchor="middle">“咱们一起找找看，哪一份才是大家共用的版本。”</text>
+<rect x="165" y="1760" width="1650" height="5" fill="#103B33"/>
+<image x="160" y="1840" width="136" height="116" xlink:href="../../identity/symbol.svg"/>
+<text x="346" y="1928" font-family="Noto Serif CJK SC" font-weight="700" font-size="60" fill="#103B33" letter-spacing="1" text-anchor="start">日常教学版</text>
+<image x="1405" y="1934" width="432" height="336" xlink:href="../Duo-OpenAtom.svg"/>
+<text x="346" y="2030" font-family="Noto Sans CJK SC" font-weight="400" font-size="45" fill="#233E34" letter-spacing="0" text-anchor="start">课件、试读会和共读练习优先用榕树领扣。</text>
+<text x="346" y="2110" font-family="Noto Sans CJK SC" font-weight="400" font-size="45" fill="#233E34" letter-spacing="0" text-anchor="start">开篇用一次组合图，正文留给案例和证据。</text>
+<rect x="165" y="2200" width="1170" height="2" fill="#9AB5A6"/>
+<text x="164" y="2340" font-family="Noto Serif CJK SC" font-weight="700" font-size="55" fill="#A93121" letter-spacing="1" text-anchor="start">开放原子联名评审版</text>
+<text x="165" y="2467" font-family="Noto Sans CJK SC" font-weight="400" font-size="44" fill="#233E34" letter-spacing="0" text-anchor="start">保留标志的原色、比例和白底。对外联名使用前，建议与基金会确认。</text>
+<text x="1621" y="2359" font-family="Noto Sans CJK SC" font-weight="400" font-size="32" fill="#48665A" letter-spacing="0" text-anchor="middle">联名评审示意</text>
+<rect x="165" y="2625" width="1650" height="2.5" fill="#9AB5A6"/>
+<text x="165" y="2707" font-family="Noto Sans CJK SC" font-weight="400" font-size="34" fill="#48665A" letter-spacing="0" text-anchor="start">角色插图与机构署名分别排版。第 4、5 页可单独打印。</text>
+<text x="1815" y="2707" font-family="Noto Sans CJK SC" font-weight="500" font-size="34" fill="#48665A" letter-spacing="2" text-anchor="end">03   /   05</text>
+</svg>

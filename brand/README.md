@@ -35,13 +35,13 @@
 
 墨绿 `#103B33` 用于树干与字标，朱红 `#B13424` 用于一片新叶和书印，米白 `#FAF8F1` 用于封面与书签。标志须等比缩放，四周至少留出一片顶叶的高度。深色底上使用浅色字标，避免在树冠等细节密集处叠字。
 
-## 源小榕 · 大榕书的共读伙伴
+## 源小白与源小榕 · 大榕书的共读伙伴
 
-<a href="mascot/README.md"><img src="mascot/Xiaorong-COSP.png" width="176" alt="头戴六片榕叶、披着书页披风的源小榕，手捧大榕书，向读者招手。"></a>
+<a href="mascot/README.md"><img src="mascot/Duo-COSP.png" width="420" alt="小白衔着朱红书签站在书页上，小榕捧着翻开的书，低头听它提问。"></a>
 
-“我是源小榕，开源的源，大榕书的榕。哪句话最难懂？咱们一起改改。”
+小白替读者提问，小榕陪读者翻书找证据。小白衔回的红叶，也是读者写下改法的书签。教学场景优先用榕树领扣版，开放原子领扣版供联名评审。
 
-[吉祥物素材与用法](mascot/README.md) · [教学版透明图](mascot/Xiaorong-COSP.png) · [联名评审版矢量图](mascot/Xiaorong-OpenAtom.svg) · [课堂动作示意](mascot/proposal/classroom.png)
+[角色素材与用法](mascot/README.md) · [小白提问](mascot/Xiaobai-Ask.png) · [双人共读](mascot/Duo-COSP.png) · [提问样页](mascot/teaching/01-question.png) · [共读反馈单](mascot/teaching/02-practice.png)
 
 ## 我来添一叶
 

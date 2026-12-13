@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="198mm" height="280mm" viewBox="0 0 1980 2800" role="img" aria-labelledby="question-title question-desc">
+  <title id="question-title">源小白问 · 我改好了示例，下一位读者就能看到吗？</title>
+  <desc id="question-desc">《开源通识读本》教学示例。源小白引出开源鸿蒙文档项目的一次修改。读者对照修改内容、检查记录和处理结果，判断改动怎样进入共同版本。</desc>
+  <rect width="1980" height="2800" fill="#FFFFFF"/>
+  <g font-family="Noto Sans CJK SC, sans-serif" fill="#103B33">
+    <g id="header" font-size="32">
+      <text x="185" y="120" fill="#973725" font-weight="700" letter-spacing="3">教学示例</text>
+      <text x="383" y="120">第一章　1.2　一项修改怎样成为共同成果</text>
+      <text x="1825" y="120" text-anchor="end">COSP　开源通识读本</text>
+      <path d="M185 157H1825" stroke="#96AFA1" stroke-width="3"/>
+    </g>
+    <g id="opening">
+      <image id="xiaobai" x="182" y="228" width="430" height="387" xlink:href="../Xiaobai-Ask.svg"/>
+      <text x="700" y="298" font-size="39" letter-spacing="4" fill="#973725" font-weight="700">源小白问</text>
+      <g font-family="Noto Serif CJK SC, serif" font-size="83" font-weight="700">
+        <text x="693" y="442">我改好了示例，</text>
+        <text x="693" y="565">下一位读者就能看到吗？</text>
+      </g>
+    </g>
+    <g id="case">
+      <path d="M185 692H1825" stroke="#103B33" stroke-width="5"/>
+      <text x="185" y="787" font-size="46" font-weight="700">从一个出错的示例说起</text>
+      <g font-family="Noto Serif CJK SC, serif" font-size="40" fill="#192C26">
+        <text x="185" y="888">你照着文档里的示例读写文件，试了几次都出错。你逐行核对，找到了示例里的</text>
+        <text x="185" y="960">错误，在自己的电脑上改好了。可下一位读者下载的，还是项目里那份未改的文档。</text>
+        <text x="185" y="1032">要让这位读者少走弯路，你会把改法送到哪里？</text>
+      </g>
+    </g>
+    <g id="evidence">
+      <text x="185" y="1192" font-size="46" font-weight="700">在项目记录里找证据</text>
+      <text x="1825" y="1192" text-anchor="end" font-size="32" fill="#475E54">开源鸿蒙文档项目　／　开源实践 1.1</text>
+      <path d="M185 1242H1825" stroke="#18584D" stroke-width="4"/>
+      <path d="M185 1477H1825 M185 1712H1825 M185 1947H1825" stroke="#AFC2B6" stroke-width="2.5"/>
+      <g font-family="Liberation Serif, serif" font-size="59" font-weight="700" fill="#973725">
+        <text x="185" y="1353">01</text>
+        <text x="185" y="1588">02</text>
+        <text x="185" y="1823">03</text>
+      </g>
+      <g font-size="41" font-weight="700">
+        <text x="306" y="1348">改了哪里？</text>
+        <text x="306" y="1583">检查了什么？</text>
+        <text x="306" y="1818">项目采纳了吗？</text>
+      </g>
+      <g font-family="Noto Serif CJK SC, serif" font-size="40" fill="#192C26">
+        <text x="730" y="1348">陶金沛向项目提交了修订后的示例，还标出了哪些</text>
+        <text x="730" y="1420">旧写法已不再推荐使用。读者可以逐项对照改动。</text>
+        <text x="730" y="1583">他附的截图显示，示例通过了一项初步检查。</text>
+        <text x="730" y="1655">要了解谁核对过改动，还要看评审记录。</text>
+        <text x="730" y="1818">处理结果显示，项目已把修改收入共同版本。</text>
+        <text x="730" y="1890">后来读到这一版文档的人，就能用上改好的示例。</text>
+      </g>
+    </g>
+    <g id="discussion">
+      <rect x="185" y="2062" width="1640" height="480" fill="#F3F6F0"/>
+      <path d="M185 2062H1825" stroke="#18584D" stroke-width="5"/>
+      <text x="238" y="2153" fill="#18584D" font-size="39" font-weight="700">再想一步</text>
+      <text x="238" y="2247" font-family="Noto Serif CJK SC, serif" font-size="43" font-weight="700">同伴手里的示例还有错，能据此断定项目没有采纳改法吗？</text>
+      <text x="238" y="2320" font-size="37" fill="#344F43">写下你会先核对的两条信息，再和同伴说说理由。</text>
+      <path d="M238 2463H1772" stroke="#839D8E" stroke-width="2.5"/>
+    </g>
+    <g id="source" font-size="30" fill="#475E54">
+      <path d="M185 2620H1825" stroke="#96AFA1" stroke-width="2.5"/>
+      <text x="185" y="2701">资料　陶金沛《修改示例代码》，2025 年 3 月 26 日</text>
+      <text x="1825" y="2701" text-anchor="end">开源鸿蒙文档项目第 79261 号修改</text>
+    </g>
+  </g>
+</svg>

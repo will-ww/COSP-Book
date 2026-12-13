@@ -94,6 +94,46 @@ def check_mascot():
         assert (path.parent / image.get(HREF)).is_file(), path
 
 
+def check_companions():
+    base = BRAND / 'mascot'
+    for action in ('Ask', 'Leaf', 'Share'):
+        stem = base / ('Xiaobai-' + action)
+        bird = root(stem.with_suffix('.svg'))
+        assert bird.get('viewBox') == '0 0 1000 900'
+        assert bird.xpath('//*[@id="b-brow"]')
+        assert bool(bird.xpath('//*[@id="b-bookmark"]')) == (action != 'Ask')
+        check_character(stem, bird, (2000, 1800))
+    for variant in ('COSP', 'OpenAtom'):
+        stem = base / ('Duo-' + variant)
+        duo = root(stem.with_suffix('.svg'))
+        assert duo.get('viewBox') == '0 0 1800 1400'
+        assert duo.xpath('//*[@id="visitor"]//*[@id="b-bookmark"]')
+        single = root(base / f'Xiaorong-{variant}.svg')
+        badge = '//*[@id="badge-art"]//*[local-name()="path"]'
+        assert [p.attrib for p in single.xpath(badge)] == [p.attrib for p in duo.xpath(badge)]
+        check_character(stem, duo, (2700, 2100))
+    for name in ('00-cover', '00-roles', '00-duo', '01-question', '02-practice'):
+        path = base / 'teaching' / f'{name}.svg'
+        doc = root(path)
+        assert (doc.get('width'), doc.get('height')) == ('198mm', '280mm')
+        assert doc.findall('.//{*}text') and doc.findall('.//{*}image')
+        for image in doc.findall('.//{*}image'):
+            assert (path.parent / image.get(HREF)).is_file(), path
+        if not name.startswith('00-'):
+            assert path.with_suffix('.png').is_file()
+
+
+def check_character(stem, doc, size):
+    ids = doc.xpath('//@id')
+    assert len(ids) == len(set(ids)) and not doc.findall('.//{*}image'), stem
+    for ref in re.findall(r'url[(]#([^)]+)[)]', ET.tostring(doc, encoding='unicode')):
+        assert ref in ids, (stem, ref)
+    with Image.open(stem.with_suffix('.png')) as image:
+        assert image.size == size and image.getchannel('A').getextrema() == (0, 255)
+        left, top, right, bottom = image.getchannel('A').getbbox()
+        assert 0 < left < right < size[0] and 0 < top < bottom < size[1], stem
+
+
 def check_readers():
     for name in ('index', 'plan'):
         doc = html.parse(str(BOOK / f'{name}.html'))
@@ -117,5 +157,6 @@ if __name__ == '__main__':
     check_covers()
     check_applications()
     check_mascot()
+    check_companions()
     check_readers()
-    print('大榕书 · 封面与出血、机构原标、源小榕、书签、阅读入口检查通过')
+    print('大榕书 · 封面与出血、机构原标、源小白与源小榕、教学样页、书签、阅读入口检查通过')
