@@ -10,6 +10,8 @@
 
 [榕下共读 · 封面与标志](brand/README.md) · [源小白与源小榕 · 教材素材](brand/mascot/README.md) · [我来添一叶 · 共读书签](brand/README.md#我来添一叶) · [横版分享图](brand/applications/share.png)
 
+[开源游学记 · 七幅插画与教学卡](brand/mascot/field-guide/README.md) · [三家基金会与四个开源项目](brand/mascot/field-guide/Cards/08-Overview.png)
+
 [翻阅卷首与第一章](book/v1.0/卷首与第一章.md) · [看六张样页](brand/preview.jpg) · [教师手册](book/v1.0/第一章教学与评审手册.md) · [离线阅读与排版](book/v1.0/README.md)
 
 ## 从手机走进开源

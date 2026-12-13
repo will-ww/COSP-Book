@@ -43,6 +43,10 @@
 
 [角色素材与用法](mascot/README.md) · [小白提问](mascot/Xiaobai-Ask.png) · [双人共读](mascot/Duo-COSP.png) · [提问样页](mascot/teaching/01-question.png) · [共读反馈单](mascot/teaching/02-practice.png)
 
+### 开源游学记
+
+[七幅场景与教学卡](mascot/field-guide/README.md)把标识放进书屋、信箱、服务器等物件中。介绍基金会时，可用[三组关系图](mascot/field-guide/Cards/08-Overview.png)说明项目的归属与成长经历。需要给某一章选图时，先查[教材插图索引](mascot/field-guide/教材插图索引.csv)。
+
 ## 我来添一叶
 
 <a href="applications/bookmark-front.svg"><img src="applications/bookmark-front.png" width="176" alt="书签正面，榕下共读和大榕书题字"></a>
