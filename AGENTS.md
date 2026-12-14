@@ -1,5 +1,6 @@
 # 《开源通识读本》撰稿与统稿
 
-- 新写、重写或合稿，先读[编写宪法](docs/constitution.md)，再用[章节工作单](docs/chapter-workbook.md)核对[逐节任务](docs/outline.md)和[概念分工](book/v3.0/concepts.md)。历史试读稿和视觉评审样页供取材、版式参考。
-- 每节先明确读者应建立的认识，再选择材料。栏目取舍遵循宪法第十、十一条，保留“小白问”“源小榕提示”和“参考文献与推荐阅读”。
-- 涉及全书规则、目录或概念分工的变更，按[修订记录](docs/editorial-history.md)同步。目录源数据在 `book/v3.0/data/baseline.json`，修改后在仓库根目录运行 `python tools/baseline.py` 和 `python tools/baseline.py --check`。
+- 第二轮修订按[十四条正式审定候选稿](docs/constitution.md)试写，使用[章节工作单](docs/chapter-workbook.md)、[五篇版提示词手册](book/round2/prompts.md)和[概念分工](book/round2/concepts.md)。单章与选读路线分开核对，不用 AI 模拟代替真人试读，不预填审定记录。
+- 第十一、十二条规定栏目取舍。章号、章名、必要解释与精简文献保留，特色模块与提示按需。六组 36 个概念各有一处主讲和一次后续应用，允许合用案例。
+- 五篇版在仓库根目录运行 `python book/round2/tools/matrix.py --check`。涉及全书的变更见[修订记录](docs/editorial-history.md)。正式版本和生效日期待编委会确定。
+- 回查或维护六篇版时，用[十二条](docs/constitution-v3.0.md)、[原工作单](docs/chapter-workbook-v3.0.md)和[原目录](docs/outline.md)。数据源为 `book/v3.0/data/baseline.json`，运行 `python tools/baseline.py --check` 核验。历史试读稿和视觉样页保持原貌。

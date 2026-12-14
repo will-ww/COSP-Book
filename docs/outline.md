@@ -6,7 +6,7 @@
 
 > 知识体系是骨架，政策是坐标，数据是证据，案例是辅助解释。
 
-[编写基线](../book/v3.0/README.md) · [概念释义与应用](../book/v3.0/concepts.md) · [概念矩阵](../book/v3.0/art/matrix.png) · [逐节任务表](../book/v3.0/data/逐节写作任务.csv) · [编写宪法](constitution.md) · [章节工作单](chapter-workbook.md)
+[编写基线](../book/v3.0/README.md) · [概念释义与应用](../book/v3.0/concepts.md) · [概念矩阵](../book/v3.0/art/matrix.png) · [逐节任务表](../book/v3.0/data/逐节写作任务.csv) · [编写宪法](constitution-v3.0.md) · [章节工作单](chapter-workbook-v3.0.md)
 
 ## 怎样使用这本书　带着问题选读
 

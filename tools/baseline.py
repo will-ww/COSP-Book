@@ -20,7 +20,7 @@ def require(test, description):
 
 
 def validate(data):
-    for path in ("docs/constitution.md", "docs/chapter-workbook.md", "README.md", "book/v3.0/README.md"):
+    for path in ("docs/constitution-v3.0.md", "docs/chapter-workbook-v3.0.md", "README.md", "book/v3.0/README.md"):
         text = (ROOT / path).read_text(encoding="utf-8")
         require(all(data[key] and data[key] in text for key in ("goal", "principle")),
                 f"{path} 与编写基线的根本目标或总纲不一致")
@@ -92,7 +92,7 @@ def render(data):
            "> " + data["principle"],
            "[编写基线](../book/v3.0/README.md) · [概念释义与应用](../book/v3.0/concepts.md) · "
            "[概念矩阵](../book/v3.0/art/matrix.png) · [逐节任务表](../book/v3.0/data/逐节写作任务.csv) · "
-           "[编写宪法](constitution.md) · [章节工作单](chapter-workbook.md)",
+           "[编写宪法](constitution-v3.0.md) · [章节工作单](chapter-workbook-v3.0.md)",
            "## 怎样使用这本书　带着问题选读",
            table([["读者的问题", "选读节次", "读后能做什么"]] +
                  [[g["q"], "、".join(g["sections"]), g["output"]] for g in data["guide"]])]
