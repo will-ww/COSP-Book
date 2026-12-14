@@ -1,5 +1,5 @@
 """每章一页的阅读指南。独立使用时只链接这二十页，不占用卷首或正文页码。"""
-from folio import (Page, chapters, field, find, co, cn, S, N, T, L,
+from folio import (Page, chapters, field, find, co, cn, measure, S, N, T, L,
                    jade, ink, mute, rust, light, c2, wash)
 
 # 本章问题、读者任务、节题和概念分工均取自编写基线。
@@ -75,7 +75,12 @@ def header(ch):
     p.txt(383, 258, label, 48, N, rust, 1)
     p.line(610, 219, 610, 265, light, 4)
     p.txt(650, 255, '　·　'.join(ch['keywords']), 35, N, mute)
-    p.txt(380, 390, ch['title'], 86, S, jade, 1, mx=1455)
+    title, _, subtitle = ch['title'].partition('：')
+    if subtitle and measure(ch['title'], 86, S, True) > 1455 / .84:
+        p.txt(380, 359, title, 81, S, jade, 1, mx=1455)
+        p.txt(380, 443, subtitle, 55, S, jade, 1, mx=1455)
+    else:
+        p.txt(380, 390, ch['title'], 86, S, jade, 1, mx=1455)
     return p
 
 

@@ -20,6 +20,10 @@ def require(test, description):
 
 
 def validate(data):
+    for path in ("docs/constitution.md", "docs/chapter-workbook.md", "README.md", "book/v3.0/README.md"):
+        text = (ROOT / path).read_text(encoding="utf-8")
+        require(all(data[key] and data[key] in text for key in ("goal", "principle")),
+                f"{path} 与编写基线的根本目标或总纲不一致")
     parts, chapters, concepts = (data[key] for key in ("parts", "chapters", "concepts"))
     require([(p["n"], p["start"], p["end"]) for p in parts] ==
             [(1, 1, 4), (2, 5, 8), (3, 9, 11), (4, 12, 14), (5, 15, 17), (6, 18, 20)],
@@ -31,7 +35,9 @@ def validate(data):
         for i, s in enumerate(c["sections"], 1):
             require(s["id"] == f"{c['n']}.{i}" and s["title"] and s["task"], s["id"])
             sections[s["id"]] = s["title"]
-    require(len(sections) == 119, "节数应为 119")
+    require(len(sections) == 118 and "3.6" not in sections, "正文应为 118 节，第 3 章止于 3.5")
+    require(chapters[12]["title"].startswith("开放原子国际开源基金会") and
+            sections.get("13.7") == "开放原子国际开源基金会项目介绍", "请核对基金会现名与节题")
     ids = [f"{b:02}-{i}" for b in range(1, 7) for i in range(1, 7)]
     require([x["id"] for x in concepts] == ids and len({x["name"] for x in concepts}) == 36,
             "请核对知识树的编号、次序与名称")
@@ -47,11 +53,15 @@ def validate(data):
                   for p in parts]
         require(totals == expected, f"{key} 分篇计数有误 {totals}")
     require(len(data["guide"]) == 10 and all(s in sections for g in data["guide"]
-            for s in g["sections"]), "导言选读节号有误")
-    require(len({r["id"] for r in data["old"]}) == len(data["old"]) == 102 and
-            all(r["to"] in sections for r in data["old"]), "原策划对照有误")
-    require(all(r["id"] == r["to"] and sections[r["to"]] == r["title"]
-                for r in data["old"][:95]), "前 16 章原策划节号或题目发生变化")
+            for s in g["sections"]), "卷首十问选读节号有误")
+    old = {r["id"]: r for r in data["old"]}
+    require(len(old) == len(data["old"]) == 102, "原策划应保留 102 条历史记录")
+    require({sid for sid, r in old.items() if r["to"] == "已取消"} == {"3.6"} and
+            all(r["to"] in sections for sid, r in old.items() if sid != "3.6"), "原策划对照有误")
+    retained = {sid for sid in sections if chapter(sid) <= 16}
+    require(retained == {sid for sid in old if chapter(sid) <= 16} - {"3.6"} and
+            all(old[sid]["to"] == sid and (sid == "13.7" or old[sid]["title"] == sections[sid])
+                for sid in retained), "前 16 章沿用的节号或题目发生变化")
 
 
 def csv_bytes(rows):
@@ -77,12 +87,13 @@ def role(x, n):
 def render(data):
     concepts = data["concepts"]
     toc = ["# 目录与逐节写作任务 · 六篇二十章",
-           "**v3.0　2026 年 12 月 13 日评审通过**　导言另列，正文 119 节。",
+           "**v3.0　2026 年 12 月 14 日修订**　正文 118 节。",
+           "**" + data["goal"] + "**",
            "> " + data["principle"],
            "[编写基线](../book/v3.0/README.md) · [概念释义与应用](../book/v3.0/concepts.md) · "
            "[概念矩阵](../book/v3.0/art/matrix.png) · [逐节任务表](../book/v3.0/data/逐节写作任务.csv) · "
-           "[章节工作单](chapter-workbook.md)",
-           "## 导言　为什么今天需要重新理解开源",
+           "[编写宪法](constitution.md) · [章节工作单](chapter-workbook.md)",
+           "## 怎样使用这本书　带着问题选读",
            table([["读者的问题", "选读节次", "读后能做什么"]] +
                  [[g["q"], "、".join(g["sections"]), g["output"]] for g in data["guide"]])]
     tasks = [["篇号", "篇名", "章", "章名", "本章问题", "节", "小节", "本节讲清什么", "主讲", "重点应用",
@@ -151,7 +162,7 @@ def sync(check=False):
             else:
                 path.write_bytes(result)
     require(not differences, "需要同步 " + "、".join(differences))
-    print("COSP v3.0 · 6 篇 / 20 章 / 119 节 · 36 主讲 / 36 重点应用 / 164 简要提及")
+    print("COSP v3.0 · 6 篇 / 20 章 / 118 节 · 36 主讲 / 36 重点应用 / 164 简要提及")
 
 
 if __name__ == "__main__":

@@ -30,7 +30,7 @@ def title():
     return p
 
 def preface():
-    p=front('pref','前言　一次改动，谁能从中受益？','前言',2,'导言　 /　为什么今天需要重新理解开源','intro')
+    p=front('pref','前言　一次改动，谁能从中受益？','前言',2,'怎样使用这本书　 /　从问题出发','intro')
     p.titleline('一次改动，谁能从中受益？')
     y=435
     def add(t,limit=5):
@@ -49,11 +49,11 @@ def preface():
     return p
 
 def brief():
-    p=front('short','全书简目','目录',3,'导言十问　 /　按问题选读','questions')
+    p=front('short','全书简目','目录',3,'卷首十问　 /　按问题选读','questions')
     p.titleline('全书简目')
-    p.txt(1835,279,'六篇　·　二十章　·　一百一十九节',35,N,rust,1,'end')
-    for j,(t,dest_) in enumerate([('前言　ii','pref'),('详细目录　iv—vi','full1'),('导言　vii','intro'),('开源知识树　x','tree'),('概念矩阵　xi','matrix')]):
-        x=[145,420,865,1157,1550][j];p.txt(x,398,t,37,N,c2,1);p.tap(x,330,263 if j!=1 else 403,95,dest_)
+    p.txt(1835,279,f"六篇　·　二十章　·　{sum(len(ch['sections']) for ch in chapters)} 节",35,N,rust,1,'end')
+    for j,(t,dest_) in enumerate([('前言　ii','pref'),('详细目录　iv—vi','full1'),('怎样使用这本书　vii','intro'),('开源知识树　x','tree'),('概念矩阵　xi','matrix')]):
+        x=[145,370,752,1160,1550][j];p.txt(x,398,t,37,N,c2,1);p.tap(x,330,[210,360,391,367,280][j],95,dest_)
     y=470
     for part_ in parts:
         i=part_['n'];n=part_['start'];p.line(145,y,1835,y,border,2.4)
@@ -70,7 +70,7 @@ def brief():
         y+=369 if i<3 else 319
     p.line(145,y,1835,y,border,2.4)
     p.txt(145,y+85,'点篇名读导读，点章名查节题。',33,N,mute)
-    for x,t,d in [(775,'学习辅导  ix','use'),(1108,'概念速查  xii—xiii','gloss1'),(1540,'图表与资料来源','sources1')]:
+    for x,t,d in [(775,'概念查阅  ix','use'),(1108,'概念速查  xii—xiii','gloss1'),(1540,'图表与资料来源','sources1')]:
         p.txt(x,y+85,t,34,N,c2,1)
         p.tap(x,y+23,301,92,d)
     return p
@@ -89,13 +89,18 @@ def detailed(k):
         p.line(x,671,x+w,671,jade,4)
         group=chapters[pt['start']-1:pt['end']]
         nsec=sum(len(c['sections']) for c in group)
-        gap=(1797-len(group)*174)/(nsec-len(group))
+        # 长章名按正副标题分行，保留节题的可读字号。
+        wrap={ch['n'] for ch in group if '：' in ch['title'] and measure(ch['title'],40.5,N,True)>(w-90)/.84}
+        gap=(1797-len(group)*174-len(wrap)*52)/(nsec-len(group))
         y=773
         for ch in group:
             n=ch['n']
             p.txt(x,y,f'{n:02}',40,L,rust,1)
-            p.txt(x+90,y,ch['title'],40.5,N,jade,1,mx=w-90)
-            p.tap(x,y-56,w,80,f'part{i}');y+=81
+            title_lines=ch['title'].split('：',1) if n in wrap else [ch['title']]
+            for k_line,line in enumerate(title_lines):
+                p.txt(x+90,y+52*k_line,line,40.5,N,jade,1,mx=w-90)
+            extra=52*(len(title_lines)-1)
+            p.tap(x,y-56,w,80+extra,f'part{i}');y+=81+extra
             for j,ss in enumerate(ch['sections']):
                 p.txt(x,y,ss['id'],33,L,c2,1)
                 p.txt(x+93,y,ss['title'].replace('（也可放在附录中）',''),36,S,ink,mx=w-94)
@@ -107,9 +112,9 @@ def detailed(k):
     return p
 
 def introduction():
-    p=front('intro','导言　为什么今天需要重新理解开源','导言',7,'十个问题，十条阅读路线','questions')
-    p.titleline('为什么今天需要重新理解开源')
-    y=p.p(145,423,'过去，挑一套软件，常常从比较产品开始。现在，放在桌上的两套产品可能用了同一个数据库，两家供应商也可能依赖同一支维护团队。多选一家供应商，究竟分散了多少风险？光看报价单，很难回答。',1690,44,72,ind=88,cap=3)
+    p=front('intro','怎样使用这本书　从问题出发','怎样使用这本书',7,'十个问题，十条阅读路线','questions')
+    p.titleline('怎样使用这本书')
+    y=p.p(145,423,'从你关心的问题读起。多选一家供应商，能分散多少风险？先用下面的图弄清两家共同依靠谁，再读两份规划，看看政府为什么支持共同维护。下一页还有十个问题，可以按节号选读。',1690,44,72,ind=88,cap=3)
     p.h(716,'先把产品拆开看')
     p.txt(145,835,'设想一家医院在比较两套预约系统。',39,N,mute)
     for j,(t,sub) in enumerate([('甲公司的预约系统','与院内排班系统连接'),('乙公司的预约系统','提供多种语言的界面')]):
@@ -135,7 +140,7 @@ def introduction():
     return p
 
 def route():
-    p=front('questions','导言　十个问题，十条阅读路线','导言',8,'怎样使用这本书','use')
+    p=front('questions','怎样使用这本书　十个问题，十条阅读路线','怎样使用这本书',8,'怎样查找一个概念','use')
     p.titleline('十个问题，十条阅读路线')
     p.p(145,409,'如果你正要作一项决定，可以从左栏选一个最接近的问题。沿着节号往下读，再试试能不能交出右栏所列的结果。',s=43,lh=70,cap=2)
     p.box(145,570,1690,99,jade)
@@ -158,12 +163,12 @@ def route():
     return p
 
 def study():
-    p=front('use','学习辅导　怎样使用这本书','学习辅导',9,'开源知识树　 /　按词查阅','tree')
-    p.titleline('怎样使用这本书')
+    p=front('use','怎样使用这本书　怎样查找一个概念','怎样使用这本书',9,'开源知识树　 /　按词查阅','tree')
+    p.titleline('怎样查找一个概念')
     p.p(145,422,'你可以照着简目从头读，也可以把这本书放在一份方案旁边。遇到拿不准的词，先查含义，再看看它放到实际工作里会改变哪项判断。',1690,44,72,cap=2)
     p.h(652,'拿“贡献者”试一次')
     p.place('Xiaobai-Ask',150,765,296)
-    p.txt(514,812,'源小白问',34,N,rust,1)
+    p.txt(514,812,'小白问',34,N,rust,1)
     p.p(514,903,'只改了说明书，连一行程序都没写，也算贡献者吗？',1298,48,74,S,jade,1,cap=2)
     for k,(left,right) in enumerate([('查图标和编号','在知识树的“参与者”一枝找到 03-2。这个编号记的是词在树上的位置。'),('找主讲节','在矩阵里读这一行。方块落在第 4 章，主讲节是 4.1。帮助项目的人可以写代码，也可以改文档、报告问题、答疑。'),('换个场景再试','空心圆落在第 19 章。到了 19.3 节，要回答的是怎样判断贡献。谁指出了错误？谁写了修订稿？谁验证过改法？分别能找到什么记录？')]):
         y=1085+k*262
@@ -183,7 +188,7 @@ def study():
     return p
 
 def tree():
-    p=front('tree','开源知识树','知识导览',10,'概念与章节矩阵','matrix')
+    p=front('tree','开源知识树','怎样使用这本书',10,'概念与章节矩阵','matrix')
     p.titleline('开源知识树')
     p.txt(1835,278,'六个问题，三十六个概念',38,N,rust,1,'end')
     p.p(145,406,'从树根左侧的“开源软件”开始。右边的许可说明可以怎样使用它。沿枝条向上看，谁在改进它，谁来维护它，最后又有谁能从中受益？',s=43,lh=67,cap=2)
@@ -203,7 +208,7 @@ def tree():
     return p
 
 def matrix():
-    p=front('matrix','核心概念与章节矩阵','知识导览',11,'核心概念速查　 /　释义与节号','gloss1')
+    p=front('matrix','核心概念与章节矩阵','怎样使用这本书',11,'核心概念速查　 /　释义与节号','gloss1')
     p.titleline('核心概念与章节矩阵',s=73)
     p.txt(1835,274,'36 个概念　×　20 章',39,N,rust,1,'end')
     p.txt(145,396,'■　主讲',37,N,rust,1)
@@ -253,7 +258,7 @@ def matrix():
     p.txt(145,2600,'读一列',35,N,rust,1);p.txt(310,2600,'第 14 章的四个空心圆指向同一项任务，判断一项捐赠该怎样安排。',35,S,ink)
     return p
 def glossary(which):
-    p=front(f'gloss{which}','核心概念速查　'+('01—03' if which==1 else '04—06'),'知识导览',11+which,'概念矩阵　 /　按章查阅','matrix')
+    p=front(f'gloss{which}','核心概念速查　'+('01—03' if which==1 else '04—06'),'怎样使用这本书',11+which,'概念矩阵　 /　按章查阅','matrix')
     p.titleline('核心概念速查',s=72)
     p.txt(1835,278,'分枝 01—03' if which==1 else '分枝 04—06',36,N,rust,1,'end')
     y=376
@@ -277,7 +282,7 @@ def glossary(which):
 def sources(i):
     p=Page('sources'+str(i),'图表与资料来源　'+str(i),'图表与资料来源',f'资料 0{i}',center='全书简目',link='short')
     p.titleline('图表与资料来源',s=71)
-    p.txt(1835,281,['卷首、导言与第一至三篇','第四至六篇'][i-1],36,N,rust,1,'end')
+    p.txt(1835,281,['卷首与第一至三篇','第四至六篇'][i-1],36,N,rust,1,'end')
     p.txt(145,404,'点击标题可查原件。规划和项目文件按公布时的名称著录，引用数字以所列观察期为准。',36,N,mute,mx=1690)
     a,b=(0,10) if i==1 else (10,18);dy=202 if i==1 else 238
     for j in range(a,b):
