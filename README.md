@@ -10,6 +10,8 @@
 
 [第二轮编写入口](book/round2/README.md) · [章节工作单](docs/chapter-workbook.md) · [28 条提示词](book/round2/prompts.md) · [36 个概念与十六章矩阵](book/round2/concepts.md)
 
+[五篇十六章框架试写稿](book/round2/outline.md) · [第 1 章](book/round2/samples/ch01.md) · [第 14 章](book/round2/samples/ch14.md) · [第 15、16 章连读片段](book/round2/samples/ch15-16.md) · [原 118 节去向](book/round2/data/原118节去向.csv)
+
 五篇十六章供本轮试写。正式版本及生效日期待编委会确认。下列六篇版可回查，旧章号、选读问题和栏目安排仅适用于原版。
 
 ## 已审定的六篇版 · v3.0

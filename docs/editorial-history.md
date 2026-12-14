@@ -1,5 +1,10 @@
 # 《开源通识读本》编写修订记录
 
+## 2026 年 12 月 14 日　候选稿入库后启动五篇版试写
+
+- [候选稿及配套资料入库](https://github.com/will-ww/COSP-Book/commit/2062f26f0f646a1ef693b9faabbbbd958c7d41e9)后，依据手册整理[五篇十六章框架](../book/round2/outline.md)和[原 118 节去向](../book/round2/data/原118节去向.csv)。48 节、192 个 A4 内页供试排，不按页数倒推删改。
+- [第 1 章](../book/round2/samples/ch01.md)从电脑交付讲到共同测试。[第 14 章](../book/round2/samples/ch14.md)从反馈渠道追问决定权。[第 15、16 章连读片段](../book/round2/samples/ch15-16.md)比较模型得分和乘客受益。选材取舍、原件定位及算例见[编校记录](../book/round2/samples/notes.md)。保留试写状态，真人试读尚未进行。
+
 ## 2026 年 12 月 14 日　第二轮修订 · 正式审定候选稿
 
 [十四条候选稿](constitution.md) · [简要修改说明](../book/round2/changes.md) · [对照表及空白审定页](../book/round2/comparison.md) · [配套资料](../book/round2/README.md)
