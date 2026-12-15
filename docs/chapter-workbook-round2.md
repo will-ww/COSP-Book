@@ -1,6 +1,6 @@
 # 《开源通识读本》章节工作单
 
-> **五篇版历史资料**　保留当时的表述，供版本比较。后续撰稿请使用[六篇版编写宪法](constitution.md)和[现行工作单](chapter-workbook.md)。
+> **十四条试写版历史资料**　保留当时的表述，供版本比较。后续撰稿请使用[现行 1215 宪法](constitution.md)和[现行工作单](chapter-workbook.md)。
 
 第二轮修订 · 正式审定候选稿配套　｜　[编写宪法](constitution-round2.md) · [提示词手册](../book/round2/prompts.md) · [概念矩阵](../book/round2/concepts.md) · [自检清单](../book/round2/checklist.md) · [六篇版原单](chapter-workbook-v3.0.md)
 

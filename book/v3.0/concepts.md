@@ -1,6 +1,6 @@
 # 开源知识树与概念分工 · v3.0
 
-[编写基线](README.md) · [三级目录](../../docs/outline.md) · [矩阵原图](art/matrix.png) · [矩阵数据](data/概念与章节矩阵.csv)
+[现行 36 × 16 矩阵](../v3.2/concepts.md) · [六篇版历史资料](README.md) · [六篇版目录](https://github.com/will-ww/COSP-Book/blob/8026f3644f5a51d5f1e34eef0daa90ed5ecaa10d/docs/outline.md) · [矩阵原图](art/matrix.png) · [矩阵数据](data/概念与章节矩阵.csv)
 
 ![六个问题与三十六个概念](art/tree.png)
 
