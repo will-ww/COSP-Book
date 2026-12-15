@@ -1,6 +1,8 @@
 # 编写宪法简要修改说明　第二轮修订　正式审定候选稿
 
-[候选稿](../../docs/constitution.md) · [修订对照表](comparison.md) · [章节工作单](../../docs/chapter-workbook.md)
+> **五篇版历史资料**　保留当时的表述，供版本比较。后续撰稿请使用[六篇版编写宪法](../../docs/constitution.md)和[现行工作单](../../docs/chapter-workbook.md)。
+
+[候选稿](../../docs/constitution-round2.md) · [修订对照表](comparison.md) · [章节工作单](../../docs/chapter-workbook-round2.md)
 
 供编委会审定　｜　对照上一版十四条审议稿及《编写宪法独立评审意见》第1—4页。
 

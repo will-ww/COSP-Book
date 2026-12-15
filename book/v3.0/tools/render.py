@@ -133,16 +133,16 @@ def document(data, tree, *, preview=False):
         return sum((1 for c in concepts if chapter_number(c[k]) in numbers(p)))
 
     # 第 1 页　编写原则与篇章任务
-    body = '<div class="kicker">编写基线修订稿　 /　 2026 年 12 月 14 日</div><h1>六篇二十章与 36 个核心概念</h1>'
-    body += '<div class="lede">《开源通识读本》无需编程基础。全书的根本目标是<br><b>' + data['goal'] + '</b></div>'
-    body += '<div class="principle">' + principle + '<small>把思想深度写进知识解释、制度分析和案例选择中，让读者自然体会。</small></div>'
-    body += '<p class="reason">正文六篇二十章，共 118 节。前四篇 14 章 81 节，第五篇讲 AI 开源、AI 产业与 AI 普惠，第六篇讨论公共政策与行动。卷首“怎样使用这本书”收录选读十问、知识树、概念矩阵与知识体系跨页。</p>'
+    body = '<div class="kicker">编写基线修订稿　 /　 2026 年 12 月 15 日</div><h1>六篇二十章与 36 个核心概念</h1>'
+    body += '<div class="lede"><b>' + data['goal'] + '</b>' + data['position'] + '<br>' + data['values'] + '</div>'
+    body += '<div class="principle">' + principle + '<small>' + data['horizon'] + '</small></div>'
+    body += '<p class="reason">正文六篇二十章，共 118 节。第 5 章是理论重点，第 13 章是中国实践重点，第 18 章是政策重点。卷首“怎样使用这本书”收录十问、知识树、矩阵与知识体系跨页。</p>'
     body += heading('各篇承担什么任务')
-    tblnotes = ['辨认开放条件、演进脉络和协作主体', '理解价值从何而来、怎么衡量', '厘清治理规则、权利和公共责任', '从中国实践检验制度与产业作用', '判断开放范围、采用条件与普惠结果', '选政策工具、评估成效、形成决策']
+    tblnotes = ['辨认开放条件、演进脉络和协作主体', '理解价值从何而来、怎么衡量', '厘清治理规则、权利和公共责任', '从中国实践看制度创新与国际合作', '判断开放范围、采用条件与普惠结果', '选政策工具、评估成效、形成决策']
     body += table([46, 19, 16, 17, 83], ['篇目', '章号', '主讲', '应用', '本篇的读者任务'], [[page_link(8 + i * 2, cn(i + 1) + '　' + p['title']), f"{p['start']}–{p['end']}", count(p, 'main'), count(p, 'use'), tblnotes[i]] for i, p in enumerate(parts)], 'decision')
     body += '<p class="small" style="margin-top:2.4mm">每个概念有一处主讲和一处重点应用。两列各计 36 次，其他章节可简要提及。章数和概念数分别统计。</p>'
     body += heading('六篇与六个分枝，怎样配合？')
-    body += '<p class="reason">篇章按决策者理解问题的顺序展开。知识树保留原有六枝、六问和 36 个编号，供跨篇查阅。公共品、网络效应、项目捐赠和 AI 普惠等主题由相关章节专门讲解，另设篇章关键词，方便检索。</p>'
+    body += '<p class="reason">各篇从基础原理逐步深入到制度和行动。知识树保留原有六枝、六问和 36 个编号，供跨篇查阅。公共品、网络效应、项目捐赠和 AI 普惠等主题由相关章节专门讲解，另设篇章关键词，方便检索。</p>'
     body += '<div class="read bx warm small"><b>查结构</b>　' + page_link(2, '02 全书总目') + '　' + page_link(3, '03 知识树') + '　' + page_link(4, '04 矩阵') + '　' + page_link(5, '05–07 概念释义与应用') + '　' + page_link(8, '08–19 三级目录') + '<br><b>查写法</b>　' + page_link(20, '20 卷首十问') + '　' + page_link(21, '21 数据案例示范') + '　' + page_link(22, '22 原稿与已有材料衔接') + '　　点击目录、图中概念或节号可跳转。</div>'
     page('p1', '编写定位　 /　 总体结构', body)
 
@@ -273,7 +273,7 @@ def document(data, tree, *, preview=False):
             ['责任与保障', '谁签字、谁跟进、谁维护？', '业务、采购、法务、技术和管理职责'],
             ['评估与退出', '何时复核，何种结果会改变决定？', '基线、复查日期、调整条件与接续方案'],
         ],
-        '主讲分工　把公共投入、许可兼容、供应链、人才培养、贡献评价和成效评价用到同一项决定中。检查读者能否说明依据和未知事项。',
+        '综合应用　把公共投入、许可兼容、供应链、人才培养、贡献评价和成效评价用到同一项决定中。检查读者能否说明依据和未知事项。',
     )
 
     # 每篇两页，分配每页的章节与案例
@@ -285,7 +285,8 @@ def document(data, tree, *, preview=False):
         for n in ns:
             c = chapters[n - 1]
             body += f"""<div class="chapter {('single' if len(ns) == 1 else '')}" id="c{n}"><h2><b>{n:02}</b>{c['title']}</h2>"""
-            body += f"""<p class="question">{c['q']}</p><div class="kws"><span class="side">读者任务　{c['output']}</span>关键词　{' · '.join(c['keywords'])}</div>"""
+            focus = c.get('focus', '')
+            body += f"""<p class="question">{focus + '　' if focus else ''}{c['q']}</p><div class="kws"><span class="side">读者任务　{c['output']}</span>关键词　{' · '.join(c['keywords'])}</div>"""
             body += '<table>' + cols(12, 77, 92) + header_row('节号', '节题', '本节讲清什么')
             for s in c['sections']:
                 section_id = s['id']
@@ -315,21 +316,21 @@ def document(data, tree, *, preview=False):
     page('guide', '怎样使用这本书　 /　 选读十问', body)
 
     # 第 21 页　数据案例示范
-    body = '<h1>数据本身就可以是案例</h1><p class="sub">同一组数据可以提出问题、解释机制，也可以检验判断。先决定读者要学会什么，再决定数据出现在哪里。</p>'
+    body = '<h1>怎样用数据解释原理</h1><p class="sub">同一组数据可以提出问题、解释机制，也可以检验判断。先决定读者要学会什么，再决定数据出现在哪里。</p>'
     body += '<div class="item"><div class="tagtitle">开篇案例　 /　 第 5 章　价值从哪里来</div>' + heading('同一批开源软件，要重写几次？')
     body += '<p>给出研究者基于 2020 年软件使用记录和全球加权平均工资得到的两种估算。先让读者辨认各自数的是什么，再解释为什么共享会改变重复投入。</p>'
     body += '<div class="pair"><table><tr><td><b>约 41.5 亿美元</b>供给侧　每种软件重写一次</td><td><b>约 8.8 万亿美元</b>需求侧　每家使用企业各重写一次</td></tr></table></div><div class="copy"><b>本章结论</b>　多家企业可在同一份成果上继续工作。哪些适配、协调与维护成本仍然存在，需要另外核算。两笔估值不能相加，也不能直接写成实际节支。</div></div>'
-    body += '<div class="item"><div class="tagtitle">全章主案例　 /　 第 8 章　估值能说明什么</div>' + heading('回到这两笔估算，逐步检查证据')
+    body += '<div class="item"><div class="tagtitle">方法辨析　 /　 第 8 章　估值能说明什么</div>' + heading('回到这两笔估算，逐步检查证据')
     body += table([30, 75, 76], ['审查环节', '让读者检查', '结论的适用范围'], [
         ['数什么', '计一次软件，还是计一次企业使用？', '区分供给侧重建成本和需求侧替代估计。'],
         ['能看到什么', '网页能识别的程序覆盖企业内部系统吗？', '说明可观察样本与看不到的部署范围。'],
         ['条件变化', '换工资假设、维护期或备选方案会怎样？', '对照不同条件，解释估值为何变化。'],
         ['怎样使用', '企业会重写、购买服务还是缩减需求？', '估值可说明复用规模，预算还要另找依据。'],
     ])
-    body += '<p class="copy"><b>阅读要点</b>　回引第 5 章的原图。改变工资水平和替代方案，看看估值如何变化。要了解一家单位实际节省了多少，还需要它采用前后的成本记录。</p></div>'
+    body += '<p class="copy"><b>阅读要点</b>　对照上面的两笔估算。改变工资水平和替代方案，看看估值如何变化。要了解一家单位实际节省了多少，还需要它采用前后的成本记录。</p></div>'
     body += '<div class="item"><div class="tagtitle">章末案例　 /　 第 7 章　从兼容到交付</div>' + heading('通过兼容测试，离批量交付还有多远？')
-    body += '<p>第 5 章讲过欧拉社区八款设备中有六款沿用已有测试结论。第 7 章接着看，实际部署的设备、软件组合与测试条件是否一致？批量交付时，还要查安装、验收、维护与服务记录。</p></div>'
-    body += '<div class="source"><b>材料出处</b>　《开源通识读本》卷首至第五章合订本打印评审稿第 89、94 页。前两例据 Hoffmann、Nagle、Zhou 的开源软件价值研究，末例回查欧拉社区兼容记录。第 7、8 章示例为后续选材建议。</div>'
+    body += '<p>原合订本所举的欧拉社区案例中，八款设备有六款沿用已有测试结论。还需追问，实际部署的设备、软件组合与测试条件是否一致？批量交付时，还要查安装、验收、维护与服务记录。</p></div>'
+    body += '<div class="source"><b>材料出处</b>　《开源通识读本》卷首至第五章合订本打印评审稿第 89、94 页。前两例据 Hoffmann、Nagle、Zhou 的开源软件价值研究，末例回查欧拉社区兼容记录。以上为选材建议，入稿前核对原件。</div>'
     page('reading', '编写示范　 /　 开篇、全章与章末', body)
 
     # 第 22 页　已有材料衔接
@@ -346,7 +347,7 @@ def document(data, tree, *, preview=False):
         ['原稿第 4 章', '重建成本、用户创新、兼容测试和回报', '5.2、5.4 讲复用，6.5 讲内部收益，7.6、8.4 分别讲验证与估值'],
     ])
     body += '<div class="bx"><b>合稿时统一核查</b>　先按新目录核对主讲节与应用节，再更新书签、折页、专栏、图表编号、文献和页码。政策注明主体与适用范围，数据注明来源、统计期、样本、分母与可推断的边界。案例的叙述长度服从知识讲解需要。</div>'
-    body += '<p class="small"><b>依据</b>　2026 年 12 月 14 日修订的《开源通识读本》编写宪法、目录与概念分工，以及卷首至第五章合订本打印评审稿。原策划对照按 12 月 1 日策划稿保留旧题。</p>'
+    body += '<p class="small"><b>依据</b>　2026 年 12 月 15 日修订的《开源通识读本》编写宪法、目录与概念分工，以及卷首至第五章合订本打印评审稿。原策划对照按 12 月 1 日策划稿保留旧题。</p>'
     page('last', '编校衔接　 /　 原目录与在写稿', body)
 
     css = Path(__file__).with_name("print.css").read_text(encoding="utf-8")

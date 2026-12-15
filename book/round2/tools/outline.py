@@ -86,7 +86,7 @@ def route(block):
 
 def make():
     text = (BOOK / "prompts.md").read_text(encoding="utf-8")
-    constitution = (BOOK.parents[1] / "docs/constitution.md").read_text(encoding="utf-8")
+    constitution = (BOOK.parents[1] / "docs/constitution-round2.md").read_text(encoding="utf-8")
     split = re.split(r"^### ([A-E]\d\d)　", text, flags=re.M)
     groups = dict(zip(split[1::2], split[2::2]))
     require(len(groups) == len(split[1::2]) == 28, "手册任务数或编号有误")
@@ -161,8 +161,8 @@ def render(data):
               if changes else "E01 的原节号和节题与 v3.0 逐项一致。")
     lines = [
         "# 《开源通识读本》五篇十六章框架 · 试写稿", "",
-        "全球视野下的中国开源之路　｜　第二轮修订　｜　供样章试读和分工使用", "",
-        "[宪法候选稿](../../docs/constitution.md) · [工作单](../../docs/chapter-workbook.md) · [手册](prompts.md) · "
+        "全球视野下的中国开源之路　｜　第二轮修订　｜　五篇版历史试写稿，仅供回查", "",
+        "[宪法候选稿](../../docs/constitution-round2.md) · [工作单](../../docs/chapter-workbook-round2.md) · [手册](prompts.md) · "
         "[概念矩阵](concepts.md) · [逐节任务表](data/逐节写作任务.csv) · [原 118 节去向](data/原118节去向.csv)", "",
         "> 一项成果可以由许多人共享，为什么还需要有人出钱、作决定、接着维护？中国与国际伙伴能一起办好哪些事？", "",
         "## 四条选读路线", "",

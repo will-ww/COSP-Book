@@ -1,6 +1,8 @@
 # 新旧宪法逐条修订对照表　正式审定候选稿
 
-[候选稿](../../docs/constitution.md) · [十二条底本](../../docs/constitution-v3.0.md) · [十四条审议稿至候选稿的修改](changes.md)
+> **五篇版历史资料**　保留当时的表述，供版本比较。后续撰稿请使用[六篇版编写宪法](../../docs/constitution.md)和[现行工作单](../../docs/chapter-workbook.md)。
+
+[候选稿](../../docs/constitution-round2.md) · [十二条底本](../../docs/constitution-v3.0.md) · [十四条审议稿至候选稿的修改](changes.md)
 
 现行12条分为20项，对应候选稿14条。原要求为要义摘述。版本与生效日期待审定。
 
@@ -19,7 +21,7 @@
 
 《全书专家评审本》审03—08与仓库现行十二条的规范内容一致。审08下半页的审阅提示属编写组说明。同日《修订讨论稿》作为参考，不作现行底本。
 
-仓库核对入口　[现行宪法（文件标识 08caf411）](https://github.com/will-ww/COSP-Book/blob/a8e4623e5dc9e73c0fce600307c70024bb3f9500/docs/constitution.md)　　 [修订记录](https://github.com/will-ww/COSP-Book/blob/a8e4623e5dc9e73c0fce600307c70024bb3f9500/docs/editorial-history.md)　　 [六组概念基线](https://github.com/will-ww/COSP-Book/blob/a8e4623e5dc9e73c0fce600307c70024bb3f9500/book/v3.0/data/baseline.json)
+仓库核对入口　[现行宪法（文件标识 08caf411）](https://github.com/will-ww/COSP-Book/blob/a8e4623e5dc9e73c0fce600307c70024bb3f9500/docs/constitution-round2.md)　　 [修订记录](https://github.com/will-ww/COSP-Book/blob/a8e4623e5dc9e73c0fce600307c70024bb3f9500/docs/editorial-history.md)　　 [六组概念基线](https://github.com/will-ww/COSP-Book/blob/a8e4623e5dc9e73c0fce600307c70024bb3f9500/book/v3.0/data/baseline.json)
 
 ## 思想、合作与证据　原第五至第九条
 

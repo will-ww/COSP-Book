@@ -1,4 +1,4 @@
-"""由评审通过的 v3.0 数据同步目录、章节分工和离线手册。仅依赖 Python 标准库。"""
+"""由六篇版 v3.0 数据同步目录、章节分工和离线手册。仅依赖 Python 标准库。"""
 import argparse
 import csv
 import io
@@ -20,15 +20,24 @@ def require(test, description):
 
 
 def validate(data):
-    for path in ("docs/constitution-v3.0.md", "docs/chapter-workbook-v3.0.md", "README.md", "book/v3.0/README.md"):
+    for path in ("docs/constitution.md", "docs/chapter-workbook.md", "README.md", "book/v3.0/README.md"):
         text = (ROOT / path).read_text(encoding="utf-8")
-        require(all(data[key] and data[key] in text for key in ("goal", "principle")),
+        require(all(data[key] and data[key] in text for key in ("goal", "position", "values", "horizon", "principle")),
                 f"{path} 与编写基线的根本目标或总纲不一致")
     parts, chapters, concepts = (data[key] for key in ("parts", "chapters", "concepts"))
     require([(p["n"], p["start"], p["end"]) for p in parts] ==
             [(1, 1, 4), (2, 5, 8), (3, 9, 11), (4, 12, 14), (5, 15, 17), (6, 18, 20)],
             "六篇起讫章号发生变化")
     require([c["n"] for c in chapters] == list(range(1, 21)), "章号不连续")
+    charter = (ROOT / "docs/constitution.md").read_text(encoding="utf-8")
+    require([p["title"] for p in parts] == ["认识开源", "理解价值", "读懂治理",
+            "中国实践与国际合作", "人工智能与开放创新", "公共政策与共同行动"], "请核对篇名")
+    for p in parts:
+        label = f"第{CHINESE[p['n']]}篇　{p['title']} | {p['start']}—{p['end']} |"
+        require(label in charter and p["full"].split("：")[0] == p["title"], "第三条与篇目不符 " + label)
+    focus = {c["n"]: c["focus"] for c in chapters if c.get("focus")}
+    require(focus == {5: "理论重点", 13: "中国实践重点", 18: "政策重点"}
+            and all(f"第 {n} 章　{detail}" in charter for n, detail in focus.items()), "重点章与第三条不符")
     sections = {}
     for c in chapters:
         require(c["sections"], c["title"])
@@ -87,22 +96,24 @@ def role(x, n):
 def render(data):
     concepts = data["concepts"]
     toc = ["# 目录与逐节写作任务 · 六篇二十章",
-           "**v3.0　2026 年 12 月 14 日修订**　正文 118 节。",
-           "**" + data["goal"] + "**",
+           "**v3.0　2026 年 12 月 15 日修订**　正文 118 节。",
+           "**" + data["goal"] + "** " + data["position"],
+           data["values"], data["horizon"],
            "> " + data["principle"],
            "[编写基线](../book/v3.0/README.md) · [概念释义与应用](../book/v3.0/concepts.md) · "
            "[概念矩阵](../book/v3.0/art/matrix.png) · [逐节任务表](../book/v3.0/data/逐节写作任务.csv) · "
-           "[编写宪法](constitution-v3.0.md) · [章节工作单](chapter-workbook-v3.0.md)",
+           "[编写宪法](constitution.md) · [章节工作单](chapter-workbook.md)",
            "## 怎样使用这本书　带着问题选读",
            table([["读者的问题", "选读节次", "读后能做什么"]] +
                  [[g["q"], "、".join(g["sections"]), g["output"]] for g in data["guide"]])]
     tasks = [["篇号", "篇名", "章", "章名", "本章问题", "节", "小节", "本节讲清什么", "主讲", "重点应用",
-              "读者任务", "取材建议"]]
+              "读者任务", "取材建议", "全书重点章"]]
     for p in data["parts"]:
         toc += [f"## 第{CHINESE[p['n']]}篇　{p['full']}", p["intro"]]
         for c in data["chapters"][p["start"]-1:p["end"]]:
             n = c["n"]
-            toc += [f"### 第 {n} 章　{c['title']}", c["q"],
+            question = (f"**{c['focus']}**　" if c.get("focus") else "") + c["q"]
+            toc += [f"### 第 {n} 章　{c['title']}", question,
                     "**读者任务**　" + c["output"] + "。　**关键词**　" + "、".join(c["keywords"])]
             rows = [["节", "标题", "本节讲清什么", "主讲", "重点应用"]]
             for s in c["sections"]:
@@ -110,7 +121,7 @@ def render(data):
                           for k in ("main", "use")]
                 row = [s["id"], s["title"], s["task"], *labels]
                 rows.append(row)
-                tasks.append([p["n"], p["full"], n, c["title"], c["q"], *row, c["output"], c["proof"]])
+                tasks.append([p["n"], p["full"], n, c["title"], c["q"], *row, c["output"], c["proof"], c.get("focus", "")])
             toc.append(table(rows))
             if n == 18:
                 toc.append("06-3 公共投入与采购在 18.3 主讲，18.4 续讲采购，20.1 重点应用。")

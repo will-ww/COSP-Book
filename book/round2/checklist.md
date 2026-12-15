@@ -1,6 +1,8 @@
 # 一页式编写自检清单　正式审定候选稿配套
 
-[候选稿](../../docs/constitution.md) · [修订对照表](comparison.md) · [章节工作单](../../docs/chapter-workbook.md)
+> **五篇版历史资料**　保留当时的表述，供版本比较。后续撰稿请使用[六篇版编写宪法](../../docs/constitution.md)和[现行工作单](../../docs/chapter-workbook.md)。
+
+[候选稿](../../docs/constitution-round2.md) · [修订对照表](comparison.md) · [章节工作单](../../docs/chapter-workbook-round2.md)
 
 章次或节次 __________________　稿本 ____________　作者 ____________　日期 ______________
 
