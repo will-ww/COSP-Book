@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>开源通识读本 · 章首、正文与概念页排版样例</title>
+  <link rel="stylesheet" href="print.css">
+</head>
+<body>
+<!-- 选自通过稿正文第 1、2、4 页。原书页码和注号保留，交稿时按合订顺序更新。 -->
+<article class="page chapter verso" aria-label="章首页">
+  <main>
+    <header class="chapter-head">
+      <div><b>第一章</b><span>第一篇　 /　 认识开源</span><small>COSP　开源通识读本</small></div>
+      <img src="../v3.1/art/parts/01.svg" alt="">
+      <h1>开源为什么成为国家创新的重要议题</h1>
+    </header>
+    <p>一个国家的创新能力，不仅取决于能否产生新成果，更取决于新成果能否以尽可能低的成本扩散，被尽可能多的人<strong>接续使用、接续改进</strong>。科学出版让知识可以查证，专利制度用公开换取一定期限的保护，技术标准让不同厂商的产品彼此配合——这些制度安排都在回答同一个问题：<strong>怎样把少数人的创造，变成多数人可以继续建设的基础</strong>。开源，是数字时代对这个问题的回答。</p>
+    <p>但数字成果带来了一个传统制度未曾充分回答的难题。它具有公共物品的属性：人人可以获取，使用不会耗竭；它的生产与维护，却又依赖持续的、有组织的投入。<strong>公共物品属性与市场激励机制之间的矛盾</strong>，是理解开源的一把钥匙，也是本书将反复回到的理论问题<sup>①</sup>。</p>
+    <section class="goal"><h4>学习目标</h4><p>能区分共同成果与交付给用户的产品，说明不同机构怎样共同改进一项成果，并分清公共服务中的维护、交付与保障责任。</p></section>
+    <nav class="guide" aria-label="本章导读">
+      <section class="sections">
+        <h4><small>页码</small>本章三节</h4>
+        <p><small>2</small><b>1.1</b>开源软件、模型与数据如何成为产业创新基础<span>从鸿蒙电脑出发，分清成果复用的条件。</span></p>
+        <p><small>8</small><b>1.2</b>开源项目如何组织跨机构创新<span>看一项改进怎样从使用现场进入共同版本。</span></p>
+        <p><small>12</small><b>1.3</b>公共服务中的开源依赖与维护责任<span>从一次挂号，追问谁来维护、交付和保障。</span></p>
+      </section>
+      <section class="terms">
+        <h4>本章主讲</h4>
+        <p><small>第 4 页</small><img src="../v3.1/art/concepts/01-1.svg" alt="">开源软件
+          <span class="id"><small>应用 2.2</small>01-1　　主讲 1.1</span><span>拿到程序后，能改、能分享吗？</span></p>
+        <p><small>第 6 页</small><img src="../v3.1/art/concepts/01-6.svg" alt="">模型权重
+          <span class="id"><small>应用 15.1</small>01-6　　主讲 1.1</span><span>训练所得怎样供后来者使用？</span></p>
+        <p><small>第 7 页</small><img src="../v3.1/art/concepts/01-4.svg" alt="">开放数据
+          <span class="id"><small>应用 2.3</small>01-4　　主讲 1.1</span><span>能查看，就能重新组合吗？</span></p>
+        <p><small>第 10 页</small><img src="../v3.1/art/concepts/04-1.svg" alt="">开源项目
+          <span class="id"><small>应用 3.2</small>04-1　　主讲 1.2</span><span>谁来决定哪些改动能被采纳？</span></p>
+      </section>
+    </nav>
+    <nav class="anchors" aria-label="专题与案例">
+      <span><b>开篇案例</b>第 2 页</span><span><b>数说开源</b>第 9 页</span>
+      <span><b>政策对读</b>第 15 页</span><span><b>章末案例</b>第 15 页</span>
+    </nav>
+    <aside class="tip"><img src="../../brand/mascot/Xiaorong-COSP.svg" alt="">
+      <div><h4>源小榕提示</h4><p>先看鸿蒙电脑开机时的那行小字，再看电网巡检用的摄像头。两种设备，为什么会用到同一项基础软件？</p></div>
+    </aside>
+  </main>
+  <aside class="footnotes"><p><span>①</span>朱其罡、张国锋、竺彩华等，《开源的中国机会》，《中国科学院院刊》2025 年第 3 期，第 441—445 页。</p></aside>
+  <footer class="folio"><span class="number">1</span><span>本章导读</span></footer>
+</article>
+
+<article class="page recto relaxed" aria-label="正文与开篇案例">
+  <header class="running"><span>第一篇　认识开源　 /　 第一章　开源为什么成为国家创新的重要议题</span><span><b>COSP</b>　开源通识读本</span></header>
+  <main>
+    <p>今天，没有任何一款重要的数字产品是“从零开始”的。一部智能手机的操作系统、一家医院的挂号系统、一个大模型的训练框架，背后都站着成千上万互不相识的开发者。他们分属不同企业、不同机构、不同国家，却共同维护着同一批基础成果。<strong>这种协作如何发生、何以持续、由谁负责</strong>，已经超出技术范畴，成为国家创新体系必须回答的制度问题。“十四五”规划纲要将开源写入国家发展规划，“十五五”规划纲要进一步提出推进开源体系建设、完善开源运行机制——开源由此进入国家创新议程的中心。实践已经走在前面，理论、制度与人才的准备也需要跟上。</p>
+    <h2 class="case"><b>开篇案例</b>一台电脑上的两个系统名称</h2>
+    <p>2025 年 5 月，华为发布两款鸿蒙电脑。细心的人会在开机画面上发现一行小字：“Powered by OpenHarmony”。电脑搭载的操作系统叫 HarmonyOS 5，而这行字指向另一项成果——开源鸿蒙<sup>②</sup>。</p>
+    <p>一台电脑，为什么需要两个系统名称？因为交付给用户的产品，与可以被许多团队继续开发的共同成果，不在同一个层次上。华为基于开源鸿蒙 5.0.2 版开发面向消费者的操作系统；而在南方电网，工程师正用同一项基础软件，开发面向电力行业的操作系统电鸿。</p>
+    <p>一行小字背后，是一种新的创新分工：有人建设共同的底座，有人在底座上解决各自的问题。它改变了创新的起点——后来者不必事事从头做起；也改变了创新的组织方式——分布在不同机构中的经验，有可能汇入同一项共同成果。但共同成果被使用得越广，维护、交付和服务保障之间的关系也越需要辨清。本章就从这里出发。</p>
+    <h2 class="section"><b>1.1</b>开源软件、模型与数据如何成为产业创新基础</h2>
+    <h3>一、创新从“不重复”开始</h3>
+    <p>写文章、做表格、开视频会议，是三个不同的应用程序。但它们都要存取文件、管理内存、连接设备——这些基础工作惊人地相似。如果每个程序的开发者都自己解决一遍，软件产业将陷入永无止境的重复劳动。操作系统把这些相似的工作接了过去，应用程序的开发者才得以集中精力，解决各自真正独特的问题。操作系统由此成为软件产业分工中的一类基础软件。</p>
+  </main>
+  <aside class="footnotes"><p><span>②</span>开放原子开源基金会，《基于开源鸿蒙打造的华为“鸿蒙电脑”正式发布》，2025 年 5 月 21 日。</p></aside>
+  <footer class="folio"><span>开篇案例</span><span class="number">2</span></footer>
+</article>
+
+<article class="page recto relaxed" aria-label="核心概念与辨析">
+  <header class="running"><span>第一篇　认识开源　 /　 第一章　开源为什么成为国家创新的重要议题</span><span><b>COSP</b>　开源通识读本</span></header>
+  <main>
+    <p>先看材料。开发者用编程语言写成的程序文本称为<strong>源代码</strong>，它保留了程序处理问题的步骤，是研究和修改软件的主要材料。再看权利。权利人通过<strong>开源许可证</strong>，预先说明任何人可以怎样使用这些材料，分享原作或修改后的成果时应遵守哪些条件。许可证不是把软件变成“没有权利约束”的材料，而是用明确的授权，让使用者不必逐一向原作者申请，就能在约定条件下接续开发。</p>
+    <section class="concept">
+      <header>
+        <img src="../v3.1/art/concepts/01-1.svg" alt="">
+        <div><h4><small>重点应用 2.2</small><b>核心概念　01-1</b>开源软件</h4>
+          <p><strong>定义</strong>任何人都能取得源代码，并可按许可使用、研究、修改和再分发的软件。</p></div>
+      </header>
+      <div class="detail">
+        <h5>理解要点</h5>
+        <ol>
+          <li><strong>开源＝材料＋权利</strong>。源代码提供可以研究、可以修改的材料，许可证提供不必逐一申请的授权。只有材料没有权利，或只有承诺没有材料，都不构成开源。</li>
+          <li><strong>使用、研究、修改、再分发是一个整体</strong>。前三项决定你能否改进成果，最后一项决定改进能否惠及他人——创新的扩散，恰恰落在“再分发”上。</li>
+          <li><strong>开源仍然是有规则的使用</strong>。注明来源、标明修改等许可义务，不是开放的反面，而是开放能够持续的条件。</li>
+        </ol>
+        <h5><small>表 1-1</small>辨析</h5>
+        <table aria-label="免费软件、源码可见软件与开源软件的区别">
+          <colgroup><col style="width:23%"><col style="width:28%"><col></colgroup>
+          <thead><tr><th scope="col">对象</th><th scope="col">能否取得源代码</th><th scope="col">能否修改并再分发</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">免费软件</th><td>不一定</td><td>不一定，取决于权利人授权</td></tr>
+            <tr><th scope="row">源码可见软件</th><td>可以</td><td>未必，许可可能限制修改或再分发</td></tr>
+            <tr><th scope="row">开源软件</th><td>可以</td><td>可以，按许可证条件进行</td></tr>
+          </tbody>
+        </table>
+        <p><b>回到本章案例</b>开源鸿蒙相机框架：后来者取得的不仅是“拍照”功能，而是实现这项功能的材料与改进权。</p>
+        <p><b>跨章索引</b>第 2 章结合开源定义与许可证展开，第 10 章进入法律与知识产权。</p>
+      </div>
+    </section>
+    <p>这个定义包含相互联系的两项条件：能够取得研究和修改所需的源代码，并且获得使用、研究、修改和再分发的权利。只满足其中一项还不够——软件可以免费提供，使用者却未必能取得源代码；源代码即使公开可读，权利人也可能限制修改或再分发。因此，免费使用、源码可见与开源，是三个需要分别判断的事实。第二章将展开这些边界，本章先要理解的是：开放权利，如何扩大了创新的参与范围。</p>
+  </main>
+  <footer class="folio"><span>开源软件、模型与数据如何成为产业创新基础</span><span class="number">4</span></footer>
+</article>
+</body>
+</html>

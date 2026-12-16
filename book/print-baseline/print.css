@@ -1,0 +1,215 @@
+/* 《开源通识读本》A4 双面印样。每个 article.page 对应一张版面。
+   物理奇数页用 .recto，偶数页用 .verso。抽出单页校样时也按原书页侧标记。
+   打印选 A4、实际大小、无边距、关闭浏览器页眉页脚，按长边翻页。 */
+@page { size: A4 portrait; margin: 0; }
+:root {
+  --serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+  --sans: "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --ink: #1e2d29;
+  --pine: #143f35;
+  --jade: #126456;
+  --fog: #48665d;
+  --red: #ab3927;
+  --rule: #a4bfb1;
+  --inside: 63.2pt;
+  --outside: 52.7pt;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 12pt/20.4pt var(--serif); }
+.page {
+  --left: var(--inside);
+  --right: var(--outside);
+  width: 210mm;
+  height: 296.9mm;
+  margin: 0 auto;
+  padding: 0 var(--right) 0 var(--left);
+  background: white;
+  display: grid;
+  /* 页眉下线 62pt，正文自 80pt 至 755.8pt，脚注占正文末尾，页脚上线 770.6pt。 */
+  grid-template-rows: 62pt 18pt minmax(0, 1fr) auto 14.8pt 71.29pt;
+  grid-template-columns: minmax(0, 1fr);
+  break-after: page;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+.page:last-of-type { break-after: auto; }
+article.page:nth-of-type(even):not(.recto), article.page.verso {
+  --left: var(--outside);
+  --right: var(--inside);
+}
+.running, .folio {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12pt;
+  color: var(--pine);
+  font: bold 9.35pt/14pt var(--sans);
+}
+.running { grid-row: 1; padding-top: 40.7pt; border-bottom: .6pt solid var(--rule); }
+.running b { font-size: 9.7pt; color: var(--red); }
+.folio {
+  grid-row: 6;
+  padding-top: 9.2pt;
+  font: 9.05pt/14pt var(--sans);
+  color: var(--fog);
+  border-top: .6pt solid var(--rule);
+}
+.folio .number { color: var(--pine); font: bold 12.5pt/15pt var(--serif); }
+.footnotes { grid-row: 4; font: 9.05pt/13.05pt var(--sans); color: var(--fog); }
+.footnotes:not(:empty)::before {
+  content: ""; display: block; width: 91pt;
+  border-top: .63pt solid currentColor; margin: 9pt 0 4pt;
+}
+.footnotes p { margin: 0 0 2.45pt; text-indent: -17pt; padding-left: 17pt; }
+.footnotes p > :first-child { display: inline-block; width: 17pt; text-indent: 0; }
+.page main { grid-row: 3; min-width: 0; }
+p, h1, h2, h3, h4, h5, ol, ul { margin: 0; }
+main p { text-align: justify; text-indent: 2em; orphans: 2; widows: 2; }
+main > p + p { margin-top: 5.25pt; }
+main p.continued { text-indent: 0; }
+strong { color: var(--jade); font-weight: 700; }
+sup { font: 9pt/0 var(--sans); color: var(--red); }
+h1, h2, h3, h4, h5 { color: var(--pine); break-after: avoid; }
+h2.section { font: bold 18.25pt/26.6pt var(--serif); margin: 17pt 0 6pt; }
+h2.section b {
+  font: bold 15.2pt/1 var(--sans); color: var(--red);
+  padding-right: 12pt; margin-right: 12pt; border-right: .87pt solid #b79465;
+}
+h3 { font: bold 13.32pt/18.1pt var(--sans); margin: 10pt 0 5.25pt; }
+main > :first-child { margin-top: 0; }
+main > :last-child { margin-bottom: 0; }
+
+/* 概念与专题均整块入页；只给题栏加底色。h4 small 标应用节，h5 small 标表号。 */
+.concept, .feature {
+  --accent: #305c4a; --tint: #eaf2ed; --edge: #9cb8a7;
+  margin: 11.6pt 0 9pt;
+  font: 11.3pt/1.575 var(--serif);
+  border: .65pt solid var(--edge);
+  break-inside: avoid;
+}
+.feature { --accent: #385a55; --tint: #f0f4f1; --edge: #a5bdb2; font-size: 11.53pt; }
+.feature.data { --accent: #24596a; --tint: #ecf3f5; --edge: #9bb7c2; }
+.feature.event { --accent: #784135; --tint: #f8f0eb; --edge: #cdae9e; }
+.feature.policy { --accent: #7a5126; --tint: #f8f3e9; --edge: #c6b28d; }
+.concept > header , .feature > header {
+  padding: 8pt 11.35pt 8pt 9.35pt;
+  background: var(--tint);
+  border-left: 2.65pt solid var(--accent);
+}
+.concept h4 , .feature h4 { font: 700 13.2pt/19pt var(--serif); }
+.concept h4 b , .feature h4 b { font: bold 11.3pt/1.4 var(--sans); color: var(--accent); margin-right: 9pt; }
+.concept header p , .feature header p { text-indent: 0; }
+.concept header p strong , .feature header p strong { font: bold 10.8pt/1.5 var(--sans); margin-right: 6pt; }
+.concept small , .feature small { float: right; color: var(--fog); font: 9.4pt/18pt var(--sans); }
+.detail { padding: 8pt 11.35pt; }
+.detail h5 {
+  font: 700 10.9pt/17pt var(--sans); color: var(--accent);
+  margin-bottom: 3pt;
+}
+.detail strong, .concept strong, .feature strong { color: var(--accent); }
+.detail ol { padding-left: 19.5pt; margin: 0 0 5pt; }
+.detail li { text-align: justify; padding-left: 2pt; }
+.detail li::marker { color: var(--accent); font: bold 10.92pt var(--sans); }
+.detail li + li, .detail p + p { margin-top: 3.23pt; }
+.concept .detail p { text-indent: 0; font: 10.61pt/1.47 var(--serif); }
+.detail p b { color: var(--accent); font: bold 10.4pt/1.47 var(--sans); margin-right: 6pt; }
+table { width: 100%; border-collapse: collapse; color: var(--ink); font: 10.78pt/1.42 var(--sans);
+  text-align: left; border-bottom: .63pt solid #aabfb5; break-inside: avoid; }
+.detail table { font-size: 10.2pt; margin-bottom: 8.6pt; }
+th, td { padding: 3.25pt 5.45pt; text-align: left; vertical-align: middle; }
+thead th { padding-block: 4.05pt; background: var(--accent, #305c4a); color: white; }
+tbody tr:nth-child(odd) { background: #f2f5f2; }
+tbody th, tbody td:first-child { color: var(--pine); font-weight: 700; }
+
+/* 字数稍少的正文页适度增大行距与段距，不改变字号。 */
+.page.relaxed main > p { line-height: 21.45pt; }
+.page.relaxed main > p + p { margin-top: 8pt; }
+.page.relaxed .concept { line-height: 1.655; margin: 18pt 0; }
+.page.relaxed .detail { padding-block: 11pt; }
+.page.relaxed .detail li + li { margin-top: 5pt; }
+
+/* 章首页 .page.chapter 的 main 从页顶开始，不排 running。
+   header.chapter-head > div (b 章号、span 篇名、small 书名) + h1 章题。 */
+.chapter > .running { display: none; }
+.chapter main { grid-row: 1 / 4; padding-top: 22pt; }
+.chapter-head {
+  margin: 0 calc(20pt - var(--right)) 15pt calc(20pt - var(--left));
+  padding: 25pt calc(var(--right) - 20pt) 0 calc(var(--left) - 20pt);
+  height: 117pt;
+  border-bottom: 1.65pt solid #b39462;
+  color: var(--pine); background: #f5f4ea;
+}
+.chapter-head div { display: flex; gap: 20pt; align-items: center; border-top: 1.1pt solid var(--pine);
+  font: bold 11.4pt/1.4 var(--sans); }
+.chapter-head b { min-width: 125pt; text-align: center; font: bold 27.7pt/43pt var(--serif);
+  letter-spacing: 1.7pt; color: white; background: var(--pine); }
+.chapter-head small, .guide small { margin-left: auto; font: 9.95pt/1.5 var(--sans); }
+.chapter-head h1 { font: bold 24.4pt/40pt var(--serif); letter-spacing: .43pt; }
+/* section.goal > h4 + p。nav.guide 的左、右 section 各含 h4 和若干 p。
+   可将 p 内页码放入 small，将读题提示放入下一行的 span。 */
+.goal { display: grid; grid-template-columns: 61pt 1fr; align-items: center;
+  border-left: 3pt solid #456b5c; margin: 10pt 0; padding: 9pt 16pt 9pt 10pt; background: #eff4ef; }
+.goal h4 { color: #365d51; font: bold 11.55pt/1.5 var(--sans); }
+.goal p { padding-left: 14pt; border-left: .65pt solid #91ab9c; font: bold 11.26pt/17.2pt var(--sans); text-indent: 0; }
+.guide { display: grid; gap: 20pt; grid-template-columns: 287.5pt 1fr; border-bottom: .69pt solid #abc1b5; }
+.guide h4 { border-bottom: .68pt solid var(--pine); font: 700 13.85pt/21pt var(--serif); }
+.guide p { padding: 6pt 0; font: bold 11.65pt/17pt var(--serif); text-indent: 0; text-align: left; }
+.guide p + p { border-top: .52pt solid #d8e2db; }
+.guide small { float: right; color: var(--fog); }
+.guide p span { display: block; font: 10.48pt/16pt var(--serif); color: var(--fog); }
+
+@media screen {
+  body { background: #e4e9e6; }
+  .page { margin-block: 14pt; }
+}
+@media screen and (max-width: 820px) {
+  .page { display: block; width: 100%; height: auto; padding: 1rem; margin: 0 auto 1rem; }
+  .running, .folio { padding: .5rem 0; flex-wrap: wrap; gap: .5rem; }
+  .page main { margin: 1rem 0; padding-top: 0; }
+  .detail { overflow-x: auto; padding: .6rem; }
+  .chapter-head { height: auto; padding: .5rem; margin: 0 0 1rem; }
+  .chapter-head div { flex-wrap: wrap; gap: .5rem; }
+  .chapter-head h1 { font-size: 1.6rem; line-height: 1.5; }
+  .guide, .goal { grid-template-columns: 1fr; gap: .4rem; }
+  .goal p { padding: 0; border: 0; }
+}
+
+/* 章首的左右栏共享底线，行数由本章实际的节和概念决定。 */
+.chapter-head img { float: right; width: 46pt; margin-top: -5pt; }
+.chapter-head h1 { line-height: 45pt; }
+.guide > section { display: flex; flex-direction: column; }
+.guide .sections p {
+  padding: 0 20pt 0 31pt; display: flex; flex: 1; flex-direction: column;
+  justify-content: center; position: relative; font-size: 11.5pt;
+}
+.guide .sections p b { position: absolute; left: 0; color: var(--red); font-size: 12pt; }
+.guide .sections p small { position: absolute; right: 0; color: var(--jade); font-weight: bold; }
+.guide .sections p b, .guide .sections p small { transform: translateY(-8pt); }
+.guide .terms p { font-size: 11.46pt; line-height: 15pt; padding: 3pt 0; }
+.guide .terms img { width: 14pt; vertical-align: middle; margin-right: 6pt; }
+.guide .terms p span { font-size: 10pt; line-height: 14pt; color: var(--ink); }
+.guide .terms p .id { font: bold 9.36pt/14pt var(--sans); color: var(--pine); }
+.guide .terms small { font-size: 9.2pt; }
+.anchors { display: flex; flex-wrap: wrap; gap: 4pt; justify-content: space-between; margin: 6pt 0 8pt;
+  font: 9.65pt/14pt var(--sans); }
+.anchors b { font-size: 10.15pt; color: var(--jade); margin-right: 7pt; }
+.tip { display: flex; align-items: center; gap: 16pt; }
+.tip img { margin-left: 6pt; width: 48pt; height: 53pt; object-fit: contain; }
+.tip h4 { color: var(--red); font: bold 11.35pt/18pt var(--sans); }
+.tip p { text-indent: 0; line-height: 17.15pt; font-size: 11.12pt; }
+.case { font: bold 15.15pt/22pt var(--serif); margin: 16pt 0 6pt; }
+.case b { font: bold 11.8pt/1 var(--sans); color: var(--red); border-right: .8pt solid #ba9668;
+  padding-right: 11pt; margin-right: 13pt; }
+.concept > header { display: flex; align-items: center; gap: 13pt; }
+.concept > header img { width: 27pt; }
+.concept > header div { flex: 1; }
+.concept .detail p { display: flex; align-items: baseline; }
+.concept .detail p b { flex: none; min-width: 56pt; }
+@media screen and (max-width: 820px) {
+  .guide .sections p { padding-block: 9pt; padding-right: 22pt; }
+  .chapter-head img { width: 32pt; }
+  .concept > header img { width: 20pt; }
+  .tip img { margin-left: 0; }
+}

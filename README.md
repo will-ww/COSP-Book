@@ -2,7 +2,13 @@
 
 **全球视野下的中国开源之路**　·　China’s Open Source Primer
 
-## 现行编写基线 · 1215 宪法
+## 内容与排版基准 · 2026 年 12 月 16 日
+
+**[卷首与前八章评审通过版](book/print-baseline/README.md)**　·　[第九至十六章撰稿模板](book/print-baseline/chapter-template.md)　·　[通过稿概念与章节索引](book/print-baseline/reference.json)　·　[可编辑排版样例](book/print-baseline/index.html)
+
+后续各章沿用“写给读者”和“前言”的连续讲解。以专家定稿为底本，突出概念和关键判断，图表限于定稿或编写组明确选定的材料。章末回到案例，必要出处放在当页脚注。接续前八章时，先运行 `python book/print-baseline/check.py --chapter 9`，按需替换章号。
+
+## 编写宪法与全书分工 · 1215
 
 **一本从中国实践出发、面向全球合作的开源通识读本。** 它帮助读者看清，一项可以共同使用的成果，怎样通过明确的权利、可参与的决策、持续的投入和可追问的责任，成为各方愿意长期维护的共同事业。
 
@@ -30,7 +36,7 @@
 
 ## 五篇十六章
 
-每个核心概念有一处主讲和一次后续重点应用。四类读者可从[卷首十问和选读路径](docs/outline.md)进入全书。下表的主讲与重点应用按概念计数。
+每个核心概念有一处主讲和一次后续重点应用。四类读者可从[卷首十问和选读路径](docs/outline.md)进入全书。下表按 1215 编写分工统计。通过稿前八章已有 25 个主讲概念，章节衔接按[印刷版索引](book/print-baseline/reference.json)核对。
 
 | 篇 | 章节 | 主讲 | 重点应用 | 本篇关注的问题 |
 | --- | --- | ---: | ---: | --- |
@@ -48,7 +54,7 @@
 
 以下为 2026 年 12 月 13 日的视觉评审样页。后续撰稿以[编写宪法](docs/constitution.md)与[现行目录](docs/outline.md)为准。
 
-[下载 42 页离线试读版](book/v3.1/output/COSP_开源通识读本_卷首六篇与20章首页_离线试读_v3.1.html)后用浏览器打开。卷首之后，每篇先读一组真实材料，再看各章的问题、阅读路线和概念分工。六篇导读和二十张章首页已按书序排好，供版式参考。
+[下载 42 页离线试读版](book/v3.1/output/COSP_开源通识读本_卷首六篇与20章首页_离线试读_v3.1.html)后用浏览器打开。卷首之后，每篇先读一组真实材料，再看各章的问题、阅读路线和概念分工。六篇导读和二十张章首页已按书序排好，供回查设计沿革。新版正文参看[通过稿四张样页](book/print-baseline/README.md)。
 
 [六篇导读与视觉规范](book/v3.1/README.md) · [36 枚概念图标](book/v3.1/art/concepts/README.md) · [章首页索引](book/v3.1/pages/brand/vis8.svg) · [正文合稿](book/v3.1/body/README.md)
 
@@ -76,7 +82,7 @@
 | 建立知识次序 | [36 个概念的释义与应用题](book/v3.2/concepts.md) · [章节矩阵数据](book/v3.2/data/概念与章节矩阵.csv) |
 | 撰稿与同行评审 | [编写宪法](docs/constitution.md) · [工作单及第 6、2 章示例](docs/chapter-workbook.md) · [v1.0 精修经验](docs/lessons.md) |
 | 核对证据与图版 | [来源与核查方法](docs/sources.md) · [第一章文献与原件](book/v1.0/data/参考文献与原件.csv) · [照片与标识](book/v1.0/rights/使用说明.md) |
-| 排版与交付 | [现行目录与矩阵重建说明](book/v3.2/README.md) · [v3.1 视觉评审稿与重建说明](book/v3.1/README.md) · [标志与角色](brand/README.md) · [v1.0 样书重建、转曲与自检](book/v1.0/README.md) |
+| 排版与交付 | [通过稿样页、样式和复用方法](book/print-baseline/README.md) · [1215 目录与矩阵重建说明](book/v3.2/README.md) · [v3.1 视觉评审稿与重建说明](book/v3.1/README.md) · [标志与角色](brand/README.md) · [v1.0 样书重建、转曲与自检](book/v1.0/README.md) |
 
 仓库保存可编辑源稿、数据、图版与重建程序。PDF、Word 和印前打样文件由源稿生成，单独交付。后续撰稿先读[编写宪法](docs/constitution.md)，按[工作单](docs/chapter-workbook.md)核对本章分工。在仓库根目录运行 `python tools/baseline.py --check` 核对现行目录、矩阵和手册。旧版样书和品牌预览单独按[样书构建说明](book/v1.0/README.md)维护。[v0.3 历史材料](archive/v0.3/README.md)保留原貌，便于回查早期设计。
 
