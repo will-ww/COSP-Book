@@ -284,7 +284,7 @@ def navigation(doc, notes, goals):
         "title": "《开源通识读本》全书目录 · 核心概念与章节矩阵",
         "author": "《开源通识读本》编写组",
         "creator": "COSP",
-        "subject": "五篇十六章 · 55 个二级标题",
+        "subject": "五篇十六章 · 56 个二级标题",
     })
     doc.set_page_labels([
         {"startpage": 0, "style": "r", "firstpagenum": 3, "prefix": ""},
@@ -315,7 +315,7 @@ def compact(s):
 def check(doc, data, goals, bounds, marks):
     assert len(doc) == 3 and len(doc.get_toc()) == 22
     chapters, concepts = data["chapters"], data["concepts"]
-    assert len(chapters) == 16 and sum(len(c["sections"]) for c in chapters) == 55
+    assert len(chapters) == 16 and sum(len(c["sections"]) for c in chapters) == 56
     fonts = set()
     for i, page in enumerate(doc):
         assert abs(page.rect.width - W) < .01 and abs(page.rect.height - H) < .01

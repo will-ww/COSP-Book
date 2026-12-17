@@ -56,8 +56,18 @@ def check(data):
             require(pages, f"核对起页 {key}")
             sections[key] = s
             prev = s["page"]
-    require(len(sections) == 55 and sum(s["page"] is not None for s in sections.values()) == 27,
+    require(len(sections) == 56 and sum(s["page"] is not None for s in sections.values()) == 27,
             "核对当册和卷首预列的节数")
+    plan = json.loads((HERE.parent / "v3.2/data/baseline.json").read_text(encoding="utf-8"))
+    for n in (12, 14):
+        require(chapters[n - 1]["title"] == plan["chapters"][n - 1]["title"], f"同步第 {n} 章章名")
+    strategy = plan["chapters"][13]
+    require([s["title"] for s in chapters[13]["sections"]] == strategy["sections"], "同步第十四章节题")
+    applications = {x["name"]: x["use_title"] for x in plan["concepts"] if x["use"] == 14}
+    for x in concepts:
+        if x["name"] in ("开放硬件", "著作权", "许可兼容"):
+            require(x["use"].startswith("14.") and sections[x["use"]]["title"] == applications[x["name"]],
+                    "核对第十四章应用位置 " + x["name"])
     expected = [f"{i:02}-{j}" for i in range(1, 7) for j in range(1, 7)]
     require([x["id"] for x in concepts] == expected, "核对六组编号")
     require(len({x["name"] for x in concepts}) == 36, "有重名概念")
@@ -89,10 +99,20 @@ def worksheet(data, n):
     print(f'# 第{NUM[n]}章　{c["title"]}\n')
     print(f'> 编校用 · {state}。编校信息不进入读者正文。\n')
     print('专家定稿〔版本、日期〕　复核〔姓名、日期〕\n')
-    print('本章要讲清的问题〔填写〕　承接与推进〔填写〕\n')
+    plan = json.loads((HERE.parent / "v3.2/data/baseline.json").read_text(encoding="utf-8"))
+    entry = plan["chapters"][n - 1] if n in (12, 14) else None
+    if entry:
+        print(entry["q"], "\n")
+    else:
+        print('本章要讲清的问题〔填写〕　承接与推进〔填写〕\n')
     for s in c["sections"]:
         key = s["id"]
         print(f'## {key}　{s["title"]}\n')
+        if entry:
+            print(entry["tasks"][int(key.split(".")[1]) - 1], "\n")
+            for topic in entry.get("topics", []):
+                if topic["section"] == key:
+                    print(f'**{topic["name"]}**　{topic["definition"]}\n')
         for x in data["concepts"]:
             if key not in (x["main"], x["use"]):
                 continue
@@ -124,7 +144,7 @@ def main():
     if args.chapter:
         worksheet(data, args.chapter)
     else:
-        print("通过 · 16 章 55 节 · 当册 8 章 27 节 · 36 个概念中 25 个已主讲 · 4 张样页 · 3 个可编辑版面")
+        print("通过 · 16 章 56 节 · 当册 8 章 27 节 · 36 个概念中 25 个已主讲 · 4 张样页 · 3 个可编辑版面")
         if args.proof:
             print("通过稿文件校验一致")
 

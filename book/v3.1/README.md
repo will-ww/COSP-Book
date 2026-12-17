@@ -2,7 +2,7 @@
 
 **2026 年 12 月 13 日 · 视觉评审稿。** 本目录保存当时的卷首、六篇导读、二十章首页与视觉规范。旧样页供版式与图形参考。后续撰稿与合稿以[现行编写宪法](../../docs/constitution.md)、[目录](../../docs/outline.md)和[工作单](../../docs/chapter-workbook.md)为准。
 
-本目录重建的是原六篇视觉样页。现行五篇十六章、55 节的分工见 [v3.2](../v3.2/README.md)。复现原始评审样页可查看[当时的源稿与数据](https://github.com/will-ww/COSP-Book/tree/f724ba9d22fd03d8b669e8312eb06819878b9d0f/book/v3.1)。
+本目录重建的是原六篇视觉样页。现行五篇十六章、56 节的分工见 [v3.2](../v3.2/README.md)。复现原始评审样页可查看[当时的源稿与数据](https://github.com/will-ww/COSP-Book/tree/f724ba9d22fd03d8b669e8312eb06819878b9d0f/book/v3.1)。
 
 ## 评审入口
 
