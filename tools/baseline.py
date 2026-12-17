@@ -67,7 +67,7 @@ def validate(data):
         for i, title in enumerate(titles, 1):
             require(title and not re.match(r"^\d+[.．]", title), "读者目录的节题不要编号")
             valid_sections.add(f'{c["n"]}.{i}')
-    require(len(valid_sections) == 56 and "56 节" in charter, "应有 56 节")
+    require(len(valid_sections) == 57 and "57 节" in charter, "应有 57 节")
     themes = chapters[13]["topics"]
     require([t["section"] for t in themes] == ["14.2", "14.3"] and
             all(t["section"] in valid_sections and t["name"] and t["definition"] for t in themes),
@@ -142,7 +142,7 @@ def render(data):
     concepts, chapters = data["concepts"], data["chapters"]
     outline = [
         "# 《开源通识读本》目录与逐节写作任务",
-        "**1215 宪法 · 五篇十六章 · 56 节**　2026 年 12 月 17 日",
+        "**1215 宪法 · 五篇十六章 · 57 节**　2026 年 12 月 17 日",
         "[编写宪法](constitution.md) · [章节工作单](chapter-workbook.md) · [核心概念与章节矩阵](../book/v3.2/concepts.md) · "
         "[任务表](../book/v3.2/data/逐节写作任务.csv) · [交互目录](../book/v3.2/index.html)",
         "**" + data["goal"] + "** " + data["position"], data["values"], data["horizon"], "> " + data["principle"],
@@ -218,7 +218,7 @@ def sync(check=False):
             path.write_bytes(output)
     require(not differences, "需要同步 " + "、".join(differences))
     refs = sum(len(x["refs"]) for x in data["concepts"])
-    print(f"COSP v3.2 · 5 篇 / 16 章 / 56 节 · 36 主讲 / 36 重点应用 / {refs} 简要提及")
+    print(f"COSP v3.2 · 5 篇 / 16 章 / 57 节 · 36 主讲 / 36 重点应用 / {refs} 简要提及")
 
 
 if __name__ == "__main__":
