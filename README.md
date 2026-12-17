@@ -2,6 +2,14 @@
 
 **全球视野下的中国开源之路**　·　China’s Open Source Primer
 
+## 章题审定与理论分工
+
+[编写宪法与五篇理论任务](docs/constitution.md) · [十六章目录](docs/outline.md) · [重点学理与章节关联矩阵](docs/theory-matrix.md) · [交叉表 CSV](book/v3.2/data/重点学理与章节关联矩阵.csv) · [后记（送审稿）](book/v3.2/afterword.md)
+
+> **开源是一种围绕共同成果，通过权利开放、协同生产、利益协调和共同治理，组织持续创新的制度安排。**
+
+五篇十六章按本轮审定章题执行。历史印样保留原貌。学理分工和金句供试写，36 个概念原有分工保持不变。
+
 ## 内容与排版基准 · 2026 年 12 月 16 日
 
 **[卷首与前八章评审通过版](book/print-baseline/README.md)**　·　[第九至十六章撰稿模板](book/print-baseline/chapter-template.md)　·　[通过稿概念与章节索引](book/print-baseline/reference.json)　·　[可编辑排版样例](book/print-baseline/index.html)
