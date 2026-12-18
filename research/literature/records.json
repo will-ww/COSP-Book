@@ -1,0 +1,1773 @@
+[
+  {
+    "id": "L01",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "经典著作",
+    "author": "马克思",
+    "year": "1867",
+    "title": "资本论·第一卷·商品",
+    "locator": "英译本 Ch. 1 §§1–2，联读 Ch. 8",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+    "doi": "",
+    "level": "原文",
+    "scope": "使用价值、价值及生产商品的劳动二重性",
+    "limit": "不由提交次数推出价值量",
+    "related": [
+      "C41",
+      "C23"
+    ],
+    "source": "S01",
+    "accessed": "2026-12-18",
+    "companion": "https://www.marxists.org/archive/marx/works/1867-c1/ch08.htm",
+    "sections": [
+      "5.1",
+      "5.2"
+    ]
+  },
+  {
+    "id": "L02",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "经典著作",
+    "author": "马克思",
+    "year": "1867",
+    "title": "资本论·第一卷·协作",
+    "locator": "英译本 Ch. 13",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm",
+    "doi": "",
+    "level": "原文",
+    "scope": "结合劳动怎样产生新的生产能力",
+    "limit": "雇佣劳动条件不直接外推到志愿协作",
+    "related": [
+      "C16",
+      "C39",
+      "C23",
+      "T26"
+    ],
+    "source": "S02",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "4.1",
+      "4.2",
+      "5.2"
+    ]
+  },
+  {
+    "id": "L03",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "经典著作",
+    "author": "马克思",
+    "year": "1867",
+    "title": "资本论·第一卷·简单再生产",
+    "locator": "英译本 Ch. 23",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch23.htm",
+    "doi": "",
+    "level": "原文",
+    "scope": "生产过程的连续性与生产关系的延续",
+    "limit": "项目续约不足以证明社会再生产完成",
+    "related": [
+      "C20",
+      "T12"
+    ],
+    "source": "S03",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.3",
+      "5.4"
+    ]
+  },
+  {
+    "id": "L04",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "经典著作",
+    "author": "马克思",
+    "year": "1885",
+    "title": "资本论·第二卷·第三篇·导言",
+    "locator": "第三篇，英译本 Ch. 18",
+    "url": "https://www.marxists.org/archive/marx/works/1885-c2/ch18.htm",
+    "doi": "",
+    "level": "原文",
+    "scope": "个别资本循环与社会总资本运动的层次",
+    "limit": "单个项目仅提供局部观察",
+    "related": [
+      "T12"
+    ],
+    "source": "S04",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.4"
+    ]
+  },
+  {
+    "id": "L05",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "政策与论述",
+    "author": "习近平",
+    "year": "2020",
+    "title": "不断开拓当代中国马克思主义政治经济学新境界",
+    "locator": "《求是》2020 年第 16 期",
+    "url": "https://www.qstheory.cn/dukan/qs/2020-08/15/c_1126365995.htm",
+    "doi": "",
+    "level": "原文",
+    "scope": "人民立场、基本经济制度、政府与市场关系",
+    "limit": "项目效果另需实证",
+    "related": [
+      "C25",
+      "T25"
+    ],
+    "source": "S05",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.4",
+      "16.1"
+    ]
+  },
+  {
+    "id": "L06",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "政策与论述",
+    "author": "中共十九届四中全会",
+    "year": "2019",
+    "title": "中国共产党第十九届中央委员会第四次全体会议公报",
+    "locator": "2019 年 10 月 31 日公报",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/195291.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "所有制、分配制度和社会主义市场经济体制",
+    "limit": "不能凭免费取得推断所有制",
+    "related": [
+      "T11"
+    ],
+    "source": "S06",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.4"
+    ]
+  },
+  {
+    "id": "L07",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "政策与论述",
+    "author": "国家发展改革委网站",
+    "year": "2024",
+    "title": "深刻认识习近平经济思想关于生产力和生产关系理论的创新性贡献",
+    "locator": "金轩评论，2024 年 10 月 30 日",
+    "url": "https://www.ndrc.gov.cn/xwdt/ztzl/jxpl/202410/t20241030_1394107_ext.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "生产关系怎样适应生产力发展",
+    "limit": "评论材料与政策原文分用",
+    "related": [
+      "C22",
+      "T10",
+      "T12"
+    ],
+    "source": "S07",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.3",
+      "5.4"
+    ]
+  },
+  {
+    "id": "L08",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "政策与论述",
+    "author": "习近平",
+    "year": "2021",
+    "title": "扎实推动共同富裕",
+    "locator": "《求是》2021 年第 20 期",
+    "url": "https://www.qstheory.cn/dukan/qs/2021-10/15/c_1127959365.htm",
+    "doi": "",
+    "level": "原文",
+    "scope": "发展机会、收入分配、人的发展",
+    "limit": "一次公益活动不代表整体分配格局",
+    "related": [
+      "C06",
+      "C25",
+      "T25",
+      "T11",
+      "T24"
+    ],
+    "source": "S08",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.1",
+      "5.4",
+      "15.4",
+      "16.1"
+    ]
+  },
+  {
+    "id": "L09",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "政策与论述",
+    "author": "习近平经济思想研究中心",
+    "year": "2024",
+    "title": "发展新质生产力是推动高质量发展的内在要求",
+    "locator": "国家发展改革委网站，3 月 15 日",
+    "url": "https://www.ndrc.gov.cn/wsdwhfz/202403/t20240315_1364971.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "劳动者、技术与要素配置的变化",
+    "limit": "单次提速不足以判断生产力质变",
+    "related": [
+      "C22",
+      "T10"
+    ],
+    "source": "S09",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.3"
+    ]
+  },
+  {
+    "id": "L10",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "政策与论述",
+    "author": "习近平",
+    "year": "2024",
+    "title": "在全国科技大会、国家科学技术奖励大会、两院院士大会上的讲话",
+    "locator": "6 月 24 日，国际科技合作部分",
+    "url": "https://www.hbpu.edu.cn/bangongshi/info/1014/9034.htm",
+    "doi": "",
+    "level": "节选",
+    "scope": "融入全球创新网络、参与全球科技治理",
+    "limit": "合作成效须追踪伙伴行动",
+    "related": [
+      "T21"
+    ],
+    "source": "S10",
+    "accessed": "2026-12-18",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L11",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "法律",
+    "author": "全国人大常委会",
+    "year": "2021",
+    "title": "中华人民共和国科学技术进步法",
+    "locator": "2021 年修订，第 4 条",
+    "url": "https://most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/202201/t20220118_179043.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "主体合作、资源配置和国家创新体系效能",
+    "limit": "不得据此推定具体资助义务",
+    "related": [
+      "C05",
+      "C37",
+      "T01",
+      "T25"
+    ],
+    "source": "S11",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.1",
+      "12.1",
+      "16.1"
+    ]
+  },
+  {
+    "id": "L12",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "政策与论述",
+    "author": "国家发展改革委规划司",
+    "year": "2021",
+    "title": "“十四五”规划《纲要》名词解释之 83　数字技术开源社区",
+    "locator": "12 月 24 日，正文",
+    "url": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202112/t20211224_1309338.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "风险分担、利益分配与联合创新",
+    "limit": "政策释义中的平台与本书协作群体有别",
+    "related": [
+      "C14",
+      "C39",
+      "C40",
+      "T13"
+    ],
+    "source": "S12",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "3.2",
+      "6.3"
+    ]
+  },
+  {
+    "id": "L13",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "政策与论述",
+    "author": "全国人大审查批准",
+    "year": "2026",
+    "title": "中华人民共和国国民经济和社会发展第十五个五年规划纲要",
+    "locator": "检索“推进开源体系建设”",
+    "url": "https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "开源制度建设的政策方向",
+    "limit": "目标、实施与效果分开取证",
+    "related": [
+      "C37"
+    ],
+    "source": "S13",
+    "accessed": "2026-12-18",
+    "sections": [
+      "12.1"
+    ]
+  },
+  {
+    "id": "L14",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "定义与规范",
+    "author": "Open Source Initiative",
+    "year": "2007",
+    "title": "The Open Source Definition",
+    "locator": "1.9 版，特别是第 1—6、9、10 条",
+    "url": "https://opensource.org/osd",
+    "doi": "",
+    "level": "原文",
+    "scope": "源码、衍生作品、再分发与不歧视",
+    "limit": "软件许可标准不证明社区开放程度",
+    "related": [
+      "C01",
+      "C07",
+      "C08",
+      "C09"
+    ],
+    "source": "S14",
+    "accessed": "2026-12-18",
+    "sections": [
+      "2.1",
+      "2.2",
+      "2.3"
+    ]
+  },
+  {
+    "id": "L15",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "定义与规范",
+    "author": "Open Source Initiative",
+    "year": "2024",
+    "title": "The Open Source AI Definition",
+    "locator": "1.0 版，Preferred form for making modifications",
+    "url": "https://opensource.org/ai/open-source-ai-definition",
+    "doi": "",
+    "level": "原文",
+    "scope": "比对数据信息、代码和参数",
+    "limit": "权重可得不足以单独判断",
+    "related": [
+      "C01"
+    ],
+    "source": "S15",
+    "accessed": "2026-12-18",
+    "sections": [
+      "2.1"
+    ]
+  },
+  {
+    "id": "L16",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "法律",
+    "author": "全国人大常委会",
+    "year": "2020",
+    "title": "中华人民共和国著作权法",
+    "locator": "2020 年修正，第 10、26—29 条",
+    "url": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "许可范围、权利转让和未明示的权利",
+    "limit": "具体交付须查合同、版本和适用法",
+    "related": [
+      "C09",
+      "C11",
+      "C12",
+      "T05"
+    ],
+    "source": "S16",
+    "accessed": "2026-12-18",
+    "sections": [
+      "2.3",
+      "10.1",
+      "10.2"
+    ]
+  },
+  {
+    "id": "L17",
+    "subject": "知识公地、公共品与社会协作",
+    "kind": "定义与规范",
+    "author": "Digital Public Goods Alliance",
+    "year": "动态",
+    "title": "Digital Public Goods Standard",
+    "locator": "九项指标及评审范围说明",
+    "url": "https://www.digitalpublicgoods.net/standard",
+    "doi": "",
+    "level": "原文",
+    "scope": "目标关联、许可、隐私和防止伤害",
+    "limit": "认定范围限于核心方案，实施效果另查",
+    "related": [
+      "C38",
+      "T24"
+    ],
+    "source": "S17",
+    "accessed": "2026-12-18",
+    "sections": [
+      "15.4"
+    ]
+  },
+  {
+    "id": "L18",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "研究资料",
+    "author": "OECD / Eurostat",
+    "year": "2018",
+    "title": "Oslo Manual 2018: Guidelines for Collecting, Reporting and Using Data on Innovation",
+    "locator": "第 4 版，第 2 章 §2.99",
+    "url": "https://doi.org/10.1787/9789264304604-en",
+    "doi": "10.1787/9789264304604-en",
+    "level": "节选",
+    "scope": "显著差异、可供使用或投入使用",
+    "limit": "开源如何促成创新是本书另加的判断",
+    "related": [
+      "C03"
+    ],
+    "source": "S18",
+    "accessed": "2026-12-18",
+    "sections": [
+      "3.3"
+    ]
+  },
+  {
+    "id": "L19",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "研究资料",
+    "author": "OECD",
+    "year": "1999",
+    "title": "Managing National Innovation Systems",
+    "locator": "OECD Publishing，概述",
+    "url": "https://doi.org/10.1787/9789264189416-en",
+    "doi": "10.1787/9789264189416-en",
+    "level": "摘要",
+    "scope": "创新主体间的联系与知识流动",
+    "limit": "机构名单不显示互动质量",
+    "related": [
+      "C05",
+      "T01",
+      "T03"
+    ],
+    "source": "S19",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.1",
+      "3.4"
+    ]
+  },
+  {
+    "id": "L20",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "学术论文",
+    "author": "E. von Hippel / G. von Krogh",
+    "year": "2003",
+    "title": "Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science",
+    "locator": "Organization Science 14(2), 209–223",
+    "url": "https://doi.org/10.1287/orsc.14.2.209.14992",
+    "doi": "10.1287/orsc.14.2.209.14992",
+    "level": "摘要",
+    "scope": "私人动机与共同成果可以并存",
+    "limit": "不据此断言所有贡献者动机相同",
+    "related": [
+      "C02",
+      "C03",
+      "C39",
+      "T27"
+    ],
+    "source": "S20",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "3.3",
+      "5.2"
+    ]
+  },
+  {
+    "id": "L21",
+    "subject": "知识公地、公共品与社会协作",
+    "kind": "研究资料",
+    "author": "Elinor Ostrom",
+    "year": "2009",
+    "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+    "locator": "诺贝尔经济学奖演讲，12 月 8 日",
+    "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=1",
+    "doi": "",
+    "level": "节选",
+    "scope": "多中心治理、自治与集体行动",
+    "limit": "迁移到软件项目时须区分资源特性",
+    "related": [
+      "C18",
+      "C40",
+      "C29",
+      "T13",
+      "T22"
+    ],
+    "source": "S21",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.2",
+      "6.3",
+      "9.3",
+      "13.2"
+    ]
+  },
+  {
+    "id": "L22",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "研究资料",
+    "author": "Thomas Helbling",
+    "year": "2017",
+    "title": "Externalities: Prices Do Not Capture All Costs",
+    "locator": "IMF，Back to Basics",
+    "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities",
+    "doi": "",
+    "level": "原文",
+    "scope": "直接交易之外的影响与价格信号",
+    "limit": "第三方受益需核实是否已经补偿",
+    "related": [
+      "T27"
+    ],
+    "source": "S22",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.2"
+    ]
+  },
+  {
+    "id": "L23",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "研究资料",
+    "author": "ITU / World Bank",
+    "year": "2020",
+    "title": "Digital Regulation Handbook",
+    "locator": "Conference edition，检索 Network effects",
+    "url": "https://www.itu.int/dms_pub/itu-d/opb/pref/D-PREF-TRH.1-2-2020-PDF-E.pdf#page=48",
+    "doi": "",
+    "level": "节选",
+    "scope": "已有用户因新增参与者而受影响",
+    "limit": "新增用户数只提供检验起点",
+    "related": [
+      "C35",
+      "T14"
+    ],
+    "source": "S23",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.2",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L24",
+    "subject": "制度经济学与组织理论",
+    "kind": "学术论文",
+    "author": "B. Holmström / P. Milgrom",
+    "year": "1991",
+    "title": "Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design",
+    "locator": "JLEO 7, special issue, 24–52",
+    "url": "https://doi.org/10.1093/jleo/7.special_issue.24",
+    "doi": "10.1093/jleo/7.special_issue.24",
+    "level": "摘要",
+    "scope": "奖励可测任务怎样改变其他努力的配置",
+    "limit": "需核实任务替代性和时间约束",
+    "related": [
+      "C34",
+      "T28"
+    ],
+    "source": "S24",
+    "accessed": "2026-12-18",
+    "sections": [
+      "8.1",
+      "8.4"
+    ]
+  },
+  {
+    "id": "L25",
+    "subject": "制度经济学与组织理论",
+    "kind": "研究资料",
+    "author": "Royal Swedish Academy of Sciences",
+    "year": "2007",
+    "title": "Mechanism Design Theory",
+    "locator": "经济学奖科学背景，检索 revelation principle",
+    "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2007.pdf#page=5",
+    "doi": "",
+    "level": "节选",
+    "scope": "私人信息、直接报告与激励相容",
+    "limit": "一般绩效反应不足以证明机制性质",
+    "related": [
+      "T28",
+      "T18"
+    ],
+    "source": "S25",
+    "accessed": "2026-12-18",
+    "sections": [
+      "8.4"
+    ]
+  },
+  {
+    "id": "L26",
+    "subject": "知识公地、公共品与社会协作",
+    "kind": "研究资料",
+    "author": "Stanford Encyclopedia of Philosophy",
+    "year": "2025",
+    "title": "The Capability Approach",
+    "locator": "2025 年 4 月修订，能力与转化因素",
+    "url": "https://plato.stanford.edu/entries/capability-approach/",
+    "doi": "",
+    "level": "原文",
+    "scope": "资源、可行机会与实际实现的区别",
+    "limit": "可作为分析工具，不能代替分配立场",
+    "related": [
+      "C06",
+      "C41",
+      "C38",
+      "T24"
+    ],
+    "source": "S26",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.1",
+      "15.4"
+    ]
+  },
+  {
+    "id": "L27",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "工作论文",
+    "author": "M. Hoffmann / F. Nagle / Y. Zhou",
+    "year": "2024",
+    "title": "The Value of Open Source Software",
+    "locator": "Harvard Business School Working Paper 24-038，1 月稿",
+    "url": "https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2-56eb4b65c58a.pdf#page=3",
+    "doi": "",
+    "level": "节选",
+    "scope": "供给侧与使用方的替代成本假设",
+    "limit": "工作论文的估算不能当作实际节支",
+    "related": [
+      "C23"
+    ],
+    "source": "S27",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.2"
+    ]
+  },
+  {
+    "id": "L28",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "实践原件",
+    "author": "Linux Foundation",
+    "year": "2024",
+    "title": "Understanding the State of Open Source Funding in 2024",
+    "locator": "调查结果，贡献劳动与资金投入",
+    "url": "https://www.linuxfoundation.org/blog/understanding-the-state-of-open-source-funding-in-2024",
+    "doi": "",
+    "level": "原文",
+    "scope": "核对企业支持开源的不同形式",
+    "limit": "样本投入结构不代表所有企业",
+    "related": [
+      "C16",
+      "C27",
+      "T11",
+      "T27"
+    ],
+    "source": "S28",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.1",
+      "5.2",
+      "5.4",
+      "6.1"
+    ]
+  },
+  {
+    "id": "L29",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "实践原件",
+    "author": "openEuler 社区",
+    "year": "2025",
+    "title": "开源之夏 2025 openEuler 社区项目导师招募再次启航！",
+    "locator": "4 月 23 日，2024 年回顾段",
+    "url": "https://www.openeuler.org/zh/news/openEuler/20250423-summer/20250423-summer",
+    "doi": "",
+    "level": "原文",
+    "scope": "核对中选、考核通过和结项口径",
+    "limit": "不能将结项人数当作独立维护者人数",
+    "related": [
+      "T08"
+    ],
+    "source": "S29",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.3"
+    ]
+  },
+  {
+    "id": "L30",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "实践原件",
+    "author": "openEuler 社区",
+    "year": "动态",
+    "title": "openEuler 社区章程",
+    "locator": "技术委员会、特别兴趣组与选举条款",
+    "url": "https://www.openeuler.org/zh/community/charter/",
+    "doi": "",
+    "level": "原文",
+    "scope": "角色如何产生及正式权限的划分",
+    "limit": "实际影响需对照提案和表决",
+    "related": [
+      "C04",
+      "C17",
+      "C28",
+      "C29",
+      "T22"
+    ],
+    "source": "S30",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.1",
+      "9.1",
+      "9.3",
+      "13.2"
+    ]
+  },
+  {
+    "id": "L31",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "经典著作",
+    "author": "马克思",
+    "year": "1859",
+    "title": "《政治经济学批判》序言",
+    "locator": "生产力与生产关系段，联读《资本论》劳动过程",
+    "url": "https://www.marxists.org/chinese/marx/06.htm",
+    "doi": "",
+    "level": "节选",
+    "scope": "从物质生产条件分析社会关系",
+    "limit": "开源中的资源控制是当代应用",
+    "related": [
+      "C22",
+      "T10"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "companion": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+    "sections": [
+      "5.3"
+    ]
+  },
+  {
+    "id": "L32",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "经典著作",
+    "author": "马克思",
+    "year": "1867",
+    "title": "资本论·第一卷·货币或商品流通",
+    "locator": "英译本 Ch. 3 §2(a)，商品形态变化",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch03.htm",
+    "doi": "",
+    "level": "节选",
+    "scope": "商品出售与价值形式的变化",
+    "limit": "免费取得的代码和付费服务须分对象分析",
+    "related": [
+      "C24"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "6.1"
+    ]
+  },
+  {
+    "id": "L33",
+    "subject": "马克思主义政治经济学与中国特色社会主义政治经济学",
+    "kind": "经典著作",
+    "author": "马克思",
+    "year": "1894",
+    "title": "资本论·第三卷·分配关系和生产关系",
+    "locator": "第 51 章",
+    "url": "https://www.marxists.org/chinese/marx-engels2/07/51.htm",
+    "doi": "",
+    "level": "节选",
+    "scope": "分配关系与生产关系的联系",
+    "limit": "分配关系的分析不止于列举收入",
+    "related": [
+      "C25",
+      "T12",
+      "T11"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.4"
+    ]
+  },
+  {
+    "id": "L34",
+    "subject": "制度经济学与组织理论",
+    "kind": "学术论文",
+    "author": "Douglass C. North",
+    "year": "1991",
+    "title": "Institutions",
+    "locator": "Journal of Economic Perspectives 5(1), 97–112",
+    "url": "https://doi.org/10.1257/jep.5.1.97",
+    "doi": "10.1257/jep.5.1.97",
+    "level": "摘要",
+    "scope": "正式规则、非正式约束与制度变迁",
+    "limit": "项目中须另证实际执行",
+    "related": [
+      "C04",
+      "C37",
+      "T06"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "3.1",
+      "9.1",
+      "12.1"
+    ]
+  },
+  {
+    "id": "L35",
+    "subject": "知识公地、公共品与社会协作",
+    "kind": "经典著作",
+    "author": "C. Hess / E. Ostrom（编）",
+    "year": "2007",
+    "title": "Understanding Knowledge as a Commons: From Theory to Practice",
+    "locator": "MIT Press，第 1 章导论开头",
+    "url": "https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/",
+    "doi": "",
+    "level": "节选",
+    "scope": "研究知识、共同体与制度的联系",
+    "limit": "知识公地与单项共同成果层级不同",
+    "related": [
+      "C02",
+      "T02",
+      "T04"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "5.1"
+    ]
+  },
+  {
+    "id": "L36",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "学术论文",
+    "author": "Suzanne Scotchmer",
+    "year": "1991",
+    "title": "Standing on the Shoulders of Giants: Cumulative Research and the Patent Law",
+    "locator": "Journal of Economic Perspectives 5(1), 29–41",
+    "url": "https://doi.org/10.1257/jep.5.1.29",
+    "doi": "10.1257/jep.5.1.29",
+    "level": "摘要",
+    "scope": "先后创新者之间的累积关系",
+    "limit": "原作讨论专利，版本接续属本书应用",
+    "related": [
+      "C02",
+      "C13",
+      "T02"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2"
+    ]
+  },
+  {
+    "id": "L37",
+    "subject": "制度经济学与组织理论",
+    "kind": "学术论文",
+    "author": "Ronald H. Coase",
+    "year": "1937",
+    "title": "The Nature of the Firm",
+    "locator": "Economica 4(16), 386–405",
+    "url": "https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
+    "doi": "10.1111/j.1468-0335.1937.tb00002.x",
+    "level": "节选",
+    "scope": "使用价格机制的成本与组织边界",
+    "limit": "不同组织方式都需计算协调代价",
+    "related": [
+      "C12",
+      "C33",
+      "T16"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "6.2",
+      "7.3",
+      "10.2"
+    ]
+  },
+  {
+    "id": "L38",
+    "subject": "制度经济学与组织理论",
+    "kind": "学术论文",
+    "author": "Ronald H. Coase",
+    "year": "1960",
+    "title": "The Problem of Social Cost",
+    "locator": "Journal of Law and Economics 3, 1–44",
+    "url": "https://doi.org/10.1086/466560",
+    "doi": "10.1086/466560",
+    "level": "节选",
+    "scope": "权利界定、交易成本和制度比较",
+    "limit": "具体许可权利回查文本与适用法律",
+    "related": [
+      "T05",
+      "T16"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "2.3",
+      "6.2"
+    ]
+  },
+  {
+    "id": "L39",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "学术论文",
+    "author": "W. M. Cohen / D. A. Levinthal",
+    "year": "1990",
+    "title": "Absorptive Capacity: A New Perspective on Learning and Innovation",
+    "locator": "Administrative Science Quarterly 35(1), 128–152，第 128 页定义段",
+    "url": "https://doi.org/10.2307/2393553",
+    "doi": "10.2307/2393553",
+    "level": "节选",
+    "scope": "既有知识、理解与利用外部知识",
+    "limit": "不能把下载量当作组织学习",
+    "related": [
+      "C03",
+      "C08",
+      "T03",
+      "T23"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "2.2",
+      "3.3",
+      "3.4",
+      "14.2"
+    ]
+  },
+  {
+    "id": "L40",
+    "subject": "知识公地、公共品与社会协作",
+    "kind": "经典著作",
+    "author": "Jean Lave / Etienne Wenger",
+    "year": "1991",
+    "title": "Situated Learning: Legitimate Peripheral Participation",
+    "locator": "Cambridge University Press，导论",
+    "url": "https://doi.org/10.1017/CBO9780511815355",
+    "doi": "10.1017/CBO9780511815355",
+    "level": "摘要",
+    "scope": "新手从参与实践到承担责任",
+    "limit": "参加一次活动不能推定能力转移",
+    "related": [
+      "T08"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.3"
+    ]
+  },
+  {
+    "id": "L41",
+    "subject": "知识公地、公共品与社会协作",
+    "kind": "学术论文",
+    "author": "James S. Coleman",
+    "year": "1988",
+    "title": "Social Capital in the Creation of Human Capital",
+    "locator": "American Journal of Sociology 94, S95–S120，Information Channels",
+    "url": "https://doi.org/10.1086/228943",
+    "doi": "10.1086/228943",
+    "level": "节选",
+    "scope": "关系网络中的义务、信息与规范",
+    "limit": "新人的进入障碍需另查",
+    "related": [
+      "C14",
+      "T09"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "3.2"
+    ]
+  },
+  {
+    "id": "L42",
+    "subject": "制度经济学与组织理论",
+    "kind": "学术论文",
+    "author": "F. A. Hayek",
+    "year": "1945",
+    "title": "The Use of Knowledge in Society",
+    "locator": "American Economic Review 35(4), 519–530",
+    "url": "https://www.laits.utexas.edu/~mbs31415/HayekUseOfKnowledgeInSociety.pdf",
+    "doi": "",
+    "level": "节选",
+    "scope": "分散在不同主体的具体知识",
+    "limit": "提案和复现流程是本书移用",
+    "related": [
+      "C15",
+      "T07"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.1"
+    ]
+  },
+  {
+    "id": "L43",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "学术论文",
+    "author": "S. O’Mahony / F. Ferraro",
+    "year": "2007",
+    "title": "The Emergence of Governance in an Open Source Community",
+    "locator": "Academy of Management Journal 50(5), 1079–1106，Phase III，1999–2003",
+    "url": "https://doi.org/10.5465/amj.2007.27169153",
+    "doi": "10.5465/amj.2007.27169153",
+    "level": "节选",
+    "scope": "开源社区权威和治理程序的形成",
+    "limit": "特定社区的发现需跨项目检验",
+    "related": [
+      "C28",
+      "T20",
+      "T06",
+      "T19"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "3.1",
+      "9.1",
+      "9.2",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L44",
+    "subject": "制度经济学与组织理论",
+    "kind": "学术论文",
+    "author": "Tom R. Tyler",
+    "year": "1994",
+    "title": "Governing amid Diversity: The Effect of Fair Decisionmaking Procedures on the Legitimacy of Government",
+    "locator": "Law & Society Review 28(4), 809–831",
+    "url": "https://doi.org/10.2307/3053998",
+    "doi": "10.2307/3053998",
+    "level": "摘要",
+    "scope": "程序公平、结果偏好与正当性判断",
+    "limit": "原作考察政府，社区应用须补证",
+    "related": [
+      "C28",
+      "T19"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "9.1",
+      "9.2"
+    ]
+  },
+  {
+    "id": "L45",
+    "subject": "制度经济学与组织理论",
+    "kind": "学术论文",
+    "author": "D. C. North / B. R. Weingast",
+    "year": "1989",
+    "title": "Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England",
+    "locator": "Journal of Economic History 49(4), 803–832",
+    "url": "https://doi.org/10.1017/S0022050700009451",
+    "doi": "10.1017/S0022050700009451",
+    "level": "摘要",
+    "scope": "制度约束与跨期承诺",
+    "limit": "历史研究不直接证明基金会中立",
+    "related": [
+      "C04",
+      "C17",
+      "C30",
+      "T20"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.1",
+      "9.1",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L46",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "学术论文",
+    "author": "David J. Teece",
+    "year": "1986",
+    "title": "Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy",
+    "locator": "Research Policy 15(6), 285–305，Complementary assets 小节",
+    "url": "https://doi.org/10.1016/0048-7333(86)90027-2",
+    "doi": "10.1016/0048-7333(86)90027-2",
+    "level": "节选",
+    "scope": "技术之外的制造、交付等配套资产",
+    "limit": "资产控制对收益的作用取决于可替代性",
+    "related": [
+      "C21",
+      "C24",
+      "C27",
+      "T15"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.4",
+      "6.1"
+    ]
+  },
+  {
+    "id": "L47",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "学术论文",
+    "author": "David J. Teece",
+    "year": "2007",
+    "title": "Explicating Dynamic Capabilities: The Nature and Microfoundations of (Sustainable) Enterprise Performance",
+    "locator": "Strategic Management Journal 28(13), 1319–1350",
+    "url": "https://doi.org/10.1002/smj.640",
+    "doi": "10.1002/smj.640",
+    "level": "摘要",
+    "scope": "感知机会、把握机会与重组资源",
+    "limit": "组织名称不能证明实际能力",
+    "related": [
+      "C31",
+      "T23"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "14.1",
+      "14.2"
+    ]
+  },
+  {
+    "id": "L48",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "学术论文",
+    "author": "C. Y. Baldwin / K. B. Clark",
+    "year": "2006",
+    "title": "The Architecture of Participation: Does Code Architecture Mitigate Free Riding in the Open Source Development Model?",
+    "locator": "Management Science 52(7), 1116–1127",
+    "url": "https://doi.org/10.1287/mnsc.1060.0546",
+    "doi": "10.1287/mnsc.1060.0546",
+    "level": "摘要",
+    "scope": "模块化、选择权与参与动机",
+    "limit": "理论模型不直接代表所有依赖结构",
+    "related": [
+      "C32",
+      "T26",
+      "T17"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.2",
+      "7.1"
+    ]
+  },
+  {
+    "id": "L49",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "研究资料",
+    "author": "OECD",
+    "year": "2017",
+    "title": "The Links between Global Value Chains and Global Innovation Networks: An Exploration",
+    "locator": "OECD Science, Technology and Industry Policy Papers",
+    "url": "https://doi.org/10.1787/76d78fbb-en",
+    "doi": "10.1787/76d78fbb-en",
+    "level": "摘要",
+    "scope": "生产联系与创新联系的区别",
+    "limit": "海外使用不能直接推断共同研发",
+    "related": [
+      "T21"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L50",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "研究资料",
+    "author": "OECD",
+    "year": "2019",
+    "title": "Public Value in Public Service Transformation: Working with Change",
+    "locator": "Creating value-led futures 章",
+    "url": "https://doi.org/10.1787/47c17892-en",
+    "doi": "10.1787/47c17892-en",
+    "level": "节选",
+    "scope": "服务结果与过程中的公共价值",
+    "limit": "公共价值的取舍须说明受影响群体",
+    "related": [
+      "C06"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.1"
+    ]
+  },
+  {
+    "id": "L51",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "学术论文",
+    "author": "K. Manikas / K. M. Hansen",
+    "year": "2013",
+    "title": "Software Ecosystems – A Systematic Literature Review",
+    "locator": "Journal of Systems and Software 86(5), 1294–1306",
+    "url": "https://doi.org/10.1016/j.jss.2012.12.026",
+    "doi": "10.1016/j.jss.2012.12.026",
+    "level": "摘要",
+    "scope": "软件生态的主体和关系",
+    "limit": "成员列表不能呈现关系强弱",
+    "related": [
+      "C21"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.4"
+    ]
+  },
+  {
+    "id": "L52",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "学术论文",
+    "author": "A. Decan / T. Mens / P. Grosjean",
+    "year": "2019",
+    "title": "An Empirical Comparison of Dependency Network Evolution in Seven Software Packaging Ecosystems",
+    "locator": "Empirical Software Engineering 24(1), 381–416",
+    "url": "https://doi.org/10.1007/s10664-017-9589-y",
+    "doi": "10.1007/s10664-017-9589-y",
+    "level": "摘要",
+    "scope": "依赖关系具有方向、层级与时间变化",
+    "limit": "软件包网络不代表完整责任关系",
+    "related": [
+      "C18",
+      "C21",
+      "C33",
+      "C35",
+      "T14"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.2",
+      "4.4",
+      "5.2",
+      "7.3",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L53",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "法律",
+    "author": "全国人民代表大会",
+    "year": "2020",
+    "title": "中华人民共和国民法典",
+    "locator": "第 123 条",
+    "url": "https://ipc.court.gov.cn/zh-cn/news/view-371.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "知识产权的客体和专有权利",
+    "limit": "具体授权仍查相应单行法",
+    "related": [
+      "C11",
+      "T05"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "2.3",
+      "10.1"
+    ]
+  },
+  {
+    "id": "L54",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "法律",
+    "author": "全国人大常委会",
+    "year": "2017",
+    "title": "中华人民共和国标准化法",
+    "locator": "2017 年修订，第 2 条",
+    "url": "https://www.sac.gov.cn/xw/bzhyw/art/2017/art_c8c43f36717b4b62b60817fb30b8dad3.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "需要统一的技术要求及标准类别",
+    "limit": "开放规范与产品认证分别举证",
+    "related": [
+      "C32",
+      "T17"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "7.1"
+    ]
+  },
+  {
+    "id": "L55",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "定义与规范",
+    "author": "Open Source Initiative 收录",
+    "year": "2020",
+    "title": "Mulan Permissive Software License v2",
+    "locator": "OSI 收录文本，第 1—4 条",
+    "url": "https://opensource.org/license/MulanPSL-2.0",
+    "doi": "",
+    "level": "原文",
+    "scope": "版权、专利、商标与分发条件分别核对",
+    "limit": "只适用于该版本覆盖的材料",
+    "related": [
+      "C07",
+      "C09",
+      "C11",
+      "T05"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "2.2",
+      "2.3",
+      "10.1"
+    ]
+  },
+  {
+    "id": "L56",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "定义与规范",
+    "author": "Apache Software Foundation",
+    "year": "动态",
+    "title": "Apache License v2.0 and GPL Compatibility",
+    "locator": "ASF 对 GPL 版本与兼容方向的说明",
+    "url": "https://apache.org/licenses/GPL-compatibility.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "兼容需说明许可版本和组合方向",
+    "limit": "基金会立场不能代替个案法律意见",
+    "related": [
+      "C12"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "10.2"
+    ]
+  },
+  {
+    "id": "L57",
+    "subject": "知识公地、公共品与社会协作",
+    "kind": "实践原件",
+    "author": "Apache Software Foundation",
+    "year": "动态",
+    "title": "How the ASF Works",
+    "locator": "项目、角色与项目管理委员会",
+    "url": "https://apache.org/foundation/how-it-works/",
+    "doi": "",
+    "level": "原文",
+    "scope": "区分贡献、投票、职务和法人治理",
+    "limit": "一套治理模式不能概括所有基金会",
+    "related": [
+      "C13",
+      "C29",
+      "C30",
+      "T20",
+      "T22"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "9.3",
+      "11.1",
+      "13.2"
+    ]
+  },
+  {
+    "id": "L58",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "实践原件",
+    "author": "Linux Kernel Documentation",
+    "year": "6.17 版",
+    "title": "Feature and Driver Maintainers",
+    "locator": "维护者职责与角色范围",
+    "url": "https://docs.kernel.org/6.17/maintainer/feature-and-driver-maintainers.html",
+    "doi": "",
+    "level": "节选",
+    "scope": "维护工作和不同授权范围",
+    "limit": "一个子系统的分工不能约束其他项目",
+    "related": [
+      "C17",
+      "C20"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.3",
+      "4.1"
+    ]
+  },
+  {
+    "id": "L59",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "实践原件",
+    "author": "CHAOSS",
+    "year": "动态",
+    "title": "Metric: Types of Contributions",
+    "locator": "指标的用途、类型和实施方法",
+    "url": "https://www.chaoss.community/kb/metric-types-of-contributions/",
+    "doi": "",
+    "level": "节选",
+    "scope": "识别代码以外的多种贡献",
+    "limit": "分类不提供不同劳动间的折算率",
+    "related": [
+      "C15",
+      "C16",
+      "C34",
+      "T07",
+      "T28"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.1",
+      "8.1",
+      "8.4"
+    ]
+  },
+  {
+    "id": "L60",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "实践原件",
+    "author": "TODO Group",
+    "year": "动态",
+    "title": "OSPO Book",
+    "locator": "导论与开源项目办公室的职能",
+    "url": "https://ospobook.todogroup.org/",
+    "doi": "",
+    "level": "节选",
+    "scope": "协调企业使用、贡献和发布开源成果",
+    "limit": "专门部门并非唯一组织方式",
+    "related": [
+      "C31",
+      "T23"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "14.1",
+      "14.2"
+    ]
+  },
+  {
+    "id": "L61",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "定义与规范",
+    "author": "NIST",
+    "year": "2022",
+    "title": "Secure Software Development Framework (SSDF) Version 1.1",
+    "locator": "SP 800-218，软件生产者与供应商沟通",
+    "url": "https://doi.org/10.6028/NIST.SP.800-218",
+    "doi": "10.6028/NIST.SP.800-218",
+    "level": "摘要",
+    "scope": "组件来源、交付与组织分工",
+    "limit": "技术指南不分配具体法律责任",
+    "related": [
+      "C33"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "7.3"
+    ]
+  },
+  {
+    "id": "L62",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "学术论文",
+    "author": "朱其罡、张国锋、朱彩华、张艺",
+    "year": "2025",
+    "title": "开源的中国机会",
+    "locator": "《中国科学院院刊》40(3)，441–445",
+    "url": "https://doi.org/10.16418/j.issn.1000-3045.20250225006",
+    "doi": "10.16418/j.issn.1000-3045.20250225006",
+    "level": "节选",
+    "scope": "从中国实践提出开源创新的制度问题",
+    "limit": "作者的政策判断需与实施记录互证",
+    "related": [
+      "C05",
+      "T01",
+      "T21"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.1",
+      "12.3"
+    ]
+  },
+  {
+    "id": "L63",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "学术论文",
+    "author": "陈光沛、魏江、李拓宇",
+    "year": "2021",
+    "title": "开源社区：研究脉络、知识框架和研究展望",
+    "locator": "《外国经济与管理》43(2)，84–102",
+    "url": "https://doi.org/10.16538/j.cnki.fem.20200904.402",
+    "doi": "10.16538/j.cnki.fem.20200904.402",
+    "level": "摘要",
+    "scope": "组织层次与个体层次须分开分析",
+    "limit": "综述样本有数据库和年份边界",
+    "related": [
+      "C14",
+      "T09"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "3.2"
+    ]
+  },
+  {
+    "id": "L64",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "学术论文",
+    "author": "陈晓红、周源",
+    "year": "2025",
+    "title": "数智时代开源社区创新绩效的影响机制研究",
+    "locator": "《科研管理》46(6)，136–145",
+    "url": "https://doi.org/10.19571/j.cnki.1000-2995.2025.06.014",
+    "doi": "10.19571/j.cnki.1000-2995.2025.06.014",
+    "level": "摘要",
+    "scope": "在特定项目样本中研究网络与创新绩效",
+    "limit": "样本关联不能外推为普遍因果规律",
+    "related": [
+      "C35",
+      "T09"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "3.2",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L65",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "实践原件",
+    "author": "开放原子开源基金会",
+    "year": "2025",
+    "title": "开源鸿蒙和开源欧拉通过评审，成为开放原子开源基金会首批毕业项目",
+    "locator": "2025 年 11 月 21 日公告",
+    "url": "https://www.openatom.org/journalism/detail/L0BmdtLsbEg9",
+    "doi": "",
+    "level": "原文",
+    "scope": "核对毕业事件及评审程序",
+    "limit": "公开公告不能证明后续治理成效",
+    "related": [
+      "C13",
+      "C30"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L66",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "政策与论述",
+    "author": "中共中央",
+    "year": "2025",
+    "title": "中共中央关于制定国民经济和社会发展第十五个五年规划的建议",
+    "locator": "第 5 项，必须遵循的原则",
+    "url": "https://jx.mof.gov.cn/xxgk/zhengcefagui/202512/t20251215_3979166.htm",
+    "doi": "",
+    "level": "原文",
+    "scope": "有效市场和有为政府相结合",
+    "limit": "项目支持仍需比较工具及其后果",
+    "related": [
+      "C37",
+      "T25"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "companion": "https://english.www.gov.cn/news/202502/28/content_WS67c17197c6d0868f4e8f022d.html",
+    "sections": [
+      "12.1",
+      "16.1"
+    ]
+  },
+  {
+    "id": "L67",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "法律",
+    "author": "全国人大常委会",
+    "year": "2021",
+    "title": "中华人民共和国个人信息保护法",
+    "locator": "第 13、27 条",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_f374e8245320413181742e6d1baf4366.html",
+    "doi": "",
+    "level": "原文",
+    "scope": "处理个人信息及公开信息的条件",
+    "limit": "公开可见不能推出任意处理",
+    "related": [
+      "C38"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "15.4"
+    ]
+  },
+  {
+    "id": "L68",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "实践原件",
+    "author": "Linux Foundation",
+    "year": "动态",
+    "title": "Improving Your Open Source Development Impact",
+    "locator": "Allocate Time for Upstream Contributions",
+    "url": "https://www.linuxfoundation.org/resources/open-source-guides/improving-your-open-source-development-impact",
+    "doi": "",
+    "level": "节选",
+    "scope": "观察员工上游工作时间如何安排",
+    "limit": "实践建议不证明企业实际履约",
+    "related": [
+      "C18",
+      "C40",
+      "C31",
+      "T26",
+      "T13"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.2",
+      "6.3",
+      "14.1"
+    ]
+  },
+  {
+    "id": "L69",
+    "subject": "国家创新体系与创新经济学",
+    "kind": "学术论文",
+    "author": "Paul A. Samuelson",
+    "year": "1954",
+    "title": "The Pure Theory of Public Expenditure",
+    "locator": "Review of Economics and Statistics 36(4), 387–389",
+    "url": "https://doi.org/10.2307/1925895",
+    "doi": "10.2307/1925895",
+    "level": "节选",
+    "scope": "共同消费的技术特性",
+    "limit": "须另查排他条件与维护资源",
+    "related": [
+      "C41",
+      "T04"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "5.1"
+    ]
+  },
+  {
+    "id": "L70",
+    "subject": "知识公地、公共品与社会协作",
+    "kind": "研究资料",
+    "author": "Nadia Eghbal",
+    "year": "2016",
+    "title": "Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure",
+    "locator": "Ford Foundation，研究报告",
+    "url": "https://www.fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/",
+    "doi": "",
+    "level": "节选",
+    "scope": "公共依赖背后容易被忽略的维护劳动",
+    "limit": "访谈和个案不能估计总体负担",
+    "related": [
+      "C20"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.3"
+    ]
+  },
+  {
+    "id": "L71",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "学术论文",
+    "author": "A. Bonaccorsi / S. Giannangeli / C. Rossi",
+    "year": "2006",
+    "title": "Entry Strategies Under Competing Standards: Hybrid Business Models in the Open Source Software Industry",
+    "locator": "Management Science 52(7), 1085–1098",
+    "url": "https://doi.org/10.1287/mnsc.1060.0547",
+    "doi": "10.1287/mnsc.1060.0547",
+    "level": "摘要",
+    "scope": "开放技术与混合经营的组合",
+    "limit": "收入能否回流上游要单独查证",
+    "related": [
+      "C24",
+      "C27",
+      "T15"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "6.1"
+    ]
+  },
+  {
+    "id": "L72",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "学术论文",
+    "author": "E. Kalliamvakou / L. Singer / G. Gousios / D. M. German / K. Blincoe / D. Damian",
+    "year": "2014",
+    "title": "The Promises and Perils of Mining GitHub",
+    "locator": "MSR 2014, 92–101",
+    "url": "https://doi.org/10.1145/2597073.2597074",
+    "doi": "10.1145/2597073.2597074",
+    "level": "摘要",
+    "scope": "平台观测对象与真实协作的偏差",
+    "limit": "历史数据中的偏差需在当期重新检验",
+    "related": [
+      "C15",
+      "C34",
+      "C35"
+    ],
+    "source": "",
+    "accessed": "2026-12-18",
+    "sections": [
+      "4.1",
+      "8.1"
+    ]
+  }
+]
