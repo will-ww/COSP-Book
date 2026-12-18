@@ -1,38 +1,33 @@
-# 《开源通识读本》COSP
+# 开源通识读本　COSP
 
 **全球视野下的中国开源之路**　·　China’s Open Source Primer
 
-## 章题审定与理论分工
+> 开源是一种围绕共同成果，通过权利开放、协同生产、利益协调和共同治理，组织持续创新的制度安排。
 
-[编写宪法与五篇理论任务](docs/constitution.md) · [十六章目录](docs/outline.md) · [重点学理与章节关联矩阵](docs/theory-matrix.md) · [交叉表 CSV](book/v3.2/data/重点学理与章节关联矩阵.csv) · [后记（送审稿）](book/v3.2/afterword.md)
+[写给读者](book/current/front/readers.md)　·　[前言](book/current/front/preface.md)　·　[全书目录](docs/outline.md)　·　[后记](book/current/front/afterword.md)　·　[编写宪法](docs/constitution.md)
 
-> **开源是一种围绕共同成果，通过权利开放、协同生产、利益协调和共同治理，组织持续创新的制度安排。**
+开放原子国际开源基金会牵头，奇点智能研究院参与。从中国实践出发，建构具有全球解释力的开源知识体系。全书追问，怎样使分散的创新活动形成持续的创新能力，使共同创造的成果能够长期造福社会。
 
-五篇十六章按本轮审定章题执行。历史印样保留原貌。学理分工和金句供试写，36 个概念原有分工保持不变。
+## 编写与研究工作台
 
-## 内容与排版基准 · 2026 年 12 月 16 日
+**五篇十六章，58 节。** 第一轮审议通过总体框架。37 个概念和 27 项学理的详细分工供试写，[审议记录](book/current/decisions.md)保留待议事项。
 
-**[卷首与前八章评审通过版](book/print-baseline/README.md)**　·　[第九至十六章撰稿模板](book/print-baseline/chapter-template.md)　·　[通过稿概念与章节索引](book/print-baseline/reference.json)　·　[可编辑排版样例](book/print-baseline/index.html)
+| 我要做什么 | 从这里开始 | 交付给下一位合作者 |
+| --- | --- | --- |
+| 确认本章要讲什么 | [逐章工作页](book/chapters/README.md) · [第 5 章示例](book/chapters/05/README.md) | 核心判断、节次与需要的证据 |
+| 收集和核查材料 | [研究工作区](research/README.md) · [取材表](book/current/data/sections.csv) · [来源与证据示范](research/catalog.md) | 原件定位、能说明什么、还缺什么 |
+| 起草和改写 | [章节工作单](docs/chapter-workbook.md) · [概念与学理写法](book/current/samples.md) · [政治经济学专题](research/political-economy.md) | 可独立阅读的正文、必要脚注 |
+| 提交或复核 | [协作方法](CONTRIBUTING.md) · [当前数据与校验](book/current/README.md) · [修订记录](docs/editorial-history.md) | 修改理由、证据、受影响章节与复核结果 |
 
-后续各章沿用“写给读者”和“前言”的连续讲解。以专家定稿为底本，突出概念和关键判断，图表限于定稿或编写组明确选定的材料。章末回到案例，必要出处放在当页脚注。接续前八章时，先运行 `python book/print-baseline/check.py --chapter 9`，按需替换章号。
+## 认识对象，解释机制
 
-## 编写宪法与全书分工 · 2026 年 12 月 17 日
+[六组核心概念](book/current/concepts.md)　·　[概念矩阵](book/current/data/concepts.csv)　·　[学理分工](docs/theory-matrix.md)　·　[学理矩阵](book/current/data/theories.csv)
 
-**一本从中国实践出发、面向全球合作的开源通识读本。** 它帮助读者看清，一项可以共同使用的成果，怎样通过明确的权利、可参与的决策、持续的投入和可追问的责任，成为各方愿意长期维护的共同事业。
+从一项共同成果出发，既要看知识留下了多少，也要看下一次谁能独立判断、验证和接手。选择图中任一节次，可在[章节工作页](book/chapters/README.md)找到取材任务。
 
-**让初学者读懂开源，让决策者懂得如何支持开源，让国际伙伴理解中国愿意为开源共同体贡献什么、共同承担什么。**
+<a href="docs/theory-matrix.md"><img src="book/current/figures/theory.svg" width="540" alt="开源学理脉络。七项统领学理最终回到可用知识与独立接手能力的积累。"></a>
 
-用今天最值得讨论的事情，讲清楚未来十年仍然值得理解的开源原理。
-
-> 知识体系是骨架，政策是坐标，数据是证据，案例是辅助解释。
-
-开放原子国际开源基金会牵头，奇点智能研究院参与。本书面向政府决策部门、企业管理者与法务合规人员、高校师生、国际组织与开源社区。
-
-**[编写宪法 · 十二条](docs/constitution.md)**　·　[章节工作单与起稿示例](docs/chapter-workbook.md)　·　[目录与逐节写作任务](docs/outline.md)　·　[修订记录](docs/editorial-history.md)
-
-**五篇十六章、57 节，六组 36 个核心概念。** 现行目录沿用 1215 宪法十二条。第 5 章讲清价值怎样产生与分配，第 13 章论证从中国出发的开源创新国际合作体系，第 16 章分析制度供给、公共投入成效与组织决策。
-
-[编写基线 v3.2](book/v3.2/README.md) · [开源知识树](book/v3.1/art/tree.svg) · [概念释义与分工](book/v3.2/concepts.md) · [交互目录与矩阵](book/v3.2/index.html)（下载后在浏览器打开）
+## 大榕书与历次样稿
 
 <a href="book/v3.1/README.md"><img src="book/v3.1/art/cover.png" alt="《开源通识读本》视觉评审稿封面。源小榕与源小白在榕树下共读，右侧有大榕书朱印。" width="354"></a>
 
@@ -42,58 +37,8 @@
 
 [开源游学记 · 七幅插画与教学卡](brand/mascot/field-guide/README.md) · [三家基金会与四个开源项目](brand/mascot/field-guide/Cards/08-Overview.png)
 
-## 五篇十六章
+[内容与排版基准](book/print-baseline/README.md) · [可编辑版式](book/print-baseline/index.html) · [历史编写基线 v3.2](book/v3.2/README.md) · [视觉评审稿 v3.1](book/v3.1/README.md) · [六篇二十章底稿](book/v3.0/README.md) · [早期试写](book/round2/README.md) · [更多历史材料](https://github.com/will-ww/COSP-Book/tree/a9caf13d9f7b43fe0d4ba8b88481fe353b1c3cfc)
 
-每个核心概念有一处主讲和一次后续重点应用。四类读者可从[卷首十问和选读路径](docs/outline.md)进入全书。下表按 1215 编写分工统计。通过稿前八章已有 25 个主讲概念，章节衔接按[印刷版索引](book/print-baseline/reference.json)核对。
+[图版与标识使用说明](book/v1.0/rights/使用说明.md)　·　[来源与核查方法](docs/sources.md)　·　[样书重建说明](book/v1.0/README.md)
 
-| 篇 | 章节 | 主讲 | 重点应用 | 本篇关注的问题 |
-| --- | --- | ---: | ---: | --- |
-| 一　认识开源 | 1—4 | 15 | 1 | 哪些成果可以使用和改进？谁在共同维护？ |
-| 二　理解价值 | 5—8 | 8 | 3 | 谁创造价值、取得收益？如何选型、估算价值和使用发展指数？ |
-| 三　读懂治理 | 9—11 | 9 | 6 | 谁能作决定，如何处理分歧？基金会能提供哪些制度保障？ |
-| 四　中国实践与国际合作 | 12—14 | 3 | 13 | 中国如何参与全球协作？基金会怎样支持合作，企业如何共建产业生态？ |
-| 五　开放创新与公共行动 | 15—16 | 1 | 13 | 模型开放如何惠及更多人？制度供给与公共投入如何支持共建？ |
-
-第四篇的[最新编写分工](docs/chapter-workbook.md#第四篇怎样接续)将第十二章定为《中国开源发展的政策与全球路径》，第十四章定为《企业开源战略与产业生态》。第十四章依次讨论参与方式、组织能力、竞争企业的协作、开源与技术标准。
-
-## 历史版本与视觉参考
-
-[六篇二十章底稿](book/v3.0/README.md)保留 118 节的原始分工。[早期五篇十六章试写](book/round2/README.md)采用十四条和 48 节。两者仅供比较，均与本轮十二条、57 节的目录分开维护。
-
-### 大榕书 · 全书视觉基线评审稿 v3.1
-
-以下为 2026 年 12 月 13 日的视觉评审样页。后续撰稿以[编写宪法](docs/constitution.md)与[现行目录](docs/outline.md)为准。
-
-[下载 42 页离线试读版](book/v3.1/output/COSP_开源通识读本_卷首六篇与20章首页_离线试读_v3.1.html)后用浏览器打开。卷首之后，每篇先读一组真实材料，再看各章的问题、阅读路线和概念分工。六篇导读和二十张章首页已按书序排好，供回查设计沿革。新版正文参看[通过稿四张样页](book/print-baseline/README.md)。
-
-[六篇导读与视觉规范](book/v3.1/README.md) · [36 枚概念图标](book/v3.1/art/concepts/README.md) · [章首页索引](book/v3.1/pages/brand/vis8.svg) · [正文合稿](book/v3.1/body/README.md)
-
-### 历史试读样书 · v1.0
-
-卷首、第一章和教学手册保留 2026 年 12 月 12 日版原章号和印刷页码，供试读、打样和回查。后续写作与统稿使用 [现行目录](docs/outline.md)。
-
-[翻阅卷首与第一章](book/v1.0/卷首与第一章.md) · [看六张样页](brand/preview.jpg) · [教师手册](book/v1.0/第一章教学与评审手册.md) · [离线阅读与排版](book/v1.0/README.md)
-
-### 从手机走进开源
-
-拍下封面和扫描条形码，两个应用都能使用同一个摄像头。做应用的人，要各写一套控制镜头的程序吗？如果连手机厂商也能共用一部分软件，决定怎样改、由谁维护、出了问题找谁的，又是谁？
-
-从[三张地图](book/v1.0/卷首与第一章.md#part)出发，读者会遇到全球协作中的中国项目。第 1 章[从开源鸿蒙讲起](book/v1.0/卷首与第一章.md#p1)，追踪[一次修改](book/v1.0/卷首与第一章.md#p5)怎样成为共同成果，再看[企业之间的合作](book/v1.0/卷首与第一章.md#p7)和[国家怎样支持开源](book/v1.0/卷首与第一章.md#p9)。最后用[行业案例](book/v1.0/卷首与第一章.md#p15)检验自己的判断。
-
-## 一起改好这本书
-
-读到一句话，反复看了几遍才明白？欢迎在 [Issues](https://github.com/will-ww/COSP-Book/issues) 里写下**版本和页码、原句、你的改法**，也可以提交修改。带班试读的老师可以用[反馈表](book/v1.0/试读反馈.csv)汇集学生的建议。
-
-## 现行编写资料
-
-| 手头的工作 | 从这里开始 |
-| --- | --- |
-| 选题与分工 | [三级目录与卷首十问](docs/outline.md) · [逐节写作任务](book/v3.2/data/逐节写作任务.csv) |
-| 建立知识次序 | [36 个概念的释义与应用题](book/v3.2/concepts.md) · [章节矩阵数据](book/v3.2/data/概念与章节矩阵.csv) |
-| 撰稿与同行评审 | [编写宪法](docs/constitution.md) · [工作单及第 6、2 章示例](docs/chapter-workbook.md) · [v1.0 精修经验](docs/lessons.md) |
-| 核对证据与图版 | [来源与核查方法](docs/sources.md) · [第一章文献与原件](book/v1.0/data/参考文献与原件.csv) · [照片与标识](book/v1.0/rights/使用说明.md) |
-| 排版与交付 | [通过稿样页、样式和复用方法](book/print-baseline/README.md) · [1215 目录与矩阵重建说明](book/v3.2/README.md) · [v3.1 视觉评审稿与重建说明](book/v3.1/README.md) · [标志与角色](brand/README.md) · [v1.0 样书重建、转曲与自检](book/v1.0/README.md) |
-
-仓库保存可编辑源稿、数据、图版与重建程序。PDF、Word 和印前打样文件由源稿生成，单独交付。后续撰稿先读[编写宪法](docs/constitution.md)，按[工作单](docs/chapter-workbook.md)核对本章分工。在仓库根目录运行 `python tools/baseline.py --check` 核对现行目录、矩阵和手册。旧版样书和品牌预览单独按[样书构建说明](book/v1.0/README.md)维护。[v0.3 历史材料](archive/v0.3/README.md)保留原貌，便于回查早期设计。
-
-图像、文献、机构及产品标识的使用范围见[图版声明](book/v1.0/rights/使用说明.md)。转载含实拍照片的预览请同时保留署名和原许可。
+仓库保存可编辑稿件、数据、图版和重建程序。PDF、Word 与印前打样单独交付。转载含实拍照片的预览请同时保留署名和原许可。

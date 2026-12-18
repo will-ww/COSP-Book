@@ -1,0 +1,182 @@
+[
+  {
+    "id": "S01",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+    "title": "马克思《资本论》第一卷　商品",
+    "note": "第一章第 1、2 节。使用价值与价值、生产商品的劳动二重性。链接为英译本。"
+  },
+  {
+    "id": "S02",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm",
+    "title": "马克思《资本论》第一卷　协作",
+    "note": "按篇章标题定位。由劳动结合产生的生产力，向跨组织开源移用时须说明制度差异。"
+  },
+  {
+    "id": "S03",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch23.htm",
+    "title": "马克思《资本论》第一卷　简单再生产",
+    "note": "关于生产过程的延续与生产关系的再生产。各中英文版本章次可能不同。"
+  },
+  {
+    "id": "S04",
+    "url": "https://www.marxists.org/archive/marx/works/1885-c2/ch18.htm",
+    "title": "马克思《资本论》第二卷　社会总资本的再生产和流通",
+    "note": "第三篇第十八章。用于区分项目层面的观察与社会总体层面的分析。"
+  },
+  {
+    "id": "S05",
+    "url": "https://www.qstheory.cn/dukan/qs/2020-08/15/c_1126365995.htm",
+    "title": "习近平《不断开拓当代中国马克思主义政治经济学新境界》",
+    "note": "《求是》2020 年第 16 期。人民立场、所有制、分配制度及市场与政府的关系。"
+  },
+  {
+    "id": "S06",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/195291.html",
+    "title": "中国共产党第十九届中央委员会第四次全体会议公报",
+    "note": "2019 年 10 月 31 日。查社会主义基本经济制度的三方面表述。"
+  },
+  {
+    "id": "S07",
+    "url": "https://www.ndrc.gov.cn/xwdt/ztzl/jxpl/202410/t20241030_1394107_ext.html",
+    "title": "国家发展改革委网站《深刻认识习近平经济思想关于生产力和生产关系理论的创新性贡献》",
+    "note": "2024 年 10 月。用于生产力与生产关系、社会再生产和经济循环的相互联系。"
+  },
+  {
+    "id": "S08",
+    "url": "https://www.qstheory.cn/dukan/qs/2021-10/15/c_1127959365.htm",
+    "title": "习近平《扎实推动共同富裕》",
+    "note": "《求是》2021 年第 20 期。论发展机会、收入分配、公共服务与人的发展。"
+  },
+  {
+    "id": "S09",
+    "url": "https://www.ndrc.gov.cn/wsdwhfz/202403/t20240315_1364971.html",
+    "title": "习近平经济思想研究中心《发展新质生产力是推动高质量发展的内在要求》",
+    "note": "国家发展改革委网站，2024 年 3 月。生产要素创新性配置及产业转型的分析依据。"
+  },
+  {
+    "id": "S10",
+    "url": "https://stcsm.sh.gov.cn/xwzx/gzdt/20240625/877f3167bb4041828fccf3c4f6effee8.html",
+    "title": "习近平《在全国科技大会、国家科学技术奖励大会、两院院士大会上的讲话》",
+    "note": "2024 年 6 月 24 日。关于融入全球创新网络、参与全球科技治理的论述。"
+  },
+  {
+    "id": "S11",
+    "url": "https://most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/202201/t20220118_179043.html",
+    "title": "《中华人民共和国科学技术进步法》",
+    "note": "2021 年修订，第四条。主体协作、市场配置、政府作用与国家创新体系整体效能。"
+  },
+  {
+    "id": "S12",
+    "url": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202112/t20211224_1309338.html",
+    "title": "国家发展改革委《“十四五”规划〈纲要〉名词解释之 83　数字技术开源社区》",
+    "note": "2021 年 12 月 24 日。风险分担、利益分配和联合创新。此项为规划解释材料。"
+  },
+  {
+    "id": "S13",
+    "url": "https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html",
+    "title": "《中华人民共和国国民经济和社会发展第十五个五年规划纲要》",
+    "note": "2026 年 3 月。检索“推进开源体系建设”，用作制度议题依据，效果需另行核实。"
+  },
+  {
+    "id": "S14",
+    "url": "https://opensource.org/osd",
+    "title": "Open Source Initiative　The Open Source Definition",
+    "note": "逐条核查软件许可，尤其是再分发、源代码、衍生作品和不得歧视使用领域等条件。"
+  },
+  {
+    "id": "S15",
+    "url": "https://opensource.org/ai/open-source-ai-definition",
+    "title": "Open Source Initiative　The Open Source AI Definition 1.0",
+    "note": "定位修改所需的形式。数据信息、代码与参数须分别核查，不能由权重可得推出。"
+  },
+  {
+    "id": "S16",
+    "url": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+    "title": "《中华人民共和国著作权法》",
+    "note": "2020 年修正，第二十六至二十九条。用于区分许可、转让和权利范围。"
+  },
+  {
+    "id": "S17",
+    "url": "https://www.digitalpublicgoods.net/standard",
+    "title": "Digital Public Goods Alliance　Digital Public Goods Standard",
+    "note": "对照开放许可、权属、隐私和防止伤害等要求。使用具体认定时记录版本与日期。"
+  },
+  {
+    "id": "S18",
+    "url": "https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b.html",
+    "title": "OECD / Eurostat　Oslo Manual 2018，第 4 版",
+    "note": "第二章。用来界定显著差异和实际实施。开源条件如何促成改变是本书另加的问题。"
+  },
+  {
+    "id": "S19",
+    "url": "https://www.oecd.org/en/publications/managing-national-innovation-systems_9789264189416-en.html",
+    "title": "OECD　Managing National Innovation Systems",
+    "note": "1999 年。主体之间的互动、学习和制度如何影响创新体系的表现。"
+  },
+  {
+    "id": "S20",
+    "url": "https://dspace.mit.edu/entities/publication/7fdcd860-1e72-4186-98fb-206b49a964e0",
+    "title": "E. von Hippel 与 G. von Krogh　Open Source Software and the “Private-Collective” Innovation Model",
+    "note": "Organization Science，2003，14（2）。理解个体获益与共同产出的联系。"
+  },
+  {
+    "id": "S21",
+    "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf#page=1",
+    "title": "E. Ostrom　Beyond Markets and States",
+    "note": "2009 年诺贝尔奖演讲。多中心治理与集体行动。用来分析分工、自治与协调条件。"
+  },
+  {
+    "id": "S22",
+    "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/externalities",
+    "title": "IMF　Externalities: Prices Do Not Capture All Costs",
+    "note": "《金融与发展》基础知识系列。区分直接交易关系与第三方获得的外部收益。"
+  },
+  {
+    "id": "S23",
+    "url": "https://www.itu.int/dms_pub/itu-d/opb/pref/D-PREF-TRH.1-2020-PDF-E.pdf#page=49",
+    "title": "ITU 与世界银行　Digital Regulation Handbook",
+    "note": "2020 年。检索 Network effects，区分用户数增长与既有使用者获得的新增效用。"
+  },
+  {
+    "id": "S24",
+    "url": "https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf#page=1",
+    "title": "B. Holmström 与 P. Milgrom　Multitask Principal–Agent Analyses",
+    "note": "1991 年。激励对多项任务之间注意力配置的影响。志愿协作场景须另查条件。"
+  },
+  {
+    "id": "S25",
+    "url": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2007.pdf#page=5",
+    "title": "瑞典皇家科学院　Mechanism Design Theory",
+    "note": "2007 年经济学奖科学背景材料。直接揭示机制、如实报告与激励相容条件。"
+  },
+  {
+    "id": "S26",
+    "url": "https://plato.stanford.edu/entries/capability-approach/",
+    "title": "Stanford Encyclopedia of Philosophy　The Capability Approach",
+    "note": "对照资源、转化条件、可行选择和已实现状态，避免仅从使用记录推断真实机会。"
+  },
+  {
+    "id": "S27",
+    "url": "https://www.hbs.edu/ris/download.aspx?name=24-038.pdf#page=3",
+    "title": "M. Hoffmann、F. Nagle、Y. Zhou　The Value of Open Source Software",
+    "note": "哈佛商学院工作论文 24-038。区分供给侧重建估算与使用方的替代假设。"
+  },
+  {
+    "id": "S28",
+    "url": "https://www.linuxfoundation.org/blog/understanding-the-state-of-open-source-funding-in-2024",
+    "title": "Linux Foundation　Understanding the State of Open Source Funding in 2024",
+    "note": "2024 年资助调查结果说明。第 11 页核对组织样本和贡献劳动在估计投入中的比重。"
+  },
+  {
+    "id": "S29",
+    "url": "https://www.openeuler.org/zh/news/openEuler/20250423-summer/20250423-summer",
+    "title": "openEuler 社区《项目发布指南｜开源之夏 2025 openEuler 社区项目导师招募再次启航！》",
+    "note": "2025 年 4 月。回顾该社区 2024 年入选与结项记录，不能外推到全部活动。"
+  },
+  {
+    "id": "S30",
+    "url": "https://www.openeuler.org/zh/community/charter/",
+    "title": "openEuler 社区章程",
+    "note": "技术委员会与特别兴趣组相关条款。本页记录正式权限，判断执行仍需另查决议。"
+  }
+]
