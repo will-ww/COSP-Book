@@ -10,7 +10,9 @@
 
 ## 编写与研究工作台
 
-**五篇十六章，58 节。** 第一轮审议通过总体框架。37 个概念和 27 项学理的详细分工供试写，[审议记录](book/current/decisions.md)保留待议事项。
+**五篇十六章，57 节。** [44 页工作本 · 编写基准](book/current/workbook.md)　·　[宪法集](book/current/front/README.md)　·　[审议记录](book/current/decisions.md)　·　[学术文献库](research/literature/README.md)
+
+**核心概念让读者认识开源世界，重点学理让读者理解开源世界如何运行。** 全书独立讲解 36 个核心概念，另有 13 个联读词。26 项重点学理各选一节主讲。
 
 | 我要做什么 | 从这里开始 | 交付给下一位合作者 |
 | --- | --- | --- |
@@ -21,11 +23,11 @@
 
 ## 认识对象，解释机制
 
-[六组核心概念](book/current/concepts.md)　·　[概念矩阵](book/current/data/concepts.csv)　·　[学理分工](docs/theory-matrix.md)　·　[学理矩阵](book/current/data/theories.csv)
+[核心概念与联读词](book/current/concepts.md)　·　[概念矩阵](book/current/data/concepts.csv)　·　[学理分工](docs/theory-matrix.md)　·　[学理矩阵](book/current/data/theories.csv)
 
 从一项共同成果出发，既要看知识留下了多少，也要看下一次谁能独立判断、验证和接手。选择图中任一节次，可在[章节工作页](book/chapters/README.md)找到取材任务。
 
-<a href="docs/theory-matrix.md"><img src="book/current/figures/theory.svg" width="540" alt="开源学理脉络。七项统领学理最终回到可用知识与独立接手能力的积累。"></a>
+<a href="docs/theory-matrix.md"><img src="book/current/figures/theory.svg" width="540" alt="开源知识树与学理脉络。六个统领概念和七项统领学理同图。"></a>
 
 ## 大榕书与历次样稿
 

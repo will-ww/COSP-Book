@@ -1,6 +1,6 @@
 # 研究工作区
 
-[58 节取材表](../book/current/data/sections.csv) · [资料目录与三份证据示范](catalog.md) · [开源创新的政治经济学](political-economy.md) · [章节工作页](../book/chapters/README.md)
+[57 节取材表](../book/current/data/sections.csv) · [原件与论断记录](catalog.md) · [开源创新的政治经济学](political-economy.md) · [章节工作页](../book/chapters/README.md)
 
 ## 学术文献资源库
 

@@ -14,9 +14,9 @@
 > 知识体系是骨架，政策是坐标，数据是证据，案例是辅助解释。
 
 - 面向政府决策部门、企业管理者与法务合规人员、高校师生、国际组织与开源社区。同一套正文无需编程基础。采用教科书的连续讲解，先理清概念、原理、成立条件和跨章联系，再选材料。篇幅服从知识难度。
-- 现行分工为五篇十六章 58 节、37 个独立主讲概念、27 项重点学理。第一轮审议只通过第 1—13 页。后续条目按试写处理，保留异议。六个统领概念与七项统领学理已计入。编号有空位，勿重排。概念讲对象，学理讲原因和条件。重点看第 5、13、16 章。
+- 现行分工为五篇十六章 57 节、36 个独立概念、13 个联读词、26 项重点学理。以 [44 页工作本](book/current/workbook.md) 为编写基准。框架与样稿分开审议，保留异议。六个统领概念与七项统领学理已计入。编号有空位，勿重排。概念讲对象，学理讲原因和条件。重点看第 5、13、16 章。
 - 按 [研究规范](research/README.md)追溯原件、观察范围和反证。公开仓库只放可公开的内容，内部稿件、签字、受限资料和印样在仓外流转。
-- 修改 `book/current/data/` 下的 JSON 或 `research/` 的来源、证据原始记录后，执行 `python tools/baseline.py` 与 `python tools/baseline.py --check`。单章预览用 `python tools/baseline.py --chapter 5`。另运行 `python book/print-baseline/check.py` 核查历史版式。正文写入各章的 manuscript.md，勿直接在生成的 README 或空白取材表上提交正文。
+- 修改 `book/current/data/` 下的 JSON 或 `research/` 的来源、证据原始记录后，执行 `python tools/baseline.py` 与 `python tools/baseline.py --check`。文献变更另运行 <code>python research/literature/catalog.py</code> 及其 <code>--check</code> 检查。单章预览用 `python tools/baseline.py --chapter 5`。另运行 `python book/print-baseline/check.py` 核查历史版式。正文写入各章的 manuscript.md，勿直接在生成的 README 或空白取材表上提交正文。
 - 用有时代感、认知冲突和现实意义的真实案例解释难点。原稿已有的教学设例须明示。不得虚构经历、对白或以事件串讲全章。压缩操作细节，保留影响判断的技术事实。暂去案例和提示，检查正文能否独立讲清知识。
 - 逐篇回读，核查原件、数据、授权和跨章一致性。AI 输出不能充当证据或真人审读意见。重要变更写入[修订记录](docs/editorial-history.md)。
 - v3.2 及更早版、历史印样和旧提示词供回查。PDF 和 Word 单独交付。

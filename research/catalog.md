@@ -2,7 +2,7 @@
 
 [如何入库](README.md) · [政治经济学分析](political-economy.md)
 
-S 编号对应工作本第 76 页示例及专项审议的来源序号。概念与学理样例的独立出处表另见[样例](../book/current/samples.md)。
+S 编号标识原件，E 编号指向可核查的判断。正文与出处另见[样例](../book/current/samples.md)。
 
 ## E01
 
@@ -74,3 +74,28 @@ S 编号对应工作本第 76 页示例及专项审议的来源序号。概念�
 | S28 | [Linux Foundation　Understanding the State of Open Source Funding in 2024](https://www.linuxfoundation.org/blog/understanding-the-state-of-open-source-funding-in-2024) | 2024 年资助调查结果说明。第 11 页核对组织样本和贡献劳动在估计投入中的比重。 |
 | S29 | [openEuler 社区《项目发布指南｜开源之夏 2025 openEuler 社区项目导师招募再次启航！》](https://www.openeuler.org/zh/news/openEuler/20250423-summer/20250423-summer) | 2025 年 4 月。回顾该社区 2024 年入选与结项记录，不能外推到全部活动。 |
 | S30 | [openEuler 社区章程](https://www.openeuler.org/zh/community/charter/) | 技术委员会与特别兴趣组相关条款。本页记录正式权限，判断执行仍需另查决议。 |
+| S31 | [National Innovation Systems](https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/32/324f1552d2a9b722a01e2d2c8f890a9c7e27beaed504e78e0479e0decf57c6d0.pdf#page=8) | Summary，知识流动的观察方式。企业间、产学间和人员流动等知识联系。组织数量不能说明知识怎样流动。 |
+| S32 | [“香山”入选2022年度国际体系结构领域12项精选工作（IEEE Micro Top Picks）](https://ict.cas.cn/xwgg/jssxw/202604/t20260422_8189987.html) | 检索“2022年8月”与“联合研发团队”。第三代香山处理器的联合开发参与方。名单无法说明各方实际权限或因果贡献。 |
+| S33 | [协同仿真框架（DiffTest）](https://docs.xiangshan.cc/zh-cn/latest/tools/difftest/) | 香山官方文档，DiffTest 的工作原理。待测处理器与参考模型的状态比较。发现差异后还须查原因，不能推断所有测试均已通过。 |
+| S34 | [About the Apache HTTP Server Project](https://httpd.apache.org/ABOUT_APACHE) | How Apache Came to Be，首个公开版本 0.6.2，年份为事件年。不同站点的修正怎样汇集、在服务器上测试并发布。该项目历史不代表所有开源项目的组织过程。 |
+| S35 | [The Apache Software Foundation Announces Apache ECharts as a Top-Level Project](https://news.apache.org/foundation/entry/the-apache-software-foundation-announces71) | 1 月 26 日，项目由来与进入孵化器的时间。项目源自百度，2018 年进入 Apache 孵化器，2021 年成为顶级项目。项目状态不能证明具体社会收益。 |
+| S36 | [Aria · Best Practices](https://echarts.apache.org/handbook/en/best-practices/aria/) | 图表描述与贴花纹理，涉及 ECharts 5。文字描述和非颜色编码提供不同的辨认途径。功能存在不代表默认启用或使用成效。 |
+| S37 | [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) | §§ 2–4、6，版权、专利、再分发及商标。核对行为、授权与适用条件。具体交付须核对版本和第三方内容。 |
+| S38 | [Apache Flink CDC Release 3.2.0, release candidate #1](https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22) | 2024 年 8 月 19 日，检索 This RC is now cancelled。首轮问题反馈、讨论与候选版撤回。撤回与单票否决的规则含义不同，归档检索结果可能变动。 |
+| S39 | [Apache Voting Process](https://www.apache.org/foundation/voting) | Release Votes，核对 binding votes 和多数批准。正式发布须同时满足赞成票数和多数条件。限于相应发布决定，不能外推至其他表决。 |
+| S40 | [Apache Corporate Governance · PMCs](https://www.apache.org/foundation/governance/pmcs.html) | 项目管理委员会与董事会的职责。发布决定、成员选任与向董事会报告。正式权责尚需对照实际执行。 |
+| S41 | [2021 end-of-the-year fundraiser!](https://www.python.org/psf/donations/2021-q4-drive/) | Core Development，2021 年 7 月开始的一年期全职岗位。以组织资源为核心开发和维护提供专门工时。材料无法证明特定下游收益回流、续聘或净效果。 |
+| S42 | [中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要](https://www.miit.gov.cn/xwdt/szyw/art/2021/art_86371f315d484a36811c5c94298912fa.html) | 第十五章，检索“数字技术开源社区”。对创新联合体、知识产权制度和成果开放的政策支持。政策方向不等于执行成效。 |
+| S43 | [Democratizing Innovation](https://mitpress.mit.edu/9780262720472/democratizing-innovation/) | MIT Press，著作简介。使用者自己开发解决办法的动因。仅报告需求不足以说明已完成改进。 |
+| S44 | [Coase’s Penguin, or, Linux and The Nature of the Firm](https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b) | Yale Law Journal 112，起页 369，Harvard DASH。基于公地的同行生产与企业和市场的组织差别。不可将全部开放许可项目视为自选任务。 |
+| S45 | [Dr. Henry Chesbrough on Open Innovation](https://executive.berkeley.edu/thought-leadership/video/dr-henry-chesbrough-open-innovation) | Berkeley Executive Education 视频与说明。组织边界内外的知识流动。向特定伙伴开放未必赋予公众权利。 |
+| S46 | [Knowledge Commons](https://gretchen.law.nyu.edu/fac-chapt/1666/) | Research Handbook on the Economics of Intellectual Property Law, Vol. 2, 起页 656；NYU 章节简介。知识的共同生产、管理与保存。不能从开放许可直接推断参与规则。 |
+| S47 | [Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions](https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2000_RyanDeci_IntExtDefs.pdf) | Contemporary Educational Psychology 25, 54–67。活动本身与可分离结果对参与的不同意义。不能只从提交记录推测个体动机。 |
+| S48 | [Signaling in Retrospect and the Informational Structure of Markets](https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf#page=1) | 诺贝尔经济学奖演讲，信号与信息差异。信息不对称下可观察行为的识别作用。将其应用到贡献记录要另验成本和可核实性。 |
+| S49 | [Open Source Hardware Definition](https://oshwa.org/definition/) | 1. Documentation 与 3. Necessary Software。可改动的硬件设计材料和配套软件。指令集公开不能代替设计与制造授权核对。 |
+| S50 | [The Minimum Elements for a Software Bill of Materials (SBOM)](https://www.ntia.gov/sites/default/files/publications/sbom_minimum_elements_report_0.pdf#page=9) | Data Fields，组件、版本与依赖关系。供应链信息披露对象。清单不能代替安全检查和维护承诺。 |
+| S51 | [Handbook on Constructing Composite Indicators: Methodology and User Guide](https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/08/handbook-on-constructing-composite-indicators-methodology-and-user-guide_g1gh9301/9789264043466-en.pdf#page=17) | 合成指标的权重、聚合、敏感性与不确定性分析。检验指数构建选择怎样影响排序。方法不能证明某一开源指数有效或政策奏效。 |
+| S52 | [To Fork or Not to Fork: Fork Motivations in SourceForge Projects](https://research.hanken.fi/en/publications/to-fork-or-not-to-fork-fork-motivations-in-sourceforge-projects-2/) | International Journal of Open Source Software and Processes 3(3), 1–9。分叉的独立开发和维护含义。SourceForge 样本不宜外推至平台复制操作。 |
+| S53 | [Code of Conduct](https://apache.org/foundation/policies/conduct) | 行为边界与报告程序。区分技术分歧与行为投诉。处理过程还须保护隐私。 |
+| S54 | [Apache Infrastructure](https://www.apache.org/dev/infrastructure) | 基础设施团队提供的服务。社区共同使用的托管与协作服务。服务清单不能证明交接成功。 |
+| S55 | [Dual-Use Foundation Models with Widely Available Model Weights](https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf#page=4) | Executive Summary，权重可得的研究对象。权重开放的范围与证据。不能代替对开源人工智能定义的核查。 |

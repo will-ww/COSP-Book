@@ -103,7 +103,7 @@ def build():
 
 [按节查找](sections.md) · [下载 RIS 书目](COSP.ris) · [结构化题录](records.json) · [研究工作区](../README.md)
 
-收录 {len(entries)} 条文献与原始材料，含 {len(mapping)} 项已有 S 记录。{len(terms)} 个主讲条目与文献之间有 {sum(cited.values())} 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
+收录 {len(entries)} 条文献与原始材料，含 {len(mapping)} 项已有 S 记录。{len(terms)} 个概念、联读词和学理条目与文献之间有 {sum(cited.values())} 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
 
 ## 怎样使用
 
@@ -134,14 +134,14 @@ def build():
 
 [专题书目](README.md) · [编写分工](../../book/current/README.md)
 
-“主讲”按本节独立条目检索。“联读”通过初见、应用、提及和辨析检索，排除左栏已列材料。每个栏目按编号排列。以下是选材起点，文献可能只支持某一概念的辨析，正文仍须另查该节事实与反证。
+“主讲”按本节独立条目检索。“联读”通过联读词、初见、应用、深化、提及、回用与辨析检索，排除左栏已列材料。每个栏目按编号排列。以下是选材起点，文献可能只支持某一概念的辨析，正文仍须另查该节事实与反证。
 """
     for n, chapter in enumerate(chapters,1):
         tab+=f"\n## 第 {n} 章　{chapter['title']}\n\n| 节题与查证方向 | 主讲 | 联读 |\n| --- | --- | --- |\n"
         for sec in chapter['sections']:
             s=sec['id']
-            main={k for k,d in terms.items() if s==d['main']}
-            nearby={k for k,d in terms.items() if s in [d.get('first'),d.get('app'),*d.get('mentions',[])]}
+            main={k for k,d in terms.items() if s==d['main'] and d.get('role')!='联读'}
+            nearby={k for k,d in terms.items() if s in [d.get('first'),d.get('app'),*d.get('deep',[]),*d.get('mentions',[]),*d.get('reuse',[]),d['main'] if d.get('role')=='联读' else None]}
             nearby.update(k for k,d in extra.items() if s in d['sections'])
             def refs(keys):
                 return [i['id'] for i in entries if keys.intersection(i['related'])]

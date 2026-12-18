@@ -46,6 +46,78 @@
     "sections": [
       "8.4"
     ],
-    "text": "在直接报告机制下，按给定信息和规则，如实申报是否符合自身利益？奖励一项工作后其他工作减少，先从多任务激励解释。"
+    "text": "只在申报、评分和复核规则具体可查时，检验如实申报是否符合参与者的利益。"
+  },
+  {
+    "id": "T06",
+    "name": "制度变迁",
+    "en": "Institutional Change",
+    "sections": [
+      "3.1"
+    ],
+    "text": "作为历史线索，比较程序共享惯例与许可规则。"
+  },
+  {
+    "id": "T07",
+    "name": "分散知识",
+    "en": "Dispersed Knowledge",
+    "sections": [
+      "4.1"
+    ],
+    "text": "沿需求、报告和修订辨认不同位置上的知识。"
+  },
+  {
+    "id": "T08",
+    "name": "情境学习",
+    "en": "Situated Learning",
+    "sections": [
+      "4.3"
+    ],
+    "text": "观察学习怎样在实际任务和指导中发生。"
+  },
+  {
+    "id": "T09",
+    "name": "社会资本",
+    "en": "Social Capital",
+    "sections": [
+      "3.2"
+    ],
+    "text": "随文讨论信任与协作记录。"
+  },
+  {
+    "id": "T11",
+    "name": "分配关系",
+    "en": "Relations of Distribution",
+    "sections": [
+      "5.4"
+    ],
+    "text": "放在社会再生产中辨析劳动报酬、节约与再投入。"
+  },
+  {
+    "id": "T23",
+    "name": "动态能力",
+    "en": "Dynamic Capabilities",
+    "sections": [
+      "14.2"
+    ],
+    "text": "供编写组参考。正文写跨部门日常分工。"
+  },
+  {
+    "id": "T27",
+    "name": "正外部性",
+    "en": "Positive Externalities",
+    "sections": [
+      "5.2"
+    ],
+    "text": "区别交易外部受益与使用规模改变原用户所得。"
+  },
+  {
+    "id": "T28",
+    "name": "多任务激励",
+    "en": "Multitask Incentives",
+    "sections": [
+      "8.4"
+    ],
+    "text": "说明只奖一种行为可能挤出别的劳动。"
   }
 ]

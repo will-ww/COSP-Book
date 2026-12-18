@@ -2,19 +2,21 @@
 
 [审议范围](decisions.md) · [卷首与后记](front/README.md) · [目录](../../docs/outline.md) · [逐章工作页](../chapters/README.md) · [研究资料](../../research/README.md)
 
+[工作本与版本核验](workbook.md) · [学术文献库](../../research/literature/README.md)
+
 **先定问题，再找证据。** 读者需要辨认的对象，见[开源知识树与概念分工](concepts.md)。解释同一件事为什么会出现不同结果，见[开源学理脉络](figures/theory.svg)和[主讲矩阵](../../docs/theory-matrix.md)。[十三份样例](samples.md)示范概念与学理怎样配合。
 
 ## 编校数据
 
 | 手工维护的来源 | 由工具生成的读本资料 |
 | --- | --- |
-| [篇章与逐节任务](data/outline.json) | [全书目录](../../docs/outline.md)、[16 章工作页](../chapters/README.md)、[58 节空白取材表](data/sections.csv) |
-| [六组概念](data/concepts.json) | [释义与分工](concepts.md)、[概念矩阵 CSV](data/concepts.csv) |
+| [篇章与逐节任务](data/outline.json) | [全书目录](../../docs/outline.md)、[16 章工作页](../chapters/README.md)、[57 节空白取材表](data/sections.csv) |
+| [36 个独立概念与 13 个联读词](data/concepts.json) | [释义与分工](concepts.md)、[概念矩阵 CSV](data/concepts.csv) |
 | [学理分工](data/theories.json) | [学理矩阵](../../docs/theory-matrix.md)、[学理矩阵 CSV](data/theories.csv) |
 | [合讲与辨析](data/index.json) | 概念页末尾及相关章节的提示 |
 | [来源](../../research/sources.json) 和 [论断](../../research/evidence.json) | [研究目录](../../research/catalog.md)与各章的材料入口 |
 
-用电子表格读取 CSV 时，将节号及编号列按文本导入。概念矩阵的“初、主、用、提”分别对应初见、主讲、重点应用和其他提及。一章可有多种任务，详见各节。学理仅标主讲。取材表请另存副本再填写，提交时将能公开的内容整理进研究记录。
+用电子表格读取 CSV 时，将节号及编号列按文本导入。概念矩阵的“初、主、用、提”分别对应初见、主讲、重点应用和其他提及。一章可有多种任务，详见各节。另以“联”标联读、“深”标深化。学理矩阵仅标主讲。取材表请另存副本再填写，提交时将能公开的内容整理进研究记录。
 
 ## 同步与检查
 
@@ -26,8 +28,9 @@ python tools/baseline.py
 python tools/baseline.py --check
 python -m unittest discover -s tools -p 'test_baseline.py'
 python book/print-baseline/check.py
+python research/literature/catalog.py --check
 ```
 
-第一行只预览。第二行按数据源刷新 24 份生成文件，不会写入正文。第三行只读核对分工、引用与生成文件。第四行检查错误数据能否被识别。最后一行单独校验历史印样，输出该版 56 节与 36 个概念的统计。
+第一行只预览。第二行按数据源刷新 24 份生成文件，不会写入正文。第三行只读核对分工、引用与生成文件。第四行检查错误数据能否被识别。第五行单独校验历史印样，输出该版 56 节与 36 个概念的统计。最后一行校验文献索引，材料变更时先去掉 --check 重新生成。
 
 卷首文字、SVG、审议范围、样例和正文由作者维护。章题变动查目录、后记和相关工作单。概念或学理变动查序言、学理图、十三份样例、索引和跨章应用。通过新一轮数量或层级调整时，连同审议记录更新检查条件。各章的 manuscript.md 和人工编辑的研究记录均不由生成器覆写。

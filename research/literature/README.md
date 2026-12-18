@@ -2,13 +2,13 @@
 
 [按节查找](sections.md) · [下载 RIS 书目](COSP.ris) · [结构化题录](records.json) · [研究工作区](../README.md)
 
-收录 72 条文献与原始材料，含 30 项已有 S 记录。64 个主讲条目与文献之间有 183 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
+收录 97 条文献与原始材料，含 55 项已有 S 记录。75 个概念、联读词和学理条目与文献之间有 246 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
 
 ## 怎样使用
 
 - 从问题进入。[逐节索引](sections.md)给出工作本的取证问题，区分本节主讲和跨节查阅。点 L 编号看原件和使用边界。
 - 按材料性质判断。经典著作核对概念，论文检查样本、方法和结论，法律与标准检查版本和适用范围，政策对照实施记录，社区材料另找行为证据。
-- 原文 29 条，表示查到所列条款或段落。节选 25 条，须补读上下文。摘要 18 条，仅供发现文献。建档日不等于发表日期，记录的是所用版本，不能据此推定最新效力。
+- 原文 33 条，表示查到所列条款或段落。节选 42 条，须补读上下文。摘要 22 条，仅供发现文献。建档日不等于发表日期，记录的是所用版本，不能据此推定最新效力。
 - L 是检索编号。核对原件后沿用或新建 S，再为具体论断登记 E，写明原文位置、观察单位、替代解释和复核意见。示范见 [E01](../catalog.md#e01)。经典原著的年份与所链接译本的出版年份要分开。
 - RIS 可导入 Zotero，含题名、链接、标签和使用提示。正式引文请依实际使用版本补齐版次、译者和页码。专题只作主分类。书目仅保留公开指针与编写提示，不收录受限全文。
 
@@ -114,7 +114,7 @@
 
 分配关系与生产关系的联系。分配关系的分析不止于列举收入。
 
-## 中国开源实践、产业政策与全球治理（15）
+## 中国开源实践、产业政策与全球治理（20）
 
 ### L10
 
@@ -144,7 +144,7 @@
 
 **[中华人民共和国国民经济和社会发展第十五个五年规划纲要](https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html)**　全国人大审查批准，2026。检索“推进开源体系建设”。
 
-政策与论述 · 原文 · C37 · S13
+政策与论述 · 原文 · C37、T25 · S13
 
 开源制度建设的政策方向。目标、实施与效果分开取证。
 
@@ -160,7 +160,7 @@
 
 **[开源之夏 2025 openEuler 社区项目导师招募再次启航！](https://www.openeuler.org/zh/news/openEuler/20250423-summer/20250423-summer)**　openEuler 社区，2025。4 月 23 日，2024 年回顾段。
 
-实践原件 · 原文 · T08 · S29
+实践原件 · 原文 · T08、C50 · S29
 
 核对中选、考核通过和结项口径。不能将结项人数当作独立维护者人数。
 
@@ -168,7 +168,7 @@
 
 **[openEuler 社区章程](https://www.openeuler.org/zh/community/charter/)**　openEuler 社区，动态。技术委员会、特别兴趣组与选举条款。
 
-实践原件 · 原文 · C04、C17、C28、C29、T22 · S30
+实践原件 · 原文 · C04、C17、C28、C29、T22、C48 · S30
 
 角色如何产生及正式权限的划分。实际影响需对照提案和表决。
 
@@ -184,7 +184,7 @@
 
 **[中华人民共和国标准化法](https://www.sac.gov.cn/xw/bzhyw/art/2017/art_c8c43f36717b4b62b60817fb30b8dad3.html)**　全国人大常委会，2017。2017 年修订，第 2 条。
 
-法律 · 原文 · C32、T17
+法律 · 原文 · C32、T17、C43
 
 需要统一的技术要求及标准类别。开放规范与产品认证分别举证。
 
@@ -192,7 +192,7 @@
 
 **[开源的中国机会](https://doi.org/10.16418/j.issn.1000-3045.20250225006)**　朱其罡、张国锋、朱彩华、张艺，2025。《中国科学院院刊》40(3)，441–445。
 
-学术论文 · 节选 · C05、T01、T21
+学术论文 · 节选 · C05、T01、T21、C43
 
 从中国实践提出开源创新的制度问题。作者的政策判断需与实施记录互证。
 
@@ -216,7 +216,7 @@
 
 **[开源鸿蒙和开源欧拉通过评审，成为开放原子开源基金会首批毕业项目](https://www.openatom.org/journalism/detail/L0BmdtLsbEg9)**　开放原子开源基金会，2025。2025 年 11 月 21 日公告。
 
-实践原件 · 原文 · C13、C30
+实践原件 · 原文 · C13、C30、C51
 
 核对毕业事件及评审程序。公开公告不能证明后续治理成效。
 
@@ -236,7 +236,47 @@
 
 处理个人信息及公开信息的条件。公开可见不能推出任意处理。
 
-## 开源软件、开放创新与数字经济（18）
+### L74
+
+**[“香山”入选2022年度国际体系结构领域12项精选工作（IEEE Micro Top Picks）](https://ict.cas.cn/xwgg/jssxw/202604/t20260422_8189987.html)**　中国科学院计算技术研究所，网页。检索“2022年8月”与“联合研发团队”。
+
+项目记录 · 节选 · C05、C43、T01、T10 · S32
+
+第三代香山处理器的联合开发参与方。名单无法说明各方实际权限或因果贡献。
+
+### L75
+
+**[协同仿真框架（DiffTest）](https://docs.xiangshan.cc/zh-cn/latest/tools/difftest/)**　香山项目，在线版。香山官方文档，DiffTest 的工作原理。
+
+技术文档 · 节选 · C02、T02、T10、C42 · S33
+
+待测处理器与参考模型的状态比较。发现差异后还须查原因，不能推断所有测试均已通过。
+
+### L77
+
+**[The Apache Software Foundation Announces Apache ECharts as a Top-Level Project](https://news.apache.org/foundation/entry/the-apache-software-foundation-announces71)**　Apache Software Foundation，2021。1 月 26 日，项目由来与进入孵化器的时间。
+
+项目记录 · 节选 · C03、C30、T20、C05 · S35
+
+项目源自百度，2018 年进入 Apache 孵化器，2021 年成为顶级项目。项目状态不能证明具体社会收益。
+
+### L78
+
+**[Aria · Best Practices](https://echarts.apache.org/handbook/en/best-practices/aria/)**　Apache ECharts，在线版。图表描述与贴花纹理，涉及 ECharts 5。
+
+技术文档 · 原文 · C03、C06、T24 · S36
+
+文字描述和非颜色编码提供不同的辨认途径。功能存在不代表默认启用或使用成效。
+
+### L84
+
+**[中华人民共和国国民经济和社会发展第十四个五年规划和2035年远景目标纲要](https://www.miit.gov.cn/xwdt/szyw/art/2021/art_86371f315d484a36811c5c94298912fa.html)**　全国人大审查批准，2021。第十五章，检索“数字技术开源社区”。
+
+政策与论述 · 节选 · C37、T25、C05 · S42
+
+对创新联合体、知识产权制度和成果开放的政策支持。政策方向不等于执行成效。
+
+## 开源软件、开放创新与数字经济（27）
 
 ### L14
 
@@ -250,7 +290,7 @@
 
 **[The Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)**　Open Source Initiative，2024。1.0 版，Preferred form for making modifications。
 
-定义与规范 · 原文 · C01 · S15
+定义与规范 · 原文 · C01、C49、C54 · S15
 
 比对数据信息、代码和参数。权重可得不足以单独判断。
 
@@ -274,7 +314,7 @@
 
 **[Understanding the State of Open Source Funding in 2024](https://www.linuxfoundation.org/blog/understanding-the-state-of-open-source-funding-in-2024)**　Linux Foundation，2024。调查结果，贡献劳动与资金投入。
 
-实践原件 · 原文 · C16、C27、T11、T27 · S28
+实践原件 · 原文 · C16、C27、T11、T27、T12 · S28
 
 核对企业支持开源的不同形式。样本投入结构不代表所有企业。
 
@@ -322,7 +362,7 @@
 
 **[Apache License v2.0 and GPL Compatibility](https://apache.org/licenses/GPL-compatibility.html)**　Apache Software Foundation，动态。ASF 对 GPL 版本与兼容方向的说明。
 
-定义与规范 · 原文 · C12
+定义与规范 · 原文 · C12、T05
 
 兼容需说明许可版本和组合方向。基金会立场不能代替个案法律意见。
 
@@ -346,7 +386,7 @@
 
 **[OSPO Book](https://ospobook.todogroup.org/)**　TODO Group，动态。导论与开源项目办公室的职能。
 
-实践原件 · 节选 · C31、T23
+实践原件 · 节选 · C31、T23、C52
 
 协调企业使用、贡献和发布开源成果。专门部门并非唯一组织方式。
 
@@ -354,7 +394,7 @@
 
 **[Secure Software Development Framework (SSDF) Version 1.1](https://doi.org/10.6028/NIST.SP.800-218)**　NIST，2022。SP 800-218，软件生产者与供应商沟通。
 
-定义与规范 · 摘要 · C33
+定义与规范 · 摘要 · C33、C46
 
 组件来源、交付与组织分工。技术指南不分配具体法律责任。
 
@@ -382,7 +422,79 @@
 
 平台观测对象与真实协作的偏差。历史数据中的偏差需在当期重新检验。
 
-## 知识公地、公共品与社会协作（8）
+### L76
+
+**[About the Apache HTTP Server Project](https://httpd.apache.org/ABOUT_APACHE)**　Apache HTTP Server Project，1995。How Apache Came to Be，首个公开版本 0.6.2，年份为事件年。
+
+项目记录 · 原文 · C02、C03、C13、T02、T32 · S34
+
+不同站点的修正怎样汇集、在服务器上测试并发布。该项目历史不代表所有开源项目的组织过程。
+
+### L79
+
+**[Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)**　Apache Software Foundation，2004。§§ 2–4、6，版权、专利、再分发及商标。
+
+许可文本 · 原文 · T05、C01、C09、C11、C12 · S37
+
+核对行为、授权与适用条件。具体交付须核对版本和第三方内容。
+
+### L80
+
+**[Apache Flink CDC Release 3.2.0, release candidate #1](https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22)**　Apache Flink 开发邮件列表，2024。2024 年 8 月 19 日，检索 This RC is now cancelled。
+
+项目记录 · 节选 · C04、T19、C28 · S38
+
+首轮问题反馈、讨论与候选版撤回。撤回与单票否决的规则含义不同，归档检索结果可能变动。
+
+### L83
+
+**[2021 end-of-the-year fundraiser!](https://www.python.org/psf/donations/2021-q4-drive/)**　Python Software Foundation，2021。Core Development，2021 年 7 月开始的一年期全职岗位。
+
+项目记录 · 原文 · T12、C20、C25 · S41
+
+以组织资源为核心开发和维护提供专门工时。材料无法证明特定下游收益回流、续聘或净效果。
+
+### L91
+
+**[Open Source Hardware Definition](https://oshwa.org/definition/)**　Open Source Hardware Association，1.0。1. Documentation 与 3. Necessary Software。
+
+专业定义 · 节选 · C42、C32 · S49
+
+可改动的硬件设计材料和配套软件。指令集公开不能代替设计与制造授权核对。
+
+### L92
+
+**[The Minimum Elements for a Software Bill of Materials (SBOM)](https://www.ntia.gov/sites/default/files/publications/sbom_minimum_elements_report_0.pdf#page=9)**　NTIA，2021。Data Fields，组件、版本与依赖关系。
+
+研究资料 · 节选 · C46、C33、T29 · S50
+
+供应链信息披露对象。清单不能代替安全检查和维护承诺。
+
+### L94
+
+**[To Fork or Not to Fork: Fork Motivations in SourceForge Projects](https://research.hanken.fi/en/publications/to-fork-or-not-to-fork-fork-motivations-in-sourceforge-projects-2/)**　Linus Nyman / Tommi Mikkonen，2011。International Journal of Open Source Software and Processes 3(3), 1–9。
+
+学术论文 · 摘要 · C53 · S52
+
+分叉的独立开发和维护含义。SourceForge 样本不宜外推至平台复制操作。
+
+### L96
+
+**[Apache Infrastructure](https://www.apache.org/dev/infrastructure)**　Apache Software Foundation，在线版。基础设施团队提供的服务。
+
+项目记录 · 节选 · C45、C51 · S54
+
+社区共同使用的托管与协作服务。服务清单不能证明交接成功。
+
+### L97
+
+**[Dual-Use Foundation Models with Widely Available Model Weights](https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf#page=4)**　NTIA，2024。Executive Summary，权重可得的研究对象。
+
+研究资料 · 节选 · C54、C49 · S55
+
+权重开放的范围与证据。不能代替对开源人工智能定义的核查。
+
+## 知识公地、公共品与社会协作（10）
 
 ### L17
 
@@ -412,7 +524,7 @@
 
 **[Understanding Knowledge as a Commons: From Theory to Practice](https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/)**　C. Hess / E. Ostrom（编），2007。MIT Press，第 1 章导论开头。
 
-经典著作 · 节选 · C02、T02、T04
+经典著作 · 节选 · C02、T02、T04、T33
 
 研究知识、共同体与制度的联系。知识公地与单项共同成果层级不同。
 
@@ -436,7 +548,7 @@
 
 **[How the ASF Works](https://apache.org/foundation/how-it-works/)**　Apache Software Foundation，动态。项目、角色与项目管理委员会。
 
-实践原件 · 原文 · C13、C29、C30、T20、T22
+实践原件 · 原文 · C13、C29、C30、T20、T22、C51、C45
 
 区分贡献、投票、职务和法人治理。一套治理模式不能概括所有基金会。
 
@@ -448,7 +560,23 @@
 
 公共依赖背后容易被忽略的维护劳动。访谈和个案不能估计总体负担。
 
-## 国家创新体系与创新经济学（11）
+### L86
+
+**[Coase’s Penguin, or, Linux and The Nature of the Firm](https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b)**　Yochai Benkler，2002。Yale Law Journal 112，起页 369，Harvard DASH。
+
+学术论文 · 摘要 · T32、C39 · S44
+
+基于公地的同行生产与企业和市场的组织差别。不可将全部开放许可项目视为自选任务。
+
+### L88
+
+**[Knowledge Commons](https://gretchen.law.nyu.edu/fac-chapt/1666/)**　Michael J. Madison / Katherine J. Strandburg / Brett M. Frischmann，2019。Research Handbook on the Economics of Intellectual Property Law, Vol. 2, 起页 656；NYU 章节简介。
+
+学术著作章节 · 摘要 · T33、C29 · S46
+
+知识的共同生产、管理与保存。不能从开放许可直接推断参与规则。
+
+## 国家创新体系与创新经济学（16）
 
 ### L18
 
@@ -538,7 +666,47 @@
 
 共同消费的技术特性。须另查排他条件与维护资源。
 
-## 制度经济学与组织理论（8）
+### L73
+
+**[National Innovation Systems](https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/32/324f1552d2a9b722a01e2d2c8f890a9c7e27beaed504e78e0479e0decf57c6d0.pdf#page=8)**　OECD，1997。Summary，知识流动的观察方式。
+
+研究资料 · 节选 · T01、C05 · S31
+
+企业间、产学间和人员流动等知识联系。组织数量不能说明知识怎样流动。
+
+### L85
+
+**[Democratizing Innovation](https://mitpress.mit.edu/9780262720472/democratizing-innovation/)**　Eric von Hippel，2005。MIT Press，著作简介。
+
+经典著作 · 摘要 · T30、C15 · S43
+
+使用者自己开发解决办法的动因。仅报告需求不足以说明已完成改进。
+
+### L87
+
+**[Dr. Henry Chesbrough on Open Innovation](https://executive.berkeley.edu/thought-leadership/video/dr-henry-chesbrough-open-innovation)**　Henry Chesbrough，在线版。Berkeley Executive Education 视频与说明。
+
+研究资料 · 节选 · T31、C03 · S45
+
+组织边界内外的知识流动。向特定伙伴开放未必赋予公众权利。
+
+### L90
+
+**[Signaling in Retrospect and the Informational Structure of Markets](https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf#page=1)**　A. Michael Spence，2001。诺贝尔经济学奖演讲，信号与信息差异。
+
+学术演讲 · 节选 · T34、T29、C34 · S48
+
+信息不对称下可观察行为的识别作用。将其应用到贡献记录要另验成本和可核实性。
+
+### L93
+
+**[Handbook on Constructing Composite Indicators: Methodology and User Guide](https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/08/handbook-on-constructing-composite-indicators-methodology-and-user-guide_g1gh9301/9789264043466-en.pdf#page=17)**　OECD / European Commission, Joint Research Centre，2008。合成指标的权重、聚合、敏感性与不确定性分析。
+
+研究资料 · 节选 · C47、C36 · S51
+
+检验指数构建选择怎样影响排序。方法不能证明某一开源指数有效或政策奏效。
+
+## 制度经济学与组织理论（12）
 
 ### L24
 
@@ -603,3 +771,35 @@
 学术论文 · 摘要 · C04、C17、C30、T20
 
 制度约束与跨期承诺。历史研究不直接证明基金会中立。
+
+### L81
+
+**[Apache Voting Process](https://www.apache.org/foundation/voting)**　Apache Software Foundation，在线版。Release Votes，核对 binding votes 和多数批准。
+
+组织规则 · 节选 · C04、T19、T20、C29 · S39
+
+正式发布须同时满足赞成票数和多数条件。限于相应发布决定，不能外推至其他表决。
+
+### L82
+
+**[Apache Corporate Governance · PMCs](https://www.apache.org/foundation/governance/pmcs.html)**　Apache Software Foundation，在线版。项目管理委员会与董事会的职责。
+
+组织规则 · 节选 · C04、T20、C30、T22 · S40
+
+发布决定、成员选任与向董事会报告。正式权责尚需对照实际执行。
+
+### L89
+
+**[Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions](https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2000_RyanDeci_IntExtDefs.pdf)**　Richard M. Ryan / Edward L. Deci，2000。Contemporary Educational Psychology 25, 54–67。
+
+学术论文 · 节选 · T35、C50 · S47
+
+活动本身与可分离结果对参与的不同意义。不能只从提交记录推测个体动机。
+
+### L95
+
+**[Code of Conduct](https://apache.org/foundation/policies/conduct)**　Apache Software Foundation，在线版。行为边界与报告程序。
+
+组织规则 · 节选 · C48、T19 · S53
+
+区分技术分歧与行为投诉。处理过程还须保护隐私。

@@ -19,6 +19,16 @@ class Baseline(unittest.TestCase):
         self.bad(b.T['T03'], main='17.1')
         self.bad(b.T['T24'], lead=True)
 
+    def test_roles_and_order(self):
+        self.bad(b.C['C32'],app='3.3')
+        self.bad(b.C['C53'],role='独立')
+        self.bad(b.T['T32'],main='1.1')
+        self.bad(b.chapters[8],page=38)
+        self.assertEqual(b.related('7.1','app'),['C32'])
+        self.assertIn('C32',b.related('14.4','main'))
+        self.assertIn('C53',b.related('9.1','paired'))
+        self.assertIn('C54',b.related('15.1','main'))
+
     def test_evidence(self):
         self.bad(b.E['E01'], source='missing')
         self.bad(b.E['E01'], status='已复核', reviewer='')
