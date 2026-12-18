@@ -25,7 +25,7 @@ def render_ris(entries):
     for item in entries:
         kind = {'学术论文':'JOUR', '研究资料':'RPRT', '经典著作':'BOOK',
                 '法律':'STAT', '工作论文':'RPRT', '政策与论述':'GOVDOC'}.get(item['kind'], 'ELEC')
-        if item['id'] == 'L72':
+        if item['id'] in ('L72','L99'):
             kind = 'CPAPER'
         if item['id'] == 'L40':
             kind = 'BOOK'
@@ -52,6 +52,10 @@ def render_ris(entries):
         if item['id'] == 'L72':
             result += ['T2  - Proceedings of the 11th Working Conference on Mining Software Repositories',
                        'SP  - 92','EP  - 101']
+        if item['id']=='L99':
+            result += ['T2  - 2022 55th IEEE/ACM International Symposium on Microarchitecture (MICRO)', 'SP  - 1178']
+        if item.get('companion'):
+            result += ['L2  - '+item['companion']]
         result += ['UR  - '+item['url'], 'Y2  - '+item['accessed'].replace('-','/'),
                    'KW  - '+item['subject']]
         result += ['KW  - '+i for i in item['related']]

@@ -35,6 +35,11 @@ class Baseline(unittest.TestCase):
         self.bad(b.E['E03'], sections=['0.0'])
         self.bad(b.S['S30'], url='')
 
+    def test_round_one(self):
+        self.bad(b.E['E04'], literature=['L76'])
+        self.bad(b.E['E05'], sections=['2.3'])
+        self.bad(b.E['E06'], term='T12')
+
     def test_manuscript_is_not_generated(self):
         b.matrices()
         b.work()

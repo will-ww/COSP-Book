@@ -2,7 +2,7 @@
 
 [如何入库](README.md) · [政治经济学分析](political-economy.md)
 
-S 编号标识原件，E 编号指向可核查的判断。正文与出处另见[样例](../book/current/samples.md)。
+S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题录及核读范围。[第一轮正文](../book/current/round1.md)对应 E04 至 E16。
 
 ## E01
 
@@ -40,6 +40,188 @@ S 编号标识原件，E 编号指向可核查的判断。正文与出处另见[
 
 原件 [S30　openEuler 社区章程](https://www.openeuler.org/zh/community/charter/)
 
+## E04
+
+**后来者可以取得什么，又有权做什么？**　2.1　·　待独立复核
+
+**材料**　《开源定义》分别列明再分发、取得源码、修改以及不得歧视个人、群体和用途等条件。
+
+**判断边界**　本书从软件经验提炼出材料与权利两个问题。人工智能另读《开源人工智能定义》1.0 版，不能把软件条文逐字套到模型上。
+
+**继续核对**　查同一版本的实际文件和完整许可，辨别权利是否覆盖每项材料。
+
+原件 [S14　Open Source Initiative　The Open Source Definition](https://opensource.org/osd)
+
+[C01　返回正文](../book/chapters/02/manuscript.md#c01) · [L14](literature/README.md#l14)　[L98](literature/README.md#l98)　[L15](literature/README.md#l15)
+
+## E05
+
+**各方共同使用和改进的，究竟是哪一部分？**　1.2　·　待独立复核
+
+**材料**　项目史记载，站点管理员汇集修补，在自己的服务器上试验，1995 年 4 月首次公开发布。
+
+**判断边界**　“共同成果”是本书为讨论接续改进采用的用语。这里能辨认出共同版本，不能凭参与者名单推出各方共有著作权。
+
+**继续核对**　分清当时的基础程序、修补和公开版本。权利关系另查当时的授权。
+
+原件 [S34　About the Apache HTTP Server Project](https://httpd.apache.org/ABOUT_APACHE)
+
+[C02　返回正文](../book/chapters/01/manuscript.md#c02) · [L76](literature/README.md#l76)　[L35](literature/README.md#l35)
+
+## E06
+
+**什么情况下，开放和复用带来了新的创造？**　3.3　·　待独立复核
+
+**材料**　提案 13263 提出用纹理帮助读图。代码修改 13304 于 2020 年 9 月 18 日提交，10 月 23 日合并。
+
+**判断边界**　从提案、评审到第 5 版手册，可以确认功能如何交付。读图效果还要由使用者检验。创新的识别尺度参照《奥斯陆手册》第 2 章第 99 段。
+
+**继续核对**　对照变更内容、版本说明和使用测试，区分功能改进与受益效果。
+
+原件 [S60　[5.0] [FEATURE] decal](https://github.com/apache/echarts/pull/13304)
+
+[C03　返回正文](../book/chapters/03/manuscript.md#c03) · [L102](literature/README.md#l102)　[L18](literature/README.md#l18)　[L77](literature/README.md#l77)　[L100](literature/README.md#l100)　[L101](literature/README.md#l101)　[L78](literature/README.md#l78)　[L87](literature/README.md#l87)
+
+## E07
+
+**没有共同上级，大家依据什么一起做决定？**　9.1　·　待独立复核
+
+**材料**　Flink CDC 3.2.0 的候选版 0 因两个问题撤回。候选版 1 的后续评议是另一次记录。
+
+**判断边界**　邮件说明当时怎样作决定。Apache 的发布规则另列有约束力的票数要求，撤回不能解释为某一位参与者有正式否决权。
+
+**继续核对**　复核表决当时的规则版本、发信人的职责和前后两轮日期。
+
+原件 [S38　Apache Flink CDC Release 3.2.0, release candidate #0](https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22)
+
+[C04　返回正文](../book/chapters/09/manuscript.md#c04) · [L80](literature/README.md#l80)　[L81](literature/README.md#l81)　[L82](literature/README.md#l82)　[L34](literature/README.md#l34)
+
+## E08
+
+**一处的发现，怎样成为更多机构持续创新的能力？**　1.1　·　待独立复核
+
+**材料**　中国科学院计算技术研究所列出 2022 年 8 月参与第三代“香山”联合开发的研究机构和企业。
+
+**判断边界**　参与名单能证实合作关系。考察体系的作用还须追踪知识流动，尤其是企业提出的难题有没有改变下一代设计。
+
+**继续核对**　补充跨机构的评审、修订与接手记录。区分联合研发和一般采用。
+
+原件 [S32　“香山”入选2022年度国际体系结构领域12项精选工作（IEEE Micro Top Picks）](https://ict.cas.cn/xwgg/jssxw/202604/t20260422_8189987.html)
+
+[C05　返回正文](../book/chapters/01/manuscript.md#c05) · [L74](literature/README.md#l74)　[L73](literature/README.md#l73)　[L19](literature/README.md#l19)　[L99](literature/README.md#l99)
+
+## E09
+
+**谁真正受益，谁承担代价，判断由谁来检验？**　5.1　·　待独立复核
+
+**材料**　手册说明自动描述需要启用，并用散点图指出逐项读出过多数据可能使人难以理解。
+
+**判断边界**　工具具备某项功能，离公众实际受益还有距离。比较同一项读图任务是本书提出的评价办法，文中没有把它写成已完成的实验。
+
+**继续核对**　同时记录读屏者、其他使用者和仍无法参与者的体验及维护成本。
+
+原件 [S36　Aria · Best Practices](https://echarts.apache.org/handbook/en/best-practices/aria/)
+
+[C06　返回正文](../book/chapters/05/manuscript.md#c06) · [L78](literature/README.md#l78)　[L50](literature/README.md#l50)
+
+## E10
+
+**为什么一项技术要经过许多机构，才能成为产业的能力？**　1.1　·　待独立复核
+
+**材料**　“香山”文档说明，协同仿真可逐条比较待测设计与参考模型的状态。
+
+**判断边界**　工具提供了共同检验的条件。两代处理器的技术论文和第三代的联合开发记录对应不同问题，互相不能替代。
+
+**继续核对**　补查一条跨机构问题记录，检验方法是否因反馈而改变。
+
+原件 [S33　协同仿真框架（DiffTest）](https://docs.xiangshan.cc/zh-cn/latest/tools/difftest/)
+
+[T01　返回正文](../book/chapters/01/manuscript.md#t01) · [L75](literature/README.md#l75)　[L99](literature/README.md#l99)　[L73](literature/README.md#l73)　[L74](literature/README.md#l74)
+
+## E11
+
+**后来者凭什么能从上一次改进的终点起步？**　1.2　·　待独立复核
+
+**材料**　Apache 项目史记述多处修补汇集与各站点试验。
+
+**判断边界**　早期记录能说明工作的接续。把失败条件保存成可重复的测试，是对累积性创新的应用，不能追认当年已这样做。
+
+**继续核对**　查同一项检验能否在版本改变后再用，并找一次未能接续的记录。
+
+原件 [S34　About the Apache HTTP Server Project](https://httpd.apache.org/ABOUT_APACHE)
+
+[T02　返回正文](../book/chapters/01/manuscript.md#t02) · [L76](literature/README.md#l76)　[L36](literature/README.md#l36)　[L75](literature/README.md#l75)
+
+## E12
+
+**拿到材料以后，谁能改，谁能交给别人？**　2.3　·　待独立复核
+
+**材料**　许可分别规定著作权、专利、再分发条件与商标使用边界。
+
+**判断边界**　法律列明权利及许可规则，具体条款分配使用权限。降低重复协商是机制判断，不能据此推定任何项目都节约了成本。
+
+**继续核对**　逐件核对来源、权利人、修改和分发方式，涉及具体争议另请法律专业人员复核。
+
+原件 [S37　Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+
+[T05　返回正文](../book/chapters/02/manuscript.md#t05) · [L79](literature/README.md#l79)　[L16](literature/README.md#l16)
+
+## E13
+
+**谁能使用设备、支配工时、决定下一步做什么？**　5.3　·　待独立复核
+
+**材料**　马克思讨论生产力与生产关系，也分析多人协作能形成的生产力。
+
+**判断边界**　将这一分析用于开源，须同时看共用的知识和设备、工时的实际支配。判断新质生产力的形成还需考察实际生产成效。
+
+**继续核对**　比较制度调整前后的验证机会、分工变化及改进被采用的情况。
+
+原件 [S02　马克思《资本论》第一卷　协作](https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm)
+
+[T10　返回正文](../book/chapters/05/manuscript.md#t10) · [L02](literature/README.md#l02)　[L31](literature/README.md#l31)　[L09](literature/README.md#l09)　[L99](literature/README.md#l99)
+
+## E14
+
+**这一轮节省的工时，为什么未必留给下一轮维护？**　5.4　·　待独立复核
+
+**材料**　首份记录是一年聘期，后来的回顾记载近五年的任职、企业赞助和带教。
+
+**判断边界**　《资本论》从社会生产的延续考察再生产。这一岗位只呈现部分投入怎样接续，不能证明整个生态的劳动条件都已得到补充。
+
+**继续核对**　核对带教后的独立评审与岗位交接，再看经费、劳动和负担转移到哪里。
+
+原件 [S41　2021 end-of-the-year fundraiser!](https://www.python.org/psf/donations/2021-q4-drive/)
+
+[T12　返回正文](../book/chapters/05/manuscript.md#t12) · [L83](literature/README.md#l83)　[L103](literature/README.md#l103)　[L03](literature/README.md#l03)　[L04](literature/README.md#l04)
+
+## E15
+
+**发起人换了，今天的约定还算数吗？**　11.1　·　待独立复核
+
+**材料**　Apache 的项目管理委员会参与成员选任、负责发布，向董事会报告。
+
+**判断边界**　公开规则能说明谁有权改变决定。借用可信承诺分析投入意愿，还要观察意见相左时谁能要求复核、决定怎样执行。
+
+**继续核对**　寻找一次有分歧的决定，对照雇佣关系、实际表决和后续参与。
+
+原件 [S40　Apache Corporate Governance · PMCs](https://www.apache.org/foundation/governance/pmcs.html)
+
+[T20　返回正文](../book/chapters/11/manuscript.md#t20) · [L82](literature/README.md#l82)　[L81](literature/README.md#l81)　[L45](literature/README.md#l45)
+
+## E16
+
+**哪些共同需要值得公共支持，如何判断支持有效？**　16.1　·　待独立复核
+
+**材料**　“十四五”规划纲要第十五章支持数字技术开源社区等创新联合体发展。“十五五”规划纲要提出推进开源体系建设，完善开源运行机制。
+
+**判断边界**　规划说明政策方向。检验公共投入能否增加使用机会，要与原有供给及其他可行办法比较，同时考察成本和退出条件。
+
+**继续核对**　比较同类团队在支持前后的参与、验证质量及替代原投入的程度。
+
+原件 [S05　习近平《不断开拓当代中国马克思主义政治经济学新境界》](https://www.qstheory.cn/dukan/qs/2020-08/15/c_1126365995.htm)
+
+[T25　返回正文](../book/chapters/16/manuscript.md#t25) · [L05](literature/README.md#l05)　[L13](literature/README.md#l13)　[L84](literature/README.md#l84)
+
 ## 资料目录
 
 | 编号 | 原文 | 定位与用途 |
@@ -56,7 +238,7 @@ S 编号标识原件，E 编号指向可核查的判断。正文与出处另见[
 | S10 | [习近平《在全国科技大会、国家科学技术奖励大会、两院院士大会上的讲话》](https://stcsm.sh.gov.cn/xwzx/gzdt/20240625/877f3167bb4041828fccf3c4f6effee8.html) | 2024 年 6 月 24 日。关于融入全球创新网络、参与全球科技治理的论述。 |
 | S11 | [《中华人民共和国科学技术进步法》](https://most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/flfg/202201/t20220118_179043.html) | 2021 年修订，第四条。主体协作、市场配置、政府作用与国家创新体系整体效能。 |
 | S12 | [国家发展改革委《“十四五”规划〈纲要〉名词解释之 83　数字技术开源社区》](https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202112/t20211224_1309338.html) | 2021 年 12 月 24 日。风险分担、利益分配和联合创新。此项为规划解释材料。 |
-| S13 | [《中华人民共和国国民经济和社会发展第十五个五年规划纲要》](https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html) | 2026 年 3 月。检索“推进开源体系建设”，用作制度议题依据，效果需另行核实。 |
+| S13 | [《中华人民共和国国民经济和社会发展第十五个五年规划纲要》](https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html) | 2026 年 3 月。第十三章第一节，检索“推进开源体系建设”，用作制度议题依据，效果需另行核实。 |
 | S14 | [Open Source Initiative　The Open Source Definition](https://opensource.org/osd) | 逐条核查软件许可，尤其是再分发、源代码、衍生作品和不得歧视使用领域等条件。 |
 | S15 | [Open Source Initiative　The Open Source AI Definition 1.0](https://opensource.org/ai/open-source-ai-definition) | 定位修改所需的形式。数据信息、代码与参数须分别核查，不能由权重可得推出。 |
 | S16 | [《中华人民共和国著作权法》](https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html) | 2020 年修正，第二十六至二十九条。用于区分许可、转让和权利范围。 |
@@ -81,7 +263,7 @@ S 编号标识原件，E 编号指向可核查的判断。正文与出处另见[
 | S35 | [The Apache Software Foundation Announces Apache ECharts as a Top-Level Project](https://news.apache.org/foundation/entry/the-apache-software-foundation-announces71) | 1 月 26 日，项目由来与进入孵化器的时间。项目源自百度，2018 年进入 Apache 孵化器，2021 年成为顶级项目。项目状态不能证明具体社会收益。 |
 | S36 | [Aria · Best Practices](https://echarts.apache.org/handbook/en/best-practices/aria/) | 图表描述与贴花纹理，涉及 ECharts 5。文字描述和非颜色编码提供不同的辨认途径。功能存在不代表默认启用或使用成效。 |
 | S37 | [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) | §§ 2–4、6，版权、专利、再分发及商标。核对行为、授权与适用条件。具体交付须核对版本和第三方内容。 |
-| S38 | [Apache Flink CDC Release 3.2.0, release candidate #1](https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22) | 2024 年 8 月 19 日，检索 This RC is now cancelled。首轮问题反馈、讨论与候选版撤回。撤回与单票否决的规则含义不同，归档检索结果可能变动。 |
+| S38 | [Apache Flink CDC Release 3.2.0, release candidate #0](https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22) | 2024 年 8 月 19 日，邮件标题末尾为 #0，检索 This RC is now cancelled。9 月 3 日的 #1 是后续候选版，勿混用 |
 | S39 | [Apache Voting Process](https://www.apache.org/foundation/voting) | Release Votes，核对 binding votes 和多数批准。正式发布须同时满足赞成票数和多数条件。限于相应发布决定，不能外推至其他表决。 |
 | S40 | [Apache Corporate Governance · PMCs](https://www.apache.org/foundation/governance/pmcs.html) | 项目管理委员会与董事会的职责。发布决定、成员选任与向董事会报告。正式权责尚需对照实际执行。 |
 | S41 | [2021 end-of-the-year fundraiser!](https://www.python.org/psf/donations/2021-q4-drive/) | Core Development，2021 年 7 月开始的一年期全职岗位。以组织资源为核心开发和维护提供专门工时。材料无法证明特定下游收益回流、续聘或净效果。 |
@@ -99,3 +281,9 @@ S 编号标识原件，E 编号指向可核查的判断。正文与出处另见[
 | S53 | [Code of Conduct](https://apache.org/foundation/policies/conduct) | 行为边界与报告程序。区分技术分歧与行为投诉。处理过程还须保护隐私。 |
 | S54 | [Apache Infrastructure](https://www.apache.org/dev/infrastructure) | 基础设施团队提供的服务。社区共同使用的托管与协作服务。服务清单不能证明交接成功。 |
 | S55 | [Dual-Use Foundation Models with Widely Available Model Weights](https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf#page=4) | Executive Summary，权重可得的研究对象。权重开放的范围与证据。不能代替对开源人工智能定义的核查。 |
+| S56 | [Free Software Definition](https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=49) | Free Software, Free Society 第 3 章，印刷页 43。运行、研究和修改、转交副本、分享改进的自由。 |
+| S57 | [Towards Developing High Performance RISC-V Processors Using Agile Methodology](https://talks-pubs.xiangshan.cc/publications/micro2022-xiangshan.pdf#page=1) | MICRO 2022，摘要和引言，第 1178 页起。开源处理器平台把设计、验证等工具用于两代香山处理器研发。 |
+| S58 | [ECharts: A declarative framework for rapid construction of web-based visualization](https://www.sciencedirect.com/science/article/pii/S2468502X18300068) | Visual Informatics 2(2), 136–146。ECharts 以声明方式描述和构建交互图形。 |
+| S59 | [feat: Decals support](https://github.com/apache/echarts/issues/13263) | Issue #13263，9 月 10 日，Background 与 Proposed APIs。用可配置纹理补充颜色编码的动机与拟议做法。 |
+| S60 | [[5.0] [FEATURE] decal](https://github.com/apache/echarts/pull/13304) | PR #13304，9 月 18 日提交、10 月 23 日合并，联读评审意见。修改、同行评议与合并的可追溯过程。 |
+| S61 | [PSF Developers in Residence](https://www.python.org/psf/developersinresidence/) | 检索 Łukasz Langa 一节，联读 L83 首次聘期。首位驻场开发者近五年的工作、指导他人和岗位赞助。 |

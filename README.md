@@ -10,6 +10,8 @@
 
 ## 编写与研究工作台
 
+[第一轮正文评审　六个统领概念与七项统领学理](book/current/round1.md)　·　[论断与证据](research/catalog.md#e04)　·　[按节查文献](research/literature/sections.md)
+
 **五篇十六章，57 节。** [44 页工作本 · 编写基准](book/current/workbook.md)　·　[宪法集](book/current/front/README.md)　·　[审议记录](book/current/decisions.md)　·　[学术文献库](research/literature/README.md)
 
 **核心概念让读者认识开源世界，重点学理让读者理解开源世界如何运行。** 全书独立讲解 36 个核心概念，另有 13 个联读词。26 项重点学理各选一节主讲。

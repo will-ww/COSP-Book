@@ -3,6 +3,7 @@ ID  - L01
 TI  - 资本论·第一卷·商品
 AU  - 马克思
 PY  - 1867
+L2  - https://www.marxists.org/archive/marx/works/1867-c1/ch08.htm
 UR  - https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm
 Y2  - 2026/12/18
 KW  - 马克思主义政治经济学与中国特色社会主义政治经济学
@@ -171,7 +172,7 @@ Y2  - 2026/12/18
 KW  - 中国开源实践、产业政策与全球治理
 KW  - C37
 KW  - T25
-N1  - L13　检索“推进开源体系建设”。开源制度建设的政策方向。目标、实施与效果分开取证。核对层次为原文。
+N1  - L13　第十三章第一节，检索“推进开源体系建设”。开源制度建设的政策方向。目标、实施与效果分开取证。核对层次为原文。
 ER  - 
 
 TY  - ELEC
@@ -435,6 +436,7 @@ ID  - L31
 TI  - 《政治经济学批判》序言
 AU  - 马克思
 PY  - 1859
+L2  - https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm
 UR  - https://www.marxists.org/chinese/marx/06.htm
 Y2  - 2026/12/18
 KW  - 马克思主义政治经济学与中国特色社会主义政治经济学
@@ -1037,6 +1039,7 @@ ID  - L66
 TI  - 中共中央关于制定国民经济和社会发展第十五个五年规划的建议
 AU  - 中共中央
 PY  - 2025
+L2  - https://english.www.gov.cn/news/202502/28/content_WS67c17197c6d0868f4e8f022d.html
 UR  - https://jx.mof.gov.cn/xxgk/zhengcefagui/202512/t20251215_3979166.htm
 Y2  - 2026/12/18
 KW  - 中国开源实践、产业政策与全球治理
@@ -1193,7 +1196,6 @@ TY  - ELEC
 ID  - L76
 TI  - About the Apache HTTP Server Project
 AU  - Apache HTTP Server Project
-PY  - 1995
 UR  - https://httpd.apache.org/ABOUT_APACHE
 Y2  - 2026/12/18
 KW  - 开源软件、开放创新与数字经济
@@ -1202,7 +1204,7 @@ KW  - C03
 KW  - C13
 KW  - T02
 KW  - T32
-N1  - L76　How Apache Came to Be，首个公开版本 0.6.2，年份为事件年。不同站点的修正怎样汇集、在服务器上测试并发布。该项目历史不代表所有开源项目的组织过程。核对层次为原文。
+N1  - L76　How Apache Came to Be，1995 年首个公开版本 0.6.2。不同站点的修正怎样汇集、在服务器上测试并发布。该项目历史不代表所有开源项目的组织过程。核对层次为原文。
 ER  - 
 
 TY  - ELEC
@@ -1251,7 +1253,7 @@ ER  -
 
 TY  - ELEC
 ID  - L80
-TI  - Apache Flink CDC Release 3.2.0, release candidate #1
+TI  - Apache Flink CDC Release 3.2.0, release candidate #0
 AU  - Apache Flink 开发邮件列表
 PY  - 2024
 UR  - https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22
@@ -1260,7 +1262,7 @@ KW  - 开源软件、开放创新与数字经济
 KW  - C04
 KW  - T19
 KW  - C28
-N1  - L80　2024 年 8 月 19 日，检索 This RC is now cancelled。首轮问题反馈、讨论与候选版撤回。撤回与单票否决的规则含义不同，归档检索结果可能变动。核对层次为节选。
+N1  - L80　2024 年 8 月 19 日，邮件标题末尾为 #0，检索 This RC is now cancelled。9 月 3 日的 #1 是后续候选版，勿混用。首轮问题反馈、讨论与候选版撤回。撤回与单票否决的规则含义不同，归档检索结果可能变动。核对层次为节选。
 ER  - 
 
 TY  - ELEC
@@ -1413,7 +1415,7 @@ Y2  - 2026/12/18
 KW  - 开源软件、开放创新与数字经济
 KW  - C42
 KW  - C32
-N1  - L91　1. Documentation 与 3. Necessary Software。可改动的硬件设计材料和配套软件。指令集公开不能代替设计与制造授权核对。核对层次为节选。
+N1  - L91　定义 1.0，第 1、3 条。可改动的硬件设计材料和配套软件。指令集公开不能代替设计与制造授权核对。核对层次为节选。
 ER  - 
 
 TY  - RPRT
@@ -1497,4 +1499,144 @@ KW  - 开源软件、开放创新与数字经济
 KW  - C54
 KW  - C49
 N1  - L97　Executive Summary，权重可得的研究对象。权重开放的范围与证据。不能代替对开源人工智能定义的核查。核对层次为节选。
+ER  - 
+
+TY  - BOOK
+ID  - L98
+TI  - Free Software Definition
+AU  - Richard M. Stallman
+UR  - https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=49
+Y2  - 2026/12/18
+KW  - 开源软件、开放创新与数字经济
+KW  - C01
+KW  - C07
+KW  - C08
+N1  - L98　Free Software, Free Society 第 3 章，印刷页 43。运行、研究和修改、转交副本、分享改进的自由。区分自由软件主张与 OSI 的软件许可标准。核对层次为节选。
+ER  - 
+
+TY  - CPAPER
+ID  - L99
+TI  - Towards Developing High Performance RISC-V Processors Using Agile Methodology
+AU  - Yinan Xu
+AU  - Zihao Yu
+AU  - Dan Tang
+AU  - Guokai Chen
+AU  - Lu Chen
+AU  - Lingrui Gou
+AU  - Yue Jin
+AU  - Qianruo Li
+AU  - Xin Li
+AU  - Zuojun Li
+AU  - Jiawei Lin
+AU  - Tong Liu
+AU  - Zhigang Liu
+AU  - Jiazhan Tan
+AU  - Huaqiang Wang
+AU  - Huizhe Wang
+AU  - Kaifan Wang
+AU  - Chuanqi Zhang
+AU  - Fawang Zhang
+AU  - Linjuan Zhang
+AU  - Zifei Zhang
+AU  - Yangyang Zhao
+AU  - Yaoyang Zhou
+AU  - Yike Zhou
+AU  - Jiangrui Zou
+AU  - Ye Cai
+AU  - Dandan Huan
+AU  - Zusong Li
+AU  - Jiye Zhao
+AU  - Zihao Chen
+AU  - Wei He
+AU  - Qiyuan Quan
+AU  - Xingwu Liu
+AU  - Sa Wang
+AU  - Kan Shi
+AU  - Ninghui Sun
+AU  - Yungang Bao
+PY  - 2022
+DO  - 10.1109/MICRO56248.2022.00080
+T2  - 2022 55th IEEE/ACM International Symposium on Microarchitecture (MICRO)
+SP  - 1178
+L2  - https://talks-pubs.xiangshan.cc/publications/micro2022-xiangshan.pdf#page=1
+UR  - https://doi.org/10.1109/MICRO56248.2022.00080
+Y2  - 2026/12/18
+KW  - 中国开源实践、产业政策与全球治理
+KW  - C05
+KW  - T01
+KW  - C02
+KW  - T02
+KW  - T10
+KW  - C42
+N1  - L99　MICRO 2022，摘要和引言，第 1178 页起。开源处理器平台把设计、验证等工具用于两代香山处理器研发。不可把两代芯片的技术结果当作第三代联合研发的因果证据。核对层次为节选。
+ER  - 
+
+TY  - JOUR
+ID  - L100
+TI  - ECharts: A declarative framework for rapid construction of web-based visualization
+AU  - Deqing Li
+AU  - Honghui Mei
+AU  - Yi Shen
+AU  - Shuang Su
+AU  - Wenli Zhang
+AU  - Junting Wang
+AU  - Ming Zu
+AU  - Wei Chen
+PY  - 2018
+DO  - 10.1016/j.visinf.2018.04.011
+JO  - Visual Informatics
+VL  - 2
+IS  - 2
+SP  - 136
+EP  - 146
+L2  - https://www.sciencedirect.com/science/article/pii/S2468502X18300068
+UR  - https://doi.org/10.1016/j.visinf.2018.04.011
+Y2  - 2026/12/18
+KW  - 开源软件、开放创新与数字经济
+KW  - C03
+KW  - C02
+N1  - L100　Visual Informatics 2(2), 136–146。ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹理功能改查 L101、L102 与 L78。核对层次为摘要。
+ER  - 
+
+TY  - ELEC
+ID  - L101
+TI  - feat: Decals support
+AU  - Ovilia
+AU  - Apache ECharts
+PY  - 2020
+UR  - https://github.com/apache/echarts/issues/13263
+Y2  - 2026/12/18
+KW  - 开源软件、开放创新与数字经济
+KW  - C03
+KW  - C06
+KW  - T02
+N1  - L101　Issue #13263，9 月 10 日，Background 与 Proposed APIs。用可配置纹理补充颜色编码的动机与拟议做法。提案没有证明功能已交付或读者已受益。核对层次为节选。
+ER  - 
+
+TY  - ELEC
+ID  - L102
+TI  - [5.0] [FEATURE] decal
+AU  - Apache ECharts
+PY  - 2020
+UR  - https://github.com/apache/echarts/pull/13304
+Y2  - 2026/12/18
+KW  - 开源软件、开放创新与数字经济
+KW  - C03
+KW  - C02
+KW  - T02
+N1  - L102　PR #13304，9 月 18 日提交、10 月 23 日合并，联读评审意见。修改、同行评议与合并的可追溯过程。该记录未测量独立的用户效果，不能据此推断开放是唯一成因。核对层次为原文。
+ER  - 
+
+TY  - ELEC
+ID  - L103
+TI  - PSF Developers in Residence
+AU  - Python Software Foundation
+UR  - https://www.python.org/psf/developersinresidence/
+Y2  - 2026/12/18
+KW  - 开源软件、开放创新与数字经济
+KW  - T12
+KW  - C20
+KW  - C25
+KW  - T10
+N1  - L103　检索 Łukasz Langa 一节，联读 L83 首次聘期。首位驻场开发者近五年的工作、指导他人和岗位赞助。任期和指导活动不能证明受指导者已独立接手。核对层次为节选。
 ER  - 

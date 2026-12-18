@@ -81,6 +81,16 @@ def check():
     for k,v in E.items():
         require(v['source'] in S and v['sections'] and set(v['sections'])<=set(keys), k+' 缺少有效来源或节号')
         require(all(v[x].strip() for x in ('observation','interpretation','check','status')), k+' 证据边界')
+        if 'term' in v:
+            term = v['term']
+            item = C.get(term) or T.get(term)
+            require(item and item['main'] in v['sections'], k+' 正文与主讲位置')
+            lit = indexed(read('research/literature/records'))
+            ids = v.get('literature', [])
+            require(ids and set(ids) <= set(lit) and lit[ids[0]]['source']==v['source'], k+' 证据与文献主来源')
+            chapter = int(item['main'].split('.')[0])
+            article = ROOT / CH / f'{chapter:02}/manuscript.md'
+            require(article.is_file() and f'id="{term.lower()}"' in article.read_text(encoding='utf-8'), k+' 缺少章节正文')
         if v['status']=='已复核':
             require(all(v.get(x) for x in ('reviewer','date','locator','rights')), k+' 缺少复核信息')
 
@@ -185,6 +195,9 @@ def work():
         for s in a['sections']:
             k=s['id']
             doc += ['## '+k+'　'+s['title'],s['task'],'**待论证的判断**　'+s['judgment']]
+            ids=[e['term'] for e in E.values() if e.get('term') and k in e['sections']]
+            if ids:
+                doc.append('**首轮正文（待审）**　'+' · '.join(f"[{q}　{(C.get(q) or T[q])['name']}](manuscript.md#{q.lower()})" for q in ids))
             for mode,label in [('main','概念主讲'),('paired','联读词'),('deep','深化应用'),('app','重点应用'),('mention','提及与先行解释'),('theory','学理主讲'),('index','随文、合讲或辨析')]:
                 v=terms_text(k,mode)
                 if v:
@@ -205,11 +218,15 @@ def work():
 
 
 def catalog():
-    doc=['# 证据示范与原文定位','[如何入库](README.md) · [政治经济学分析](political-economy.md)','S 编号标识原件，E 编号指向可核查的判断。正文与出处另见[样例](../book/current/samples.md)。']
+    doc=['# 证据示范与原文定位','[如何入库](README.md) · [政治经济学分析](political-economy.md)','S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题录及核读范围。[第一轮正文](../book/current/round1.md)对应 E04 至 E16。']
     for k,v in E.items():
         doc+=['## '+k,'**'+v['title']+'**　'+'、'.join(v['sections'])+'　·　'+v['status'],
               '**材料**　'+v['observation'],'**判断边界**　'+v['interpretation'],'**继续核对**　'+v['check'],
               f"原件 [{v['source']}　{S[v['source']]['title']}]({S[v['source']]['url']})"]
+        if v.get('term'):
+            term = v['term']
+            ch = int((C.get(term) or T[term])['main'].split('.')[0])
+            doc+= [f"[{term}　返回正文](../book/chapters/{ch:02}/manuscript.md#{term.lower()}) · "+'　'.join(f"[{i}](literature/README.md#{i.lower()})" for i in v['literature'])]
     doc+=['## 资料目录',table(['编号','原文','定位与用途'],[[k,'['+v['title']+']('+v['url']+')',v['note']]for k,v in S.items()])]
     md('research/catalog.md',doc)
 

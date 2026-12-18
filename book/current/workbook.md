@@ -15,6 +15,8 @@
 |38—39|[榕下书架](front/bookshelf.md)|
 |40—44|[后记](front/afterword.md)|
 
+[六个统领概念与七项统领学理的第一轮正文](round1.md)在此基准上另行送审。
+
 纸本附带三份 CSV 和一份样例索引。工作区保留[写作样例](samples.md)、[原件与论断](../../research/catalog.md)和[文献检索](../../research/literature/README.md)。工作本的纸面短释与编校用完整释义共用编号。印样与推荐序全文单独流转。
 
 核对已收到的 PDF，在仓库根目录运行 `python tools/baseline.py --check --proof 文件路径`。整本 SHA-256 为 `fde17488ceb4094bc73b4c7a9cb0617da5159190ec231596322d7fb618a3ef03`。同名旧稿请按指纹区别。

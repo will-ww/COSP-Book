@@ -75,7 +75,7 @@
     "id": "S13",
     "url": "https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html",
     "title": "《中华人民共和国国民经济和社会发展第十五个五年规划纲要》",
-    "note": "2026 年 3 月。检索“推进开源体系建设”，用作制度议题依据，效果需另行核实。"
+    "note": "2026 年 3 月。第十三章第一节，检索“推进开源体系建设”，用作制度议题依据，效果需另行核实。"
   },
   {
     "id": "S14",
@@ -224,8 +224,8 @@
   {
     "id": "S38",
     "url": "https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22",
-    "title": "Apache Flink CDC Release 3.2.0, release candidate #1",
-    "note": "2024 年 8 月 19 日，检索 This RC is now cancelled。首轮问题反馈、讨论与候选版撤回。撤回与单票否决的规则含义不同，归档检索结果可能变动。"
+    "title": "Apache Flink CDC Release 3.2.0, release candidate #0",
+    "note": "2024 年 8 月 19 日，邮件标题末尾为 #0，检索 This RC is now cancelled。9 月 3 日的 #1 是后续候选版，勿混用"
   },
   {
     "id": "S39",
@@ -328,5 +328,41 @@
     "url": "https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf#page=4",
     "title": "Dual-Use Foundation Models with Widely Available Model Weights",
     "note": "Executive Summary，权重可得的研究对象。权重开放的范围与证据。不能代替对开源人工智能定义的核查。"
+  },
+  {
+    "id": "S56",
+    "url": "https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=49",
+    "title": "Free Software Definition",
+    "note": "Free Software, Free Society 第 3 章，印刷页 43。运行、研究和修改、转交副本、分享改进的自由。"
+  },
+  {
+    "id": "S57",
+    "url": "https://talks-pubs.xiangshan.cc/publications/micro2022-xiangshan.pdf#page=1",
+    "title": "Towards Developing High Performance RISC-V Processors Using Agile Methodology",
+    "note": "MICRO 2022，摘要和引言，第 1178 页起。开源处理器平台把设计、验证等工具用于两代香山处理器研发。"
+  },
+  {
+    "id": "S58",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2468502X18300068",
+    "title": "ECharts: A declarative framework for rapid construction of web-based visualization",
+    "note": "Visual Informatics 2(2), 136–146。ECharts 以声明方式描述和构建交互图形。"
+  },
+  {
+    "id": "S59",
+    "url": "https://github.com/apache/echarts/issues/13263",
+    "title": "feat: Decals support",
+    "note": "Issue #13263，9 月 10 日，Background 与 Proposed APIs。用可配置纹理补充颜色编码的动机与拟议做法。"
+  },
+  {
+    "id": "S60",
+    "url": "https://github.com/apache/echarts/pull/13304",
+    "title": "[5.0] [FEATURE] decal",
+    "note": "PR #13304，9 月 18 日提交、10 月 23 日合并，联读评审意见。修改、同行评议与合并的可追溯过程。"
+  },
+  {
+    "id": "S61",
+    "url": "https://www.python.org/psf/developersinresidence/",
+    "title": "PSF Developers in Residence",
+    "note": "检索 Łukasz Langa 一节，联读 L83 首次聘期。首位驻场开发者近五年的工作、指导他人和岗位赞助。"
   }
 ]

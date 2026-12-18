@@ -2,13 +2,13 @@
 
 [按节查找](sections.md) · [下载 RIS 书目](COSP.ris) · [结构化题录](records.json) · [研究工作区](../README.md)
 
-收录 97 条文献与原始材料，含 55 项已有 S 记录。75 个概念、联读词和学理条目与文献之间有 246 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
+收录 103 条文献与原始材料，含 61 项已有 S 记录。75 个概念、联读词和学理条目与文献之间有 267 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
 
 ## 怎样使用
 
 - 从问题进入。[逐节索引](sections.md)给出工作本的取证问题，区分本节主讲和跨节查阅。点 L 编号看原件和使用边界。
 - 按材料性质判断。经典著作核对概念，论文检查样本、方法和结论，法律与标准检查版本和适用范围，政策对照实施记录，社区材料另找行为证据。
-- 原文 33 条，表示查到所列条款或段落。节选 42 条，须补读上下文。摘要 22 条，仅供发现文献。建档日不等于发表日期，记录的是所用版本，不能据此推定最新效力。
+- 原文 34 条，表示查到所列条款或段落。节选 46 条，须补读上下文。摘要 23 条，仅供发现文献。建档日不等于发表日期，记录的是所用版本，不能据此推定最新效力。
 - L 是检索编号。核对原件后沿用或新建 S，再为具体论断登记 E，写明原文位置、观察单位、替代解释和复核意见。示范见 [E01](../catalog.md#e01)。经典原著的年份与所链接译本的出版年份要分开。
 - RIS 可导入 Zotero，含题名、链接、标签和使用提示。正式引文请依实际使用版本补齐版次、译者和页码。专题只作主分类。书目仅保留公开指针与编写提示，不收录受限全文。
 
@@ -114,7 +114,7 @@
 
 分配关系与生产关系的联系。分配关系的分析不止于列举收入。
 
-## 中国开源实践、产业政策与全球治理（20）
+## 中国开源实践、产业政策与全球治理（21）
 
 ### L10
 
@@ -142,7 +142,7 @@
 
 ### L13
 
-**[中华人民共和国国民经济和社会发展第十五个五年规划纲要](https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html)**　全国人大审查批准，2026。检索“推进开源体系建设”。
+**[中华人民共和国国民经济和社会发展第十五个五年规划纲要](https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html)**　全国人大审查批准，2026。第十三章第一节，检索“推进开源体系建设”。
 
 政策与论述 · 原文 · C37、T25 · S13
 
@@ -276,7 +276,15 @@
 
 对创新联合体、知识产权制度和成果开放的政策支持。政策方向不等于执行成效。
 
-## 开源软件、开放创新与数字经济（27）
+### L99
+
+**[Towards Developing High Performance RISC-V Processors Using Agile Methodology](https://doi.org/10.1109/MICRO56248.2022.00080)**　Yinan Xu / Zihao Yu / Dan Tang / Guokai Chen / Lu Chen / Lingrui Gou / Yue Jin / Qianruo Li / Xin Li / Zuojun Li / Jiawei Lin / Tong Liu / Zhigang Liu / Jiazhan Tan / Huaqiang Wang / Huizhe Wang / Kaifan Wang / Chuanqi Zhang / Fawang Zhang / Linjuan Zhang / Zifei Zhang / Yangyang Zhao / Yaoyang Zhou / Yike Zhou / Jiangrui Zou / Ye Cai / Dandan Huan / Zusong Li / Jiye Zhao / Zihao Chen / Wei He / Qiyuan Quan / Xingwu Liu / Sa Wang / Kan Shi / Ninghui Sun / Yungang Bao，2022。MICRO 2022，摘要和引言，第 1178 页起。 [联读](https://talks-pubs.xiangshan.cc/publications/micro2022-xiangshan.pdf#page=1)
+
+学术论文 · 节选 · C05、T01、C02、T02、T10、C42 · S57
+
+开源处理器平台把设计、验证等工具用于两代香山处理器研发。不可把两代芯片的技术结果当作第三代联合研发的因果证据。
+
+## 开源软件、开放创新与数字经济（32）
 
 ### L14
 
@@ -424,7 +432,7 @@
 
 ### L76
 
-**[About the Apache HTTP Server Project](https://httpd.apache.org/ABOUT_APACHE)**　Apache HTTP Server Project，1995。How Apache Came to Be，首个公开版本 0.6.2，年份为事件年。
+**[About the Apache HTTP Server Project](https://httpd.apache.org/ABOUT_APACHE)**　Apache HTTP Server Project，项目史。How Apache Came to Be，1995 年首个公开版本 0.6.2。
 
 项目记录 · 原文 · C02、C03、C13、T02、T32 · S34
 
@@ -440,7 +448,7 @@
 
 ### L80
 
-**[Apache Flink CDC Release 3.2.0, release candidate #1](https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22)**　Apache Flink 开发邮件列表，2024。2024 年 8 月 19 日，检索 This RC is now cancelled。
+**[Apache Flink CDC Release 3.2.0, release candidate #0](https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22)**　Apache Flink 开发邮件列表，2024。2024 年 8 月 19 日，邮件标题末尾为 #0，检索 This RC is now cancelled。9 月 3 日的 #1 是后续候选版，勿混用。
 
 项目记录 · 节选 · C04、T19、C28 · S38
 
@@ -456,7 +464,7 @@
 
 ### L91
 
-**[Open Source Hardware Definition](https://oshwa.org/definition/)**　Open Source Hardware Association，1.0。1. Documentation 与 3. Necessary Software。
+**[Open Source Hardware Definition](https://oshwa.org/definition/)**　Open Source Hardware Association，在线版。定义 1.0，第 1、3 条。
 
 专业定义 · 节选 · C42、C32 · S49
 
@@ -493,6 +501,46 @@
 研究资料 · 节选 · C54、C49 · S55
 
 权重开放的范围与证据。不能代替对开源人工智能定义的核查。
+
+### L98
+
+**[Free Software Definition](https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=49)**　Richard M. Stallman，文集版。Free Software, Free Society 第 3 章，印刷页 43。
+
+经典著作 · 节选 · C01、C07、C08 · S56
+
+运行、研究和修改、转交副本、分享改进的自由。区分自由软件主张与 OSI 的软件许可标准。
+
+### L100
+
+**[ECharts: A declarative framework for rapid construction of web-based visualization](https://doi.org/10.1016/j.visinf.2018.04.011)**　Deqing Li / Honghui Mei / Yi Shen / Shuang Su / Wenli Zhang / Junting Wang / Ming Zu / Wei Chen，2018。Visual Informatics 2(2), 136–146。 [联读](https://www.sciencedirect.com/science/article/pii/S2468502X18300068)
+
+学术论文 · 摘要 · C03、C02 · S58
+
+ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹理功能改查 L101、L102 与 L78。
+
+### L101
+
+**[feat: Decals support](https://github.com/apache/echarts/issues/13263)**　Ovilia / Apache ECharts，2020。Issue #13263，9 月 10 日，Background 与 Proposed APIs。
+
+项目记录 · 节选 · C03、C06、T02 · S59
+
+用可配置纹理补充颜色编码的动机与拟议做法。提案没有证明功能已交付或读者已受益。
+
+### L102
+
+**[[5.0] [FEATURE] decal](https://github.com/apache/echarts/pull/13304)**　Apache ECharts，2020。PR #13304，9 月 18 日提交、10 月 23 日合并，联读评审意见。
+
+项目记录 · 原文 · C03、C02、T02 · S60
+
+修改、同行评议与合并的可追溯过程。该记录未测量独立的用户效果，不能据此推断开放是唯一成因。
+
+### L103
+
+**[PSF Developers in Residence](https://www.python.org/psf/developersinresidence/)**　Python Software Foundation，项目回顾。检索 Łukasz Langa 一节，联读 L83 首次聘期。
+
+项目记录 · 节选 · T12、C20、C25、T10 · S61
+
+首位驻场开发者近五年的工作、指导他人和岗位赞助。任期和指导活动不能证明受指导者已独立接手。
 
 ## 知识公地、公共品与社会协作（10）
 

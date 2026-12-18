@@ -304,7 +304,7 @@
     "author": "全国人大审查批准",
     "year": "2026",
     "title": "中华人民共和国国民经济和社会发展第十五个五年规划纲要",
-    "locator": "检索“推进开源体系建设”",
+    "locator": "第十三章第一节，检索“推进开源体系建设”",
     "url": "https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html",
     "doi": "",
     "level": "原文",
@@ -1881,9 +1881,9 @@
     "subject": "开源软件、开放创新与数字经济",
     "kind": "项目记录",
     "author": "Apache HTTP Server Project",
-    "year": "1995",
+    "year": "项目史",
     "title": "About the Apache HTTP Server Project",
-    "locator": "How Apache Came to Be，首个公开版本 0.6.2，年份为事件年",
+    "locator": "How Apache Came to Be，1995 年首个公开版本 0.6.2",
     "url": "https://httpd.apache.org/ABOUT_APACHE",
     "doi": "",
     "level": "原文",
@@ -1992,8 +1992,8 @@
     "kind": "项目记录",
     "author": "Apache Flink 开发邮件列表",
     "year": "2024",
-    "title": "Apache Flink CDC Release 3.2.0, release candidate #1",
-    "locator": "2024 年 8 月 19 日，检索 This RC is now cancelled",
+    "title": "Apache Flink CDC Release 3.2.0, release candidate #0",
+    "locator": "2024 年 8 月 19 日，邮件标题末尾为 #0，检索 This RC is now cancelled。9 月 3 日的 #1 是后续候选版，勿混用",
     "url": "https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22",
     "doi": "",
     "level": "节选",
@@ -2264,9 +2264,9 @@
     "subject": "开源软件、开放创新与数字经济",
     "kind": "专业定义",
     "author": "Open Source Hardware Association",
-    "year": "1.0",
+    "year": "在线版",
     "title": "Open Source Hardware Definition",
-    "locator": "1. Documentation 与 3. Necessary Software",
+    "locator": "定义 1.0，第 1、3 条",
     "url": "https://oshwa.org/definition/",
     "doi": "",
     "level": "节选",
@@ -2422,6 +2422,165 @@
     "sections": [
       "10.4",
       "15.1"
+    ]
+  },
+  {
+    "id": "L98",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "经典著作",
+    "author": "Richard M. Stallman",
+    "year": "文集版",
+    "title": "Free Software Definition",
+    "locator": "Free Software, Free Society 第 3 章，印刷页 43",
+    "url": "https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=49",
+    "doi": "",
+    "level": "节选",
+    "scope": "运行、研究和修改、转交副本、分享改进的自由",
+    "limit": "区分自由软件主张与 OSI 的软件许可标准",
+    "related": [
+      "C01",
+      "C07",
+      "C08"
+    ],
+    "source": "S56",
+    "accessed": "2026-12-18",
+    "sections": [
+      "2.1",
+      "2.2"
+    ]
+  },
+  {
+    "id": "L99",
+    "subject": "中国开源实践、产业政策与全球治理",
+    "kind": "学术论文",
+    "author": "Yinan Xu / Zihao Yu / Dan Tang / Guokai Chen / Lu Chen / Lingrui Gou / Yue Jin / Qianruo Li / Xin Li / Zuojun Li / Jiawei Lin / Tong Liu / Zhigang Liu / Jiazhan Tan / Huaqiang Wang / Huizhe Wang / Kaifan Wang / Chuanqi Zhang / Fawang Zhang / Linjuan Zhang / Zifei Zhang / Yangyang Zhao / Yaoyang Zhou / Yike Zhou / Jiangrui Zou / Ye Cai / Dandan Huan / Zusong Li / Jiye Zhao / Zihao Chen / Wei He / Qiyuan Quan / Xingwu Liu / Sa Wang / Kan Shi / Ninghui Sun / Yungang Bao",
+    "year": "2022",
+    "title": "Towards Developing High Performance RISC-V Processors Using Agile Methodology",
+    "locator": "MICRO 2022，摘要和引言，第 1178 页起",
+    "url": "https://doi.org/10.1109/MICRO56248.2022.00080",
+    "doi": "10.1109/MICRO56248.2022.00080",
+    "level": "节选",
+    "scope": "开源处理器平台把设计、验证等工具用于两代香山处理器研发",
+    "limit": "不可把两代芯片的技术结果当作第三代联合研发的因果证据",
+    "related": [
+      "C05",
+      "T01",
+      "C02",
+      "T02",
+      "T10",
+      "C42"
+    ],
+    "source": "S57",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.1",
+      "1.2",
+      "5.3",
+      "7.1"
+    ],
+    "companion": "https://talks-pubs.xiangshan.cc/publications/micro2022-xiangshan.pdf#page=1"
+  },
+  {
+    "id": "L100",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "学术论文",
+    "author": "Deqing Li / Honghui Mei / Yi Shen / Shuang Su / Wenli Zhang / Junting Wang / Ming Zu / Wei Chen",
+    "year": "2018",
+    "title": "ECharts: A declarative framework for rapid construction of web-based visualization",
+    "locator": "Visual Informatics 2(2), 136–146",
+    "url": "https://doi.org/10.1016/j.visinf.2018.04.011",
+    "doi": "10.1016/j.visinf.2018.04.011",
+    "level": "摘要",
+    "scope": "ECharts 以声明方式描述和构建交互图形",
+    "limit": "论文早于第 5 版，纹理功能改查 L101、L102 与 L78",
+    "related": [
+      "C03",
+      "C02"
+    ],
+    "source": "S58",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "3.3"
+    ],
+    "companion": "https://www.sciencedirect.com/science/article/pii/S2468502X18300068"
+  },
+  {
+    "id": "L101",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "项目记录",
+    "author": "Ovilia / Apache ECharts",
+    "year": "2020",
+    "title": "feat: Decals support",
+    "locator": "Issue #13263，9 月 10 日，Background 与 Proposed APIs",
+    "url": "https://github.com/apache/echarts/issues/13263",
+    "doi": "",
+    "level": "节选",
+    "scope": "用可配置纹理补充颜色编码的动机与拟议做法",
+    "limit": "提案没有证明功能已交付或读者已受益",
+    "related": [
+      "C03",
+      "C06",
+      "T02"
+    ],
+    "source": "S59",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "3.3",
+      "5.1"
+    ]
+  },
+  {
+    "id": "L102",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "项目记录",
+    "author": "Apache ECharts",
+    "year": "2020",
+    "title": "[5.0] [FEATURE] decal",
+    "locator": "PR #13304，9 月 18 日提交、10 月 23 日合并，联读评审意见",
+    "url": "https://github.com/apache/echarts/pull/13304",
+    "doi": "",
+    "level": "原文",
+    "scope": "修改、同行评议与合并的可追溯过程",
+    "limit": "该记录未测量独立的用户效果，不能据此推断开放是唯一成因",
+    "related": [
+      "C03",
+      "C02",
+      "T02"
+    ],
+    "source": "S60",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.2",
+      "3.3"
+    ]
+  },
+  {
+    "id": "L103",
+    "subject": "开源软件、开放创新与数字经济",
+    "kind": "项目记录",
+    "author": "Python Software Foundation",
+    "year": "项目回顾",
+    "title": "PSF Developers in Residence",
+    "locator": "检索 Łukasz Langa 一节，联读 L83 首次聘期",
+    "url": "https://www.python.org/psf/developersinresidence/",
+    "doi": "",
+    "level": "节选",
+    "scope": "首位驻场开发者近五年的工作、指导他人和岗位赞助",
+    "limit": "任期和指导活动不能证明受指导者已独立接手",
+    "related": [
+      "T12",
+      "C20",
+      "C25",
+      "T10"
+    ],
+    "source": "S61",
+    "accessed": "2026-12-18",
+    "sections": [
+      "1.3",
+      "5.3",
+      "5.4"
     ]
   }
 ]

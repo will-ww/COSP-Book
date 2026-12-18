@@ -2,7 +2,7 @@
 
 [审议范围](decisions.md) · [卷首与后记](front/README.md) · [目录](../../docs/outline.md) · [逐章工作页](../chapters/README.md) · [研究资料](../../research/README.md)
 
-[工作本与版本核验](workbook.md) · [学术文献库](../../research/literature/README.md)
+[第一轮正文评审](round1.md) · [工作本与版本核验](workbook.md) · [学术文献库](../../research/literature/README.md)
 
 **先定问题，再找证据。** 读者需要辨认的对象，见[开源知识树与概念分工](concepts.md)。解释同一件事为什么会出现不同结果，见[开源学理脉络](figures/theory.svg)和[主讲矩阵](../../docs/theory-matrix.md)。[十三份样例](samples.md)示范概念与学理怎样配合。
 
