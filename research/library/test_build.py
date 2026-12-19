@@ -76,7 +76,13 @@ class CatalogTest(unittest.TestCase):
             build.build(out)
             js = (out / "data.js").read_text(encoding="utf-8")
             self.assertTrue(js.startswith("window.CATALOG=") and js.endswith(";\n"))
-            self.assertEqual(self.data, json.loads(js[len("window.CATALOG="):-2]))
+            payload = json.loads(js[len("window.CATALOG="):-2])
+            ids = payload.pop("readingIds")
+            self.assertEqual(self.data, payload)
+            self.assertEqual(len(set(ids)), 82)
+            self.assertIn("C60", ids)
+            self.assertTrue((out / "reading" / "index.html").is_file())
+            self.assertTrue(all((out / "reading" / f"{item}.html").is_file() for item in ids))
             self.assertNotIn("</script", js.lower())
 
     def test_invalid_edits_never_published(self):

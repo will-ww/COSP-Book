@@ -8,6 +8,8 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+import reading_pages
+
 SOURCE = Path(__file__).with_name("catalog.json")
 FAMILIES = {"研究与论述", "原始材料", "政策与法规"}
 TYPES = {"核心概念", "联读词", "重点学理", "综合应用", "章内工具", "随文辨析", "评价方法"}
@@ -203,7 +205,14 @@ def compile_catalog(source=SOURCE):
 
 def build(target=None, source=SOURCE):
     data = compile_catalog(source)
+    if source == SOURCE:
+        entries, chapters = reading_pages.readings(data)
+        data["readingIds"] = [item["code"] for item in entries]
+    else:
+        entries = None
     if target is not None:
+        if entries is not None:
+            reading_pages.build_readings(target, entries, chapters)
         payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
         payload = payload.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
         target.mkdir(exist_ok=True, parents=True)

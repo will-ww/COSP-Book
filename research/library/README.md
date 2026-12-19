@@ -74,3 +74,8 @@ python3 -B research/library/build.py ./_site
 | `links` | 一个 `item` 与一个文献 `id` 组成唯一键。另列 `section family classicOrder classicRole directOrder directRole role limit`。排序从 1 开始，未入相应组为 null。通用 `role` 优先用直接配读用途，其次为经典用途，补证沿用文献的查阅范围 |
 
 上屏文本按纯文本处理。所有主链接和复核链接均指向第三方来源。网页可公开查阅不意味着作品可自由转载，引用和再利用请遵循各来源标明的许可。
+
+## 读本释义
+
+[Web 阅读目录](https://will-ww.github.io/COSP-Book/reading/)按十六章收录 [209 页版](../../book/current/workbook.md)的 82 项双页释义。
+[分章源文](reading/)保留条目编号和每项五条参阅。公开的是知识正文及引用链接，不附评审 PDF 或评审记录。
