@@ -1,5 +1,7 @@
 # 研究工作区
 
+[能力建设跨章线索](capacity-building.md) · [504 条资料总库](library/README.md) · [113 条编校选目](literature/README.md) · [证据 E17—E22](catalog.md#e17)
+
 [57 节取材表](../book/current/data/sections.csv) · [原件与论断记录](catalog.md) · [开源创新的政治经济学](political-economy.md) · [章节工作页](../book/chapters/README.md)
 
 ## 学术文献资源库

@@ -14,7 +14,8 @@
     "limit": "不由提交次数推出价值量",
     "related": [
       "C41",
-      "C23"
+      "C23",
+      "T36"
     ],
     "source": "S01",
     "accessed": "2026-12-18",
@@ -41,7 +42,8 @@
       "C16",
       "C39",
       "C23",
-      "T26"
+      "T26",
+      "T10"
     ],
     "source": "S02",
     "accessed": "2026-12-18",
@@ -49,7 +51,8 @@
       "1.2",
       "4.1",
       "4.2",
-      "5.2"
+      "5.2",
+      "5.3"
     ]
   },
   {
@@ -113,11 +116,13 @@
     "limit": "项目效果另需实证",
     "related": [
       "C25",
-      "T25"
+      "T25",
+      "T10"
     ],
     "source": "S05",
     "accessed": "2026-12-18",
     "sections": [
+      "5.3",
       "5.4",
       "16.1"
     ]
@@ -364,7 +369,8 @@
     "related": [
       "C01",
       "C49",
-      "C54"
+      "C54",
+      "C58"
     ],
     "source": "S15",
     "accessed": "2026-12-18",
@@ -462,13 +468,15 @@
     "related": [
       "C05",
       "T01",
-      "T03"
+      "T03",
+      "C37"
     ],
     "source": "S19",
     "accessed": "2026-12-18",
     "sections": [
       "1.1",
-      "3.4"
+      "3.4",
+      "12.1"
     ]
   },
   {
@@ -488,14 +496,19 @@
       "C02",
       "C03",
       "C39",
-      "T27"
+      "T27",
+      "C40",
+      "T32",
+      "T13"
     ],
     "source": "S20",
     "accessed": "2026-12-18",
     "sections": [
       "1.2",
+      "3.2",
       "3.3",
-      "5.2"
+      "5.2",
+      "6.3"
     ]
   },
   {
@@ -569,8 +582,8 @@
     "source": "S23",
     "accessed": "2026-12-18",
     "sections": [
-      "5.2",
-      "8.1"
+      "8.1",
+      "14.4"
     ]
   },
   {
@@ -588,7 +601,9 @@
     "limit": "需核实任务替代性和时间约束",
     "related": [
       "C34",
-      "T28"
+      "T28",
+      "C57",
+      "T37"
     ],
     "source": "S24",
     "accessed": "2026-12-18",
@@ -660,12 +675,14 @@
     "scope": "供给侧与使用方的替代成本假设",
     "limit": "工作论文的估算不能当作实际节支",
     "related": [
-      "C23"
+      "C23",
+      "C35"
     ],
     "source": "S27",
     "accessed": "2026-12-18",
     "sections": [
-      "5.2"
+      "5.2",
+      "8.1"
     ]
   },
   {
@@ -865,14 +882,16 @@
       "C02",
       "T02",
       "T04",
-      "T33"
+      "T33",
+      "C38"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
       "1.2",
       "5.1",
-      "9.3"
+      "9.3",
+      "15.4"
     ]
   },
   {
@@ -891,12 +910,14 @@
     "related": [
       "C02",
       "C13",
-      "T02"
+      "T02",
+      "C03"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
-      "1.2"
+      "1.2",
+      "3.3"
     ]
   },
   {
@@ -940,12 +961,14 @@
     "limit": "具体许可权利回查文本与适用法律",
     "related": [
       "T05",
-      "T16"
+      "T16",
+      "T04"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
       "2.3",
+      "5.1",
       "6.2"
     ]
   },
@@ -966,14 +989,22 @@
       "C03",
       "C08",
       "T03",
-      "T23"
+      "T23",
+      "C50",
+      "C60",
+      "T01",
+      "T02"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
+      "1.1",
+      "1.2",
       "2.2",
       "3.3",
       "3.4",
+      "12.2",
+      "12.3",
       "14.2"
     ]
   },
@@ -991,12 +1022,14 @@
     "scope": "新手从参与实践到承担责任",
     "limit": "参加一次活动不能推定能力转移",
     "related": [
-      "T08"
+      "T08",
+      "C50"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
-      "4.3"
+      "4.3",
+      "12.2"
     ]
   },
   {
@@ -1037,12 +1070,14 @@
     "limit": "提案和复现流程是本书移用",
     "related": [
       "C15",
-      "T07"
+      "T07",
+      "C22"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
-      "4.1"
+      "4.1",
+      "5.3"
     ]
   },
   {
@@ -1062,14 +1097,24 @@
       "C28",
       "T20",
       "T06",
-      "T19"
+      "T19",
+      "C13",
+      "C14",
+      "C17",
+      "C04",
+      "C48",
+      "C29"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
+      "1.2",
       "3.1",
+      "3.2",
+      "4.1",
       "9.1",
       "9.2",
+      "9.3",
       "11.1"
     ]
   },
@@ -1088,7 +1133,8 @@
     "limit": "原作考察政府，社区应用须补证",
     "related": [
       "C28",
-      "T19"
+      "T19",
+      "C48"
     ],
     "source": "",
     "accessed": "2026-12-18",
@@ -1141,13 +1187,17 @@
       "C21",
       "C24",
       "C27",
-      "T15"
+      "T15",
+      "C42",
+      "C31"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
       "4.4",
-      "6.1"
+      "6.1",
+      "7.1",
+      "14.1"
     ]
   },
   {
@@ -1165,7 +1215,8 @@
     "limit": "组织名称不能证明实际能力",
     "related": [
       "C31",
-      "T23"
+      "T23",
+      "C52"
     ],
     "source": "",
     "accessed": "2026-12-18",
@@ -1190,11 +1241,13 @@
     "related": [
       "C32",
       "T26",
-      "T17"
+      "T17",
+      "T32"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
+      "3.2",
       "4.2",
       "7.1",
       "14.4"
@@ -1236,12 +1289,14 @@
     "scope": "服务结果与过程中的公共价值",
     "limit": "公共价值的取舍须说明受影响群体",
     "related": [
-      "C06"
+      "C06",
+      "C38"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
-      "5.1"
+      "5.1",
+      "15.4"
     ]
   },
   {
@@ -1291,9 +1346,9 @@
     "sections": [
       "4.2",
       "4.4",
-      "5.2",
       "7.3",
-      "8.1"
+      "8.1",
+      "14.4"
     ]
   },
   {
@@ -1720,12 +1775,15 @@
     "limit": "须另查排他条件与维护资源",
     "related": [
       "C41",
-      "T04"
+      "T04",
+      "C06",
+      "C38"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
-      "5.1"
+      "5.1",
+      "15.4"
     ]
   },
   {
@@ -1742,12 +1800,20 @@
     "scope": "公共依赖背后容易被忽略的维护劳动",
     "limit": "访谈和个案不能估计总体负担",
     "related": [
-      "C20"
+      "C20",
+      "C17",
+      "C45",
+      "T04",
+      "T12"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
-      "1.3"
+      "1.3",
+      "4.1",
+      "5.1",
+      "5.4",
+      "11.3"
     ]
   },
   {
@@ -1790,7 +1856,8 @@
     "related": [
       "C15",
       "C34",
-      "C35"
+      "C35",
+      "C57"
     ],
     "source": "",
     "accessed": "2026-12-18",
@@ -2132,12 +2199,16 @@
     "limit": "仅报告需求不足以说明已完成改进",
     "related": [
       "T30",
-      "C15"
+      "C15",
+      "C03",
+      "C41"
     ],
     "source": "S43",
     "accessed": "2026-12-18",
     "sections": [
-      "4.1"
+      "3.3",
+      "4.1",
+      "5.1"
     ]
   },
   {
@@ -2155,7 +2226,8 @@
     "limit": "不可将全部开放许可项目视为自选任务",
     "related": [
       "T32",
-      "C39"
+      "C39",
+      "C14"
     ],
     "source": "S44",
     "accessed": "2026-12-18",
@@ -2202,11 +2274,13 @@
     "limit": "不能从开放许可直接推断参与规则",
     "related": [
       "T33",
-      "C29"
+      "C29",
+      "C02"
     ],
     "source": "S46",
     "accessed": "2026-12-18",
     "sections": [
+      "1.2",
       "9.3"
     ]
   },
@@ -2468,7 +2542,8 @@
       "C02",
       "T02",
       "T10",
-      "C42"
+      "C42",
+      "C43"
     ],
     "source": "S57",
     "accessed": "2026-12-18",
@@ -2476,7 +2551,8 @@
       "1.1",
       "1.2",
       "5.3",
-      "7.1"
+      "7.1",
+      "7.2"
     ],
     "companion": "https://talks-pubs.xiangshan.cc/publications/micro2022-xiangshan.pdf#page=1"
   },
@@ -2581,6 +2657,227 @@
       "1.3",
       "5.3",
       "5.4"
+    ]
+  },
+  {
+    "id": "L501",
+    "subject": "能力建设与国际发展合作",
+    "kind": "研究资料",
+    "author": "联合国开发计划署（UNDP）",
+    "year": "2009",
+    "title": "Capacity Development: A UNDP Primer",
+    "locator": "三个能力层次与术语表 Capacity Building、Capacity Development 两条",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf",
+    "doi": "",
+    "scope": "比较初始建设和长期发展，区分个人、组织及其所处环境，考察谁能设定发展目标。",
+    "limit": "术语表的区分适用于该手册。联大决议中 capacity-building 的用法更广，按原件使用。",
+    "source": "S62",
+    "accessed": "2026-12-19",
+    "related": [
+      "C60"
+    ],
+    "level": "节选",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L324",
+    "subject": "如何正确衡量开源价值",
+    "kind": "原始材料",
+    "author": "联合国大会",
+    "year": "2015",
+    "title": "变革我们的世界：2030年可持续发展议程",
+    "locator": "A/RES/70/1，目标 9 及具体目标 17.6、17.9",
+    "url": "https://sdgs.un.org/2030agenda",
+    "doi": "",
+    "scope": "比较科学技术合作与有针对性的能力建设，追问怎样支持伙伴落实本国计划。",
+    "limit": "合作目标和项目成效分开核实。下文提出的交接、复验与带教是读本的观察办法。",
+    "source": "S63",
+    "accessed": "2026-12-19",
+    "related": [
+      "C60"
+    ],
+    "level": "节选",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L502",
+    "subject": "能力建设与国际发展合作",
+    "kind": "联合国大会决议",
+    "author": "联合国大会",
+    "year": "2024",
+    "title": "加强人工智能能力建设方面的国际合作",
+    "locator": "A/RES/78/311，第 1、4、5、7、8、11 段",
+    "url": "https://digitallibrary.un.org/record/4054005/files/A_RES_78_311-ZH.pdf?ln=en",
+    "doi": "",
+    "scope": "考察合作伙伴的本地需求、基础设施与学习条件。第 7 段将开源人工智能的惠益与风险放在一起讨论。",
+    "limit": "决议提出合作方向。不能据此推定具体模型符合开源定义，或某一培训已有长期效果。",
+    "source": "S64",
+    "accessed": "2026-12-19",
+    "related": [
+      "C60"
+    ],
+    "level": "节选",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L323",
+    "subject": "中国开源发展的政策与全球路径",
+    "kind": "原始材料",
+    "author": "联合国",
+    "year": "2024",
+    "title": "全球数字契约",
+    "locator": "A/RES/79/1，附件一第 14—16 段",
+    "url": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "doi": "",
+    "scope": "辨认数字公共产品、数字公共基础设施与当地发展需求之间的关系。",
+    "limit": "开放、保护隐私、避免伤害以及本地可用分别核验。下载量不能证明人们的实际选择增加。",
+    "source": "S65",
+    "accessed": "2026-12-19",
+    "related": [
+      "C60"
+    ],
+    "level": "节选",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L503",
+    "subject": "能力建设与国际发展合作",
+    "kind": "国际合作倡议",
+    "author": "中华人民共和国外交部",
+    "year": "2024",
+    "title": "人工智能能力建设普惠计划",
+    "locator": "愿景目标（一）至（五），中国行动（一）、（四）、（五）",
+    "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202412/t20241218_11496414.shtml",
+    "doi": "",
+    "scope": "核对人工智能基础设施、产业应用、人才、数据和安全治理五个方面。中国行动（四）提出共建人工智能开源开放社区。",
+    "limit": "区分倡议、已经实施的项目和伙伴自行确认的成效。本文不证明任何机构已接受新的分工。",
+    "source": "S66",
+    "accessed": "2026-12-19",
+    "related": [
+      "C60"
+    ],
+    "level": "原文",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L504",
+    "subject": "能力建设与国际发展合作",
+    "kind": "研究资料",
+    "author": "经济合作与发展组织（OECD）",
+    "year": "2006",
+    "title": "The Challenge of Capacity Development: Working Towards Good Practice",
+    "locator": "OECD Papers 6(1)，第 8—10、22 段",
+    "url": "https://doi.org/10.1787/oecd_papers-v6-art2-en",
+    "doi": "10.1787/oecd_papers-v6-art2-en",
+    "scope": "理解为何合作要以本地已有经验、主动选择和组织学习为基础，辨明外部支持的边界。",
+    "limit": "国际发展合作的分析框架。用于开源共同维护时仍须考察具体分工和持续投入。",
+    "source": "S67",
+    "accessed": "2026-12-19",
+    "related": [
+      "C60"
+    ],
+    "level": "节选",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L108",
+    "subject": "开源是什么，又不是什么",
+    "kind": "著作或选章",
+    "author": "Stallman",
+    "year": "2002",
+    "title": "Free Software, Free Society",
+    "locator": "GNU Press，论文集初版",
+    "url": "https://ci.nii.ac.jp/ncid/BA61657272",
+    "doi": "",
+    "scope": "软件自由的伦理依据",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-19",
+    "related": [
+      "C01",
+      "C59"
+    ],
+    "level": "题录",
+    "sections": [
+      "2.1"
+    ]
+  },
+  {
+    "id": "L352",
+    "subject": "开源是什么，又不是什么",
+    "kind": "研究文献",
+    "author": "Janssen 等",
+    "year": "2012",
+    "title": "Benefits, Adoption Barriers and Myths of Open Data and Open Government",
+    "locator": "Information Systems Management 29(4)",
+    "url": "https://doi.org/10.1080/10580530.2012.716740",
+    "doi": "10.1080/10580530.2012.716740",
+    "scope": "开放数据的使用障碍",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-19",
+    "related": [
+      "C55"
+    ],
+    "level": "题录",
+    "sections": [
+      "2.4"
+    ]
+  },
+  {
+    "id": "L358",
+    "subject": "开源如何进入重点产业",
+    "kind": "研究文献",
+    "author": "Bovens",
+    "year": "2007",
+    "title": "Analysing and Assessing Accountability: A Conceptual Framework",
+    "locator": "European Law Journal 13(4)",
+    "url": "https://doi.org/10.1111/j.1468-0386.2007.00378.x",
+    "doi": "10.1111/j.1468-0386.2007.00378.x",
+    "scope": "说明义务、追问者与后果",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-19",
+    "related": [
+      "C56"
+    ],
+    "level": "题录",
+    "sections": [
+      "7.3"
+    ]
+  },
+  {
+    "id": "L372",
+    "subject": "如何正确衡量开源价值",
+    "kind": "研究文献",
+    "author": "Robert D. Behn",
+    "year": "2003",
+    "title": "Why Measure Performance? Different Purposes Require Different Measures",
+    "locator": "Public Administration Review 63(5)，586–606",
+    "url": "https://doi.org/10.1111/1540-6210.00322",
+    "doi": "10.1111/1540-6210.00322",
+    "scope": "评价用途与指标选择",
+    "limit": "监测、学习与奖惩的使用场景必须分开。",
+    "source": "",
+    "accessed": "2026-12-19",
+    "related": [
+      "C57"
+    ],
+    "level": "摘要",
+    "sections": [
+      "8.1"
     ]
   }
 ]

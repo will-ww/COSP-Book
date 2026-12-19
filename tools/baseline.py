@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 BOOK = 'book/current/'
 DATA = BOOK + 'data/'
 CH = 'book/chapters/'
-STATUS = '卷首与知识体系 · 44 页工作本　｜　57 节 · 36 个独立概念 · 13 个联读词 · 26 项重点学理'
+STATUS = '卷首与知识体系 · 209 页合订评审稿　｜　57 节 · 37 个核心概念（含 7 个统领概念） · 16 个联读词 · 2 项章内工具 · 27 项重点学理'
 
 
 def read(path):
@@ -51,27 +51,31 @@ def check():
     require(len(keys) == 57 and len(terms['groups']) == 6, '节数或分组变动，先核准新基线')
     for a in chapters:
         for i,s in enumerate(a['sections'],1):
-            require(s['id'] == f"{a['n']}.{i}" and all(s[x] for x in ('title','task','judgment','request','exercise')) and a['page']==21+a['n'], s['id'])
-    require(set(I)==set('C10 C19 C26 C36 T06 T07 T08 T09 T11 T18 T23 T27 T28'.split()), '随文索引')
-    require(set(C)=={f'C{i:02}' for i in range(1,55)}-set(I)-{'C44'},'概念编号')
-    require({k for k,v in C.items() if v['role']=='联读'}==set('C08 C11 C16 C22 C24 C28 C35 C39 C41 C45 C46 C52 C53'.split()), '联读边界')
-    require(set(T)=={f'T{i:02}'for i in range(1,36)}-set(I) and len({v['main']for v in T.values()})==26,'学理分工')
+            require(s['id'] == f"{a['n']}.{i}" and all(s[x] for x in ('title','task','judgment','request','exercise')) and a['page']==22+a['n']+2*sum(int(r['main'].split('.')[0])<a['n'] for r in [*C.values(),*T.values()]), s['id'])
+    require(all(x['page']==23+int(x['main'].split('.')[0])+2*i for i,x in enumerate(sorted([*C.values(),*T.values()],key=lambda x:x['page']))), '条目顺序与合订稿页码')
+    require(set(I)==set('C10 C19 C26 C36 T06 T07 T08 T09 T11 T18 T22 T23 T27 T28'.split()), '随文索引')
+    require(set(C)=={f'C{i:02}' for i in range(1,61)}-set(I)-{'C44'},'概念编号')
+    require({k for k,v in C.items() if v['role']=='联读'}==set('C08 C11 C16 C18 C24 C28 C34 C35 C41 C43 C45 C46 C52 C53 C54 C59'.split()), '联读边界')
+    require(set(T)=={f'T{i:02}'for i in range(1,38)}-set(I) and len({v['main']for v in T.values()})==27,'学理分工')
     for reg in [C,T]:
         require(len(set(r['name'] for r in reg.values()))==len(reg), '重名')
         for k,v in reg.items():
             require(v['main'] in sections and v['en'].strip() and v['name'].strip(), k+' 主讲或双语名称')
             require(set(v.get('reuse',[]) + v.get('deep',[]))<=set(keys), k+' 复用与深化')
-    require({k for k,v in C.items() if v['group']==1}=={k for k,v in C.items() if v['role']=='统领'}=={f'C{i:02}' for i in range(1,7)},'统领概念')
-    require(all(v['role'] in ['统领','联读','独立'] for v in C.values()),'概念角色')
+    require({k for k,v in C.items() if v['group']==1}=={k for k,v in C.items() if v['role']=='统领'}=={f'C{i:02}' for i in range(1,7)}|{'C60'},'统领概念')
+    require(all(v['role'] in ['统领','联读','独立','工具'] for v in C.values()),'概念角色')
+    require({k for k,v in C.items() if v['role']=='工具'}=={'C47','C48'},'章内工具')
+    require((C['C60']['first'],C['C60']['main'],C['C60']['app'])==('1.1','12.3','16.3') and C['C51']['main']=='13.3' and C['C43']['main']=='7.2','跨章分工')
     leads = sorted(k for k,v in T.items() if v['lead'])
-    require(leads == ['T01','T02','T05','T10','T12','T20','T25'], '七项统领学理')
+    require(leads == ['T01','T02','T05','T10','T12','T20','T25','T32','T36'], '九项统领学理')
     svg = (ROOT / BOOK / 'figures/theory.svg').read_text(encoding='utf8')
+    require(all(c['name'] in svg for c in C.values() if c['role']=='统领'), '请更新七个统领概念')
     for k in leads:
         require(T[k]['name'] in svg and T[k]['main'] in svg, '请联动更新学理图 '+k)
     for k,v in C.items():
         require(1<=v['group']<=6 and v['definition'] and v['question'], k+' 释义')
         start,main,end = [keys.index(v[x]) for x in ['first','main','app']]
-        require(start<=main and (main<end if k!="C32" else (v["first"],v["app"],v["main"])==("3.3","7.1","14.4")), k+' 初见须不晚于主讲，核对重点应用与技术标准的先行应用')
+        require(start<=main and (main<end), k+' 初见须不晚于主讲，重点应用应在主讲之后')
         require(len(set(v['mentions'])) == len(v['mentions']) and
                 all(keys.index(r)>start and r not in (v['main'],v['app']) for r in v['mentions']), k+' 提及冲突')
     for k,v in I.items():
@@ -114,8 +118,10 @@ def sheet(name,header,data):
 
 
 def related(k,mode):
+    if mode=='tools':
+        return sorted(t for t,v in C.items() if v['main']==k and v['role']=='工具')
     if mode in ('main','paired'):
-        return sorted(t for t,v in C.items() if v['main']==k and (v['role']=='联读')==(mode=='paired'))
+        return sorted(t for t,v in C.items() if v['main']==k and v['role']!='工具' and (v['role']=='联读')==(mode=='paired'))
     if mode=='deep':
         return sorted(t for t,v in C.items() if k in v['deep'])
     if mode=='theory':
@@ -134,7 +140,7 @@ def terms_text(k,mode,ids=True):
 
 def matrices():
     a=['# 开源知识树与核心概念分工',STATUS,
-       '[取用章节矩阵 CSV](data/concepts.csv) · [七项统领学理与支撑学理](../../docs/theory-matrix.md) · [写法样例](samples.md)',
+       '[取用章节矩阵 CSV](data/concepts.csv) · [九项统领学理与支撑学理](../../docs/theory-matrix.md) · [写法样例](samples.md)',
        '按六组查找。初见只回答眼前的问题，主讲建立共同定义，重点应用换场景检验。其余提及不重复设框。']
     for i,g in enumerate(terms['groups'],1):
         a += ['## '+g['name'],g['question']]
@@ -142,15 +148,15 @@ def matrices():
             if v['group']!=i:
                 continue
             a += [f"### {k}　{v['name']} · {v['en']}",v['definition'],v['question'],
-                  f"初见 {v['first']}　{('联读' if v['role']=='联读' else '主讲')} {v['main']}　重点应用 {v['app']}"+('　深化 '+'、'.join(v['deep']) if v['deep'] else '')+('　其他提及 '+'、'.join(v['mentions']) if v['mentions'] else '')]
+                  f"初见 {v['first']}　{(v['role'] if v['role'] in ('联读','工具') else '主讲')} {v['main']}　重点应用 {v['app']}"+('　深化 '+'、'.join(v['deep']) if v['deep'] else '')+('　其他提及 '+'、'.join(v['mentions']) if v['mentions'] else '')]
     a += ['## 随文解释、合讲与专项辨析']
     for k,v in I.items():
         a += [f"**{k}　{v['name']} · {v['en']}**　"+'、'.join(v['sections'])+'　'+v['text']]
     md(BOOK+'concepts.md',a)
     b=['# 重点学理与章节矩阵',STATUS,'[下载矩阵 CSV](../book/current/data/theories.csv) · [学理样例](../book/current/samples.md) · [政治经济学专题](../research/political-economy.md)',
        '![开源知识树与学理脉络](../book/current/figures/theory.svg)',
-       '上半图辨认六个概念，下半图从国家创新体系出发，追问知识怎样接续、谁能参加、谁支持下一轮投入。最终分别观察知识与人的成长。学理只列主讲，其他章节可以直接运用。']
-    for lead,label in [(True,'七项统领学理'),(False,'十九项支撑学理')]:
+       '上半图辨认七个统领概念。能力建设在 1.1 初见，12.3 主讲，16.3 重点应用。下半图从国家创新体系出发，追问知识怎样接续、谁能参加、谁支持下一轮投入。最终分别观察知识与人的成长。学理只列主讲，其他章节可以直接运用。']
+    for lead,label in [(True,'九项统领学理'),(False,'十八项支撑学理')]:
         b += ['## '+label,table(['编号','学理与英文','学科来源','主讲','解释的关系'],[[k,v['name']+' · '+v['en'],v['domain'],v['main'],v['text']] for k,v in T.items() if v['lead']==lead])]
     b += ['**另作辨析**　T18 激励相容，见 8.4。'+I['T18']['text']]
     md('docs/theory-matrix.md',b)
@@ -159,9 +165,10 @@ def matrices():
     for k,v in C.items():
         marks=[[]for _ in cols]
         for role,symbol in [('first','初'),('main','主'),('app','用')]:
-            marks[int(v[role].split('.')[0])-1].append('联' if role=='main' and v['role']=='联读' else symbol)
+            marks[int(v[role].split('.')[0])-1].append('联' if role=='main' and v['role']=='联读' else '工' if role=='main' and v['role']=='工具' else symbol)
         for n in v['deep']:
-            marks[int(n.split('.')[0])-1].append('深')
+            col=marks[int(n.split('.')[0])-1]
+            if '深' not in col:col.append('深')
         for n in v['mentions']:
             col=marks[int(n.split('.')[0])-1]
             if '提' not in col:
@@ -189,7 +196,7 @@ def work():
         index.append(f"**[{title}]({n:02}/README.md)**　"+a['question'])
         overview += [f"### [{title}](../book/chapters/{n:02}/README.md)",a['claim'],table(['节','节题','本节要解释什么'],[[s['id'],s['title'],s['task']]for s in a['sections']])]
         doc=['# '+title,'[全部章节](../README.md) · [概念分工](../../current/concepts.md) · [学理分工](../../../docs/theory-matrix.md) · [交稿](../../../CONTRIBUTING.md)',
-             p['title']+'　·　'+p['mission']+'　·　工作本第 '+str(21+n)+' 页',STATUS,
+             p['title']+'　·　'+p['mission']+'　·　合订稿第 '+str(a['page'])+' 页',STATUS,
              '## '+a['question'],a['claim'],'> '+a['gold'],a['chain']]
         if a.get('opening'):doc.append(a['opening'])
         for s in a['sections']:
@@ -197,8 +204,8 @@ def work():
             doc += ['## '+k+'　'+s['title'],s['task'],'**待论证的判断**　'+s['judgment']]
             ids=[e['term'] for e in E.values() if e.get('term') and k in e['sections']]
             if ids:
-                doc.append('**首轮正文（待审）**　'+' · '.join(f"[{q}　{(C.get(q) or T[q])['name']}](manuscript.md#{q.lower()})" for q in ids))
-            for mode,label in [('main','概念主讲'),('paired','联读词'),('deep','深化应用'),('app','重点应用'),('mention','提及与先行解释'),('theory','学理主讲'),('index','随文、合讲或辨析')]:
+                doc.append('**正文选读（待审）**　'+' · '.join(f"[{q}　{(C.get(q) or T[q])['name']}](manuscript.md#{q.lower()})" for q in ids))
+            for mode,label in [('main','概念主讲'),('paired','联读词'),('tools','章内工具'),('deep','深化应用'),('app','重点应用'),('mention','提及与先行解释'),('theory','学理主讲'),('index','随文、合讲或辨析')]:
                 v=terms_text(k,mode)
                 if v:
                     doc.append('**'+label+'**　'+v)
@@ -208,12 +215,12 @@ def work():
             for e in E.values():
                 if k in e['sections']:
                     doc += [f"[{e['id']}　{e['title']}](../../../research/catalog.md#{e['id'].lower()})　{e['status']}"]
-            data.append([p['title'],p['mission'],n,a['title'],a['claim'],k,s['title'],s['task'],s['judgment']]+[terms_text(k,m,False) for m in ('first','main','paired','deep','app','mention','theory')]+[s['request'],a['check'],21+n,s['exercise'],s['reuse'],s['beside'],s['links']]+['']*13)
+            data.append([p['title'],p['mission'],n,a['title'],a['claim'],k,s['title'],s['task'],s['judgment']]+[terms_text(k,m,False) for m in ('first','main','paired','tools','deep','app','mention','theory')]+[s['request'],a['check'],a['page'],s['exercise'],s['reuse'],s['beside'],s['links']]+['']*13)
         doc+=['## 章末回看',a['check'],'本页由分工表生成。正文另存同目录 manuscript.md，材料进入[研究记录](../../../research/README.md)。']
         md(CH+f'{n:02}/README.md',doc)
     md(CH+'README.md',index)
     md('docs/outline.md',overview)
-    header='篇,篇使命,章,章题,主张,节号,节题,本节论证,判断,概念初见（含主讲时初见）,独立概念,联读词,深化应用,概念重点应用,概念提及（含初见）,学理主讲,优先调取材料,章末回看,工作本页,本节判断练习,可回用学理,随文或编写参考,取材依据链接,材料类别,资料题名,发布者,版本与日期,原件链接与页码,可支持的原句或数据,统计单位或适用范围,不能说明什么,反例或替代解释,公开或使用条件,经手人,复核人,处理意见'
+    header='篇,篇使命,章,章题,主张,节号,节题,本节论证,判断,概念初见（含主讲时初见）,独立概念,联读词,章内工具,深化应用,概念重点应用,概念提及（含初见）,学理主讲,优先调取材料,章末回看,合订稿页,本节判断练习,可回用学理,随文或编写参考,取材依据链接,材料类别,资料题名,发布者,版本与日期,原件链接与页码,可支持的原句或数据,统计单位或适用范围,不能说明什么,反例或替代解释,公开或使用条件,经手人,复核人,处理意见'
     sheet('sections',header.split(','),data)
 
 
@@ -235,7 +242,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true',help='只检查，不写文件')
     parser.add_argument('--chapter',type=int,choices=range(1,17),help='预览一章，不写文件')
-    parser.add_argument('--proof', type=Path, help='核对 44 页工作本原件的 SHA-256')
+    parser.add_argument('--proof', type=Path, help='核对 209 页合订评审稿原件的 SHA-256')
     args=parser.parse_args()
     if args.proof:
         require(hashlib.sha256(args.proof.read_bytes()).hexdigest()==read(BOOK+'workbook')['sha256'],'工作本校验值不符')
@@ -257,7 +264,7 @@ def main():
                 path.write_bytes(content)
     if stale:
         sys.exit('下列文件需运行 python tools/baseline.py 同步\n'+'\n'.join(stale))
-    print(f"{len(parts)} 篇 · {len(chapters)} 章 · {len(keys)} 节 · {sum(v['role']!='联读' for v in C.values())} 概念 + {len(C)-36} 联读 · {len(T)} 学理 · {len(S)} 来源 · {len(E)} 证据记录 · {len(outputs)} 份生成文件一致")
+    print(f"{len(parts)} 篇 · {len(chapters)} 章 · {len(keys)} 节 · {sum(v['role'] in ('统领','独立') for v in C.values())} 概念 + {sum(v['role']=='联读' for v in C.values())} 联读 + 2 工具 · {len(T)} 学理 · {len(S)} 来源 · {len(E)} 证据记录 · {len(outputs)} 份生成文件一致")
 
 
 if __name__=='__main__':

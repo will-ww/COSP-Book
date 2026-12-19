@@ -73,7 +73,7 @@ kbd{font:15px/1.4 system-ui;border:1px solid #e2e6f0;border-radius:5px;width:24p
 .block{margin:42px 0 55px}
 .rowHead{gap:12px;margin-bottom:21px}
 .rowHead h2,.invite h2{font-size:25px;letter-spacing:.01em}
-.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}
+.features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:21px}
 .feature{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden;border-radius:19px;min-height:206px;padding:25px 7%;background:linear-gradient(105deg,var(--c1) 10%,var(--c2));border:1px solid var(--stroke);color:var(--accent);transition:.25s}
 .feature:hover,.paths a:hover,.inode:hover{transform:translateY(-4px);box-shadow:0 12px 27px #1b397216}
 .c0{--c1:#eff5ff;--c2:#d9e9ff;--accent:#2361d8;--stroke:#dbe9ff}
@@ -83,6 +83,9 @@ kbd{font:15px/1.4 system-ui;border:1px solid #e2e6f0;border-radius:5px;width:24p
 .feature:hover .art{transform:scale(1.07) rotate(-3deg)}
 .c0 .art{right:-5%;bottom:1%;opacity:.86}
 .c1 .art{right:-2%;width:58%;bottom:-2%}
+.c3{--c1:#fff7ed;--c2:#fce7ce;--accent:#b35418;--stroke:#f9e6cc}
+.c3 .art{width:53%;right:-7%;bottom:2%;opacity:.94}
+@media(min-width:1151px) and (max-width:1450px){.feature .art{width:46%;right:-7%;bottom:-1%;opacity:.8}.feature h3{font-size:19px}}
 .c2 .art{right:-9%;width:57%;bottom:0}
 .art svg{display:block;width:100%}
 .fcat,.fend{font-size:13px;font-weight:600;letter-spacing:.045em}
@@ -184,7 +187,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line
 #notice.on{display:block}
 @media(min-width:1600px){.wrap{width:82%}.hero{padding-bottom:69px}}
 @media(max-width:1150px){
- .wrap{width:91%}.features{gap:15px}.heroText{width:51%}.stats a{padding-inline:24px}
+ .wrap{width:91%}.features{gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}.heroText{width:51%}.stats a{padding-inline:24px}
  .feature{padding:21px 6%;min-height:190px}.feature .art{width:53%}.paths a{padding:17px}
  .popular{gap:13px}.actions{gap:16px}.heroText>p{font-size:15px}.brand{font-size:20px}
  .pin{font-size:13px}.pin span{padding:4px 9px}

@@ -67,21 +67,21 @@ const wrap=(body,cls='')=>'<div class="wrap inner '+cls+'">'+body+'</div>';
 const bread=(links,label)=>'<div class="bread">'+hit('','探索')+join(links,([dest,t])=>next+hit(dest,t))+next+h(label)+'</div>';
 const search=(value='')=>'<form role="search" class="search">'+icon('search',23)+'<input name="q" type="search" maxlength="160" autocapitalize="off" aria-label="搜索开源知识库" placeholder="搜索资料、概念、作者或 DOI" value="'+h(value)+'"><kbd>/</kbd><button class="btn">搜索</button></form>';
 const day=n=>String(n+1).padStart(2,'0');
-const covers=TOPICS.map((x,j)=>'<a class="feature c'+j+'" href="#/topic/'+x.id+'"><div class="art">'+cover(j)+'</div><div class="fcat"><span>0'+(j+1)+'</span> '+['基金会治理','开源评价','创新能力'][j]+'</div><h3>'+['谁能决定项目的<br>技术方向？','贡献榜上，谁的<br>工作看不见？','原团队离开后，<br>谁能接手？'][j]+'</h3><div class="fend">'+new Set(x.parts.flatMap(p=>p.refs.map(y=>y.id))).size+' 条资料 '+arrow+'</div></a>');
+const covers=TOPICS.map((x,j)=>'<a class="feature c'+j+'" href="#/topic/'+x.id+'"><div class="art">'+cover(j)+'</div><div class="fcat"><span>0'+(j+1)+'</span> '+['基金会治理','开源评价','创新能力','能力建设'][j]+'</div><h3>'+['谁能决定项目的<br>技术方向？','贡献榜上，谁的<br>工作看不见？','原团队离开后，<br>谁能接手？','谁能提出<br>下一个问题？'][j]+'</h3><div class="fend">'+new Set(x.parts.flatMap(p=>p.refs.map(y=>y.id))).size+' 条资料 '+arrow+'</div></a>');
 const shelf=()=>'<div class="features">'+covers.join('')+'</div>';
 const paths=()=>'<div class="paths">'+join(PATHS,x=>hit('path/'+x.id,icon(x.id,26)+'<strong>'+x.name+'</strong><span>'+x.title+'</span>'+arrow))+'</div>';
 function home(){
-  const pins=[['C39',16,42,'#57d7ff'],['C51',48,15,'#ab94ff'],['C57',80,27,'#46caff'],['C58',67,70,'#d195fe'],['C30',29,82,'#69ecd5']];
+  const pins=[['C39',16,42,'#57d7ff'],['C51',48,15,'#ab94ff'],['C57',80,27,'#46caff'],['C58',67,70,'#d195fe'],['C60',29,82,'#69ecd5']];
   const stats=[[records.length,'资料','library'],[items.length,'知识条目','map'],[links.length,'知识与资料关联','map'],[sections.length,'读本小节','chapters']];
   return '<div class="space"><div class="wrap hero"><div class="universe"><canvas id="galaxy" aria-hidden="true"></canvas>'+
   join(pins,([id,x,y,c])=>'<a class="pin" href="#/item/'+id+'" style="left:'+x+'%;top:'+y+'%;--pin:'+c+'"><i></i><span>'+h(I.get(id).name)+'</span></a>')+
   '<button id="motion" aria-label="暂停星图">'+icon('pause',16)+'</button></div><div class="heroText"><div class="kicker"><i></i> OPEN SOURCE ATLAS</div><h1>探索<span>开源世界</span></h1>'+
   '<p>从经典研究、政策法规与项目原件，读懂开源如何运行。</p>'+search()+
-  '<div class="popular">探索主题'+join(['开源许可证','开源运营','OpenRank','开放权重'],q=>hit('library',q,'',{q}))+
+  '<div class="popular">探索主题'+join(['能力建设','开源运营','OpenRank','开放权重'],q=>hit('library',q,'',{q}))+
   '</div></div><div class="stats">'+join(stats,([n,t,u])=>hit(u,'<b>'+n.toLocaleString('en-US')+'</b><span>'+t+'</span>'))+'</div></div></div>'+
   '<div class="wrap landing">'+block('精选专题',shelf(),hit('topics','全部专题 '+arrow,'more'))+
   block('按用途找资料',paths(),hit('chapters','按读本章节浏览 '+arrow,'more'))+
-  '<div class="homeGrid">'+block('从一份原件开始',list(['L30','L62','L420','L500'].map(id=>R.get(id))),hit('library','进入资料库 '+arrow,'more'))+
+  '<div class="homeGrid">'+block('从一份原件开始',list(['L501','L62','L420','L500'].map(id=>R.get(id))),hit('library','进入资料库 '+arrow,'more'))+
   '<div class="invite"><span class="overline">CONTRIBUTE</span><h2>一起补全这条线索</h2><p>一篇研究可以同时影响多个判断。先从技术标准这组材料入手，核对一页原文，说明它适用于什么条件。</p>'+hit('record/L141','L141 · Standardization, Compatibility, and Innovation '+next,'sample')+hit('join','查看共建任务 '+arrow,'btn')+'</div></div></div>';
 }
 function sky(){
@@ -248,7 +248,7 @@ function preview(ev){
 }
 function about(){
  return wrap(plain('收录说明','开源知识库面向所有想了解、讲解和研究开源的人。','ABOUT THE ATLAS')+
- panel('资料从哪里来','<p>首版以 2026 年 12 月 19 日《开源通识读本》第二轮增订资源库为基础，收录研究与论述、项目原件、法律政策与标准。读本、百科、课程、专题报告和《开源游学记》可共用题录与编号。五条选材路径供创作者使用。</p>')+
+ panel('资料从哪里来','<p>本版以 2026 年 12 月 19 日《开源通识读本》能力建设增订资源库为基础，收录研究与论述、项目原件、法律政策与标准。读本、百科、课程、专题报告和《开源游学记》可共用题录与编号。五条选材路径供创作者使用。</p>')+
  panel('知识条目与配读','<p>本版包含 '+join(types,t=>items.filter(y=>y.typ===t).length+' 个'+t+'、').slice(0,-1)+'。这是增订资源库的口径，仓库中的历次编写工作本另行留存。每个条目至少对应五条经典研究。直接配读回答具体问题，可以与经典研究交叉。一个条目与一份资料只计一次关联。</p><p>首页星系为主题索引示意。知识图谱中的连接由共读资料计算，不代表因果或评价排名。</p>')+
  panel('使用前先查原件','<p>查阅层次沿用入库记录。题录导读、摘要、节选和原文的证据范围不同。本站提供检索线索和出处，未逐一重审全文。引用政策请复核发布机构、修订和实施日期。原作权利与使用条件以来源为准。</p>')+
  panel('公开参与','<p>检索在浏览器中完成，书架保存在本机。贡献资料时请勿提交私人信息和受限全文。建议由维护者审阅，再通过 GitHub 更新。发现失效链接或不同解释，欢迎留下可核查的记录。</p><div class="buttons">'+hit('join','参与共建','btn')+ext(base+'/tree/main/research/library','数据与修订说明','ghost')+'</div>'),'reading');

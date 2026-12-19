@@ -222,6 +222,80 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 [T25　返回正文](../book/chapters/16/manuscript.md#t25) · [L05](literature/README.md#l05)　[L13](literature/README.md#l13)　[L84](literature/README.md#l84)
 
+## E17
+
+**从谁的目标判断能力建设**　12.3　·　已定位材料，解释及应用待独立复核
+
+**材料**　手册把个人、组织和所处环境联系起来，区分从起点建设与持续发展已有能力。
+
+**判断边界**　本书依国际合作常见的广义用法使用“能力建设”。用这三个层次组织问题，不把本书定义当作联合国统一规定。
+
+**继续核对**　分别核对共同工作开始前和交接后，谁提出问题、解释试验结论、指导下一位参与者。
+
+原件 [S62　Capacity Development: A UNDP Primer](https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf)
+
+[C60　返回正文](../book/chapters/12/manuscript.md#c60) · [L501](literature/README.md#l501)　[L324](literature/README.md#l324)　[L502](literature/README.md#l502)　[L323](literature/README.md#l323)　[L503](literature/README.md#l503)　[L504](literature/README.md#l504)
+
+## E18
+
+**本地需求由谁提出**　12.3、16.4　·　已定位材料，解释及应用待独立复核
+
+**材料**　具体目标 17.9 将有针对性的能力建设同发展中国家实施可持续发展目标的国家计划联系起来。
+
+**判断边界**　可据此追问合作怎样回应本地需要，不能据此断定具体项目的成效。
+
+**继续核对**　对照需求提出者、议程修改记录与预算决定。
+
+原件 [S63　变革我们的世界：2030年可持续发展议程](https://sdgs.un.org/2030agenda)
+
+## E19
+
+**人工智能合作的条件**　12.3、15.4　·　已定位材料，解释及应用待独立复核
+
+**材料**　联大决议将发展中国家的参与、资源获取和国际合作放在人类能力发展的背景下讨论。
+
+**判断边界**　政策意愿、可用设施和实际能力应分别核查。
+
+**继续核对**　查可用算力时段、当地语言环境、独立验证权限与变更意见。
+
+原件 [S64　加强人工智能能力建设方面的国际合作](https://digitallibrary.un.org/record/4054005/files/A_RES_78_311-ZH.pdf?ln=en)
+
+## E20
+
+**跨越数字鸿沟的不同条件**　12.3、16.3　·　已定位材料，解释及应用待独立复核
+
+**材料**　契约附件一讨论数字技能和能力，包括不同群体参与的条件。
+
+**判断边界**　接入、日常使用、理解和参与规则制定是不同的观察对象。
+
+**继续核对**　按地区、语言和参与角色分别跟踪，补记中断和未获得机会者。
+
+原件 [S65　全球数字契约](https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact)
+
+## E21
+
+**中国行动怎样联系开源**　12.3、15.4　·　已定位材料，解释及应用待独立复核
+
+**材料**　普惠计划中国行动（四）将开源社区纳入合作安排。
+
+**判断边界**　计划说明可采取的行动，具体机构的执行情况另取证。
+
+**继续核对**　用共同发布和评审记录查谁参与决定、谁获得长期维护支持。
+
+原件 [S66　人工智能能力建设普惠计划](https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202412/t20241218_11496414.shtml)
+
+## E22
+
+**组织变化能否延续**　12.2、12.3、16.3　·　已定位材料，解释及应用待独立复核
+
+**材料**　OECD 把能力发展同内生变化、治理条件及当地自主性联系起来。
+
+**判断边界**　外部支持可以延续。退出合作并非独立行动的唯一检验。
+
+**继续核对**　比较条件相近的任务，排查新增经费、人员更换、难度下降等替代解释。
+
+原件 [S67　The Challenge of Capacity Development: Working Towards Good Practice](https://doi.org/10.1787/oecd_papers-v6-art2-en)
+
 ## 资料目录
 
 | 编号 | 原文 | 定位与用途 |
@@ -287,3 +361,9 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 | S59 | [feat: Decals support](https://github.com/apache/echarts/issues/13263) | Issue #13263，9 月 10 日，Background 与 Proposed APIs。用可配置纹理补充颜色编码的动机与拟议做法。 |
 | S60 | [[5.0] [FEATURE] decal](https://github.com/apache/echarts/pull/13304) | PR #13304，9 月 18 日提交、10 月 23 日合并，联读评审意见。修改、同行评议与合并的可追溯过程。 |
 | S61 | [PSF Developers in Residence](https://www.python.org/psf/developersinresidence/) | 检索 Łukasz Langa 一节，联读 L83 首次聘期。首位驻场开发者近五年的工作、指导他人和岗位赞助。 |
+| S62 | [Capacity Development: A UNDP Primer](https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf) | 三个能力层次与术语表 Capacity Building、Capacity Development 两条。术语表的区分适用于该手册。联大决议中 capacity-building 的用法更广，按原件使用。 |
+| S63 | [变革我们的世界：2030年可持续发展议程](https://sdgs.un.org/2030agenda) | A/RES/70/1，目标 9 及具体目标 17.6、17.9。合作目标和项目成效分开核实。下文提出的交接、复验与带教是读本的观察办法。 |
+| S64 | [加强人工智能能力建设方面的国际合作](https://digitallibrary.un.org/record/4054005/files/A_RES_78_311-ZH.pdf?ln=en) | A/RES/78/311，第 1、4、5、7、8、11 段。决议提出合作方向。不能据此推定具体模型符合开源定义，或某一培训已有长期效果。 |
+| S65 | [全球数字契约](https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact) | A/RES/79/1，附件一第 14—16 段。开放、保护隐私、避免伤害以及本地可用分别核验。下载量不能证明人们的实际选择增加。 |
+| S66 | [人工智能能力建设普惠计划](https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202412/t20241218_11496414.shtml) | 愿景目标（一）至（五），中国行动（一）、（四）、（五）。区分倡议、已经实施的项目和伙伴自行确认的成效。本文不证明任何机构已接受新的分工。 |
+| S67 | [The Challenge of Capacity Development: Working Towards Good Practice](https://doi.org/10.1787/oecd_papers-v6-art2-en) | OECD Papers 6(1)，第 8—10、22 段。国际发展合作的分析框架。用于开源共同维护时仍须考察具体分工和持续投入。 |

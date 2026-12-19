@@ -364,5 +364,41 @@
     "url": "https://www.python.org/psf/developersinresidence/",
     "title": "PSF Developers in Residence",
     "note": "检索 Łukasz Langa 一节，联读 L83 首次聘期。首位驻场开发者近五年的工作、指导他人和岗位赞助。"
+  },
+  {
+    "id": "S62",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf",
+    "title": "Capacity Development: A UNDP Primer",
+    "note": "三个能力层次与术语表 Capacity Building、Capacity Development 两条。术语表的区分适用于该手册。联大决议中 capacity-building 的用法更广，按原件使用。"
+  },
+  {
+    "id": "S63",
+    "url": "https://sdgs.un.org/2030agenda",
+    "title": "变革我们的世界：2030年可持续发展议程",
+    "note": "A/RES/70/1，目标 9 及具体目标 17.6、17.9。合作目标和项目成效分开核实。下文提出的交接、复验与带教是读本的观察办法。"
+  },
+  {
+    "id": "S64",
+    "url": "https://digitallibrary.un.org/record/4054005/files/A_RES_78_311-ZH.pdf?ln=en",
+    "title": "加强人工智能能力建设方面的国际合作",
+    "note": "A/RES/78/311，第 1、4、5、7、8、11 段。决议提出合作方向。不能据此推定具体模型符合开源定义，或某一培训已有长期效果。"
+  },
+  {
+    "id": "S65",
+    "url": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "title": "全球数字契约",
+    "note": "A/RES/79/1，附件一第 14—16 段。开放、保护隐私、避免伤害以及本地可用分别核验。下载量不能证明人们的实际选择增加。"
+  },
+  {
+    "id": "S66",
+    "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202412/t20241218_11496414.shtml",
+    "title": "人工智能能力建设普惠计划",
+    "note": "愿景目标（一）至（五），中国行动（一）、（四）、（五）。区分倡议、已经实施的项目和伙伴自行确认的成效。本文不证明任何机构已接受新的分工。"
+  },
+  {
+    "id": "S67",
+    "url": "https://doi.org/10.1787/oecd_papers-v6-art2-en",
+    "title": "The Challenge of Capacity Development: Working Towards Good Practice",
+    "note": "OECD Papers 6(1)，第 8—10、22 段。国际发展合作的分析框架。用于开源共同维护时仍须考察具体分工和持续投入。"
   }
 ]

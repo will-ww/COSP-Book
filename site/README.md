@@ -1,5 +1,7 @@
 # 开源知识库 · Open Source Atlas
 
+[能力建设专题](https://will-ww.github.io/COSP-Book/#/topic/capacity)从三层能力、合作目标和后续复核切入。读本、百科、课程、专题报告与游学记分别保留各自的选材任务。
+
 [浏览站点](https://will-ww.github.io/COSP-Book/) · [推荐资料](https://will-ww.github.io/COSP-Book/#/propose) · [参与查证](https://will-ww.github.io/COSP-Book/#/join) · [数据说明](../research/library/README.md) · [查看发布结果](https://github.com/will-ww/COSP-Book/actions/workflows/library-pages.yml)
 
 读者用题名、作者、DOI、编号或主题搜资料。书架存在本机，可将筛选结果导出为 JSON。专题和选材路径引用同一份目录。图谱只根据共读资料计算，首页的星系是一幅导览插图。所有页面均有可复制的地址，例如 [L141](https://will-ww.github.io/COSP-Book/#/record/L141)、[开源评价](https://will-ww.github.io/COSP-Book/#/item/C57) 和 [13.3 开源运营](https://will-ww.github.io/COSP-Book/#/section/13.3)。

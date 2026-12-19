@@ -2,13 +2,13 @@
 
 [按节查找](sections.md) · [下载 RIS 书目](COSP.ris) · [结构化题录](records.json) · [研究工作区](../README.md)
 
-收录 103 条文献与原始材料，含 61 项已有 S 记录。75 个概念、联读词和学理条目与文献之间有 267 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
+[完整资源库与跨章证据](../library/README.md)另收 504 条。这里是供编写组逐条核读的选目，收录 113 条文献与原始材料，含 67 项已有 S 记录。82 个概念、联读词、工具和学理条目与文献之间有 318 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
 
 ## 怎样使用
 
 - 从问题进入。[逐节索引](sections.md)给出工作本的取证问题，区分本节主讲和跨节查阅。点 L 编号看原件和使用边界。
 - 按材料性质判断。经典著作核对概念，论文检查样本、方法和结论，法律与标准检查版本和适用范围，政策对照实施记录，社区材料另找行为证据。
-- 原文 34 条，表示查到所列条款或段落。节选 46 条，须补读上下文。摘要 23 条，仅供发现文献。建档日不等于发表日期，记录的是所用版本，不能据此推定最新效力。
+- 原文 35 条，表示查到所列条款或段落。节选 51 条，须补读上下文。摘要 24 条，供追查原文。题录 3 条，仅作检索线索。建档日不等于发表日期，记录的是所用版本，不能据此推定最新效力。
 - L 是检索编号。核对原件后沿用或新建 S，再为具体论断登记 E，写明原文位置、观察单位、替代解释和复核意见。示范见 [E01](../catalog.md#e01)。经典原著的年份与所链接译本的出版年份要分开。
 - RIS 可导入 Zotero，含题名、链接、标签和使用提示。正式引文请依实际使用版本补齐版次、译者和页码。专题只作主分类。书目仅保留公开指针与编写提示，不收录受限全文。
 
@@ -22,7 +22,7 @@
 
 **[资本论·第一卷·商品](https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm)**　马克思，1867。英译本 Ch. 1 §§1–2，联读 Ch. 8。 [联读](https://www.marxists.org/archive/marx/works/1867-c1/ch08.htm)
 
-经典著作 · 原文 · C41、C23 · S01
+经典著作 · 原文 · C41、C23、T36 · S01
 
 使用价值、价值及生产商品的劳动二重性。不由提交次数推出价值量。
 
@@ -30,7 +30,7 @@
 
 **[资本论·第一卷·协作](https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm)**　马克思，1867。英译本 Ch. 13。
 
-经典著作 · 原文 · C16、C39、C23、T26 · S02
+经典著作 · 原文 · C16、C39、C23、T26、T10 · S02
 
 结合劳动怎样产生新的生产能力。雇佣劳动条件不直接外推到志愿协作。
 
@@ -54,7 +54,7 @@
 
 **[不断开拓当代中国马克思主义政治经济学新境界](https://www.qstheory.cn/dukan/qs/2020-08/15/c_1126365995.htm)**　习近平，2020。《求是》2020 年第 16 期。
 
-政策与论述 · 原文 · C25、T25 · S05
+政策与论述 · 原文 · C25、T25、T10 · S05
 
 人民立场、基本经济制度、政府与市场关系。项目效果另需实证。
 
@@ -280,7 +280,7 @@
 
 **[Towards Developing High Performance RISC-V Processors Using Agile Methodology](https://doi.org/10.1109/MICRO56248.2022.00080)**　Yinan Xu / Zihao Yu / Dan Tang / Guokai Chen / Lu Chen / Lingrui Gou / Yue Jin / Qianruo Li / Xin Li / Zuojun Li / Jiawei Lin / Tong Liu / Zhigang Liu / Jiazhan Tan / Huaqiang Wang / Huizhe Wang / Kaifan Wang / Chuanqi Zhang / Fawang Zhang / Linjuan Zhang / Zifei Zhang / Yangyang Zhao / Yaoyang Zhou / Yike Zhou / Jiangrui Zou / Ye Cai / Dandan Huan / Zusong Li / Jiye Zhao / Zihao Chen / Wei He / Qiyuan Quan / Xingwu Liu / Sa Wang / Kan Shi / Ninghui Sun / Yungang Bao，2022。MICRO 2022，摘要和引言，第 1178 页起。 [联读](https://talks-pubs.xiangshan.cc/publications/micro2022-xiangshan.pdf#page=1)
 
-学术论文 · 节选 · C05、T01、C02、T02、T10、C42 · S57
+学术论文 · 节选 · C05、T01、C02、T02、T10、C42、C43 · S57
 
 开源处理器平台把设计、验证等工具用于两代香山处理器研发。不可把两代芯片的技术结果当作第三代联合研发的因果证据。
 
@@ -298,7 +298,7 @@
 
 **[The Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition)**　Open Source Initiative，2024。1.0 版，Preferred form for making modifications。
 
-定义与规范 · 原文 · C01、C49、C54 · S15
+定义与规范 · 原文 · C01、C49、C54、C58 · S15
 
 比对数据信息、代码和参数。权重可得不足以单独判断。
 
@@ -306,7 +306,7 @@
 
 **[Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science](https://doi.org/10.1287/orsc.14.2.209.14992)**　E. von Hippel / G. von Krogh，2003。Organization Science 14(2), 209–223。
 
-学术论文 · 摘要 · C02、C03、C39、T27 · S20
+学术论文 · 摘要 · C02、C03、C39、T27、C40、T32、T13 · S20
 
 私人动机与共同成果可以并存。不据此断言所有贡献者动机相同。
 
@@ -314,7 +314,7 @@
 
 **[The Value of Open Source Software](https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2-56eb4b65c58a.pdf#page=3)**　M. Hoffmann / F. Nagle / Y. Zhou，2024。Harvard Business School Working Paper 24-038，1 月稿。
 
-工作论文 · 节选 · C23 · S27
+工作论文 · 节选 · C23、C35 · S27
 
 供给侧与使用方的替代成本假设。工作论文的估算不能当作实际节支。
 
@@ -330,7 +330,7 @@
 
 **[The Emergence of Governance in an Open Source Community](https://doi.org/10.5465/amj.2007.27169153)**　S. O’Mahony / F. Ferraro，2007。Academy of Management Journal 50(5), 1079–1106，Phase III，1999–2003。
 
-学术论文 · 节选 · C28、T20、T06、T19
+学术论文 · 节选 · C28、T20、T06、T19、C13、C14、C17、C04、C48、C29
 
 开源社区权威和治理程序的形成。特定社区的发现需跨项目检验。
 
@@ -338,7 +338,7 @@
 
 **[The Architecture of Participation: Does Code Architecture Mitigate Free Riding in the Open Source Development Model?](https://doi.org/10.1287/mnsc.1060.0546)**　C. Y. Baldwin / K. B. Clark，2006。Management Science 52(7), 1116–1127。
 
-学术论文 · 摘要 · C32、T26、T17
+学术论文 · 摘要 · C32、T26、T17、T32
 
 模块化、选择权与参与动机。理论模型不直接代表所有依赖结构。
 
@@ -426,7 +426,7 @@
 
 **[The Promises and Perils of Mining GitHub](https://doi.org/10.1145/2597073.2597074)**　E. Kalliamvakou / L. Singer / G. Gousios / D. M. German / K. Blincoe / D. Damian，2014。MSR 2014, 92–101。
 
-学术论文 · 摘要 · C15、C34、C35
+学术论文 · 摘要 · C15、C34、C35、C57
 
 平台观测对象与真实协作的偏差。历史数据中的偏差需在当期重新检验。
 
@@ -572,7 +572,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Understanding Knowledge as a Commons: From Theory to Practice](https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/)**　C. Hess / E. Ostrom（编），2007。MIT Press，第 1 章导论开头。
 
-经典著作 · 节选 · C02、T02、T04、T33
+经典著作 · 节选 · C02、T02、T04、T33、C38
 
 研究知识、共同体与制度的联系。知识公地与单项共同成果层级不同。
 
@@ -580,7 +580,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Situated Learning: Legitimate Peripheral Participation](https://doi.org/10.1017/CBO9780511815355)**　Jean Lave / Etienne Wenger，1991。Cambridge University Press，导论。
 
-经典著作 · 摘要 · T08
+经典著作 · 摘要 · T08、C50
 
 新手从参与实践到承担责任。参加一次活动不能推定能力转移。
 
@@ -604,7 +604,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure](https://www.fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/)**　Nadia Eghbal，2016。Ford Foundation，研究报告。
 
-研究资料 · 节选 · C20
+研究资料 · 节选 · C20、C17、C45、T04、T12
 
 公共依赖背后容易被忽略的维护劳动。访谈和个案不能估计总体负担。
 
@@ -612,7 +612,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Coase’s Penguin, or, Linux and The Nature of the Firm](https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b)**　Yochai Benkler，2002。Yale Law Journal 112，起页 369，Harvard DASH。
 
-学术论文 · 摘要 · T32、C39 · S44
+学术论文 · 摘要 · T32、C39、C14 · S44
 
 基于公地的同行生产与企业和市场的组织差别。不可将全部开放许可项目视为自选任务。
 
@@ -620,7 +620,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Knowledge Commons](https://gretchen.law.nyu.edu/fac-chapt/1666/)**　Michael J. Madison / Katherine J. Strandburg / Brett M. Frischmann，2019。Research Handbook on the Economics of Intellectual Property Law, Vol. 2, 起页 656；NYU 章节简介。
 
-学术著作章节 · 摘要 · T33、C29 · S46
+学术著作章节 · 摘要 · T33、C29、C02 · S46
 
 知识的共同生产、管理与保存。不能从开放许可直接推断参与规则。
 
@@ -638,7 +638,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Managing National Innovation Systems](https://doi.org/10.1787/9789264189416-en)**　OECD，1999。OECD Publishing，概述。
 
-研究资料 · 摘要 · C05、T01、T03 · S19
+研究资料 · 摘要 · C05、T01、T03、C37 · S19
 
 创新主体间的联系与知识流动。机构名单不显示互动质量。
 
@@ -662,7 +662,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Standing on the Shoulders of Giants: Cumulative Research and the Patent Law](https://doi.org/10.1257/jep.5.1.29)**　Suzanne Scotchmer，1991。Journal of Economic Perspectives 5(1), 29–41。
 
-学术论文 · 摘要 · C02、C13、T02
+学术论文 · 摘要 · C02、C13、T02、C03
 
 先后创新者之间的累积关系。原作讨论专利，版本接续属本书应用。
 
@@ -670,7 +670,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Absorptive Capacity: A New Perspective on Learning and Innovation](https://doi.org/10.2307/2393553)**　W. M. Cohen / D. A. Levinthal，1990。Administrative Science Quarterly 35(1), 128–152，第 128 页定义段。
 
-学术论文 · 节选 · C03、C08、T03、T23
+学术论文 · 节选 · C03、C08、T03、T23、C50、C60、T01、T02
 
 既有知识、理解与利用外部知识。不能把下载量当作组织学习。
 
@@ -678,7 +678,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy](https://doi.org/10.1016/0048-7333%2886%2990027-2)**　David J. Teece，1986。Research Policy 15(6), 285–305，Complementary assets 小节。
 
-学术论文 · 节选 · C21、C24、C27、T15
+学术论文 · 节选 · C21、C24、C27、T15、C42、C31
 
 技术之外的制造、交付等配套资产。资产控制对收益的作用取决于可替代性。
 
@@ -686,7 +686,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Explicating Dynamic Capabilities: The Nature and Microfoundations of (Sustainable) Enterprise Performance](https://doi.org/10.1002/smj.640)**　David J. Teece，2007。Strategic Management Journal 28(13), 1319–1350。
 
-学术论文 · 摘要 · C31、T23
+学术论文 · 摘要 · C31、T23、C52
 
 感知机会、把握机会与重组资源。组织名称不能证明实际能力。
 
@@ -702,7 +702,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Public Value in Public Service Transformation: Working with Change](https://doi.org/10.1787/47c17892-en)**　OECD，2019。Creating value-led futures 章。
 
-研究资料 · 节选 · C06
+研究资料 · 节选 · C06、C38
 
 服务结果与过程中的公共价值。公共价值的取舍须说明受影响群体。
 
@@ -710,7 +710,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[The Pure Theory of Public Expenditure](https://doi.org/10.2307/1925895)**　Paul A. Samuelson，1954。Review of Economics and Statistics 36(4), 387–389。
 
-学术论文 · 节选 · C41、T04
+学术论文 · 节选 · C41、T04、C06、C38
 
 共同消费的技术特性。须另查排他条件与维护资源。
 
@@ -726,7 +726,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Democratizing Innovation](https://mitpress.mit.edu/9780262720472/democratizing-innovation/)**　Eric von Hippel，2005。MIT Press，著作简介。
 
-经典著作 · 摘要 · T30、C15 · S43
+经典著作 · 摘要 · T30、C15、C03、C41 · S43
 
 使用者自己开发解决办法的动因。仅报告需求不足以说明已完成改进。
 
@@ -760,7 +760,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Multitask Principal–Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design](https://doi.org/10.1093/jleo/7.special_issue.24)**　B. Holmström / P. Milgrom，1991。JLEO 7, special issue, 24–52。
 
-学术论文 · 摘要 · C34、T28 · S24
+学术论文 · 摘要 · C34、T28、C57、T37 · S24
 
 奖励可测任务怎样改变其他努力的配置。需核实任务替代性和时间约束。
 
@@ -792,7 +792,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[The Problem of Social Cost](https://doi.org/10.1086/466560)**　Ronald H. Coase，1960。Journal of Law and Economics 3, 1–44。
 
-学术论文 · 节选 · T05、T16
+学术论文 · 节选 · T05、T16、T04
 
 权利界定、交易成本和制度比较。具体许可权利回查文本与适用法律。
 
@@ -800,7 +800,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[The Use of Knowledge in Society](https://www.laits.utexas.edu/~mbs31415/HayekUseOfKnowledgeInSociety.pdf)**　F. A. Hayek，1945。American Economic Review 35(4), 519–530。
 
-学术论文 · 节选 · C15、T07
+学术论文 · 节选 · C15、T07、C22
 
 分散在不同主体的具体知识。提案和复现流程是本书移用。
 
@@ -808,7 +808,7 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 
 **[Governing amid Diversity: The Effect of Fair Decisionmaking Procedures on the Legitimacy of Government](https://doi.org/10.2307/3053998)**　Tom R. Tyler，1994。Law & Society Review 28(4), 809–831。
 
-学术论文 · 摘要 · C28、T19
+学术论文 · 摘要 · C28、T19、C48
 
 程序公平、结果偏好与正当性判断。原作考察政府，社区应用须补证。
 
@@ -851,3 +851,93 @@ ECharts 以声明方式描述和构建交互图形。论文早于第 5 版，纹
 组织规则 · 节选 · C48、T19 · S53
 
 区分技术分歧与行为投诉。处理过程还须保护隐私。
+
+## 能力建设与国际发展合作（4）
+
+### L501
+
+**[Capacity Development: A UNDP Primer](https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf)**　联合国开发计划署（UNDP），2009。三个能力层次与术语表 Capacity Building、Capacity Development 两条。
+
+研究资料 · 节选 · C60 · S62
+
+比较初始建设和长期发展，区分个人、组织及其所处环境，考察谁能设定发展目标。。术语表的区分适用于该手册。联大决议中 capacity-building 的用法更广，按原件使用。。
+
+### L502
+
+**[加强人工智能能力建设方面的国际合作](https://digitallibrary.un.org/record/4054005/files/A_RES_78_311-ZH.pdf?ln=en)**　联合国大会，2024。A/RES/78/311，第 1、4、5、7、8、11 段。
+
+联合国大会决议 · 节选 · C60 · S64
+
+考察合作伙伴的本地需求、基础设施与学习条件。第 7 段将开源人工智能的惠益与风险放在一起讨论。。决议提出合作方向。不能据此推定具体模型符合开源定义，或某一培训已有长期效果。。
+
+### L503
+
+**[人工智能能力建设普惠计划](https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202412/t20241218_11496414.shtml)**　中华人民共和国外交部，2024。愿景目标（一）至（五），中国行动（一）、（四）、（五）。
+
+国际合作倡议 · 原文 · C60 · S66
+
+核对人工智能基础设施、产业应用、人才、数据和安全治理五个方面。中国行动（四）提出共建人工智能开源开放社区。。区分倡议、已经实施的项目和伙伴自行确认的成效。本文不证明任何机构已接受新的分工。。
+
+### L504
+
+**[The Challenge of Capacity Development: Working Towards Good Practice](https://doi.org/10.1787/oecd_papers-v6-art2-en)**　经济合作与发展组织（OECD），2006。OECD Papers 6(1)，第 8—10、22 段。
+
+研究资料 · 节选 · C60 · S67
+
+理解为何合作要以本地已有经验、主动选择和组织学习为基础，辨明外部支持的边界。。国际发展合作的分析框架。用于开源共同维护时仍须考察具体分工和持续投入。。
+
+## 如何正确衡量开源价值（2）
+
+### L324
+
+**[变革我们的世界：2030年可持续发展议程](https://sdgs.un.org/2030agenda)**　联合国大会，2015。A/RES/70/1，目标 9 及具体目标 17.6、17.9。
+
+原始材料 · 节选 · C60 · S63
+
+比较科学技术合作与有针对性的能力建设，追问怎样支持伙伴落实本国计划。。合作目标和项目成效分开核实。下文提出的交接、复验与带教是读本的观察办法。。
+
+### L372
+
+**[Why Measure Performance? Different Purposes Require Different Measures](https://doi.org/10.1111/1540-6210.00322)**　Robert D. Behn，2003。Public Administration Review 63(5)，586–606。
+
+研究文献 · 摘要 · C57
+
+评价用途与指标选择。监测、学习与奖惩的使用场景必须分开。。
+
+## 中国开源发展的政策与全球路径（1）
+
+### L323
+
+**[全球数字契约](https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact)**　联合国，2024。A/RES/79/1，附件一第 14—16 段。
+
+原始材料 · 节选 · C60 · S65
+
+辨认数字公共产品、数字公共基础设施与当地发展需求之间的关系。。开放、保护隐私、避免伤害以及本地可用分别核验。下载量不能证明人们的实际选择增加。。
+
+## 开源是什么，又不是什么（2）
+
+### L108
+
+**[Free Software, Free Society](https://ci.nii.ac.jp/ncid/BA61657272)**　Stallman，2002。GNU Press，论文集初版。
+
+著作或选章 · 题录 · C01、C59
+
+软件自由的伦理依据。正式引文须核对所用版次与页码。
+
+### L352
+
+**[Benefits, Adoption Barriers and Myths of Open Data and Open Government](https://doi.org/10.1080/10580530.2012.716740)**　Janssen 等，2012。Information Systems Management 29(4)。
+
+研究文献 · 题录 · C55
+
+开放数据的使用障碍。引用结论前须回查原文、对象和适用条件。
+
+## 开源如何进入重点产业（1）
+
+### L358
+
+**[Analysing and Assessing Accountability: A Conceptual Framework](https://doi.org/10.1111/j.1468-0386.2007.00378.x)**　Bovens，2007。European Law Journal 13(4)。
+
+研究文献 · 题录 · C56
+
+说明义务、追问者与后果。引用结论前须回查原文、对象和适用条件。

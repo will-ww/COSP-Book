@@ -78,7 +78,7 @@ def build():
         names.add(k)
         for key in 'title kind year subject author locator scope limit'.split():
             require(item[key].strip(), (k,key))
-        require(item['level'] in {'原文','节选','摘要'}, k)
+        require(item['level'] in {'原文','节选','摘要','题录'}, k)
         datetime.date.fromisoformat(item['accessed'])
         for url in [item['url']] + ([item['companion']] if item.get('companion') else []):
             u = urlsplit(url)
@@ -107,13 +107,13 @@ def build():
 
 [按节查找](sections.md) · [下载 RIS 书目](COSP.ris) · [结构化题录](records.json) · [研究工作区](../README.md)
 
-收录 {len(entries)} 条文献与原始材料，含 {len(mapping)} 项已有 S 记录。{len(terms)} 个概念、联读词和学理条目与文献之间有 {sum(cited.values())} 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
+[完整资源库与跨章证据](../library/README.md)另收 504 条。这里是供编写组逐条核读的选目，收录 {len(entries)} 条文献与原始材料，含 {len(mapping)} 项已有 S 记录。{len(terms)} 个概念、联读词、工具和学理条目与文献之间有 {sum(cited.values())} 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
 
 ## 怎样使用
 
 - 从问题进入。[逐节索引](sections.md)给出工作本的取证问题，区分本节主讲和跨节查阅。点 L 编号看原件和使用边界。
 - 按材料性质判断。经典著作核对概念，论文检查样本、方法和结论，法律与标准检查版本和适用范围，政策对照实施记录，社区材料另找行为证据。
-- 原文 {levels['原文']} 条，表示查到所列条款或段落。节选 {levels['节选']} 条，须补读上下文。摘要 {levels['摘要']} 条，仅供发现文献。建档日不等于发表日期，记录的是所用版本，不能据此推定最新效力。
+- 原文 {levels['原文']} 条，表示查到所列条款或段落。节选 {levels['节选']} 条，须补读上下文。摘要 {levels['摘要']} 条，供追查原文。题录 {levels['题录']} 条，仅作检索线索。建档日不等于发表日期，记录的是所用版本，不能据此推定最新效力。
 - L 是检索编号。核对原件后沿用或新建 S，再为具体论断登记 E，写明原文位置、观察单位、替代解释和复核意见。示范见 [E01](../catalog.md#e01)。经典原著的年份与所链接译本的出版年份要分开。
 - RIS 可导入 Zotero，含题名、链接、标签和使用提示。正式引文请依实际使用版本补齐版次、译者和页码。专题只作主分类。书目仅保留公开指针与编写提示，不收录受限全文。
 

@@ -9,6 +9,7 @@ Y2  - 2026/12/18
 KW  - 马克思主义政治经济学与中国特色社会主义政治经济学
 KW  - C41
 KW  - C23
+KW  - T36
 N1  - L01　英译本 Ch. 1 §§1–2，联读 Ch. 8。使用价值、价值及生产商品的劳动二重性。不由提交次数推出价值量。核对层次为原文。
 ER  - 
 
@@ -24,6 +25,7 @@ KW  - C16
 KW  - C39
 KW  - C23
 KW  - T26
+KW  - T10
 N1  - L02　英译本 Ch. 13。结合劳动怎样产生新的生产能力。雇佣劳动条件不直接外推到志愿协作。核对层次为原文。
 ER  - 
 
@@ -62,6 +64,7 @@ Y2  - 2026/12/18
 KW  - 马克思主义政治经济学与中国特色社会主义政治经济学
 KW  - C25
 KW  - T25
+KW  - T10
 N1  - L05　《求是》2020 年第 16 期。人民立场、基本经济制度、政府与市场关系。项目效果另需实证。核对层次为原文。
 ER  - 
 
@@ -201,6 +204,7 @@ KW  - 开源软件、开放创新与数字经济
 KW  - C01
 KW  - C49
 KW  - C54
+KW  - C58
 N1  - L15　1.0 版，Preferred form for making modifications。比对数据信息、代码和参数。权重可得不足以单独判断。核对层次为原文。
 ER  - 
 
@@ -257,6 +261,7 @@ KW  - 国家创新体系与创新经济学
 KW  - C05
 KW  - T01
 KW  - T03
+KW  - C37
 N1  - L19　OECD Publishing，概述。创新主体间的联系与知识流动。机构名单不显示互动质量。核对层次为摘要。
 ER  - 
 
@@ -279,6 +284,9 @@ KW  - C02
 KW  - C03
 KW  - C39
 KW  - T27
+KW  - C40
+KW  - T32
+KW  - T13
 N1  - L20　Organization Science 14(2), 209–223。私人动机与共同成果可以并存。不据此断言所有贡献者动机相同。核对层次为摘要。
 ER  - 
 
@@ -341,6 +349,8 @@ Y2  - 2026/12/18
 KW  - 制度经济学与组织理论
 KW  - C34
 KW  - T28
+KW  - C57
+KW  - T37
 N1  - L24　JLEO 7, special issue, 24–52。奖励可测任务怎样改变其他努力的配置。需核实任务替代性和时间约束。核对层次为摘要。
 ER  - 
 
@@ -383,6 +393,7 @@ UR  - https://www.hbs.edu/ris/Publication%20Files/24-038_51f8444f-502c-4139-8bf2
 Y2  - 2026/12/18
 KW  - 开源软件、开放创新与数字经济
 KW  - C23
+KW  - C35
 N1  - L27　Harvard Business School Working Paper 24-038，1 月稿。供给侧与使用方的替代成本假设。工作论文的估算不能当作实际节支。核对层次为节选。
 ER  - 
 
@@ -504,6 +515,7 @@ KW  - C02
 KW  - T02
 KW  - T04
 KW  - T33
+KW  - C38
 N1  - L35　MIT Press，第 1 章导论开头。研究知识、共同体与制度的联系。知识公地与单项共同成果层级不同。核对层次为节选。
 ER  - 
 
@@ -524,6 +536,7 @@ KW  - 国家创新体系与创新经济学
 KW  - C02
 KW  - C13
 KW  - T02
+KW  - C03
 N1  - L36　Journal of Economic Perspectives 5(1), 29–41。先后创新者之间的累积关系。原作讨论专利，版本接续属本书应用。核对层次为摘要。
 ER  - 
 
@@ -562,6 +575,7 @@ Y2  - 2026/12/18
 KW  - 制度经济学与组织理论
 KW  - T05
 KW  - T16
+KW  - T04
 N1  - L38　Journal of Law and Economics 3, 1–44。权利界定、交易成本和制度比较。具体许可权利回查文本与适用法律。核对层次为节选。
 ER  - 
 
@@ -584,6 +598,10 @@ KW  - C03
 KW  - C08
 KW  - T03
 KW  - T23
+KW  - C50
+KW  - C60
+KW  - T01
+KW  - T02
 N1  - L39　Administrative Science Quarterly 35(1), 128–152，第 128 页定义段。既有知识、理解与利用外部知识。不能把下载量当作组织学习。核对层次为节选。
 ER  - 
 
@@ -598,6 +616,7 @@ UR  - https://doi.org/10.1017/CBO9780511815355
 Y2  - 2026/12/18
 KW  - 知识公地、公共品与社会协作
 KW  - T08
+KW  - C50
 N1  - L40　Cambridge University Press，导论。新手从参与实践到承担责任。参加一次活动不能推定能力转移。核对层次为摘要。
 ER  - 
 
@@ -634,6 +653,7 @@ Y2  - 2026/12/18
 KW  - 制度经济学与组织理论
 KW  - C15
 KW  - T07
+KW  - C22
 N1  - L42　American Economic Review 35(4), 519–530。分散在不同主体的具体知识。提案和复现流程是本书移用。核对层次为节选。
 ER  - 
 
@@ -656,6 +676,12 @@ KW  - C28
 KW  - T20
 KW  - T06
 KW  - T19
+KW  - C13
+KW  - C14
+KW  - C17
+KW  - C04
+KW  - C48
+KW  - C29
 N1  - L43　Academy of Management Journal 50(5), 1079–1106，Phase III，1999–2003。开源社区权威和治理程序的形成。特定社区的发现需跨项目检验。核对层次为节选。
 ER  - 
 
@@ -675,6 +701,7 @@ Y2  - 2026/12/18
 KW  - 制度经济学与组织理论
 KW  - C28
 KW  - T19
+KW  - C48
 N1  - L44　Law & Society Review 28(4), 809–831。程序公平、结果偏好与正当性判断。原作考察政府，社区应用须补证。核对层次为摘要。
 ER  - 
 
@@ -718,6 +745,8 @@ KW  - C21
 KW  - C24
 KW  - C27
 KW  - T15
+KW  - C42
+KW  - C31
 N1  - L46　Research Policy 15(6), 285–305，Complementary assets 小节。技术之外的制造、交付等配套资产。资产控制对收益的作用取决于可替代性。核对层次为节选。
 ER  - 
 
@@ -737,6 +766,7 @@ Y2  - 2026/12/18
 KW  - 国家创新体系与创新经济学
 KW  - C31
 KW  - T23
+KW  - C52
 N1  - L47　Strategic Management Journal 28(13), 1319–1350。感知机会、把握机会与重组资源。组织名称不能证明实际能力。核对层次为摘要。
 ER  - 
 
@@ -758,6 +788,7 @@ KW  - 开源软件、开放创新与数字经济
 KW  - C32
 KW  - T26
 KW  - T17
+KW  - T32
 N1  - L48　Management Science 52(7), 1116–1127。模块化、选择权与参与动机。理论模型不直接代表所有依赖结构。核对层次为摘要。
 ER  - 
 
@@ -784,6 +815,7 @@ UR  - https://doi.org/10.1787/47c17892-en
 Y2  - 2026/12/18
 KW  - 国家创新体系与创新经济学
 KW  - C06
+KW  - C38
 N1  - L50　Creating value-led futures 章。服务结果与过程中的公共价值。公共价值的取舍须说明受影响群体。核对层次为节选。
 ER  - 
 
@@ -1091,6 +1123,8 @@ Y2  - 2026/12/18
 KW  - 国家创新体系与创新经济学
 KW  - C41
 KW  - T04
+KW  - C06
+KW  - C38
 N1  - L69　Review of Economics and Statistics 36(4), 387–389。共同消费的技术特性。须另查排他条件与维护资源。核对层次为节选。
 ER  - 
 
@@ -1103,6 +1137,10 @@ UR  - https://www.fordfoundation.org/learning/library/research-reports/roads-and
 Y2  - 2026/12/18
 KW  - 知识公地、公共品与社会协作
 KW  - C20
+KW  - C17
+KW  - C45
+KW  - T04
+KW  - T12
 N1  - L70　Ford Foundation，研究报告。公共依赖背后容易被忽略的维护劳动。访谈和个案不能估计总体负担。核对层次为节选。
 ER  - 
 
@@ -1148,6 +1186,7 @@ KW  - 开源软件、开放创新与数字经济
 KW  - C15
 KW  - C34
 KW  - C35
+KW  - C57
 N1  - L72　MSR 2014, 92–101。平台观测对象与真实协作的偏差。历史数据中的偏差需在当期重新检验。核对层次为摘要。
 ER  - 
 
@@ -1331,6 +1370,8 @@ Y2  - 2026/12/18
 KW  - 国家创新体系与创新经济学
 KW  - T30
 KW  - C15
+KW  - C03
+KW  - C41
 N1  - L85　MIT Press，著作简介。使用者自己开发解决办法的动因。仅报告需求不足以说明已完成改进。核对层次为摘要。
 ER  - 
 
@@ -1344,6 +1385,7 @@ Y2  - 2026/12/18
 KW  - 知识公地、公共品与社会协作
 KW  - T32
 KW  - C39
+KW  - C14
 N1  - L86　Yale Law Journal 112，起页 369，Harvard DASH。基于公地的同行生产与企业和市场的组织差别。不可将全部开放许可项目视为自选任务。核对层次为摘要。
 ER  - 
 
@@ -1371,6 +1413,7 @@ Y2  - 2026/12/18
 KW  - 知识公地、公共品与社会协作
 KW  - T33
 KW  - C29
+KW  - C02
 N1  - L88　Research Handbook on the Economics of Intellectual Property Law, Vol. 2, 起页 656；NYU 章节简介。知识的共同生产、管理与保存。不能从开放许可直接推断参与规则。核对层次为摘要。
 ER  - 
 
@@ -1568,6 +1611,7 @@ KW  - C02
 KW  - T02
 KW  - T10
 KW  - C42
+KW  - C43
 N1  - L99　MICRO 2022，摘要和引言，第 1178 页起。开源处理器平台把设计、验证等工具用于两代香山处理器研发。不可把两代芯片的技术结果当作第三代联合研发的因果证据。核对层次为节选。
 ER  - 
 
@@ -1639,4 +1683,129 @@ KW  - C20
 KW  - C25
 KW  - T10
 N1  - L103　检索 Łukasz Langa 一节，联读 L83 首次聘期。首位驻场开发者近五年的工作、指导他人和岗位赞助。任期和指导活动不能证明受指导者已独立接手。核对层次为节选。
+ER  - 
+
+TY  - RPRT
+ID  - L501
+TI  - Capacity Development: A UNDP Primer
+AU  - 联合国开发计划署（UNDP）
+PY  - 2009
+UR  - https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf
+Y2  - 2026/12/19
+KW  - 能力建设与国际发展合作
+KW  - C60
+N1  - L501　三个能力层次与术语表 Capacity Building、Capacity Development 两条。比较初始建设和长期发展，区分个人、组织及其所处环境，考察谁能设定发展目标。。术语表的区分适用于该手册。联大决议中 capacity-building 的用法更广，按原件使用。。核对层次为节选。
+ER  - 
+
+TY  - ELEC
+ID  - L324
+TI  - 变革我们的世界：2030年可持续发展议程
+AU  - 联合国大会
+PY  - 2015
+UR  - https://sdgs.un.org/2030agenda
+Y2  - 2026/12/19
+KW  - 如何正确衡量开源价值
+KW  - C60
+N1  - L324　A/RES/70/1，目标 9 及具体目标 17.6、17.9。比较科学技术合作与有针对性的能力建设，追问怎样支持伙伴落实本国计划。。合作目标和项目成效分开核实。下文提出的交接、复验与带教是读本的观察办法。。核对层次为节选。
+ER  - 
+
+TY  - ELEC
+ID  - L502
+TI  - 加强人工智能能力建设方面的国际合作
+AU  - 联合国大会
+PY  - 2024
+UR  - https://digitallibrary.un.org/record/4054005/files/A_RES_78_311-ZH.pdf?ln=en
+Y2  - 2026/12/19
+KW  - 能力建设与国际发展合作
+KW  - C60
+N1  - L502　A/RES/78/311，第 1、4、5、7、8、11 段。考察合作伙伴的本地需求、基础设施与学习条件。第 7 段将开源人工智能的惠益与风险放在一起讨论。。决议提出合作方向。不能据此推定具体模型符合开源定义，或某一培训已有长期效果。。核对层次为节选。
+ER  - 
+
+TY  - ELEC
+ID  - L323
+TI  - 全球数字契约
+AU  - 联合国
+PY  - 2024
+UR  - https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact
+Y2  - 2026/12/19
+KW  - 中国开源发展的政策与全球路径
+KW  - C60
+N1  - L323　A/RES/79/1，附件一第 14—16 段。辨认数字公共产品、数字公共基础设施与当地发展需求之间的关系。。开放、保护隐私、避免伤害以及本地可用分别核验。下载量不能证明人们的实际选择增加。。核对层次为节选。
+ER  - 
+
+TY  - ELEC
+ID  - L503
+TI  - 人工智能能力建设普惠计划
+AU  - 中华人民共和国外交部
+PY  - 2024
+UR  - https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202412/t20241218_11496414.shtml
+Y2  - 2026/12/19
+KW  - 能力建设与国际发展合作
+KW  - C60
+N1  - L503　愿景目标（一）至（五），中国行动（一）、（四）、（五）。核对人工智能基础设施、产业应用、人才、数据和安全治理五个方面。中国行动（四）提出共建人工智能开源开放社区。。区分倡议、已经实施的项目和伙伴自行确认的成效。本文不证明任何机构已接受新的分工。。核对层次为原文。
+ER  - 
+
+TY  - RPRT
+ID  - L504
+TI  - The Challenge of Capacity Development: Working Towards Good Practice
+AU  - 经济合作与发展组织（OECD）
+PY  - 2006
+DO  - 10.1787/oecd_papers-v6-art2-en
+UR  - https://doi.org/10.1787/oecd_papers-v6-art2-en
+Y2  - 2026/12/19
+KW  - 能力建设与国际发展合作
+KW  - C60
+N1  - L504　OECD Papers 6(1)，第 8—10、22 段。理解为何合作要以本地已有经验、主动选择和组织学习为基础，辨明外部支持的边界。。国际发展合作的分析框架。用于开源共同维护时仍须考察具体分工和持续投入。。核对层次为节选。
+ER  - 
+
+TY  - ELEC
+ID  - L108
+TI  - Free Software, Free Society
+AU  - Stallman
+PY  - 2002
+UR  - https://ci.nii.ac.jp/ncid/BA61657272
+Y2  - 2026/12/19
+KW  - 开源是什么，又不是什么
+KW  - C01
+KW  - C59
+N1  - L108　GNU Press，论文集初版。软件自由的伦理依据。正式引文须核对所用版次与页码。核对层次为题录。
+ER  - 
+
+TY  - ELEC
+ID  - L352
+TI  - Benefits, Adoption Barriers and Myths of Open Data and Open Government
+AU  - Janssen 等
+PY  - 2012
+DO  - 10.1080/10580530.2012.716740
+UR  - https://doi.org/10.1080/10580530.2012.716740
+Y2  - 2026/12/19
+KW  - 开源是什么，又不是什么
+KW  - C55
+N1  - L352　Information Systems Management 29(4)。开放数据的使用障碍。引用结论前须回查原文、对象和适用条件。核对层次为题录。
+ER  - 
+
+TY  - ELEC
+ID  - L358
+TI  - Analysing and Assessing Accountability: A Conceptual Framework
+AU  - Bovens
+PY  - 2007
+DO  - 10.1111/j.1468-0386.2007.00378.x
+UR  - https://doi.org/10.1111/j.1468-0386.2007.00378.x
+Y2  - 2026/12/19
+KW  - 开源如何进入重点产业
+KW  - C56
+N1  - L358　European Law Journal 13(4)。说明义务、追问者与后果。引用结论前须回查原文、对象和适用条件。核对层次为题录。
+ER  - 
+
+TY  - ELEC
+ID  - L372
+TI  - Why Measure Performance? Different Purposes Require Different Measures
+AU  - Robert D. Behn
+PY  - 2003
+DO  - 10.1111/1540-6210.00322
+UR  - https://doi.org/10.1111/1540-6210.00322
+Y2  - 2026/12/19
+KW  - 如何正确衡量开源价值
+KW  - C57
+N1  - L372　Public Administration Review 63(5)，586–606。评价用途与指标选择。监测、学习与奖惩的使用场景必须分开。。核对层次为摘要。
 ER  - 

@@ -10,7 +10,7 @@
 
 > 知识体系是骨架，政策是坐标，数据是证据，案例是辅助解释。
 
-**工作本基准**　五篇十六章、57 节。36 个独立概念与 13 个联读词分开，26 项学理各有一个主讲节。先打开[本章工作页](../book/chapters/README.md)，核对[学理分工](theory-matrix.md)和[审议范围](../book/current/decisions.md)。运行 `python tools/baseline.py --chapter 9` 预览第九章。历史[印刷样页](../book/print-baseline/README.md)用于核对风格和密度。
+**工作本基准**　五篇十六章、57 节。37 个核心概念含 7 个统领概念，另列 16 个联读词、2 项章内工具和 27 项学理。每项独立安排两页和五条参阅文献。先打开[本章工作页](../book/chapters/README.md)，核对[学理分工](theory-matrix.md)和[审议范围](../book/current/decisions.md)。运行 `python tools/baseline.py --chapter 9` 预览第九章。历史[印刷样页](../book/print-baseline/README.md)用于核对风格和密度。
 
 ## 起稿先确定本章要教会读者什么
 

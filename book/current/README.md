@@ -11,12 +11,12 @@
 | 手工维护的来源 | 由工具生成的读本资料 |
 | --- | --- |
 | [篇章与逐节任务](data/outline.json) | [全书目录](../../docs/outline.md)、[16 章工作页](../chapters/README.md)、[57 节空白取材表](data/sections.csv) |
-| [36 个独立概念与 13 个联读词](data/concepts.json) | [释义与分工](concepts.md)、[概念矩阵 CSV](data/concepts.csv) |
+| [37 个核心概念、16 个联读词与 2 项工具](data/concepts.json) | [释义与分工](concepts.md)、[概念矩阵 CSV](data/concepts.csv) |
 | [学理分工](data/theories.json) | [学理矩阵](../../docs/theory-matrix.md)、[学理矩阵 CSV](data/theories.csv) |
 | [合讲与辨析](data/index.json) | 概念页末尾及相关章节的提示 |
 | [来源](../../research/sources.json) 和 [论断](../../research/evidence.json) | [研究目录](../../research/catalog.md)与各章的材料入口 |
 
-用电子表格读取 CSV 时，将节号及编号列按文本导入。概念矩阵的“初、主、用、提”分别对应初见、主讲、重点应用和其他提及。一章可有多种任务，详见各节。另以“联”标联读、“深”标深化。学理矩阵仅标主讲。取材表请另存副本再填写，提交时将能公开的内容整理进研究记录。
+用电子表格读取 CSV 时，将节号及编号列按文本导入。概念矩阵的“初、主、用、提”分别对应初见、主讲、重点应用和其他提及。一章可有多种任务，详见各节。另以“联”标联读、“深”标回读、“工”标章内工具。学理矩阵仅标主讲。取材表请另存副本再填写，提交时将能公开的内容整理进研究记录。
 
 ## 同步与检查
 

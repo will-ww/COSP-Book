@@ -29,6 +29,15 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(self.items["C43"]["typ"], "联读词")
         self.assertIn("C39", self.items["C43"]["seeAlso"])
 
+    def test_capacity(self):
+        cap = self.items["C60"]
+        self.assertEqual((cap["name"], cap["level"], cap["s"]), ("能力建设", "统领", "12.3"))
+        self.assertEqual(sum(i["typ"] == "核心概念" and i["level"] == "统领" for i in self.items.values()), 7)
+        self.assertTrue({"L323", "L324", "L502", "L503"} <= set(cap["additionalEvidence"]))
+        for n, code in enumerate(["L501","L324","L502","L323","L503","L504"], 62):
+            self.assertEqual(self.records[code]["source"], f"S{n}")
+            self.assertIn("C60", self.records[code]["related"])
+
     def test_links(self):
         pairs = {(a["item"], a["id"]): a for a in self.data["links"]}
         self.assertEqual(len(pairs), len(self.data["links"]))

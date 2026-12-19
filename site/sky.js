@@ -77,7 +77,7 @@ function paintAtlas(canvas) {
   for(let i=0;i<65;i++)spark(noise()*537,noise()*310,1+rnd()*2.3,colors[i%8],i%5==2);
 }
 
-/* Three original engraved covers: stacked commons, evaluation surface, twin helix. */
+/* Engraved topic covers and a globe with three connected learning sites. */
 function cover(n){
   let p='',t=Math.PI*2;
   const path=(d,o=1,sw=1,fill='none')=>'<path d="'+d+'" opacity="'+o+'" stroke-width="'+sw+'" fill="'+fill+'"/>';
@@ -102,7 +102,7 @@ function cover(n){
       }
       p+=path('M'+d.join('L'),.6+i*.007,1.2);
     }
-  }else{
+  }else if(n===2){
     for(let i=0;i<33;i++){
       let a=i/33,d=[];
       for(let j=0;j<121;j++){
@@ -111,6 +111,15 @@ function cover(n){
       }
       p+=path('M'+d.join('L')+'Z',.52,.96);
     }
+  }else{
+    p+='<g transform="rotate(-22 107 95)">';
+    for(let i=-7;i<=7;i++){
+      const a=i*Math.PI/16,r=75*Math.cos(a);
+      p+='<ellipse cx="107" cy="'+(95+73*Math.sin(a))+'" rx="'+r+'" ry="'+r*.16+'" opacity=".58"/>';
+      if(i>=0)p+='<ellipse cx="107" cy="95" rx="'+r+'" ry="75" opacity=".62"/>';
+    }
+    p+='</g>'+path('M42 122Q69 19 116 36Q176 39 175 119Q122 167 42 122Z',1,2);
+    for(let [x,y] of [[42,122],[116,36],[175,119]])p+='<circle cx="'+x+'" cy="'+y+'" r="6" stroke-width="2.6" fill="white"/>';
   }
   return '<svg aria-hidden="true" viewBox="0 0 216 190" fill="none" stroke="currentColor"><defs><linearGradient id="plate" x1=".9" x2="0" y1=".85" y2=".15"><stop stop-color="currentColor" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".85"/></linearGradient></defs>'+p+'</svg>';
 }
