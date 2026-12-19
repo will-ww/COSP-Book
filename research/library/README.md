@@ -2,6 +2,36 @@
 
 [公开目录](catalog.json)是本版网站的唯一书目数据源，采用 UTF-8，每条记录占一行。网站可按文献编号引用同一来源。读本、百科、课程、专题报告和《开源游学记》可以各自编排阅读路径，无须复制书目。[编校选目](../literature/README.md)在原有 103 条基础上扩至 113 条，沿用本库编号。
 
+## 开源创新的第一性原理
+
+本轮补入 L529—L552。可对读原始版本、制度文件、实证研究和反例。按量表、样本和时点理解各项结果。表中研究按原书的主讲节次归入，正文与知识项的原编号保持不变。
+
+| 主讲节 | 研究补充与原件 |
+| --- | --- |
+| 1.2　开源项目如何组织跨机构创新 | [L530](https://will-ww.github.io/COSP-Book/#/record/L530)、[L531](https://will-ww.github.io/COSP-Book/#/record/L531)、[L532](https://will-ww.github.io/COSP-Book/#/record/L532)、[L538](https://will-ww.github.io/COSP-Book/#/record/L538)、[L542](https://will-ww.github.io/COSP-Book/#/record/L542)、[L545](https://will-ww.github.io/COSP-Book/#/record/L545) |
+| 1.3　公共服务中的开源依赖与维护责任 | [L542](https://will-ww.github.io/COSP-Book/#/record/L542) |
+| 2.2　源代码可见、免费使用与开源的区别 | [L539](https://will-ww.github.io/COSP-Book/#/record/L539) |
+| 2.3　开源许可证如何规定使用、修改与再分发 | [L532](https://will-ww.github.io/COSP-Book/#/record/L532)、[L537](https://will-ww.github.io/COSP-Book/#/record/L537)、[L541](https://will-ww.github.io/COSP-Book/#/record/L541) |
+| 3.1　从程序共享到自由软件运动 | [L531](https://will-ww.github.io/COSP-Book/#/record/L531)、[L535](https://will-ww.github.io/COSP-Book/#/record/L535) |
+| 3.2　开源社区的兴起与全球协作 | [L536](https://will-ww.github.io/COSP-Book/#/record/L536) |
+| 3.3　开源的产业化与创新模式演进 | [L529](https://will-ww.github.io/COSP-Book/#/record/L529) |
+| 4.1　贡献者与维护者的分工 | [L544](https://will-ww.github.io/COSP-Book/#/record/L544)、[L546](https://will-ww.github.io/COSP-Book/#/record/L546) |
+| 5.2　低成本复用、劳动节约与价值形成 | [L533](https://will-ww.github.io/COSP-Book/#/record/L533) |
+| 5.4　收益分配与开源创新的持续投入 | [L534](https://will-ww.github.io/COSP-Book/#/record/L534) |
+| 7.2　开源成果的工程验证与产业选型 | [L545](https://will-ww.github.io/COSP-Book/#/record/L545)、[L546](https://will-ww.github.io/COSP-Book/#/record/L546)、[L547](https://will-ww.github.io/COSP-Book/#/record/L547)、[L548](https://will-ww.github.io/COSP-Book/#/record/L548) |
+| 8.1　如何用数据衡量开源贡献与项目影响力 | [L549](https://will-ww.github.io/COSP-Book/#/record/L549) |
+| 9.1　开源社区的决策权从何而来 | [L538](https://will-ww.github.io/COSP-Book/#/record/L538)、[L539](https://will-ww.github.io/COSP-Book/#/record/L539) |
+| 9.3　开源社区共同治理的典型模式与实践 | [L536](https://will-ww.github.io/COSP-Book/#/record/L536) |
+| 10.2　许可兼容与企业合规责任 | [L541](https://will-ww.github.io/COSP-Book/#/record/L541) |
+| 11.1　中立治理如何建立多方信任 | [L540](https://will-ww.github.io/COSP-Book/#/record/L540) |
+| 11.2　开源基金会的治理模式与适用条件 | [L540](https://will-ww.github.io/COSP-Book/#/record/L540) |
+| 12.3　面向全球的中国开源贡献 | [L550](https://will-ww.github.io/COSP-Book/#/record/L550)、[L551](https://will-ww.github.io/COSP-Book/#/record/L551)、[L552](https://will-ww.github.io/COSP-Book/#/record/L552) |
+| 14.3　竞争企业如何共同构建产业生态 | [L548](https://will-ww.github.io/COSP-Book/#/record/L548) |
+| 15.4　数字公共品与人工智能普惠 | [L550](https://will-ww.github.io/COSP-Book/#/record/L550) |
+| 16.1　国家战略与开源制度供给 | [L534](https://will-ww.github.io/COSP-Book/#/record/L534) |
+| 16.2　公共资金支持的成果如何开放与维护 | [L543](https://will-ww.github.io/COSP-Book/#/record/L543)、[L544](https://will-ww.github.io/COSP-Book/#/record/L544) |
+| 16.3　公共投入的成效评价与问责 | [L549](https://will-ww.github.io/COSP-Book/#/record/L549)、[L552](https://will-ww.github.io/COSP-Book/#/record/L552) |
+
 ## 十二个综合应用的取材
 
 本轮补入 L505—L528。每条都附原件定位、使用范围和限制。按原有节号查阅，研究与原件分别列在各条目的补充材料中。线上规则和分支可能变化，引用时请核对版本。
@@ -31,13 +61,13 @@ C60 是第七个统领概念，在第 12.3 节主讲。新增 L501—L504。2030
 
 | 维度 | 基线 | 口径 |
 | --- | ---: | --- |
-| 文献 | 528 | 360 条研究与论述、113 条原始材料、55 条政策与法规 |
+| 文献 | 552 | 368 条研究与论述、126 条原始材料、58 条政策与法规 |
 | 知识项 | 126 | 37 个核心概念、16 个联读词、27 个重点学理、12 个综合应用、2 个章内工具、26 个随文辨析、6 个评价方法 |
-| 章节 | 57 节 | 16 章，合计 1,431 对章节与文献 |
-| 配读 | 1,447 对 | 818 对经典与直接配读，另有 397 对补充研究、232 对补充材料 |
-| 政策索引 | 55 项 | 其中含标准、国际建议书等。187 对章节与政策查阅关系，已计入章节与文献的对应关系 |
+| 章节 | 57 节 | 16 章，合计 1,471 对章节与文献 |
+| 配读 | 1,490 对 | 818 对经典与直接配读，另有 412 对补充研究、260 对补充材料 |
+| 政策索引 | 58 项 | 其中含标准、国际建议书等。193 对章节与政策查阅关系，已计入章节与文献的对应关系 |
 
-所有知识项各有至少 5 条经典研究和 5 条直接配读。两组可交叉，组内去重。同一篇作品既可提供理论依据，也可回答具体问题。因此配读数按知识项和文献的组合计数。本版每项连同补充研究至少有 7 条不同的研究文献。387 条文献有逐项配读，另 117 条只按章节索引。
+所有知识项各有至少 5 条经典研究和 5 条直接配读。两组可交叉，组内去重。同一篇作品既可提供理论依据，也可回答具体问题。因此配读数按知识项和文献的组合计数。本版每项连同补充研究至少有 7 条不同的研究文献。435 条文献有逐项配读，另 117 条只按章节索引。
 
 这些数字是发布基线，后续新增或退出会改变总量。资料的查阅层级沿用增订版记录。题录、摘要、节选与全文覆盖的证据不同，查到题名也不代表核过正文。政策的时间说明以所列版本为准，引用时请回到发布机关核实修订、适用范围和施行日期。构建过程不联网，未逐一复查原站是否可访问。
 

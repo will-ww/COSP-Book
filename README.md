@@ -12,7 +12,7 @@
 
 **[探索知识库](https://will-ww.github.io/COSP-Book/)**　·　[资料检索](https://will-ww.github.io/COSP-Book/#/library)　·　[知识图谱](https://will-ww.github.io/COSP-Book/#/map)　·　[专题导读](https://will-ww.github.io/COSP-Book/#/topics)　·　[参与共建](https://will-ww.github.io/COSP-Book/#/join)
 
-读本、百科、课程、专题报告与《开源游学记》可以从同一份[增订资源库](research/library/README.md)选材。本版提供 528 条资料和 126 个知识条目。读者可以推荐、补证、纠错，也可以提出展示或撤下建议。[网站维护与发布](site/README.md)
+读本、百科、课程、专题报告与《开源游学记》可以从同一份[增订资源库](research/library/README.md)选材。本版提供 552 条资料和 126 个知识条目。读者可以推荐、补证、纠错，也可以提出展示或撤下建议。[网站维护与发布](site/README.md)
 
 ## 编写与研究工作台
 
