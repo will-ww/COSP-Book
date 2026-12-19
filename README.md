@@ -8,13 +8,19 @@
 
 开放原子国际开源基金会牵头，奇点智能研究院参与。从中国实践出发，建构具有全球解释力的开源知识体系。全书追问，怎样使分散的创新活动形成持续的创新能力，使共同创造的成果能够长期造福社会。
 
+## 开源知识库 · Open Source Atlas
+
+**[探索知识库](https://will-ww.github.io/COSP-Book/)**　·　[资料检索](https://will-ww.github.io/COSP-Book/#/library)　·　[知识图谱](https://will-ww.github.io/COSP-Book/#/map)　·　[专题导读](https://will-ww.github.io/COSP-Book/#/topics)　·　[参与共建](https://will-ww.github.io/COSP-Book/#/join)
+
+读本、百科、课程、专题报告与《开源游学记》可以从同一份[增订资源库](research/library/README.md)选材。首版提供 500 条资料和 125 个知识条目。读者可以推荐、补证、纠错，也可以提出展示或撤下建议。[网站维护与发布](site/README.md)
+
 ## 编写与研究工作台
 
 [第一轮正文评审　六个统领概念与七项统领学理](book/current/round1.md)　·　[论断与证据](research/catalog.md#e04)　·　[按节查文献](research/literature/sections.md)
 
 **五篇十六章，57 节。** [44 页工作本 · 编写基准](book/current/workbook.md)　·　[宪法集](book/current/front/README.md)　·　[审议记录](book/current/decisions.md)　·　[学术文献库](research/literature/README.md)
 
-**核心概念让读者认识开源世界，重点学理让读者理解开源世界如何运行。** 全书独立讲解 36 个核心概念，另有 13 个联读词。26 项重点学理各选一节主讲。
+**核心概念让读者认识开源世界，重点学理让读者理解开源世界如何运行。** 44 页工作本独立讲解 36 个核心概念，另有 13 个联读词。26 项重点学理各选一节主讲。
 
 | 我要做什么 | 从这里开始 | 交付给下一位合作者 |
 | --- | --- | --- |

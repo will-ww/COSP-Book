@@ -1,0 +1,32 @@
+# 开源知识库 · Open Source Atlas
+
+[浏览站点](https://will-ww.github.io/COSP-Book/) · [推荐资料](https://will-ww.github.io/COSP-Book/#/propose) · [参与查证](https://will-ww.github.io/COSP-Book/#/join) · [数据说明](../research/library/README.md) · [查看发布结果](https://github.com/will-ww/COSP-Book/actions/workflows/library-pages.yml)
+
+读者用题名、作者、DOI、编号或主题搜资料。书架存在本机，可将筛选结果导出为 JSON。专题和选材路径引用同一份目录。图谱只根据共读资料计算，首页的星系是一幅导览插图。所有页面均有可复制的地址，例如 [L141](https://will-ww.github.io/COSP-Book/#/record/L141)、[开源评价](https://will-ww.github.io/COSP-Book/#/item/C57) 和 [13.3 开源运营](https://will-ww.github.io/COSP-Book/#/section/13.3)。
+
+## 怎样贡献
+
+1. 读者在条目页或共建页选择推荐、补证、更正、展示、替换或撤下，预览后进入 GitHub 提交 Issue。公开前删除不宜公开的内容。网站不会直接开 Issue 或写入仓库。
+2. 维护者复查原件、版本、文献身份及其适用范围，记录取舍理由。数据维护在 [catalog.json](../research/library/catalog.json) 中进行。检查已有引用，保留出处、反例和变更史。撤下时同时检查知识项、章节、专题和选材路径。
+3. 专题导读在 [topics.js](topics.js)，选材路径在 [paths.js](paths.js)。采用 window 变量直接赋 JSON 的形式。新增专题按现有结构填写问题、可核查来源、选读理由和共建任务。只引用资料编号。新增入口、图标与文案同步更新 [app.js](app.js)，必要时调整 [style.css](style.css)。
+4. 提交合并请求并附自查结果。合并到 main 后，[发布工作流](../.github/workflows/library-pages.yml)按白名单打包静态网页。校验失败时保留上一版。若需恢复，回退对应变更再发布。
+
+## 本地预览
+
+使用 Python 3.9+、Node.js 18+ 和 Bash。站点无第三方运行依赖。仓库根目录执行以下命令。
+
+```bash
+python3 -B -m unittest discover -s research/library -p 'test_*.py' -v
+mkdir -p _public
+python3 -B research/library/build.py _public
+cp site/{index.html,mark.svg,style.css,topics.js,paths.js,sky.js,app.js} _public/
+for f in _public/*.js; do node --check "$f"; done
+node site/check.cjs _public
+python3 -m http.server 8080 --directory _public --bind 127.0.0.1
+```
+
+打开 http://127.0.0.1:8080/ 。也可以直接打开生成的 `_public/index.html`。生成目录无需提交。请检查移动端、键盘导航、跨页返回、空搜索结果及公开建议的预览，测试时无需提交 Issue。
+
+## 发布范围
+
+GitHub Pages 的 Source 选择 GitHub Actions。发布目录只有网站、专题、路径和由公开目录生成的 data.js。脚本和目录更新后自动构建，也可以手动运行工作流。不得放入私人联系方式、内审稿件、第三方受限全文与访问密钥。

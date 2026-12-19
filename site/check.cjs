@@ -1,0 +1,110 @@
+#!/usr/bin/env node
+'use strict';
+// Run after research/library/build.py and copying the site assets.
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+
+if (process.argv.length !== 3) {
+  console.error('用法  node site/check.cjs _public');
+  process.exit(2);
+}
+
+function main() {
+  const root = fs.realpathSync(process.argv[2]);
+  function local(file) {
+    assert(file && !/^[\\/]|[\\\x00-\x1f]/.test(file) && !file.split('/').includes('..'), '无效的站内路径 ' + file);
+    const full = fs.realpathSync(path.resolve(root, file));
+    assert(full.startsWith(root + path.sep) && fs.statSync(full).isFile() && fs.statSync(full).size,
+      '缺少有效的站内文件 ' + file);
+    return full;
+  }
+  function https(value) {
+    const url = new URL(value);
+    assert(/^https:\/\//.test(value) && !url.username && !url.password && !/[\s\\]/.test(value),
+      '外部链接应使用不含凭据的 HTTPS 地址');
+  }
+  const html = fs.readFileSync(local('index.html'), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
+  const assets = new Set();
+  for (const attr of html.matchAll(/\s(src|href)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/ig)) {
+    const value = attr[2] ?? attr[3] ?? attr[4];
+    if (attr[1].toLowerCase() === 'href' && value.startsWith('#')) continue;
+    if (/^[a-z][a-z0-9+.\-]*:/i.test(value)) {
+      https(value);
+      continue;
+    }
+    const full = local(decodeURIComponent(value.split(/[?#]/, 1)[0]));
+    assert(!assets.has(full), '重复载入资源 ' + value);
+    assets.add(full);
+  }
+
+  // The three public files contain only a single window.NAME = JSON assignment.
+  // Parse them as data instead of evaluating contributed scripts in CI.
+  global.window = global;
+  for (const [file, key] of [['data.js', 'CATALOG'], ['topics.js', 'TOPICS'], ['paths.js', 'PATHS']]) {
+    const full = local(file);
+    assert(assets.has(full), '首页未载入 ' + file);
+    const assignment = fs.readFileSync(full, 'utf8').match(/^\s*window\.(\w+)\s*=\s*([\s\S]+?)\s*;?\s*$/);
+    assert(assignment && assignment[1] === key, file + ' 缺少 window.' + key + ' 数据');
+    window[key] = JSON.parse(assignment[2]);
+  }
+
+  function index(rows, code, name, known) {
+    assert(Array.isArray(rows) && rows.length, name + ' 不能为空');
+    const ids = new Set();
+    for (const row of rows) {
+      const id = code(row);
+      assert(typeof id === 'string' && /^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(id), name + ' 编号错误 ' + id);
+      assert(!ids.has(id), name + ' 重复编号 ' + id);
+      if (known) assert(known.has(id), name + ' 未知编号 ' + id);
+      ids.add(id);
+    }
+    return ids;
+  }
+
+  const {records, items, sections, policies, links} = window.CATALOG;
+  const byId = row => row.id;
+  const byKey = row => row.key;
+  const ids = index(records, byId, '资料');
+  const terms = index(items, byKey, '知识条目');
+  const numbers = index(sections, byId, '节号');
+  index(policies, byKey, '政策索引');
+  index(policies, byId, '政策原件', ids);
+  for (const row of records) https(row.url);
+  const pairs = new Set();
+  for (const link of links) {
+    const pair = link.item + '/' + link.id;
+    assert(ids.has(link.id) && terms.has(link.item) && numbers.has(link.section), '无效关联 ' + pair);
+    assert(!pairs.has(pair), '重复关联 ' + pair);
+    pairs.add(pair);
+  }
+
+  let count = 0;
+  function references(rows, context) {
+    count += index(rows, byId, context + ' 的资料', ids).size;
+    for (const ref of rows) assert(ref.why?.trim(), context + ' 缺少选读理由 ' + ref.id);
+  }
+  for (const [name, rows] of [['专题', window.TOPICS], ['路线', window.PATHS]]) {
+    index(rows, byId, name);
+    for (const entry of rows) {
+      const label = name + ' ' + entry.id;
+      assert(entry.title?.trim(), label + ' 缺少标题');
+      if ('url' in entry) https(entry.url);
+      index(entry.items, x => x, label + ' 的条目', terms);
+      index(entry.sections, x => x, label + ' 的节号', numbers);
+      if (rows === window.PATHS) references(entry.refs, label);
+      else {
+        assert(Array.isArray(entry.parts) && entry.parts.length, label + ' 缺少分段');
+        entry.parts.forEach((part, n) => references(part.refs, label + ' 第 ' + (n + 1) + ' 段'));
+      }
+    }
+  }
+  console.log('站点校验通过 · ' + [assets.size+' 个本地资源', ids.size+' 条资料', terms.size+' 个知识条目',
+    numbers.size+' 节', pairs.size+' 处关联', window.TOPICS.length+' 个专题',
+    window.PATHS.length+' 条路线', count+' 处导读引用'].join(' · '));
+}
+
+try { main(); } catch (error) {
+  console.error('站点校验失败', error.message);
+  process.exitCode = 1;
+}
