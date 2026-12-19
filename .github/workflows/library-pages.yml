@@ -1,0 +1,45 @@
+name: Open Source Atlas
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'research/library/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: knowledge-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate catalogue and build the public site
+        run: |
+          mkdir _public
+          python3 research/library/build.py _public
+          cp site/{index.html,mark.svg,style.css,topics.js,paths.js,sky.js,app.js} _public/
+          for f in _public/*.js; do node --check "$f"; done
+          node site/check.cjs _public
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
