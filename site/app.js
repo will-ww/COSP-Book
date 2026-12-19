@@ -1,5 +1,7 @@
 'use strict';
-const {records,items,sections,policies,links}=window.CATALOG;
+const {records,items,sections,policies,links,readingIds=[]}=window.CATALOG;
+const reading=new Set(readingIds);
+const proseLink=(path,label)=>'<a class="ghost" href="reading/'+path+'">'+label+'</a>';
 const group=(xs,k='id')=>new Map(xs.map(x=>[x[k],x]));
 const R=group(records), I=group(items,'key'), S=group(sections), P=group(policies), T=group(TOPICS), A=group(PATHS);
 const distinct=xs=>Array.from(new Set(xs)), chapters=distinct(sections.map(x=>x.chapter)), parts=distinct(sections.map(x=>x.part));
@@ -123,7 +125,7 @@ function library(){
  const select='<div class="selects">'+pick('kind','全部类型',distinct(records.map(x=>x.kind)),v('kind'))+pick('ch','全部章节',chapters,v('ch'),k=>'第 '+k+' 章')+
  pick('level','查阅层次',distinct(records.map(x=>x.level)),v('level'))+pick('sort','默认排序',['year'],v('sort'),()=>'年份从新到旧')+hit('library','重置','more')+'</div>';
  const focus=!v('saved')&&(relevant.length||sc.length)?'<div class="matches"><b>相关知识与章节</b>'+tags(relevant.slice(0,8).map(x=>x.key),ik)+tags(sc.slice(0,3).map(x=>x.id),sk)+'</div>':'';
- return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+search(q)+f+select+
+ return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+(reading.size?'<div class="buttons">'+proseLink('index.html','读本概念与学理 · 82 项')+'</div>':'')+search(q)+f+select+
  (v('sec')?change({sec:''},'第 '+h(v('sec'))+' 节 ×'):'')+focus+
  '<div class="results"><strong>'+current.length+' 条结果</strong>'+(v('saved')?'<span>书架只保存在当前浏览器</span>':'')+(current.length?button('export',icon('download',16)+' 导出 JSON','bare'):'')+'</div>'+
  (current.length?list(current.slice((n-1)*12,n*12)):empty(v('saved')&&!memo.size?'点击资料右侧的书签图标，把想读的资料收到书架。':undefined))+
@@ -164,14 +166,14 @@ function itemPage(x){
  return wrap(bread([['map','知识图谱']],x.key)+plain(x.name,x.eq,x.typ+'   /   '+x.key)+(x.q?'<h2 class="question">'+h(x.q)+'</h2>':'')+
  '<div class="definition">'+h(x.definition||x.disc)+'</div>'+(x.disc&&x.definition?'<p>'+h(x.disc)+'</p>':'')+
  tags([x.s],sk)+(x.seeAlso.length?'<div class="tags">联读 '+join(x.seeAlso,ik)+'</div>':'')+
- '<div class="buttons">'+hit('map/'+x.key,'在图谱中查看','ghost')+propose('补充证据',x.key,'补充资料','btn')+'</div>'+
+ '<div class="buttons">'+(reading.has(x.key)?proseLink(x.key+'.html','阅读合订本释义'):'')+hit('map/'+x.key,'在图谱中查看','ghost')+propose('补充证据',x.key,'补充资料','btn')+'</div>'+
  block('经典研究','<p class="caption">经典研究和直接配读有交叉，两组共 '+x.nDistinct+' 条不同资料。查阅层次为“题录导读”的资料需要回到原文核验。</p>'+groupList(x.classic))+
  block('直接配读',groupList(x.direct))+(more.length?block('补充研究与原件',list(more.map(id=>R.get(id)))):'')+
  (near.length?block('共读资料的条目',join(near,({y,ids})=>'<div class="relatedRow">'+ik(y.key)+join(ids,id=>hit('record/'+id,id,'more'))+'</div>')):'')
  ,'reading');
 }
 function chaptersPage(){
- return wrap(plain('按章阅读','依照增订资源库的章节索引，查找概念、学理和原始材料。','READING GUIDE')+
+ return wrap(plain('按章阅读','依照增订资源库的章节索引，查找概念、学理和原始材料。','READING GUIDE')+(reading.size?'<div class="buttons">'+proseLink('index.html','读本概念与学理 · 82 项')+'</div>':'')+
  join(parts,(part,i)=>block('第'+['一','二','三','四','五'][i]+'篇　'+h(part),join(chapters.filter(k=>sections.find(s=>s.chapter===k).part===part),k=>{
    const a=sections.filter(s=>s.chapter===k);
    return panel('第 '+k+' 章　'+a[0].chapterTitle,join(a,x=>hit('section/'+x.id,'<span>'+x.id+'　'+h(x.title)+'</span>'+next,'chapter')));

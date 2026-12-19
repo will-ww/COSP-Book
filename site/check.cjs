@@ -62,7 +62,7 @@ function main() {
     return ids;
   }
 
-  const {records, items, sections, policies, links} = window.CATALOG;
+  const {records, items, sections, policies, links, readingIds} = window.CATALOG;
   const byId = row => row.id;
   const byKey = row => row.key;
   const ids = index(records, byId, '资料');
@@ -70,6 +70,16 @@ function main() {
   const numbers = index(sections, byId, '节号');
   index(policies, byKey, '政策索引');
   index(policies, byId, '政策原件', ids);
+  assert(terms.has('C60') && readingIds.includes('C60'), '缺少能力建设释义');
+  assert.equal(readingIds.length, 82, '释义数量不符');
+  assert.equal(new Set(readingIds).size, 82, '释义编号重复');
+  local('reading/index.html');
+  for (const id of readingIds) {
+    assert(terms.has(id), '释义未在资料目录登记 ' + id);
+    const proof = fs.readFileSync(local('reading/' + id + '.html'), 'utf8');
+    assert(proof.includes('COSP-20261219-209') && proof.includes('../#/item/' + id), '缺页或条目链接错误 ' + id);
+    assert.equal([...proof.matchAll(/href="\.\.\/#\/record\/(L\d+)"/g)].filter(m => ids.has(m[1])).length, 5, '参阅未对齐 ' + id);
+  }
   for (const row of records) https(row.url);
   const pairs = new Set();
   for (const link of links) {
