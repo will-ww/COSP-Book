@@ -53,6 +53,8 @@ python3 -m http.server 8080 --directory _public --bind 127.0.0.1
 
 打开 http://127.0.0.1:8080/ 。也可以直接打开生成的 `_public/index.html`。生成目录无需提交。请检查移动端、键盘导航、跨页返回、空搜索结果及公开建议的预览，测试时无需提交 Issue。
 
+校验成功后，`site/check.cjs` 仅在仓库根目录的 `_public/index.html` 中为脚本和样式加上由文件内容生成的版本号。故事下载链接沿用该版本号，减少浏览器沿用上一版数据的情况。每则故事的网址保持不变。
+
 ## 发布范围
 
 GitHub Pages 的 Source 选择 GitHub Actions。发布目录含网站、专题、路径、目录数据与公开联读页。主分支更新网站、资料库、章稿、卷首与卷末、工作本数据或导论配图后自动构建。也可在 Actions 中手动运行 Open Source Atlas 发布。不得放入私人联系方式、内审稿件、第三方受限全文与访问密钥。

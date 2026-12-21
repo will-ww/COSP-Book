@@ -4,6 +4,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
+const {createHash} = require('node:crypto');
 
 if (process.argv.length !== 3) {
   console.error('用法  node site/check.cjs _public');
@@ -169,6 +170,24 @@ function main() {
   assert.equal(ds.models.length, 889);
   assert.equal(ds.monthly.reduce((n,r)=>n+Object.keys(r.months).length,0),5263);
   ds.registry.files.filter(x=>x.url).forEach(x=>https(x.url));
+  // Stamp the generated entry point only after all public files have passed validation.
+  // Keep stable story permalinks while the catalogue, app and exports change together.
+  if (root === path.resolve(__dirname, '../_public')) {
+    const indexPath = local('index.html');
+    assert.equal(indexPath, path.join(root, 'index.html'));
+    const hash = createHash('sha256');
+    for (const f of [...assets, local('stories/COSP-Data-Stories.zip')]) {
+      hash.update(path.basename(f)).update('\0').update(fs.readFileSync(f));
+    }
+    const version = hash.digest('hex').slice(0, 16);
+    const source = fs.readFileSync(indexPath,'utf8');
+    const stamped = source.replace(/((?:src|href)="[a-z0-9_-]+\.(?:js|css))(?:\?v=[a-z0-9.]+)?"/gi,
+      (_, asset) => asset+'?v='+version+'"');
+    for (const name of ['data.js','app.js','stories.js','stories.css'])
+      assert(stamped.includes('"'+name+'?v='+version+'"'), '版本标记缺失 '+name);
+    if (source !== stamped) fs.writeFileSync(indexPath, stamped);
+    console.log('站点文件版本 '+version);
+  }
   console.log('站点校验通过 · ' + [assets.size+' 个本地资源', ids.size+' 条资料', storyKeys.size+' 则数据故事', terms.size+' 个知识条目',
     numbers.size+' 节', pairs.size+' 处关联', (window.TOPICS.length+1)+' 个专题',
     window.PATHS.length+' 条路线', count+' 处导读引用', feeds.size+' 个资讯源', issues.length+' 条资讯', receipts.length+' 份文档状态'].join(' · '));

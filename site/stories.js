@@ -47,7 +47,8 @@ const StoryDesk=(()=>{
   return `<div class="dsHist">${join(sizes,(n,i)=>`<div><b>${n}</b><i style="height:${n/max*72}px"></i><small>${i+1}</small></div>`)}</div>
     <div class="dsAxis">上榜月数　/　柱顶为版本数 · 共 ${counts.size} 个版本</div>`
  }
- const pack=()=>'<a href="stories/COSP-Data-Stories.zip" class="ghost" download>'+icon('download',16)+' 下载整库</a>';
+ const revision=document.currentScript?.src.match(/\?v=[a-f0-9]{16}$/)?.[0]||'';
+ const pack=()=>'<a href="stories/COSP-Data-Stories.zip'+revision+'" class="ghost" download>'+icon('download',16)+' 下载整库</a>';
  function lead(){
   return `<div class="dsHero"><div><small>OPEN SOURCE ATLAS　/　DATA STORIES</small>
     <h1>开源数据故事库</h1><p>${rows.length} 则故事，从数据看人、项目与组织如何协作。</p>
@@ -167,7 +168,7 @@ const StoryDesk=(()=>{
   <p>${h(s.text[0])}</p><section class="dsFigure"><h2>${h(s.chart.name)}</h2>${chart(s.chart)}<p>${h(s.calculation)}</p></section>
   <p>${h(s.text[1])}</p><div class="dsLimit"><b>解释边界</b>${h(s.limit)}</div>${lab(s)}
   <div class="dsAsk"><b>继续追问</b>${h(s.question)}</div>
-  <div class="buttons">${button('citation',icon('copy',16)+' 复制出处')}<a href="stories/${s.id}.md" download class="ghost">${icon('download',16)} Markdown</a>${button('dsShare','复制故事链接')}</div>
+  <div class="buttons">${button('citation',icon('copy',16)+' 复制出处')}<a href="stories/${s.id}.md${revision}" download class="ghost">${icon('download',16)} Markdown</a>${button('dsShare','复制故事链接')}</div>
   ${source(s)}<div class="dsRefs"><h3>读本联读</h3>${sk(s.section)}<h3>接着读</h3>${join(s.related,k=>openLink(k,'dsMini'))}</div>
   <div class="dsRow">${toc('全部故事')}${hit(path(k[(i+1)%k.length]),'本主题下一则 '+arrow,'more')}</div></article>`,'dsDetail')
  }
