@@ -1,5 +1,9 @@
 # 开源知识库的公开数据
 
+[全文库与补件](https://will-ww.github.io/COSP-Book/#/archive)　·　[优先查找](https://will-ww.github.io/COSP-Book/#/archive?view=priority)　·　[全部待补](https://will-ww.github.io/COSP-Book/#/archive?view=need)　·　[归档流程与引用条件](fulltext/README.md)
+
+公开编目与存档进度分开记录。网页查阅层次保留编目时的判断，原件范围、页段数、版本指纹与核字提示以 [archive.json](archive.json) 为准。原件及 Markdown 单独保存。
+
 [开源资讯](https://will-ww.github.io/COSP-Book/#/news)　·　[资讯源列表](https://will-ww.github.io/COSP-Book/#/sources)　·　[开放原子《开源态势洞察》历期](https://will-ww.github.io/COSP-Book/#/news?source=oa)
 
 [收录与更新说明](news.md)列出选取依据、已知缺期和查证办法。资讯源和刊期写在 [news.json](news.json)，与书目分别计数。可用节号和已有的 L 编号相互参照。

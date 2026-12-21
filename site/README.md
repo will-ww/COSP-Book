@@ -1,5 +1,9 @@
 # 开源知识库 · Open Source Atlas
 
+[全文库与补件](https://will-ww.github.io/COSP-Book/#/archive)　·　[优先查找](https://will-ww.github.io/COSP-Book/#/archive?view=priority)　·　[全部待补](https://will-ww.github.io/COSP-Book/#/archive?view=need)
+
+编目编号连接书目、资讯与[存档状态](../research/library/archive.json)。公开站点不发布内部文档。编写组可选择与当前清单对应的本地 COSP.jsonl。文件指纹匹配后，在浏览器内存中按原文或页段检索，刷新或清除后移除。公开清单导出只含所选题录与保存情况。[完整说明](../research/library/fulltext/README.md)列出续编和校验步骤。
+
 [开源资讯](https://will-ww.github.io/COSP-Book/#/news)　·　[资讯源列表](https://will-ww.github.io/COSP-Book/#/sources)　·　[开放原子《开源态势洞察》历期](https://will-ww.github.io/COSP-Book/#/news?source=oa)
 
 资讯列表按来源、刊期、刊型、语言、跟踪方式和查阅层次筛选。站内搜索会同时提示命中的刊期和来源。单期可复制出处，按原刊查前后期，或转入相关章节。来源页可导出筛选后的来源清单，资讯页导出的 JSON 包含筛选结果对应的来源与全部命中刊期。

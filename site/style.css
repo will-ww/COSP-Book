@@ -361,3 +361,36 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line
  .newsPage .search input{font-size:14px}
  .newsPage .search .btn{padding:0 13px}
 }
+
+/* Source receipts and private, in-memory text search */
+.arcHero{padding:30px 34px 24px;border-radius:20px;background:radial-gradient(ellipse at 98% 0,#114969,transparent 64%),#081936;color:white}
+.arcHero .overline,.arcStats b{color:#91e8dc}
+.arcHero h1{font-size:clamp(28px,4vw,40px);margin:8px 0}
+.arcHero p,.arcStats a{color:#d3dff5;font-size:15px}
+.arcStats{border-top:1px solid #ffffff30;margin-top:22px;padding-top:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.arcStats b{display:block;font-size:28px;line-height:1.25;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.arcStats a:hover b{color:white}
+.arcInfo,.localBox{background:var(--soft);padding:17px 22px;border-radius:14px;margin:18px 0 22px;overflow-wrap:anywhere}
+.arcInfo summary,.localBox summary{cursor:pointer;color:#184590;font-size:15px;font-weight:600}
+.arcInfo .meta{margin-bottom:9px}
+.arcInfo p,.arcRow p,.localBox p{color:var(--dim);font-size:14px;margin-top:6px}
+.arcDetail,.locHit{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;font-size:14px}
+.arcDetail small{display:block;font-size:13px;color:var(--dim);overflow-wrap:anywhere}
+.arcRow{display:grid;grid-template-columns:166px minmax(0,1fr);gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.arcMark{display:flex;flex-direction:column;font-size:14px;color:#12635a}
+.arcMark strong{font-size:15px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.arcMark small,.arcRow small{color:var(--dim);font-size:13px}
+.arcRow .arcNeed,.arcMark.want{color:#884811}
+.arcRow .sourceTools{gap:10px 18px;margin-top:9px}
+.arcTabs,.localTools,#arcQuery{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 0}
+.arcTabs a{padding:6px 12px;border-radius:18px;background:#f1f4f9;font-size:14px}
+.arcTabs .chosen,.arcTabs a:hover{background:#193f96;color:white}
+.localTools input{max-width:100%;font-size:14px}
+#arcQuery input{flex:1 1 240px}
+.locHit p{white-space:pre-wrap;color:var(--ink)}
+.locHit summary{margin-top:6px;font-size:13px}
+@media(max-width:680px){
+ .arcHero{padding:20px}.arcStats{grid-template-columns:1fr 1fr}.arcStats b{font-size:24px}
+ .arcRow{grid-template-columns:1fr;gap:5px}.arcMark{flex-direction:row;align-items:baseline;gap:8px;flex-wrap:wrap}
+ .arcInfo,.localBox{padding:14px}.arcTabs{gap:6px}.arcTabs a{font-size:13px;padding:5px 9px}
+}

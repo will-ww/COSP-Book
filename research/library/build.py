@@ -267,12 +267,40 @@ def compile_news(source, records, sections):
     return news
 
 
+def compile_archive(file, identifiers):
+    """Whitelist public receipts. Source text and extracts are private."""
+    m = json.loads(file.read_text(encoding="utf-8"), object_pairs_hook=unique_keys)
+    require(isinstance(m, dict) and set(m) == {"date", "hash", "docs"}, "存档清单结构错误")
+    require(datetime.date.fromisoformat(m["date"]).isoformat() == m["date"], "存档日期错误")
+    sha = lambda value: isinstance(value, str) and re.fullmatch(r"[0-9a-f]{64}", value)
+    require(sha(m["hash"]), "检索索引指纹错误")
+    docs = index(m["docs"], "key", r"[a-zA-Z0-9]+(?:-[a-zA-Z0-9]+)*")
+    fixed = set("id key type state sha256 mdHash units chars ocr thin review".split())
+    for key, doc in docs.items():
+        require(set(doc) in (fixed, fixed | {"origin"}), "仅允许公开存档状态字段 " + key)
+        code = doc["id"]
+        require(code in identifiers and (key == code or key.startswith(code + "-")), "存档编号失配 " + key)
+        require(sha(doc["sha256"]) and sha(doc["mdHash"]), "文档指纹错误 " + key)
+        require(doc["type"] in {"pdf", "html", "md", "txt"}, "原件类型错误 " + key)
+        pdf = doc["type"] == "pdf"
+        require(doc["state"] in ("part", "pdf" if pdf else "text"), "归档范围错误 " + key)
+        require(type(doc["review"]) is bool and all(type(doc[f]) is int for f in ("chars", "units", "ocr", "thin"))
+                and doc["chars"] > 0 and doc["units"] > 0 and
+                all(0 <= doc[f] <= (doc["units"] if pdf else 0) for f in ("ocr", "thin")),
+                "页段或识别计数错误 " + key)
+        if "origin" in doc:
+            check_url(doc["origin"])
+    return m
+
+
 def build(target=None, source=SOURCE):
     data = compile_catalog(source)
     if source == SOURCE:
         data["news"] = compile_news(SOURCE.with_name("news.json"),
                                     {r["id"] for r in data["records"]},
                                     {s["id"] for s in data["sections"]})
+        all_ids = {r["id"] for r in data["records"] + data["news"]["issues"]}
+        data["archive"] = compile_archive(SOURCE.with_name("archive.json"), all_ids)
         entries, chapters = reading_pages.readings(data)
         data["readingIds"] = [item["code"] for item in entries]
     else:
@@ -296,6 +324,7 @@ if __name__ == "__main__":
         parser.error("请指定一个输出目录，或使用 --check")
     try:
         result = build(args.output)
+        result["documents"] = result.pop("archive")["docs"]
         news = result.pop("news", {})
         print("校验通过", " ".join(f"{key}={len(value)}" for key, value in {**result, **news}.items()))
     except (OSError, ValueError, TypeError) as error:

@@ -122,6 +122,20 @@ class CatalogTest(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         build.compile_news(dest, self.records, self.sections)
 
+    def test_public_receipts(self):
+        file = build.SOURCE.with_name("archive.json")
+        data = json.loads(file.read_text(encoding="utf-8"))
+        first = data["docs"][0]
+        codes = {first["id"]}
+        with tempfile.TemporaryDirectory() as tmp:
+            dst = Path(tmp) / "sample.json"
+            for delta in ({"parts": []}, {"url": "private"}, {"key": "../../file"},
+                          {"state": "verified"}, {"mdHash": "bad"}, {"units": 0},
+                          {"origin": "https://example.org/?token=hidden"}, {"ocr": -1}):
+                with self.subTest(delta=delta), self.assertRaises(ValueError):
+                    dst.write_text(json.dumps(dict(data, docs=[dict(first, **delta)])), encoding="utf-8")
+                    build.compile_archive(dst, codes)
+
     def test_static_build(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "public"
@@ -131,6 +145,9 @@ class CatalogTest(unittest.TestCase):
             payload = json.loads(js[len("window.CATALOG="):-2])
             news = payload.pop("news")
             self.assertEqual(len(news["issues"]), len({r["url"] for r in news["issues"]}))
+            archive = payload.pop("archive")
+            self.assertGreater(len(archive["docs"]), 0)
+            self.assertEqual(len(archive["hash"]), 64)
             ids = payload.pop("readingIds")
             self.assertEqual(self.data, payload)
             self.assertEqual(len(set(ids)), 83)

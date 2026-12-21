@@ -70,7 +70,14 @@ function main() {
   const numbers = index(sections, byId, '节号');
   const {sources,issues} = window.CATALOG.news;
   const feeds = index(sources, byId, '资讯源');
-  index(issues, byId, '刊期');
+  const issueIds = index(issues, byId, '刊期');
+  const receipts = window.CATALOG.archive.docs;
+  index(receipts, byKey, '文档编号');
+  for (const row of receipts) {
+    assert(ids.has(row.id) || issueIds.has(row.id), '未编目的存档 ' + row.id);
+    assert(!('parts' in row || 'text' in row || 'blocks' in row), '公开索引混入正文');
+    if (row.origin) https(row.origin);
+  }
   for (const row of [...sources,...issues]) {
     https(row.url);
     if (row.related) https(row.related);
@@ -146,7 +153,7 @@ function main() {
   }
   console.log('站点校验通过 · ' + [assets.size+' 个本地资源', ids.size+' 条资料', terms.size+' 个知识条目',
     numbers.size+' 节', pairs.size+' 处关联', window.TOPICS.length+' 个专题',
-    window.PATHS.length+' 条路线', count+' 处导读引用', feeds.size+' 个资讯源', issues.length+' 条资讯'].join(' · '));
+    window.PATHS.length+' 条路线', count+' 处导读引用', feeds.size+' 个资讯源', issues.length+' 条资讯', receipts.length+' 份文档状态'].join(' · '));
 }
 
 try { main(); } catch (error) {

@@ -5,7 +5,7 @@ const proseLink=(path,label)=>'<a class="ghost" href="reading/'+path+'">'+label+
 const group=(xs,k='id')=>new Map(xs.map(x=>[x[k],x]));
 const bookLinks=()=>reading.size?'<div class="buttons bookLinks">'+
  proseLink('index.html','读本目录')+proseLink('introduction.html','认识开源的基本原理与方法')+
- proseLink('shelf.html','榕下书架 · 18 种')+'</div>':'';
+ proseLink('shelf.html','榕下书架 · 18 种')+hit('archive','全文库与补件','ghost')+'</div>':'';
 const methodLink=n=>proseLink('method-'+String(n).padStart(2,'0')+'.html','第 '+n+' 章 · 基本原理与方法');
 const R=group(records), I=group(items,'key'), S=group(sections), P=group(policies), T=group(TOPICS), A=group(PATHS);
 const distinct=xs=>Array.from(new Set(xs)), chapters=distinct(sections.map(x=>x.chapter)), parts=distinct(sections.map(x=>x.part));
@@ -103,7 +103,7 @@ function sky(){
   set(pref.matches);$('#motion').onclick=()=>set(!c.parentNode.classList.contains('still'));
 }
 function line(r,note='',tag=''){
-  return '<article class="ref"><div><div class="meta"><span class="code">'+r.id+'</span>'+h(r.kind)+'<i>·</i>'+h(r.year)+(tag?pill(tag):'')+pill(r.level)+'</div>'+
+  return '<article class="ref"><div><div class="meta"><span class="code">'+r.id+'</span>'+h(r.kind)+'<i>·</i>'+h(r.year)+(tag?pill(tag):'')+pill(r.level)+pill(fileLabel[fileState(r.id)])+'</div>'+
    hit('record/'+r.id,h(r.title),'refTitle')+'<p>'+h(r.author)+'</p>'+(note?'<p class="note">'+h(note)+'</p>':'')+'</div><div class="tools">'+pinned(r.id)+ext(r.url,'原址','external')+'</div></article>';
 }
 const list=xs=>'<div class="list">'+join(xs,x=>line(x))+'</div>';
@@ -137,7 +137,7 @@ function sourceBadge(s){
 function newsTabs(active){
  return '<div class="newsTabs">'+hit('news','刊期与动态 <small>'+issues.length+'</small>',active==='news'?'active':'')+
   hit('sources','资讯源 <small>'+sources.length+'</small>',active==='sources'?'active':'')+
-  hit('news','历史归档',active==='history'?'active':'',{status:'历史归档'})+'</div>';
+  hit('news','历史归档',active==='history'?'active':'',{status:'历史归档'})+hit('archive','全文库与补件','',{cat:'资讯'})+'</div>';
 }
 function newsSearch(q,label){
  return '<form class="search" role="search">'+icon('search',21)+'<input aria-label="'+label+'" placeholder="'+label+'" type="search" maxlength="160" name="q" value="'+h(q)+'"><button class="btn">搜索</button></form>';
@@ -217,15 +217,15 @@ function displayDate(r){
 function issueRow(r){
  const s=feeds.get(r.source);
  return '<article class="issueRow"><div class="issueDate">'+h(r.period)+'<small>'+displayDate(r)+'</small></div><div>'+
-  '<div class="meta">'+seriesLink(s)+pill(newsLabels[r.level])+(s.status==='历史归档'?sourceBadge(s):'')+'</div>'+
+  '<div class="meta">'+seriesLink(s)+pill(fileLabel[fileState(r.id)])+(s.status==='历史归档'?sourceBadge(s):'')+'</div>'+
   issueLink(r)+(r.note?'<p>'+h(r.note)+'</p>':'')+'</div>'+
   (r.level==='目录'?hit('issue/'+r.id,'查目录','external'):ext(r.url,r.level==='转载'?'看转载':r.level==='发布页'?'发布页':r.level==='公告'?'看公告':r.url.endsWith('.pdf')?'读 PDF':'原文','external'))+'</article>';
 }
 function issuePage(r){
  const s=feeds.get(r.source),rows=filesFor(s.id).sort(byIssue),i=rows.indexOf(r);
  const primary=r.level==='目录'?'目录所列链接':r.level==='转载'?'查阅转载':r.level==='发布页'?'原发布页':r.url.endsWith('.pdf')?'阅读原刊 PDF':'阅读原文';
- currentDoc=(r.level==='目录'?'【仅核目录】':'')+s.publisher+'，'+r.title+'，'+r.period+'。 '+r.url;
- const notice=r.level==='目录'?'只核到目录或题名，单期链接和正文仍待核对。可从来源入口按题名、年月回查。':
+ currentDoc=(r.level==='目录'&&isNeed(r.id)?'【仅核目录】':'')+s.publisher+'，'+r.title+'，'+r.period+'。 '+r.url;
+ const notice=r.level==='目录'&&isNeed(r.id)?'只核到目录或题名，单期链接和正文仍待核对。可从来源入口按题名、年月回查。':
   r.level==='转载'?'转载页可以追溯线索。引用其中的政策或数据，请核对原发布方。':
   s.status==='历史归档'?'本期按史料编目。技术状态、规则和机构名称反映当时的情况。':'';
  return wrap(bread([['news','开源资讯'],['news?source='+s.id,h(s.name)]],r.id)+
@@ -234,12 +234,167 @@ function issuePage(r){
   button('citation',icon('copy',16)+'复制出处')+'</div>'+
   (notice?'<p class="newsHint">'+h(notice)+'</p>':'')+
   (r.record?panel('本期文章',hit('record/'+r.record,r.record+'　'+h(R.get(r.record).title)+' '+arrow,'more')):'')+
-  '<dl class="facts">'+dt('主办或编发',s.publisher)+dt('期次或报道期',r.period)+dt('日期说明',displayDate(r))+
-  dt('收录依据',newsLabels[r.level]+' · '+s.status)+dt('整理时点',s.checked)+'</dl>'+
+  archiveInfo(r)+'<dl class="facts">'+dt('主办或编发',s.publisher)+dt('期次或报道期',r.period)+dt('日期说明',displayDate(r))+
+  dt('初编依据',newsLabels[r.level]+' · '+s.status)+dt('整理时点',s.checked)+'</dl>'+
   panel('收录范围与来源','<p>'+h(s.coverage)+'</p><div class="sourceTools">'+seriesLink(s)+sourceLinks(s)+'</div>')+
   block('关联读本章节',tags(issueSections(r),sk))+
   '<div class="buttons">'+(i+1<rows.length?hit('issue/'+rows[i+1].id,'前一条','ghost'):'')+
   (i?hit('issue/'+rows[i-1].id,'后一条','ghost'):'')+hit('news','浏览本刊','ghost',{source:s.id})+propose('更正资料',r.id+'　'+r.title,'更正或补充','more')+'</div>','reading');
+}
+
+// Public receipts contain no article text. Full text is loaded from a local, version-pinned file.
+const {archive}=window.CATALOG;
+const archiveById=new Map();
+for(const d of archive.docs){
+ if(!archiveById.has(d.id))archiveById.set(d.id,[]);
+ archiveById.get(d.id).push(d);
+}
+const receipts=id=>archiveById.get(id)||[];
+const fileState=id=>['pdf','text','part'].find(v=>receipts(id).some(x=>x.state===v))||'missing';
+const fileLabel={pdf:'已存 PDF 与 Markdown',text:'已存正文',part:'仅有部分材料',missing:'未取得正文'};
+const isNeed=id=>['missing','part'].includes(fileState(id));
+const filePriority=id=>id.startsWith('ccf-')?0:/^L59[6-9]$/.test(id)?1:id.startsWith('brief-')?2:
+ ['L409','L410','L411','L412'].includes(id)?3:['L560','L566','L592','L501','L168'].includes(id)?4:5;
+const specialNeed={L28:'调查报告原件及方法，已存发布方解读',L566:'本案裁判文书或原编目案例全文，已有裁判要旨第 94、95 项',
+ L592:'带日期的公开进度页或脱敏导出，不含个人资料',L560:'国科大原报道或原始发布页副本',L501:'UNDP 原版指南及术语表',
+ L607:'所列版次或引用章节，已有三个英文选章',L101:'原提案、审查与合并记录',L102:'原提案、审查及修改过程'};
+function materialNeeded(r){
+ if(!isNeed(r.id))return '';
+ if(specialNeed[r.id])return specialNeed[r.id];
+ if(r.source==='ccf')return '本期整刊 PDF 或完整电子刊';
+ if(r.source==='brief')return '本期首发原文或原始推送，现存转载';
+ if(r.kind==='作者文章')return '作者原稿、原网页存档或有效链接';
+ if(r.kind==='推荐性国家标准')return '对应版次的标准正文及附录';
+ if(r.kind==='书架读物')return '可供查阅的版本或引用章节，注明版次、页码';
+ if(r.doi)return '正式版 PDF 或作者存档稿，注明版本';
+ if(fileState(r.id)==='part')return '完整原文或记录，核对节选及附件';
+ if(r.family==='政策与法规')return '正式文件及所引附件，注明发布日和版本';
+ if(r.family==='原始材料')return '一手记录、完整网页或公开项目存档';
+ return '原文、可查阅的电子版或有效正文链接';
+}
+const archives=[...issues,...records].map(r=>{
+ const id=r.id,news=bulletins.has(id),docs=receipts(id);
+ return {id,title:r.title,url:r.url,category:news?'资讯':r.family,source:news?r.source:'',
+  by:news?feeds.get(r.source).name:r.author,locator:news?r.period:r.locator,doi:r.doi||'',
+  sections:news?issueSections(r):r.sections,status:fileLabel[fileState(id)],need:materialNeeded(r),documents:docs};
+}).sort((a,b)=>Number(!!b.need)-Number(!!a.need)||(a.need?filePriority(a.id)-filePriority(b.id):0)||
+ (a.need&&filePriority(a.id)===5?b.sections.length-a.sections.length:0)||a.id.localeCompare(b.id,'en',{numeric:true}));
+const archiveRoute=id=>(bulletins.has(id)?'issue/':'record/')+id;
+const sourceCount=archive.docs.filter(d=>d.type==='pdf').length;
+const fileSummary=d=>h(d.key)+'　'+(d.type==='pdf'?d.units+' 页 PDF':d.units.toLocaleString('zh-CN')+' 个正文段')+
+ (d.ocr?' · OCR '+d.ocr+' 页':'')+(d.thin?' · 少文字 '+d.thin+' 页':'')+(d.review?' · 重点核字':'');
+function archiveInfo(r){
+ const docs=receipts(r.id),need=materialNeeded(r),state=fileState(r.id);
+ return '<section class="arcInfo"><div class="meta">'+pill(fileLabel[state])+'资料归档　'+h(archive.date)+'</div>'+
+ (need?'<p>待补　'+h(need)+'</p>':'')+
+ (docs.length?'<details><summary>'+docs.length+' 份文档 · 查看页段与版本</summary>'+
+ join(docs,d=>'<div class="arcDetail">'+fileSummary(d)+(d.origin?'　'+ext(d.origin,'取文原址','more'):'')+
+ '<small>原件 SHA-256　'+h(d.sha256)+'</small><small>Markdown SHA-256　'+h(d.mdHash)+'</small></div>')+
+ '</details><p>已存内容供编写组查阅。引用前须核对版本、原句及上下文。</p>':'')+
+ '<div class="sourceTools">'+hit('archive','在全文库查看 '+arrow,'more',{q:r.id})+
+ (need?hit('archive','查看补件清单','more',{view:'need'}):'')+'</div></section>';
+}
+function archiveLine(r){
+ const d=r.documents,tot=d.reduce((n,x)=>n+x.units,0);
+ const saved=d.length?d.length+' 份 · '+tot.toLocaleString('zh-CN')+(d[0].type==='pdf'?' 页':' 段'):'';
+ const caution=d.some(x=>x.review||x.ocr);
+ return '<article class="arcRow"><div class="arcMark '+(r.need?'want':'found')+'"><strong>'+h(r.id)+'</strong>'+
+ '<span>'+h(r.status)+'</span><small>'+h(saved)+(caution?' · 核字':'')+'</small></div><div>'+
+ hit(archiveRoute(r.id),h(r.title),'refTitle')+'<p>'+h([r.by,r.locator].filter(Boolean).join(' · '))+'</p>'+
+ (r.need?'<p class="arcNeed">待补　'+h(r.need)+'</p>':'')+
+ '<div class="sourceTools">'+ext(r.url,'原始出处','more')+
+ (d.length===1&&d[0].origin?ext(d[0].origin,d[0].type==='pdf'?'PDF 来源':'取文来源','more'):'')+
+ (r.sections.length?'<small>关联 '+h(r.sections.slice(0,5).join('、'))+(r.sections.length>5?' 等 '+r.sections.length+' 节':'')+'</small>':'')+
+ '</div></div></article>';
+}
+let localDocs=null;
+const localBox=()=>'<details class="localBox"'+(localDocs?' open':'')+'><summary>编写组 · 在本机检索全文'+(localDocs?'　已载入 '+localDocs.length+' 份文档':'')+'</summary>'+
+ '<p>选择内部全文包中的 COSP.jsonl。文件只在此页内存中读取，查词不进入网址。刷新页面或清除即可移除。</p>'+
+ '<div class="localTools"><input id="arcFile" type="file" accept=".jsonl" aria-label="选择本地 COSP.jsonl">'+button('arcClear','清除','bare')+'</div>'+
+ '<p id="arcMsg" role="status"></p><form id="arcQuery"><input type="search" autocomplete="off" maxlength="160" aria-label="本地正文检索" placeholder="输入原文词句或编号和页段">'+
+ '<button class="btn">查正文</button></form><div id="arcHits"></div></details>';
+const localNorm=t=>t.toLowerCase().replace(/\s+/gu,'');
+function localMatches(q,docs){
+ const word=localNorm(q),hits=[];
+ if(!word)return hits;
+ for(const d of docs){
+  for(const [loc,t,how] of d.parts){
+   const ref=d.key+'#'+loc;
+   const pos=t.toLowerCase().indexOf(q.toLowerCase());
+   if(pos<0&&localNorm(ref)!==word&&!localNorm(t).includes(word))continue;
+   const start=Math.max(0,pos-52),end=start+Math.max(168,q.length+84);
+   const label=(d.state==='part'?' · 部分材料':'')+(how==='ocr'||d.review?' · 回原件核字':'');
+   hits.push('<article class="locHit"><strong>'+h(ref+label)+'</strong> '+hit(archiveRoute(d.id),h(d.title),'more')+
+    '<p>'+h((start?'…':'')+t.slice(start,end)+(end<t.length?'…':''))+'</p>'+
+    '<details><summary>核对页段及版本</summary><p>'+h(t)+'</p><small>'+h(d.scope)+'　SHA-256　'+h(d.sha256)+'</small></details></article>');
+   if(hits.length===40)return hits;
+  }
+ }
+ return hits;
+}
+async function readPrivate(file){
+ if(file.size>128*1024*1024)throw new Error('索引过大，请核对文件版本。');
+ const bytes=await file.arrayBuffer();
+ const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+ if(hash!==archive.hash)throw new Error('版本与本页不匹配。可用同包的离线 index.html 检索。');
+ return new TextDecoder('utf-8',{fatal:true}).decode(bytes).trim().split('\n').map(line=>JSON.parse(line));
+}
+let readSerial=0;
+function bindLocal(){
+ const input=$('#arcFile'),form=$('#arcQuery'),msg=$('#arcMsg'),out=$('#arcHits');
+ function clearLocal(){readSerial++;localDocs=null;input.value='';form.reset();out.innerHTML='';msg.textContent='已清除本机索引。';$('.localBox summary').textContent='编写组 · 在本机检索全文'}
+ $('#arcClear').onclick=clearLocal;
+ input.onchange=async()=>{
+  const file=input.files[0];if(!file)return;
+  const serial=++readSerial;
+  localDocs=null;out.innerHTML='';msg.textContent='正在核对索引版本…';
+  try{
+   const docs=await readPrivate(file);
+   if(serial!==readSerial)return;
+   localDocs=docs;msg.textContent='已校验 '+docs.length+' 份文档。试搜“技术监督委员会”或“L513#B0014”。';
+   $('.localBox summary').textContent='编写组 · 在本机检索全文　已载入 '+docs.length+' 份文档';
+  }catch(err){if(serial===readSerial)msg.textContent=err.message}
+ };
+ form.onsubmit=e=>{
+  e.preventDefault();out.innerHTML='';
+  if(!localDocs){msg.textContent='请先选择本地索引。';return}
+  const q=form.querySelector('input').value.trim();
+  if(!q){msg.textContent='请输入正文关键词或页段编号。';return}
+  const found=localMatches(q,localDocs);
+  msg.textContent=found.length===40?'显示前 40 个匹配页段，缩小关键词或使用离线包浏览全部。':'匹配 '+found.length+' 个页段。引用前请核对原件。';
+  out.innerHTML=found.join('');
+ };
+}
+function archivePage(){
+ const v=k=>params.get(k)||'', q=v('q').trim(), words=q.split(/\s+/).map(fmt).filter(Boolean);
+ const view=v('view'), filters={'':'全部',need:'待补件',priority:'优先补件',missing:'缺正文',part:'部分材料',pdf:'有 PDF',text:'网页与文本',review:'重点核字'};
+ const matches=(r,k)=>k==='priority'?r.need&&filePriority(r.id)<5:k==='need'?!!r.need:k==='review'?r.documents.some(d=>d.review||d.ocr):
+  k==='pdf'?r.documents.some(d=>d.type==='pdf'):!k||fileState(r.id)===k;
+ const exact=archives.find(r=>fmt(r.id)===fmt(q));
+ const pool=archives.filter(r=>(!v('src')||v('src')===r.source)&&(!v('cat')||v('cat')===r.category)&&
+  (!v('ch')||r.sections.some(s=>s.split('.')[0]===v('ch')))&&
+  (exact?r.id===exact.id:words.every(w=>(bag.get(r.id)||issueIndex.get(r.id)||'').includes(w)||fmt(r.need).includes(w)||r.documents.some(d=>fmt(d.key).includes(w)))));
+ current=pool.filter(r=>matches(r,view));
+ const size=15,m=Math.ceil(current.length/size),n=Math.max(1,Math.min(m,parseInt(v('page'))||1));
+ const change=(o,label,cls='')=>hit('archive',label,cls,{...Object.fromEntries(params),page:'',...o});
+ const count=k=>pool.filter(r=>matches(r,k)).length;
+ const tabs='<div class="arcTabs">'+join(Object.keys(filters),k=>change({view:k},filters[k]+' <small>'+count(k)+'</small>',view===k?'chosen':''))+'</div>';
+ const select='<div class="selects">'+pick('cat','全部类别',['资讯',...families],v('cat'))+
+  pick('src','全部资讯源',sources.map(s=>s.id),v('src'),id=>feeds.get(id).name)+
+  pick('ch','全部章节',chapters,v('ch'),c=>'第 '+c+' 章')+hit('archive','重置','more')+'</div>';
+ const stats=[[archives.length,'条编目',''],[archive.docs.length,'份 Markdown',''],[sourceCount,'份 PDF 原件','pdf'],[archives.filter(r=>r.need).length,'条待补','need']];
+ const intro='<div class="arcHero"><div class="overline">OPEN SOURCE ATLAS　/　'+h(archive.date)+'</div><h1>全文库与补件</h1>'+
+  '<p>从书目或刊期追到原件。公开目录展示来源和保存进度，编写组可在本机检索正文。</p>'+
+  '<div class="arcStats">'+join(stats,([val,t,k])=>hit('archive','<b>'+val.toLocaleString('zh-CN')+'</b>'+t,'',{view:k}))+'</div></div>';
+ const pager=m>1?'<div class="pager">'+(n>1?change({page:n-1},'上一页'):'')+
+  join(distinct([1,n-1,n,n+1,m]).filter(i=>i>0&&i<=m).sort((a,b)=>a-b),i=>change({page:i},i,i===n?'chosen':''))+
+  (n<m?change({page:n+1},'下一页'):'')+'</div>':'';
+ const note=['need','priority','part','missing'].includes(view)?'按优先级和关联小节数排列。请提供原件、可用的原文链接或获准查阅的副本，并注明编号。受限材料请交编写组，勿公开上传。':
+  '一个编号可对应多份分册。部分材料与 PDF 原件可能重叠。保存状态与事实核验分开，检索命中不代表案例已通过核查。';
+ return wrap(bread([['library','资料库']],'全文库')+intro+localBox()+newsSearch(q,'按编号、标题、机构、作者或 DOI 搜目录')+tabs+select+
+  '<p class="newsHint">'+note+'</p><div class="results"><strong>'+current.length+' 条记录</strong>'+
+  (current.length?button('export',icon('download',16)+' 导出当前清单 JSON','bare'):'')+'</div>'+
+  (current.length?join(current.slice((n-1)*size,n*size),archiveLine):'<p class="newsHint">此条件下没有记录。'+hit('archive','查看全部','more')+'</p>')+pager,'reading');
 }
 
 function library(){
@@ -333,7 +488,7 @@ function recordPage(r){
  return wrap(bread([['library','资料库']],r.id)+plain(r.title,[r.author,r.year,r.kind].join('　·　'),r.id+'   /   '+r.family+(p?'   /   '+p.key:''))+
  '<div class="buttons">'+ext(r.url,'查看来源','btn')+button('citation',icon('copy',16)+'复制题录')+pinned(r.id)+join(r.evidenceLinks,z=>ext(z.url,h(z.label),'more'))+'</div>'+
  join(issues.filter(z=>z.record===r.id),z=>panel('收录本篇的原刊',issueLink(z)))+
- '<dl class="facts">'+dt('查阅层次',r.level+(r.level.startsWith('题录')?'　请先核对原文，再引用研究结论。':''))+dt('原件定位',r.locator)+dt('查阅方向',r.scope)+dt('使用边界',r.limit)+dt('DOI',r.doi)+dt('目录记录日期',r.accessed)+'</dl>'+
+ archiveInfo(r)+'<dl class="facts">'+dt('初编查阅层次',r.level+(r.level.startsWith('题录')?'　请先核对原文，再引用研究结论。':''))+dt('原件定位',r.locator)+dt('查阅方向',r.scope)+dt('使用边界',r.limit)+dt('DOI',r.doi)+dt('目录记录日期',r.accessed)+'</dl>'+
  (p?panel(p.key+' · '+p.type,'<dl class="facts">'+dt('版本与时期',p.period)+dt('查找位置',p.match)+dt('适用范围',p.scope)+dt('复核提示',p.review)+'</dl><p class="caption">引用前请到发布机关确认现行文本和适用日期。</p>'):'')+
  (used.length?block('如何使用这条资料',join(used,y=>'<div class="relatedRow">'+ik(y.item)+'<span>'+h([y.classicRole,y.directRole].filter(Boolean).join(' · ')||y.role)+'</span></div>')):'')+
  block('相关章节',tags(r.sections,sk))+(mentions.length?block('专题与选材路径',join(mentions,y=>hit((y.parts?'topic/':'path/')+y.id,h(y.title)+next,'chapter'))):'')+
@@ -388,6 +543,7 @@ function about(){
  return wrap(plain('收录说明','开源知识库面向所有想了解、讲解和研究开源的人。','ABOUT THE ATLAS')+
  panel('资料从哪里来','<p>本版以 2026 年 12 月 21 日《开源通识读本》五篇十六章三条线索合订本为依据，收录研究与论述、项目原件、法律政策与标准。读本、百科、课程、专题报告和《开源游学记》可共用题录与编号。五条选材路径供创作者使用。</p>')+
  panel('知识条目与配读','<p>本版包含 '+join(types,t=>items.filter(y=>y.typ===t).length+' 个'+t+'、').slice(0,-1)+'。这是增订资源库的口径，仓库中的历次编写工作本另行留存。每个条目至少对应五条经典研究。直接配读回答具体问题，可以与经典研究交叉。一个条目与一份资料只计一次关联。</p><p>首页星系为主题索引示意。知识图谱中的连接由共读资料计算，不代表因果或评价排名。</p>')+
+ panel('全文归档与原件核查','<p>原件与 Markdown 分开保存。可按资料号、来源、章节和补件状态筛选。内部索引只在本机读取。案例和现场须先核对库内原文、版本与页段。</p>'+hit('archive','全文库与补件 '+arrow,'more'))+
  panel('资讯与历史资料','<p>资讯按来源和刊期单列。原刊、发布页、转载与只核到目录的记录分开标注。历史归档用于考察当时的讨论。可按年份、刊型、语言与查阅层次检索。</p>'+newsSwitch())+
  panel('使用前先查原件','<p>查阅层次沿用入库记录。题录导读、摘要、节选和原文的证据范围不同。本站提供检索线索和出处，未逐一重审全文。引用政策请复核发布机构、修订和实施日期。原作权利与使用条件以来源为准。</p>')+
  panel('公开参与','<p>检索在浏览器中完成，书架保存在本机。贡献资料时请勿提交私人信息和受限全文。建议由维护者审阅，再通过 GitHub 更新。发现失效链接或不同解释，欢迎留下可核查的记录。</p><div class="buttons">'+hit('join','参与共建','btn')+ext(base+'/tree/main/research/library','数据与修订说明','ghost')+'</div>'),'reading');
@@ -414,6 +570,7 @@ function render(){
  switch(view){
   case '':page=home();break;
   case 'library':page=library();break;
+  case 'archive':page=archivePage();active='library';break;
   case 'news':page=newsPage();break;
   case 'sources':page=newsPage(true);active='news';break;
   case 'issue':page=v&&issuePage(v);active='news';break;
@@ -433,11 +590,12 @@ function render(){
  document.title=(view?($('#main h1')?.textContent||'探索')+' · ':'')+'开源知识库 · Open Source Atlas';
  if(!view)sky();
  if(view==='map')drawItems();
+ if(view==='archive')bindLocal();else readSerial++;
  if($('#draft'))$('#draft').oninput=()=>{$('#preview').innerHTML=''};
  const searchBar=$('.search');if(searchBar)searchBar.onsubmit=e=>{
    e.preventDefault();
    const q=new FormData(e.target).get('q').trim();
-   if(view==='news'||view==='sources')go(view,{...Object.fromEntries(params),page:'',q});
+   if(view==='news'||view==='sources'||view==='archive')go(view,{...Object.fromEntries(params),page:'',q});
    else go('library',{...Object.fromEntries(params),saved:'',page:'',sec:'',q});
  };
  if(restore)scrollTo(0,pos.get(hash)||0);else scrollTo(0,0);
@@ -463,7 +621,10 @@ document.addEventListener('click',e=>{
 document.addEventListener('change',e=>{
  if(e.target.matches('.selects select')){
   if(tabKey==='map')drawItems();
-  else if(tabKey==='news'||tabKey==='sources'){
+  else if(tabKey==='archive'){
+   const field=e.target.name;
+   go('archive',{...Object.fromEntries(params),page:'',...(field==='cat'?{src:''}:field==='src'&&e.target.value?{cat:'资讯'}:{}),[field]:e.target.value});
+  }else if(tabKey==='news'||tabKey==='sources'){
    const field=e.target.name;
    go(tabKey,{...Object.fromEntries(params),page:'',...(field==='source'?{year:'',status:'',lang:'',cadence:'',sec:'',level:''}:{}),[field]:e.target.value});
   }else go('library',{...Object.fromEntries(params),page:'',sec:e.target.name==='ch'?'':params.get('sec'),[e.target.name]:e.target.value});

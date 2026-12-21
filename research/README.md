@@ -1,5 +1,11 @@
 # 研究工作区
 
+## 案例与现场先入库
+
+[全文库与补件](https://will-ww.github.io/COSP-Book/#/archive)　·　[优先查找](https://will-ww.github.io/COSP-Book/#/archive?view=priority)　·　[全部待补](https://will-ww.github.io/COSP-Book/#/archive?view=need)
+
+后续写作只用[库内原件和可复查的页段](library/fulltext/README.md)。S 记录写明文档编号、版本和定位，E 记录区分直接观察、解释和适用边界。每段事实回查原件后再入稿。题录、导读、检索摘要和 AI 输出只作线索。不得自行编造或生成案例、现场和引语。证据不足的细节留待补证，旧稿在复审时同样处理。
+
 [能力建设跨章线索](capacity-building.md) · [613 条资料总库](library/README.md) · [307 条编校选目](literature/README.md) · [榕下书架与跨学科配读](library/network.md) · [导论三组证据 E23—E25](catalog.md#e23)
 
 [57 节取材表](../book/current/data/sections.csv) · [原件与论断记录](catalog.md) · [开源创新的政治经济学](political-economy.md) · [章节工作页](../book/chapters/README.md)

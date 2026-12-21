@@ -19,6 +19,6 @@
 - 章稿沿用 `book/chapters/NN/manuscript.md`，保留页码锚点与编号。7.3 与 8.1 共讲 T41，只计一次。12.3 主讲能力建设，13.3 主讲开源运营。书架和资料共用 L 编号。改稿后按[网站说明](site/README.md)构建并检查网页，勿修改旧版 `research/library/reading/` 作为现行正文。
 - 按 [研究规范](research/README.md)追溯原件、观察范围和反证。公开仓库只放可公开的内容，内部稿件、签字、受限资料和印样在仓外流转。
 - 修改 `book/current/data/` 下的 JSON 或 `research/` 的来源、证据原始记录后，执行 `python tools/baseline.py` 与 `python tools/baseline.py --check`。文献变更另运行 <code>python research/literature/catalog.py</code> 及其 <code>--check</code> 检查。单章预览用 `python tools/baseline.py --chapter 5`。另运行 `python book/print-baseline/check.py` 核查历史版式。正文写入各章的 manuscript.md，勿直接在生成的 README 或空白取材表上提交正文。
-- 用有时代感、认知冲突和现实意义的真实案例解释难点。原稿已有的教学设例须明示。不得虚构经历、对白或以事件串讲全章。压缩操作细节，保留影响判断的技术事实。暂去案例和提示，检查正文能否独立讲清知识。
+- 用有时代感、认知冲突和现实意义的真实案例解释难点。新增及修订的案例、现场和引语只取自[资源库可核对的原件](research/library/fulltext/README.md)。记录编号、版本、页段及对应 S、E 记录。不得编造、拼接或用 AI 生成经历、动作、对白和动机。缺证留在工作单，不写入正文。旧稿复审时逐项回查。压缩操作细节，保留影响判断的技术事实。暂去案例和提示，检查正文能否独立讲清知识。
 - 逐篇回读，核查原件、数据、授权和跨章一致性。AI 输出不能充当证据或真人审读意见。重要变更写入[修订记录](docs/editorial-history.md)。
 - v3.2 及更早版、历史印样和旧提示词供回查。PDF 和 Word 单独交付。
