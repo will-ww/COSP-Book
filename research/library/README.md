@@ -1,5 +1,9 @@
 # 开源知识库的公开数据
 
+[开源数据故事库](https://will-ww.github.io/COSP-Book/#/stories)　·　[五个主题及复核办法](stories/README.md)　·　[下载公开故事包](https://will-ww.github.io/COSP-Book/stories/COSP-Data-Stories.zip)
+
+按故事编号、统计期和原件定位复查。首期 100 则与原始资料分开计数，读本小节用于联读。
+
 [数据与指标库](https://will-ww.github.io/COSP-Book/#/topic/data)　·　[来源与核对规则](data/README.md)
 
 L614 至 L616 单独编为专题。全球报告、中国报告和 OpenDigger 是读本数据案例与数据故事的全部取材范围。三项先登记原始材料和版本，后续再由编写组选择章节。

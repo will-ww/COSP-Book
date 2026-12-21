@@ -159,6 +159,38 @@ class CatalogTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build.data_library.validate(altered, compiled["records"], compiled["archive"])
 
+    def test_public_stories(self):
+        import copy
+        import hashlib
+        from zipfile import ZipFile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            result = build.build(out)
+            stories = {s["id"]: s for s in result["stories"]}
+            self.assertEqual({s["topic"] for s in stories.values()}, set(build.story_library.TOPICS))
+            self.assertGreaterEqual(len({s["section"] for s in stories.values()}), 37)
+            with ZipFile(out / "stories" / "COSP-Data-Stories.zip") as archive:
+                self.assertIsNone(archive.testzip())
+                self.assertEqual(len(json.loads(archive.read("stories.json"))), len(stories))
+                for row in archive.read("SHA256SUMS.txt").decode().splitlines():
+                    sha, filename = row.split("  ")
+                    self.assertEqual(hashlib.sha256(archive.read(filename)).hexdigest(), sha)
+                for k, item in stories.items():
+                    md = archive.read(k + ".md").decode()
+                    self.assertIn(item["limit"], md)
+                    self.assertIn(item["calculation"], md)
+                    self.assertTrue(all(ref in md for ref in item["locators"]))
+        sample = {k: v for k, v in stories["DS88"].items() if k not in ("theme", "topic", "sectionTitle")}
+        for patch in ({"locators": ["L615#P0153"]}, {"sources": ["L613"]}, {"section": "99.5"},
+                      {"tables": ["G01"]}, {"notes": "test"}, {"title": "<b>title</b>"}):
+            with self.assertRaises(ValueError):
+                build.story_library.inspect_story({**sample, **patch}, result, build.HIDDEN)
+        changed = copy.deepcopy(stories)
+        changed["DS88"]["chart"]["rows"][0][1] = "125"
+        with self.assertRaises(ValueError):
+            build.story_library.audit(changed, result["datasets"])
+
     def test_static_build(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "public"
@@ -174,6 +206,7 @@ class CatalogTest(unittest.TestCase):
             archive = payload.pop("archive")
             self.assertGreater(len(archive["docs"]), 0)
             self.assertEqual(len(archive["hash"]), 64)
+            self.assertGreaterEqual(len(payload.pop("stories")), 100)
             ids = payload.pop("readingIds")
             self.assertEqual(self.data, payload)
             self.assertEqual(len(set(ids)), 83)

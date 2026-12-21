@@ -18,6 +18,8 @@
 
 ## 开源知识库 · Open Source Atlas
 
+[开源数据故事库](https://will-ww.github.io/COSP-Book/#/stories)　·　[100 则故事与原始出处](research/library/stories/README.md)　·　[互动复算](https://will-ww.github.io/COSP-Book/#/stories?show=lab)　·　[下载 Markdown、JSON 和 CSV](https://will-ww.github.io/COSP-Book/stories/COSP-Data-Stories.zip)
+
 [全文库与补件](https://will-ww.github.io/COSP-Book/#/archive)　·　[优先查找](https://will-ww.github.io/COSP-Book/#/archive?view=priority)　·　[全部待补](https://will-ww.github.io/COSP-Book/#/archive?view=need)　·　[归档与取证](research/library/fulltext/README.md)
 
 [开源资讯](https://will-ww.github.io/COSP-Book/#/news)　·　[资讯源列表](https://will-ww.github.io/COSP-Book/#/sources)　·　[开放原子《开源态势洞察》历期](https://will-ww.github.io/COSP-Book/#/news?source=oa)

@@ -5,7 +5,7 @@ const proseLink=(path,label)=>'<a class="ghost" href="reading/'+path+'">'+label+
 const group=(xs,k='id')=>new Map(xs.map(x=>[x[k],x]));
 const bookLinks=()=>reading.size?'<div class="buttons bookLinks">'+
  proseLink('index.html','读本目录')+proseLink('introduction.html','认识开源的基本原理与方法')+
- proseLink('shelf.html','榕下书架 · 18 种')+hit('topic/data','数据与指标库','ghost')+hit('archive','全文库与补件','ghost')+'</div>':'';
+ proseLink('shelf.html','榕下书架 · 18 种')+hit('stories','开源数据故事库','ghost')+hit('topic/data','数据与指标库','ghost')+hit('archive','全文库与补件','ghost')+'</div>':'';
 const methodLink=n=>proseLink('method-'+String(n).padStart(2,'0')+'.html','第 '+n+' 章 · 基本原理与方法');
 const R=group(records), I=group(items,'key'), S=group(sections), P=group(policies), T=group(TOPICS), A=group(PATHS);
 const distinct=xs=>Array.from(new Set(xs)), chapters=distinct(sections.map(x=>x.chapter)), parts=distinct(sections.map(x=>x.part));
@@ -60,7 +60,7 @@ const button=(id,label,cls='ghost')=>'<button type="button" class="'+cls+'" id="
 const memo=new Set();try{JSON.parse(localStorage.getItem('osa-list')||'[]').forEach(id=>{if(R.has(id))memo.add(id)})}catch{}
 const pinned=id=>'<button class="save '+(memo.has(id)?'on':'')+'" data-save="'+id+'" title="'+(memo.has(id)?'移出书架':'收入书架')+'" aria-label="'+(memo.has(id)?'移出书架':'收入书架')+'" aria-pressed="'+memo.has(id)+'">'+icon(memo.has(id)?'saved':'bookmark',19)+'</button>';
 const header=(active)=>{
-  let nav=[['','探索'],['library','资料库'],['news','资讯'],['map','知识图谱'],['topics','专题导读'],['join','参与共建']];
+  let nav=[['','探索'],['library','资料库'],['stories','数据故事'],['news','资讯'],['map','知识图谱'],['topics','专题导读'],['join','参与共建']];
   $('#bar').innerHTML='<div class="wrap navbar">'+hit('','<img src="mark.svg" alt="" width="41" height="41">开源知识库','brand')+
     '<nav id="nav">'+join(nav,([url,t])=>hit(url,t,url===active?'active':''))+'</nav><div class="actions"><a target="_blank" rel="noopener" aria-label="GitHub 仓库" class="gh" href="'+base+'">'+icon('github',22)+'</a>'+
     hit('propose',icon('plus')+'贡献资料','btn small')+'<button id="menu" aria-expanded="false" aria-label="导航" aria-controls="nav">'+icon('menu',24)+'</button></div></div>';
@@ -71,10 +71,10 @@ let current=[],recent=[],currentDoc='',params=new URLSearchParams(),tabKey='';
 const plain=(label,desc='',flag='OPEN SOURCE ATLAS')=>'<div class="intro"><div class="overline">'+h(flag)+'</div><h1>'+h(label)+'</h1>'+(desc?'<p>'+h(desc)+'</p>':'')+'</div>';
 const wrap=(body,cls='')=>'<div class="wrap inner '+cls+'">'+body+'</div>';
 const bread=(links,label)=>'<div class="bread">'+hit('','探索')+join(links,([dest,t])=>next+hit(dest,t))+next+h(label)+'</div>';
-const search=(value='')=>'<form role="search" class="search">'+icon('search',23)+'<input name="q" type="search" maxlength="160" autocapitalize="off" aria-label="搜索开源知识库" placeholder="搜索资料、资讯、概念、作者或 DOI" value="'+h(value)+'"><kbd>/</kbd><button class="btn">搜索</button></form>';
+const search=(value='')=>'<form role="search" class="search">'+icon('search',23)+'<input name="q" type="search" maxlength="160" autocapitalize="off" aria-label="搜索开源知识库" placeholder="搜索资料、数据故事、资讯或概念" value="'+h(value)+'"><kbd>/</kbd><button class="btn">搜索</button></form>';
 const day=n=>String(n+1).padStart(2,'0');
 const covers=TOPICS.map((x,j)=>'<a class="feature c'+j+'" href="#/topic/'+x.id+'"><div class="art">'+cover(j)+'</div><div class="fcat"><span>0'+(j+1)+'</span> '+['基金会治理','开源评价','创新能力','能力建设'][j]+'</div><h3>'+['谁能决定项目的<br>技术方向？','贡献榜上，谁的<br>工作看不见？','原团队离开后，<br>谁能接手？','谁能提出<br>下一个问题？'][j]+'</h3><div class="fend">'+new Set(x.parts.flatMap(p=>p.refs.map(y=>y.id))).size+' 条资料 '+arrow+'</div></a>');
-const shelf=()=>dataEntry()+'<div class="features">'+covers.join('')+'</div>';
+const shelf=()=>StoryDesk.entry()+dataEntry()+'<div class="features">'+covers.join('')+'</div>';
 const paths=()=>'<div class="paths">'+join(PATHS,x=>hit('path/'+x.id,icon(x.id,26)+'<strong>'+x.name+'</strong><span>'+x.title+'</span>'+arrow))+'</div>';
 function home(){
   const pins=[['C39',16,42,'#57d7ff'],['C51',48,15,'#ab94ff'],['C57',80,27,'#46caff'],['C58',67,70,'#d195fe'],['C60',29,82,'#69ecd5']];
@@ -412,7 +412,7 @@ function library(){
  const select='<div class="selects">'+pick('kind','全部类型',distinct(records.map(x=>x.kind)),v('kind'))+pick('ch','全部章节',chapters,v('ch'),k=>'第 '+k+' 章')+
  pick('level','查阅层次',distinct(records.map(x=>x.level)),v('level'))+pick('sort','默认排序',['year'],v('sort'),()=>'年份从新到旧')+hit('library','重置','more')+'</div>';
  const focus=!v('saved')&&(relevant.length||sc.length)?'<div class="matches"><b>相关知识与章节</b>'+tags(relevant.slice(0,8).map(x=>x.key),ik)+tags(sc.slice(0,3).map(x=>x.id),sk)+'</div>':'';
- return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+newsMatches(q,tokens)+dataRelated(q)+f+select+
+ return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+StoryDesk.refs('q',q)+newsMatches(q,tokens)+dataRelated(q)+f+select+
  (v('sec')?change({sec:''},'第 '+h(v('sec'))+' 节 ×'):'')+focus+
  '<div class="results"><strong>'+current.length+' 条结果</strong>'+(v('saved')?'<span>书架只保存在当前浏览器</span>':'')+(current.length?button('export',icon('download',16)+' 导出 JSON','bare'):'')+'</div>'+
  (current.length?list(current.slice((n-1)*12,n*12)):empty(v('saved')&&!memo.size?'点击资料右侧的书签图标，把想读的资料收到书架。':undefined))+
@@ -475,6 +475,7 @@ function sectionPage(x){
  tags([...x.groups,...x.extended],ik)+
  '<div class="buttons">'+methodLink(x.chapter)+(reading.has(x.id)?proseLink(x.id+'.html','阅读本节综合论述'):'')+
  (x.id==='8.1'?proseLink('T41.html','与 7.3 合讲 · 信息不对称与信号传递'):'')+hit('library','筛选本节 '+all.length+' 条资料','btn',{sec:x.id})+propose('补充证据','第 '+x.id+' 节','补充本节资料')+'</div>'+
+ StoryDesk.refs('sec',x.id)+
  (sectionFeeds.length?block('相关资讯源',tags(sectionFeeds,s=>hit('news',h(s.name),'tag',{source:s.id,sec:x.id})),hit('news','按刊期查找 '+arrow,'more',{sec:x.id})):'')+
  (leading.length?block('优先查阅',list(leading.map(id=>R.get(id)))):'')+
  (rest.length?block('相关研究与材料',list(rest)):'')+
@@ -509,7 +510,7 @@ function dataPage(){
  const top=bread([['topics','专题导读']],'数据与指标库')+
   '<header class="dzHeader"><div><div class="overline">OPEN SOURCE ATLAS　/　DATA</div><h1>数据与指标库</h1>'+
   '<p>读本的数据案例和数据故事只从这三项来源取证。先查版本、统计期与口径，再回到原表核数。</p></div>'+
-  '<aside><small>归档于 '+h(DR.date)+'</small>'+hit('archive','在本机检索全文 '+arrow,'ghost')+'</aside></header>'+
+  '<aside><small>归档于 '+h(DR.date)+'</small>'+hit('stories','读数据故事 '+arrow,'ghost')+hit('archive','在本机检索全文 '+arrow,'ghost')+'</aside></header>'+
   '<div class="dzTabs" aria-label="专题栏目">'+join(datatabs,([k,text])=>datago(k,text,k===tab?'chosen':''))+'</div>';
  const body=tab==='metrics'?metricsView():tab==='monthly'?monthlyView():tab==='models'?modelsView():tab==='verify'?verifyView():sourcesView();
  return wrap(top+body+'<div class="dzFoot">定位码中的 P 表示从封面起算的 PDF 物理页，B 表示归档段落。图表和估算请回查存档原件。'+
@@ -650,7 +651,7 @@ function recordPage(r){
  archiveInfo(r)+'<dl class="facts">'+dt('初编查阅层次',r.level+(r.level.startsWith('题录')?'　请先核对原文，再引用研究结论。':''))+dt('原件定位',r.locator)+dt('查阅方向',r.scope)+dt('使用边界',r.limit)+dt('DOI',r.doi)+dt('目录记录日期',r.accessed)+'</dl>'+
  (p?panel(p.key+' · '+p.type,'<dl class="facts">'+dt('版本与时期',p.period)+dt('查找位置',p.match)+dt('适用范围',p.scope)+dt('复核提示',p.review)+'</dl><p class="caption">引用前请到发布机关确认现行文本和适用日期。</p>'):'')+
  (used.length?block('如何使用这条资料',join(used,y=>'<div class="relatedRow">'+ik(y.item)+'<span>'+h([y.classicRole,y.directRole].filter(Boolean).join(' · ')||y.role)+'</span></div>')):'')+
- (r.topic==='data'?dataEntry():'')+(r.sections.length?block('相关章节',tags(r.sections,sk)):'')+(mentions.length?block('专题与选材路径',join(mentions,y=>hit((y.parts?'topic/':'path/')+y.id,h(y.title)+next,'chapter'))):'')+
+ (r.topic==='data'?StoryDesk.refs('src',r.id)+dataEntry():'')+(r.sections.length?block('相关章节',tags(r.sections,sk)):'')+(mentions.length?block('专题与选材路径',join(mentions,y=>hit((y.parts?'topic/':'path/')+y.id,h(y.title)+next,'chapter'))):'')+
  panel('参与维护','<p>修订本条可能影响 '+used.length+' 个知识条目和 '+r.sections.length+' 节。请附可复查的页码、条文或记录。</p><div class="buttons">'+join(['补充证据','更正资料','推荐展示','替换或撤下'],a=>propose(a,r.id,a))+'</div>')+
  '<div class="buttons">'+button('prev',icon('back')+' 返回')+hit('library','浏览全部','more')+'</div>','reading');
 }
@@ -713,7 +714,7 @@ async function copy(){
  try{await navigator.clipboard.writeText(currentDoc);notify('已复制')}catch{window.prompt('可手动复制以下内容',currentDoc)}
 }
 function download(){
- const data=tabKey==='data'?{asOf:DR.date,collection:'COSP / 数据与指标库',tab:datap('tab','sources'),
+ const data=tabKey==='stories'?{asOf:DR.date,collection:'COSP / 开源数据故事库',stories:current}:tabKey==='data'?{asOf:DR.date,collection:'COSP / 数据与指标库',tab:datap('tab','sources'),
    sources:['L614','L615','L616'].map(id=>({id,title:R.get(id).title,url:R.get(id).url,reference:R.get(id).source})),
    registry:DR,results:current}:tabKey==='news'?{sources:sources.filter(s=>current.some(r=>r.source===s.id)),issues:current}:current;
  const a=document.createElement('a'),href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=href;a.download='open-source-atlas-'+tabKey+'-'+current.length+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(href),1000);
@@ -731,6 +732,8 @@ function render(){
  switch(view){
   case '':page=home();break;
   case 'library':page=library();break;
+  case 'stories':page=StoryDesk.index();break;
+  case 'story':page=StoryDesk.detail(id||'');active='stories';break;
   case 'archive':page=archivePage();active='library';break;
   case 'news':page=newsPage();break;
   case 'sources':page=newsPage(true);active='news';break;
@@ -758,7 +761,7 @@ function render(){
    e.preventDefault();
    const q=new FormData(e.target).get('q').trim();
    if(tabKey==='data')go(dataRoute,{...Object.fromEntries(params),page:'',q});
-   else if(view==='news'||view==='sources'||view==='archive')go(view,{...Object.fromEntries(params),page:'',q});
+   else if(view==='stories'||view==='news'||view==='sources'||view==='archive')go(view,{...Object.fromEntries(params),page:'',q});
    else go('library',{...Object.fromEntries(params),saved:'',page:'',sec:'',q});
  };
  if(restore)scrollTo(0,pos.get(hash)||0);else scrollTo(0,0);
@@ -785,6 +788,7 @@ document.addEventListener('change',e=>{
  if(e.target.matches('.selects select')){
   if(tabKey==='map')drawItems();
   else if(tabKey==='data')go(dataRoute,{...Object.fromEntries(params),page:'',[e.target.name]:e.target.value});
+  else if(tabKey==='stories')go('stories',{...Object.fromEntries(params),page:'',[e.target.name]:e.target.value});
   else if(tabKey==='archive'){
    const field=e.target.name;
    go('archive',{...Object.fromEntries(params),page:'',...(field==='cat'?{src:''}:field==='src'&&e.target.value?{cat:'资讯'}:{}),[field]:e.target.value});

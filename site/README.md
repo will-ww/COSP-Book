@@ -1,5 +1,9 @@
 # 开源知识库 · Open Source Atlas
 
+[开源数据故事库](https://will-ww.github.io/COSP-Book/#/stories)　·　[互动复算](https://will-ww.github.io/COSP-Book/#/stories?show=lab)　·　[全库下载](https://will-ww.github.io/COSP-Book/stories/COSP-Data-Stories.zip)
+
+专题、来源档案、全站检索和章节页均能进入故事库。详情页使用固定地址，例如 [DS88](https://will-ww.github.io/COSP-Book/#/story/DS88)。阅读选单仅保存在当前浏览器。构建时由 [story_library.py](../research/library/story_library.py) 校验[五个主题的公开稿](../research/library/stories/README.md)，导出 Markdown、JSON、CSV 和 ZIP，并复制 stories.js、stories.css。页面只使用已归档的静态快照。
+
 [数据与指标库](https://will-ww.github.io/COSP-Book/#/topic/data)　·　[指标字典](https://will-ww.github.io/COSP-Book/#/topic/data?tab=metrics)　·　[仓库月度数据](https://will-ww.github.io/COSP-Book/#/topic/data?tab=monthly)　·　[模型索引](https://will-ww.github.io/COSP-Book/#/topic/data?tab=models)
 
 数据专题在首页、专题导读和 L614 至 L616 档案中可达。检索和导出使用构建时的[固定快照](../research/library/data/README.md)，不依赖上游实时接口。导出保留版本、表号、单位或定位信息。全文库兼容首轮和本次两个指纹，首轮索引不含数据专题的 17 份新文档。

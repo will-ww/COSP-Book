@@ -151,6 +151,17 @@ function main() {
       }
     }
   }
+  const stories=window.CATALOG.stories;
+  const storyKeys=index(stories, byId, '数据故事');
+  assert(storyKeys.size >= 100);
+  for (const story of stories) {
+    assert(numbers.has(story.section) && story.related.every(k => storyKeys.has(k)), story.id+' 联读失败');
+    const md=fs.readFileSync(local('stories/'+story.id+'.md'), 'utf8');
+    assert(md.includes(story.title) && md.includes(story.limit) && story.locators.every(k => md.includes(k)), '故事导出不完整');
+    assert(story.sources.every(k=>['L614','L615','L616'].includes(k)), '故事来源越界');
+  }
+  for (const file of ['stories.css','stories.js']) assert(assets.has(local(file)), '缺少故事库静态文件');
+  for (const file of ['stories.json','catalog.csv','sources.json','COSP-Data-Stories.zip']) local('stories/'+file);
   const ds = window.CATALOG.datasets;
   assert(!window.TOPICS.some(x=>x.id==='data'), '数据专题路径与导读冲突');
   assert.deepEqual(records.filter(x=>x.topic==='data').map(x=>x.id).sort(), ['L614','L615','L616']);
@@ -158,7 +169,7 @@ function main() {
   assert.equal(ds.models.length, 889);
   assert.equal(ds.monthly.reduce((n,r)=>n+Object.keys(r.months).length,0),5263);
   ds.registry.files.filter(x=>x.url).forEach(x=>https(x.url));
-  console.log('站点校验通过 · ' + [assets.size+' 个本地资源', ids.size+' 条资料', terms.size+' 个知识条目',
+  console.log('站点校验通过 · ' + [assets.size+' 个本地资源', ids.size+' 条资料', storyKeys.size+' 则数据故事', terms.size+' 个知识条目',
     numbers.size+' 节', pairs.size+' 处关联', (window.TOPICS.length+1)+' 个专题',
     window.PATHS.length+' 条路线', count+' 处导读引用', feeds.size+' 个资讯源', issues.length+' 条资讯', receipts.length+' 份文档状态'].join(' · '));
 }

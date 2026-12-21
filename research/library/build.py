@@ -10,6 +10,7 @@ from urllib.parse import unquote, urlsplit
 
 import reading_pages
 import data_library
+import story_library
 
 SOURCE = Path(__file__).with_name("catalog.json")
 FAMILIES = {"研究与论述", "原始材料", "政策与法规"}
@@ -309,6 +310,7 @@ def build(target=None, source=SOURCE):
         data["archive"] = compile_archive(SOURCE.with_name("archive.json"), all_ids)
         data["datasets"] = data_library.compile_data(SOURCE.parent / "data", data["records"],
                                                      data["archive"], unique_keys)
+        data["stories"] = story_library.compile_stories(data, unique_keys, HIDDEN)
         entries, chapters = reading_pages.readings(data)
         data["readingIds"] = [item["code"] for item in entries]
     else:
@@ -316,6 +318,7 @@ def build(target=None, source=SOURCE):
     if target is not None:
         if entries is not None:
             reading_pages.build_readings(target, entries, chapters)
+            story_library.publish(target, data)
         payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
         payload = payload.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
         target.mkdir(exist_ok=True, parents=True)

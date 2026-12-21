@@ -2,7 +2,7 @@
 
 [专题首页](https://will-ww.github.io/COSP-Book/#/topic/data) · [指标字典](https://will-ww.github.io/COSP-Book/#/topic/data?tab=metrics) · [月度快照](https://will-ww.github.io/COSP-Book/#/topic/data?tab=monthly) · [模型索引](https://will-ww.github.io/COSP-Book/#/topic/data?tab=models) · [原表核对](https://will-ww.github.io/COSP-Book/#/topic/data?tab=verify)
 
-读本中所有数据案例、数据故事及其图表只从下列三项取证。其他研究、报道和政策仍可供理解背景与核对原意。它们不能补齐本专题缺少的读数和观察事实。资料入库与选择章节分开，本轮只登记来源和可复核的数据。
+读本中所有数据案例、数据故事及其图表只从下列三项取证。其他研究、报道和政策仍可供理解背景与核对原意。它们不能补齐本专题缺少的读数和观察事实。由此编写的 [开源数据故事库](https://will-ww.github.io/COSP-Book/#/stories) 单独存放在[故事目录](../stories/README.md)。故事与原始资料分别计数。
 
 ## 来源与版本
 
