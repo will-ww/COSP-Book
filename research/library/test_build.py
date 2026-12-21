@@ -80,6 +80,48 @@ class CatalogTest(unittest.TestCase):
             self.assertEqual(expected, {r["id"] for r in self.records.values() if sid in r["sections"]})
             self.assertEqual(set(sec["priorityNew"]), {r["id"] for r in self.records.values() if sid in r["priorityFor"]})
 
+    def test_news_catalogue(self):
+        source = build.SOURCE.with_name("news.json")
+        data = build.compile_news(source, self.records, self.sections)
+        issues = {r["id"]: r for r in data["issues"]}
+        for i in range(1, 16):
+            self.assertIn(f"oa-{i:02}", issues)
+        self.assertEqual(issues["oa-15"]["record"], "L513")
+        for i in range(1, 21):
+            self.assertIn(f"sh-{i:02}", issues)
+        self.assertFalse(any(row["source"] == "mail" for row in issues.values()))
+        self.assertLess(issues["brief-2025-12-15"]["period"][:4],
+                        issues["brief-2025-12-15"]["date"][:4])
+        self.assertEqual(issues["oe-2026-02"]["period"], "2026-01 至 02")
+        self.assertEqual(issues["eu-2018-12"]["date"], "2018-12-21")
+
+    def test_reject_invalid_news(self):
+        source = build.SOURCE.with_name("news.json")
+        changes = [
+            lambda d: d["sources"][0].update(status="仅订阅"),
+            lambda d: d["sources"][0].update(related="http://example.org"),
+            lambda d: d["sources"][0].update(url="javascript:void(0)"),
+            lambda d: d["sources"][0].update(checked="2026-02-30"),
+            lambda d: d["issues"][0].update(sections=["0.0"]),
+            lambda d: d["issues"][0].update(title="<img>"),
+            lambda d: d["issues"][0].update(date="2027-03-01"),
+            lambda d: d["issues"][0].update(source="unknown"),
+            lambda d: d["issues"][0].update(record="L99999"),
+            lambda d: d["issues"][0].update(period="2025-09 至 08"),
+            lambda d: d["issues"][0].update(url=d["issues"][1]["url"] + "#page=1"),
+            lambda d: d["issues"].append(dict(d["issues"][0], id="oa-100", url="https://example.org/")),
+            lambda d: next(r for r in d["issues"] if r["id"] == "sh-19").update(period="2026-09"),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            dest = Path(tmp) / "news.json"
+            for i, edit in enumerate(changes):
+                with self.subTest(index=i):
+                    data = json.loads(source.read_text(encoding="utf-8"))
+                    edit(data)
+                    dest.write_text(json.dumps(data), encoding="utf-8")
+                    with self.assertRaises(ValueError):
+                        build.compile_news(dest, self.records, self.sections)
+
     def test_static_build(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "public"
@@ -87,6 +129,8 @@ class CatalogTest(unittest.TestCase):
             js = (out / "data.js").read_text(encoding="utf-8")
             self.assertTrue(js.startswith("window.CATALOG=") and js.endswith(";\n"))
             payload = json.loads(js[len("window.CATALOG="):-2])
+            news = payload.pop("news")
+            self.assertEqual(len(news["issues"]), len({r["url"] for r in news["issues"]}))
             ids = payload.pop("readingIds")
             self.assertEqual(self.data, payload)
             self.assertEqual(len(set(ids)), 83)

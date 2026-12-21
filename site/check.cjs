@@ -68,6 +68,18 @@ function main() {
   const ids = index(records, byId, '资料');
   const terms = index(items, byKey, '知识条目');
   const numbers = index(sections, byId, '节号');
+  const {sources,issues} = window.CATALOG.news;
+  const feeds = index(sources, byId, '资讯源');
+  index(issues, byId, '刊期');
+  for (const row of [...sources,...issues]) {
+    https(row.url);
+    if (row.related) https(row.related);
+    assert(row.sections.every(n => numbers.has(n)), '无效资讯节号 ' + row.id);
+  }
+  for (const row of issues) {
+    assert(feeds.has(row.source), '缺少资讯源 ' + row.id);
+    if (row.record) assert(ids.has(row.record), '缺少联读资料 ' + row.id);
+  }
   index(policies, byKey, '政策索引');
   index(policies, byId, '政策原件', ids);
   assert(terms.has('C60') && readingIds.includes('C60'), '缺少能力建设释义');
@@ -134,7 +146,7 @@ function main() {
   }
   console.log('站点校验通过 · ' + [assets.size+' 个本地资源', ids.size+' 条资料', terms.size+' 个知识条目',
     numbers.size+' 节', pairs.size+' 处关联', window.TOPICS.length+' 个专题',
-    window.PATHS.length+' 条路线', count+' 处导读引用'].join(' · '));
+    window.PATHS.length+' 条路线', count+' 处导读引用', feeds.size+' 个资讯源', issues.length+' 条资讯'].join(' · '));
 }
 
 try { main(); } catch (error) {

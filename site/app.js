@@ -60,7 +60,7 @@ const button=(id,label,cls='ghost')=>'<button type="button" class="'+cls+'" id="
 const memo=new Set();try{JSON.parse(localStorage.getItem('osa-list')||'[]').forEach(id=>{if(R.has(id))memo.add(id)})}catch{}
 const pinned=id=>'<button class="save '+(memo.has(id)?'on':'')+'" data-save="'+id+'" title="'+(memo.has(id)?'移出书架':'收入书架')+'" aria-label="'+(memo.has(id)?'移出书架':'收入书架')+'" aria-pressed="'+memo.has(id)+'">'+icon(memo.has(id)?'saved':'bookmark',19)+'</button>';
 const header=(active)=>{
-  let nav=[['','探索'],['library','资料库'],['map','知识图谱'],['topics','专题导读'],['join','参与共建']];
+  let nav=[['','探索'],['library','资料库'],['news','资讯'],['map','知识图谱'],['topics','专题导读'],['join','参与共建']];
   $('#bar').innerHTML='<div class="wrap navbar">'+hit('','<img src="mark.svg" alt="" width="41" height="41">开源知识库','brand')+
     '<nav id="nav">'+join(nav,([url,t])=>hit(url,t,url===active?'active':''))+'</nav><div class="actions"><a target="_blank" rel="noopener" aria-label="GitHub 仓库" class="gh" href="'+base+'">'+icon('github',22)+'</a>'+
     hit('propose',icon('plus')+'贡献资料','btn small')+'<button id="menu" aria-expanded="false" aria-label="导航" aria-controls="nav">'+icon('menu',24)+'</button></div></div>';
@@ -71,7 +71,7 @@ let current=[],recent=[],currentDoc='',params=new URLSearchParams(),tabKey='';
 const plain=(label,desc='',flag='OPEN SOURCE ATLAS')=>'<div class="intro"><div class="overline">'+h(flag)+'</div><h1>'+h(label)+'</h1>'+(desc?'<p>'+h(desc)+'</p>':'')+'</div>';
 const wrap=(body,cls='')=>'<div class="wrap inner '+cls+'">'+body+'</div>';
 const bread=(links,label)=>'<div class="bread">'+hit('','探索')+join(links,([dest,t])=>next+hit(dest,t))+next+h(label)+'</div>';
-const search=(value='')=>'<form role="search" class="search">'+icon('search',23)+'<input name="q" type="search" maxlength="160" autocapitalize="off" aria-label="搜索开源知识库" placeholder="搜索资料、概念、作者或 DOI" value="'+h(value)+'"><kbd>/</kbd><button class="btn">搜索</button></form>';
+const search=(value='')=>'<form role="search" class="search">'+icon('search',23)+'<input name="q" type="search" maxlength="160" autocapitalize="off" aria-label="搜索开源知识库" placeholder="搜索资料、资讯、概念、作者或 DOI" value="'+h(value)+'"><kbd>/</kbd><button class="btn">搜索</button></form>';
 const day=n=>String(n+1).padStart(2,'0');
 const covers=TOPICS.map((x,j)=>'<a class="feature c'+j+'" href="#/topic/'+x.id+'"><div class="art">'+cover(j)+'</div><div class="fcat"><span>0'+(j+1)+'</span> '+['基金会治理','开源评价','创新能力','能力建设'][j]+'</div><h3>'+['谁能决定项目的<br>技术方向？','贡献榜上，谁的<br>工作看不见？','原团队离开后，<br>谁能接手？','谁能提出<br>下一个问题？'][j]+'</h3><div class="fend">'+new Set(x.parts.flatMap(p=>p.refs.map(y=>y.id))).size+' 条资料 '+arrow+'</div></a>');
 const shelf=()=>'<div class="features">'+covers.join('')+'</div>';
@@ -114,6 +114,134 @@ for(const r of records){
  const p=P.get(r.id);
  bag.set(r.id,fmt([r.id,r.author,r.title,r.kind,r.family,r.doi,r.locator,r.scope,r.limit,r.year,r.subject,...r.sections,...r.related.flatMap(id=>[id,I.get(id)?.name,I.get(id)?.eq]),p?.key,p?.topic,p?.type].join(' ')));
 }
+// The series registry and the issue archive share chapter and bibliographic IDs.
+const {sources,issues}=window.CATALOG.news;
+const feeds=group(sources),bulletins=group(issues);
+const filesFor=sid=>issues.filter(r=>r.source===sid);
+// 2022 年第二期只标年。与同年首期排在一起，以总期号定先后。
+const issueOrder=r=>r.id==='oa-02'?'2022-12':r.period;
+const byIssue=(a,b)=>issueOrder(b).localeCompare(issueOrder(a))||b.id.localeCompare(a.id);
+const issueSections=r=>r.sections.length?r.sections:feeds.get(r.source).sections;
+const serial=r=>['oa','ccf','ruyi','sh'].includes(r.source)?'总第'+Number(r.id.split('-').at(-1))+'期':'';
+const newsWords=x=>fmt([x.id,x.name,x.id==='oa'?'OpenAtom 开放原子国际开源基金会':'',x.publisher,x.cadence,x.language,x.scope,x.region,x.status].join(' '));
+const issueIndex=new Map(issues.map(r=>[r.id,newsWords(feeds.get(r.source))+' '+fmt([r.id,r.title,r.period,r.date,r.note,r.record,r.level,serial(r)].join(' '))]));
+const matchesNews=(r,tokens)=>tokens.every(k=>issueIndex.get(r.id).includes(k));
+const seriesLink=s=>hit('news',h(s.name),'code',{source:s.id});
+const issueLink=r=>hit('issue/'+r.id,h(r.title),'refTitle');
+const sourceLinks=s=>ext(s.url,s.status==='仅订阅'?'订阅说明':s.id==='brief'?'查阅样刊':'来源入口','more')+
+ (s.related?ext(s.related,h(s.relatedLabel),'more'):'');
+const newsLabels={'目录':'仅核目录','发布页':'发布页','原刊':'原刊','公告':'公告','转载':'转载','署名刊载':'署名刊载'};
+function sourceBadge(s){
+ return '<span class="newsStatus '+(s.status==='历史归档'?'past':s.status==='持续跟踪'?'tracking':'')+'">'+h(s.status)+'</span>';
+}
+function newsTabs(active){
+ return '<div class="newsTabs">'+hit('news','刊期与动态 <small>'+issues.length+'</small>',active==='news'?'active':'')+
+  hit('sources','资讯源 <small>'+sources.length+'</small>',active==='sources'?'active':'')+
+  hit('news','历史归档',active==='history'?'active':'',{status:'历史归档'})+'</div>';
+}
+function newsSearch(q,label){
+ return '<form class="search" role="search">'+icon('search',21)+'<input aria-label="'+label+'" placeholder="'+label+'" type="search" maxlength="160" name="q" value="'+h(q)+'"><button class="btn">搜索</button></form>';
+}
+function newsSwitch(){
+ return '<div class="newsCross">'+hit('news','浏览资讯 '+arrow,'more')+hit('sources','全部资讯源','more')+'</div>';
+}
+function newsMatches(q,tokens){
+ if(!q)return newsSwitch();
+ const found=issues.filter(x=>matchesNews(x,tokens)).sort(byIssue);
+ const count=sources.filter(s=>tokens.every(t=>newsWords(s).includes(t))).length;
+ if(!found.length&&!count)return '';
+ return '<div class="matches newsHits">'+(found.length?hit('news','另有 '+found.length+' 条相关资讯 '+arrow,'more',{q}):'')+
+  (count?hit('sources',count+' 个相关资讯源','more',{q}):'')+
+  join(found.slice(0,2),r=>'<div>'+seriesLink(feeds.get(r.source))+' · '+hit('issue/'+r.id,h(r.title))+'</div>')+'</div>';
+}
+function newsLead(){
+ const dates=sources.map(s=>s.checked).sort();
+ return '<div class="newsIntro"><div><div class="overline">OPEN SOURCE ATLAS　/　NEWS</div>'+
+ '<h1>开源资讯</h1><p>查阅月报、周报和专题刊，追溯不同社区怎样讨论同一议题。</p></div>'+
+ '<div class="newsDate">最近整理　'+h(dates.at(-1))+'</div></div>';
+}
+function sourceCard(s){
+ const rows=filesFor(s.id).sort(byIssue);
+ return '<article class="sourceCard"><div class="meta">'+sourceBadge(s)+'<span>'+h(s.region)+' · '+h(s.language)+' · '+h(s.cadence)+'</span></div>'+
+ '<h2>'+hit('news',h(s.name)+next,'',{source:s.id})+'</h2><p>'+h(s.scope)+'</p>'+
+ '<div class="sourceMeta">'+(rows.length?'收录 '+rows.length+' 条　最近刊期 '+h(rows[0].period):'仅登记订阅入口')+'</div>'+
+ '<div class="sourceTools">'+hit('news',rows.length?'浏览刊期':'查看说明','more',{source:s.id})+sourceLinks(s)+'</div></article>';
+}
+function newsPage(registry=false){
+ const dest=registry?'sources':'news',v=k=>params.get(k)||'',q=v('q').trim(),tokens=q.split(/\s+/).map(fmt).filter(Boolean);
+ const status=v('status'),s=feeds.get(v('source')),section=S.get(v('sec'));
+ const jump=(o,t,cls='')=>hit(dest,t,cls,{...Object.fromEntries(params),page:'',...o});
+ const eligible=x=>(!status||x.status===status)&&(!v('cadence')||x.cadence===v('cadence'))&&(!v('lang')||x.language===v('lang'));
+ const series=sources.filter(x=>eligible(x)&&tokens.every(t=>newsWords(x).includes(t)));
+ const allYears=distinct((s?filesFor(s.id):issues).map(x=>x.period.slice(0,4))).sort().reverse();
+ const rows=issues.filter(x=>eligible(feeds.get(x.source))&&(!v('source')||x.source===v('source'))&&
+  (!v('year')||x.period.startsWith(v('year')))&&(!v('level')||v('level')===x.level)&&
+  (!v('sec')||issueSections(x).includes(v('sec')))&&matchesNews(x,tokens)).sort(byIssue);
+ const size=20,m=Math.ceil(rows.length/size),n=Math.max(1,Math.min(m,parseInt(v('page'))||1));
+ current=registry?series:rows;
+ const controls='<div class="selects">'+(registry?'':pick('source','全部来源',sources.map(x=>x.id),v('source'),k=>feeds.get(k).name)+
+  pick('year','全部年份',allYears,v('year')))+
+  pick('cadence','全部刊型',distinct(sources.map(x=>x.cadence)),v('cadence'))+
+  pick('lang','全部语言',distinct(sources.map(x=>x.language)),v('lang'))+
+  pick('status','跟踪方式',distinct(sources.map(x=>x.status)),status)+
+  (registry?'':pick('level','查阅层次',distinct(issues.map(x=>x.level)),v('level'),k=>newsLabels[k]))+hit(dest,'重置','more')+'</div>';
+ const suggestions=registry?'':!params.size?'<div class="newsPicks"><span>从这里开始</span>'+
+  join(['oa','sh','ccf','eu'],id=>hit('news',h(feeds.get(id).name),'tag',{source:id}))+'</div>':'';
+ const tools='<div class="results"><strong>'+current.length+(registry?' 个资讯源':' 条记录')+'</strong>'+
+  (current.length?button('export',icon('download',16)+' 导出 JSON','bare'):'')+'</div>';
+ const pager=m>1?'<div class="pager">'+(n>1?jump({page:n-1},'上一页'):'')+
+  join(distinct([1,n-1,n,n+1,m]).filter(i=>i>0&&i<=m).sort((a,b)=>a-b),i=>jump({page:i},i,i===n?'chosen':''))+
+  (n<m?jump({page:n+1},'下一页'):'')+'</div>':'';
+ let intro=registry?'<p class="newsHint">点开刊名查看收录范围、出版方和相关章节。跟踪方式表示整理计划，刊期以原站为准。</p>':'';
+ if(!registry&&s){
+  intro='<section class="seriesIntro"><div class="meta">'+sourceBadge(s)+h(s.publisher)+' · '+h(s.cadence)+'</div>'+
+   '<h2>'+h(s.name)+'</h2><p>'+h(s.scope)+'</p><p>'+h(s.coverage)+'</p>'+
+   '<div class="sourceTools">'+sourceLinks(s)+jump({source:'',year:''},'取消来源筛选 ×','more')+'</div>'+
+   tags(s.sections,sk)+'</section>';
+ }else if(!registry&&status==='历史归档'){
+  intro='<p class="newsHint">保留原刊名、期号和当时的讨论。引用政策、许可或项目现状时，请另查最新原件。</p>';
+ }
+ if(section)intro+='<div class="tags">'+jump({sec:''},h(section.id+' '+section.title)+' ×','tag picked')+'</div>';
+ const emptyState='<div class="empty">'+(s?.status==='仅订阅'?'目前只有订阅入口。'+hit('news','查阅公开活动新闻','more',{source:'events'}):
+  '未找到相符记录。'+hit(dest,'清除筛选','more'))+'</div>';
+ const body=!current.length?emptyState:registry?'<div class="sourceGrid">'+join(series,sourceCard)+'</div>':
+  '<div>'+join(rows.slice((n-1)*size,n*size),r=>issueRow(r))+'</div>'+pager;
+ return wrap(newsLead()+newsTabs(!registry&&(s?.status||status)==='历史归档'?'history':dest)+newsSearch(q,registry?'搜索刊名、机构或关注领域':'搜索刊名、期号、议题或日期')+controls+
+  suggestions+intro+tools+body+'<div class="sourceTools newsEnd">'+propose('推荐新资料',s?.name||'开源资讯','推荐来源或补期','more')+
+  ext(base+'/blob/main/research/library/news.md','收录与更新说明','more')+'</div>','newsPage');
+}
+function displayDate(r){
+ const label=r.dateLabel||({'转载':'转载','署名刊载':'刊载','公告':'公告','目录':'页面日期'}[r.level]||'发布');
+ return r.date&&r.date!==r.period?h(label)+' '+h(r.date):'';
+}
+function issueRow(r){
+ const s=feeds.get(r.source);
+ return '<article class="issueRow"><div class="issueDate">'+h(r.period)+'<small>'+displayDate(r)+'</small></div><div>'+
+  '<div class="meta">'+seriesLink(s)+pill(newsLabels[r.level])+(s.status==='历史归档'?sourceBadge(s):'')+'</div>'+
+  issueLink(r)+(r.note?'<p>'+h(r.note)+'</p>':'')+'</div>'+
+  (r.level==='目录'?hit('issue/'+r.id,'查目录','external'):ext(r.url,r.level==='转载'?'看转载':r.level==='发布页'?'发布页':r.level==='公告'?'看公告':r.url.endsWith('.pdf')?'读 PDF':'原文','external'))+'</article>';
+}
+function issuePage(r){
+ const s=feeds.get(r.source),rows=filesFor(s.id).sort(byIssue),i=rows.indexOf(r);
+ const primary=r.level==='目录'?'目录所列链接':r.level==='转载'?'查阅转载':r.level==='发布页'?'原发布页':r.url.endsWith('.pdf')?'阅读原刊 PDF':'阅读原文';
+ currentDoc=(r.level==='目录'?'【仅核目录】':'')+s.publisher+'，'+r.title+'，'+r.period+'。 '+r.url;
+ const notice=r.level==='目录'?'只核到目录或题名，单期链接和正文仍待核对。可从来源入口按题名、年月回查。':
+  r.level==='转载'?'转载页可以追溯线索。引用其中的政策或数据，请核对原发布方。':
+  s.status==='历史归档'?'本期按史料编目。技术状态、规则和机构名称反映当时的情况。':'';
+ return wrap(bread([['news','开源资讯'],['news?source='+s.id,h(s.name)]],r.id)+
+  plain(r.title,r.note||'',s.name+'　/　'+r.period)+
+  '<div class="buttons">'+ext(r.url,primary,'btn')+(r.related?ext(r.related,h(r.relatedLabel),'ghost'):'')+
+  button('citation',icon('copy',16)+'复制出处')+'</div>'+
+  (notice?'<p class="newsHint">'+h(notice)+'</p>':'')+
+  (r.record?panel('本期文章',hit('record/'+r.record,r.record+'　'+h(R.get(r.record).title)+' '+arrow,'more')):'')+
+  '<dl class="facts">'+dt('主办或编发',s.publisher)+dt('期次或报道期',r.period)+dt('日期说明',displayDate(r))+
+  dt('收录依据',newsLabels[r.level]+' · '+s.status)+dt('整理时点',s.checked)+'</dl>'+
+  panel('收录范围与来源','<p>'+h(s.coverage)+'</p><div class="sourceTools">'+seriesLink(s)+sourceLinks(s)+'</div>')+
+  block('关联读本章节',tags(issueSections(r),sk))+
+  '<div class="buttons">'+(i+1<rows.length?hit('issue/'+rows[i+1].id,'前一条','ghost'):'')+
+  (i?hit('issue/'+rows[i-1].id,'后一条','ghost'):'')+hit('news','浏览本刊','ghost',{source:s.id})+propose('更正资料',r.id+'　'+r.title,'更正或补充','more')+'</div>','reading');
+}
+
 function library(){
  const v=k=>params.get(k)||'', q=v('q').trim(),tokens=q.split(/\s+/).map(fmt).filter(Boolean);
  const exact=fmt(q), valid=s=>tokens.every(t=>s.includes(t)), kw=x=>valid(fmt(x));
@@ -129,7 +257,7 @@ function library(){
  const select='<div class="selects">'+pick('kind','全部类型',distinct(records.map(x=>x.kind)),v('kind'))+pick('ch','全部章节',chapters,v('ch'),k=>'第 '+k+' 章')+
  pick('level','查阅层次',distinct(records.map(x=>x.level)),v('level'))+pick('sort','默认排序',['year'],v('sort'),()=>'年份从新到旧')+hit('library','重置','more')+'</div>';
  const focus=!v('saved')&&(relevant.length||sc.length)?'<div class="matches"><b>相关知识与章节</b>'+tags(relevant.slice(0,8).map(x=>x.key),ik)+tags(sc.slice(0,3).map(x=>x.id),sk)+'</div>':'';
- return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+f+select+
+ return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+newsMatches(q,tokens)+f+select+
  (v('sec')?change({sec:''},'第 '+h(v('sec'))+' 节 ×'):'')+focus+
  '<div class="results"><strong>'+current.length+' 条结果</strong>'+(v('saved')?'<span>书架只保存在当前浏览器</span>':'')+(current.length?button('export',icon('download',16)+' 导出 JSON','bare'):'')+'</div>'+
  (current.length?list(current.slice((n-1)*12,n*12)):empty(v('saved')&&!memo.size?'点击资料右侧的书签图标，把想读的资料收到书架。':undefined))+
@@ -184,6 +312,7 @@ function chaptersPage(){
  }))) ,'reading');
 }
 function sectionPage(x){
+ const sectionFeeds=sources.filter(s=>issues.some(r=>r.source===s.id&&issueSections(r).includes(x.id)));
  const all=records.filter(r=>r.sections.includes(x.id));
  const leading=distinct([...x.priorityNew,...x.primary,...x.policy.map(id=>policies.find(p=>p.key===id)?.id)]).filter(z=>R.has(z));
  const rest=all.filter(r=>!leading.includes(r.id)),seq=sections.indexOf(x),adj=k=>sections[k];
@@ -191,6 +320,7 @@ function sectionPage(x){
  tags([...x.groups,...x.extended],ik)+
  '<div class="buttons">'+methodLink(x.chapter)+(reading.has(x.id)?proseLink(x.id+'.html','阅读本节综合论述'):'')+
  (x.id==='8.1'?proseLink('T41.html','与 7.3 合讲 · 信息不对称与信号传递'):'')+hit('library','筛选本节 '+all.length+' 条资料','btn',{sec:x.id})+propose('补充证据','第 '+x.id+' 节','补充本节资料')+'</div>'+
+ (sectionFeeds.length?block('相关资讯源',tags(sectionFeeds,s=>hit('news',h(s.name),'tag',{source:s.id,sec:x.id})),hit('news','按刊期查找 '+arrow,'more',{sec:x.id})):'')+
  (leading.length?block('优先查阅',list(leading.map(id=>R.get(id)))):'')+
  (rest.length?block('相关研究与材料',list(rest)):'')+
  '<div class="rowHead">'+(adj(seq-1)?hit('section/'+adj(seq-1).id,'上一节 '+adj(seq-1).id,'more'):'')+(adj(seq+1)?hit('section/'+adj(seq+1).id,'下一节 '+adj(seq+1).id+arrow,'more'):'')+'</div>','reading');
@@ -202,6 +332,7 @@ function recordPage(r){
  const used=usage(r.id),mentions=[...TOPICS,...PATHS].filter(x=>(x.refs||x.parts.flatMap(y=>y.refs)).some(y=>y.id===r.id));
  return wrap(bread([['library','资料库']],r.id)+plain(r.title,[r.author,r.year,r.kind].join('　·　'),r.id+'   /   '+r.family+(p?'   /   '+p.key:''))+
  '<div class="buttons">'+ext(r.url,'查看来源','btn')+button('citation',icon('copy',16)+'复制题录')+pinned(r.id)+join(r.evidenceLinks,z=>ext(z.url,h(z.label),'more'))+'</div>'+
+ join(issues.filter(z=>z.record===r.id),z=>panel('收录本篇的原刊',issueLink(z)))+
  '<dl class="facts">'+dt('查阅层次',r.level+(r.level.startsWith('题录')?'　请先核对原文，再引用研究结论。':''))+dt('原件定位',r.locator)+dt('查阅方向',r.scope)+dt('使用边界',r.limit)+dt('DOI',r.doi)+dt('目录记录日期',r.accessed)+'</dl>'+
  (p?panel(p.key+' · '+p.type,'<dl class="facts">'+dt('版本与时期',p.period)+dt('查找位置',p.match)+dt('适用范围',p.scope)+dt('复核提示',p.review)+'</dl><p class="caption">引用前请到发布机关确认现行文本和适用日期。</p>'):'')+
  (used.length?block('如何使用这条资料',join(used,y=>'<div class="relatedRow">'+ik(y.item)+'<span>'+h([y.classicRole,y.directRole].filter(Boolean).join(' · ')||y.role)+'</span></div>')):'')+
@@ -257,6 +388,7 @@ function about(){
  return wrap(plain('收录说明','开源知识库面向所有想了解、讲解和研究开源的人。','ABOUT THE ATLAS')+
  panel('资料从哪里来','<p>本版以 2026 年 12 月 21 日《开源通识读本》五篇十六章三条线索合订本为依据，收录研究与论述、项目原件、法律政策与标准。读本、百科、课程、专题报告和《开源游学记》可共用题录与编号。五条选材路径供创作者使用。</p>')+
  panel('知识条目与配读','<p>本版包含 '+join(types,t=>items.filter(y=>y.typ===t).length+' 个'+t+'、').slice(0,-1)+'。这是增订资源库的口径，仓库中的历次编写工作本另行留存。每个条目至少对应五条经典研究。直接配读回答具体问题，可以与经典研究交叉。一个条目与一份资料只计一次关联。</p><p>首页星系为主题索引示意。知识图谱中的连接由共读资料计算，不代表因果或评价排名。</p>')+
+ panel('资讯与历史资料','<p>资讯按来源和刊期单列。原刊、发布页、转载与只核到目录的记录分开标注。历史归档用于考察当时的讨论。可按年份、刊型、语言与查阅层次检索。</p>'+newsSwitch())+
  panel('使用前先查原件','<p>查阅层次沿用入库记录。题录导读、摘要、节选和原文的证据范围不同。本站提供检索线索和出处，未逐一重审全文。引用政策请复核发布机构、修订和实施日期。原作权利与使用条件以来源为准。</p>')+
  panel('公开参与','<p>检索在浏览器中完成，书架保存在本机。贡献资料时请勿提交私人信息和受限全文。建议由维护者审阅，再通过 GitHub 更新。发现失效链接或不同解释，欢迎留下可核查的记录。</p><div class="buttons">'+hit('join','参与共建','btn')+ext(base+'/tree/main/research/library','数据与修订说明','ghost')+'</div>'),'reading');
 }
@@ -266,7 +398,8 @@ async function copy(){
  try{await navigator.clipboard.writeText(currentDoc);notify('已复制')}catch{window.prompt('可手动复制以下内容',currentDoc)}
 }
 function download(){
- const a=document.createElement('a'),href=URL.createObjectURL(new Blob([JSON.stringify(current,null,2)],{type:'application/json'}));a.href=href;a.download='open-source-atlas-'+current.length+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(href),1000);
+ const data=tabKey==='news'?{sources:sources.filter(s=>current.some(r=>r.source===s.id)),issues:current}:current;
+ const a=document.createElement('a'),href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=href;a.download='open-source-atlas-'+tabKey+'-'+current.length+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(href),1000);
 }
 let last='',pos=new Map();
 function render(){
@@ -275,12 +408,15 @@ function render(){
  const restore=last&&recent.at(-1)===hash;
  if(last&&last!==hash){pos.set(last,scrollY);if(restore)recent.pop();else recent.push(last)}
  last=hash;params=new URLSearchParams(q);currentDoc='';tabKey=view;
- const known={item:I,section:S,record:R,topic:T,path:A};
+ const known={item:I,section:S,record:R,topic:T,path:A,issue:bulletins};
  const v=Object.hasOwn(known,view)?known[view].get(id):undefined;
  let page,active=view;
  switch(view){
   case '':page=home();break;
   case 'library':page=library();break;
+  case 'news':page=newsPage();break;
+  case 'sources':page=newsPage(true);active='news';break;
+  case 'issue':page=v&&issuePage(v);active='news';break;
   case 'map':page=atlas(id);break;
   case 'chapters':page=chaptersPage();active='map';break;
   case 'item':page=v&&itemPage(v);active='map';break;
@@ -299,7 +435,10 @@ function render(){
  if(view==='map')drawItems();
  if($('#draft'))$('#draft').oninput=()=>{$('#preview').innerHTML=''};
  const searchBar=$('.search');if(searchBar)searchBar.onsubmit=e=>{
-   e.preventDefault();go('library',{...Object.fromEntries(params),saved:'',page:'',sec:'',q:new FormData(e.target).get('q').trim()});
+   e.preventDefault();
+   const q=new FormData(e.target).get('q').trim();
+   if(view==='news'||view==='sources')go(view,{...Object.fromEntries(params),page:'',q});
+   else go('library',{...Object.fromEntries(params),saved:'',page:'',sec:'',q});
  };
  if(restore)scrollTo(0,pos.get(hash)||0);else scrollTo(0,0);
  $('#main').focus({preventScroll:true});
@@ -323,7 +462,11 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('change',e=>{
  if(e.target.matches('.selects select')){
-  if(tabKey==='map')drawItems();else go('library',{...Object.fromEntries(params),page:'',sec:e.target.name==='ch'?'':params.get('sec'),[e.target.name]:e.target.value});
+  if(tabKey==='map')drawItems();
+  else if(tabKey==='news'||tabKey==='sources'){
+   const field=e.target.name;
+   go(tabKey,{...Object.fromEntries(params),page:'',...(field==='source'?{year:'',status:'',lang:'',cadence:'',sec:'',level:''}:{}),[field]:e.target.value});
+  }else go('library',{...Object.fromEntries(params),page:'',sec:e.target.name==='ch'?'':params.get('sec'),[e.target.name]:e.target.value});
  }
 });
 document.addEventListener('input',e=>{if(e.target.id==='filterI')drawItems()});

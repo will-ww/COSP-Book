@@ -1,5 +1,11 @@
 # 开源知识库 · Open Source Atlas
 
+[开源资讯](https://will-ww.github.io/COSP-Book/#/news)　·　[资讯源列表](https://will-ww.github.io/COSP-Book/#/sources)　·　[开放原子《开源态势洞察》历期](https://will-ww.github.io/COSP-Book/#/news?source=oa)
+
+资讯列表按来源、刊期、刊型、语言、跟踪方式和查阅层次筛选。站内搜索会同时提示命中的刊期和来源。单期可复制出处，按原刊查前后期，或转入相关章节。来源页可导出筛选后的来源清单，资讯页导出的 JSON 包含筛选结果对应的来源与全部命中刊期。
+
+维护者按[收录与更新说明](../research/library/news.md)核对出版方目录，更新 [news.json](../research/library/news.json)。构建时将资讯写入 `window.CATALOG.news`。合入主分支后由既有工作流校验并发布。
+
 [能力建设专题](https://will-ww.github.io/COSP-Book/#/topic/capacity)从三层能力、合作目标和后续复核切入。读本、百科、课程、专题报告与游学记分别保留各自的选材任务。
 
 [浏览站点](https://will-ww.github.io/COSP-Book/) · [推荐资料](https://will-ww.github.io/COSP-Book/#/propose) · [参与查证](https://will-ww.github.io/COSP-Book/#/join) · [数据说明](../research/library/README.md) · [查看发布结果](https://github.com/will-ww/COSP-Book/actions/workflows/library-pages.yml)

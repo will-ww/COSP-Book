@@ -1,5 +1,9 @@
 # 开源知识库的公开数据
 
+[开源资讯](https://will-ww.github.io/COSP-Book/#/news)　·　[资讯源列表](https://will-ww.github.io/COSP-Book/#/sources)　·　[开放原子《开源态势洞察》历期](https://will-ww.github.io/COSP-Book/#/news?source=oa)
+
+[收录与更新说明](news.md)列出选取依据、已知缺期和查证办法。资讯源和刊期写在 [news.json](news.json)，与书目分别计数。可用节号和已有的 L 编号相互参照。
+
 [公开目录](catalog.json)是本版网站的唯一书目数据源，采用 UTF-8，每条记录占一行。网站可按文献编号引用同一来源。读本、百科、课程、专题报告和《开源游学记》可以各自编排阅读路径，无须复制书目。[编校选目](../literature/README.md)现有 307 条，沿用本库编号。
 
 ## 从协作网络看开源

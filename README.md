@@ -18,6 +18,8 @@
 
 ## 开源知识库 · Open Source Atlas
 
+[开源资讯](https://will-ww.github.io/COSP-Book/#/news)　·　[资讯源列表](https://will-ww.github.io/COSP-Book/#/sources)　·　[开放原子《开源态势洞察》历期](https://will-ww.github.io/COSP-Book/#/news?source=oa)
+
 **[探索知识库](https://will-ww.github.io/COSP-Book/)**　·　[资料检索](https://will-ww.github.io/COSP-Book/#/library)　·　[知识图谱](https://will-ww.github.io/COSP-Book/#/map)　·　[专题导读](https://will-ww.github.io/COSP-Book/#/topics)　·　[参与共建](https://will-ww.github.io/COSP-Book/#/join)
 
 读本、百科、课程、专题报告与《开源游学记》可以从同一份[增订资源库](research/library/README.md)选材。本版提供 613 条资料和 139 个知识条目。[十八种书的选读与配读](research/library/network.md)连接书架、章节和原始资料。读者可以推荐、补证、纠错，也可以提出展示或撤下建议。[网站维护与发布](site/README.md)

@@ -203,9 +203,76 @@ def compile_catalog(source=SOURCE):
     return data
 
 
+def compile_news(source, records, sections):
+    """Keep issue identities, catalogue links and secondary reports separate."""
+    news = json.loads(source.read_text(encoding="utf-8"), object_pairs_hook=unique_keys)
+    require(isinstance(news, dict) and set(news) == {"sources", "issues"}, "资讯目录结构不符")
+    sources = index(news["sources"], "id", r"[a-z][a-z0-9-]*")
+    issues = index(news["issues"], "id", r"[a-z][a-z0-9-]*-[0-9][0-9-]*")
+    seen_urls, seen_titles, seen_periods = set(), set(), set()
+
+    def validate_links(row):
+        require(set(row["sections"]).issubset(sections), f"{row['id']} 的节号无效")
+        check_url(row["url"])
+        require(("related" in row) == ("relatedLabel" in row), f"{row['id']} 的辅助链接不完整")
+        if "related" in row:
+            check_url(row["related"])
+            require(row["related"] != row["url"], f"{row['id']} 重复辅助链接")
+
+    def day(text):
+        value = datetime.date.fromisoformat(text)
+        require(value.isoformat() == text, f"日期格式错误 {text}")
+        return value
+
+    for sid, row in sources.items():
+        fields(row, "id name publisher region language cadence status scope coverage url checked",
+               "related relatedLabel", "sections")
+        require(row["status"] in {"历史归档", "持续跟踪", "选期跟踪", "仅订阅"}, f"{sid} 跟踪方式错误")
+        require(row["sections"], f"{sid} 缺少联读章节")
+        day(row["checked"])
+        validate_links(row)
+    for code, row in issues.items():
+        fields(row, "id source period title url level", "date dateLabel note related relatedLabel record",
+               "sections")
+        sid = row["source"]
+        require(sid in sources and re.fullmatch(re.escape(sid) + r"-\d+(?:-\d+)*", code),
+                f"{code} 编号与来源不符")
+        series = sources[sid]
+        require(series["status"] != "仅订阅", f"{sid} 只有订阅入口")
+        require(row["level"] in {"原刊", "发布页", "转载", "公告", "署名刊载", "目录"}, f"{code} 查阅层次错误")
+        validate_links(row)
+        require("record" not in row or row["record"] in records, f"{code} 书目编号无效")
+        require("dateLabel" not in row or "date" in row, f"{code} 缺少日期")
+        if "date" in row:
+            require(day(row["date"]) <= day(series["checked"]), f"{code} 页面日期晚于查阅日")
+        period = row["period"]
+        require(re.fullmatch(r"\d{4}(?:-\d{2}(?:-\d{2})?)?(?: 至 \d{2}(?:-\d{2})?)?", period),
+                f"{code} 刊期错误")
+        start, _, end = period.partition(" 至 ")
+        def first(value):
+            return day(value + "-01" * (2 - value.count("-")))
+        require(first(start) <= day(series["checked"]), f"{code} 刊期晚于查阅日")
+        if end:
+            require(len(start) == len(end) + 5 and first(start) < first(start[:5] + end),
+                    f"{code} 刊期区间错误")
+        if series["cadence"] in {"月报", "周报", "双周报", "周讯", "通讯"} and len(start) > 4:
+            require((sid, start) not in seen_periods, f"{code} 刊期重复")
+            seen_periods.add((sid, start))
+        title = re.sub(r"\s+", "", row["title"]).casefold()
+        require((sid, period, title) not in seen_titles, f"{code} 标题重复")
+        seen_titles.add((sid, period, title))
+        key = unquote(row["url"].split("#", 1)[0]).rstrip("/")
+        require(key not in seen_urls, f"{code} 同一原件重复入库")
+        seen_urls.add(key)
+    return news
+
+
 def build(target=None, source=SOURCE):
     data = compile_catalog(source)
     if source == SOURCE:
+        data["news"] = compile_news(SOURCE.with_name("news.json"),
+                                    {r["id"] for r in data["records"]},
+                                    {s["id"] for s in data["sections"]})
         entries, chapters = reading_pages.readings(data)
         data["readingIds"] = [item["code"] for item in entries]
     else:
@@ -229,6 +296,7 @@ if __name__ == "__main__":
         parser.error("请指定一个输出目录，或使用 --check")
     try:
         result = build(args.output)
-        print("校验通过", " ".join(f"{key}={len(value)}" for key, value in result.items()))
+        news = result.pop("news", {})
+        print("校验通过", " ".join(f"{key}={len(value)}" for key, value in {**result, **news}.items()))
     except (OSError, ValueError, TypeError) as error:
         sys.exit(f"构建失败：{error}")
