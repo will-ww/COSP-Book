@@ -50,7 +50,7 @@ const StoryDesk=(()=>{
  const pack=()=>'<a href="stories/COSP-Data-Stories.zip" class="ghost" download>'+icon('download',16)+' 下载整库</a>';
  function lead(){
   return `<div class="dsHero"><div><small>OPEN SOURCE ATLAS　/　DATA STORIES</small>
-    <h1>开源数据故事库</h1><p>${rows.length} 则故事，从一个数字出发，找到协作背后的人、项目与组织。</p>
+    <h1>开源数据故事库</h1><p>${rows.length} 则故事，从数据看人、项目与组织如何协作。</p>
     <div class="buttons">${hit('topic/data','查数据与指标 '+arrow,'dsLight')}${pack()}</div></div>
     ${hit('story/DS88',`<small>本期选读　/　ModelRank · 2026.01–08</small><h2>八张百强榜，谁只出现了一次？ ${arrow}</h2>${histogram()}`,'dsHeroPick')}</div>`
  }
@@ -68,7 +68,9 @@ const StoryDesk=(()=>{
   const count=current.length,max=Math.ceil(count/12),page=Math.max(1,Math.min(max,parseInt(get('page'),10)||1));
   const full=!topic&&!src&&!sec&&!show&&!query&&page===1;
   const secids=sections.filter(s=>rows.some(r=>r.section===s.id)).map(s=>s.id);
-  const chips=join([['','全部'],...groups],([k,t])=>update(h(t)+' <small>'+(k?rows.filter(s=>s.topic===k).length:rows.length)+'</small>',k===topic?'dsOn':''));
+  const chips=join([['','全部'],...groups],([k,t])=>update(
+   h(t)+' <small>'+(k?rows.filter(s=>s.topic===k).length:rows.length)+'</small>',
+   {topic:k},k===topic?'dsOn':''));
   const pages=max>1?`<div class="pager">${page>1?update('上一页',{page:page-1},''):''}${join(distinct([1,page-1,page,page+1,max]).filter(i=>i>=1&&i<=max),(i)=>update(String(i),{page:i},i===page?'chosen':''))}${page<max?update('下一页',{page:page+1},''):''}</div>`:'';
   return wrap(`${bread([], '数据故事')}${full?lead():'<div class="dsRow"><h1>开源数据故事库</h1>'+pack()+'</div>'}
    <div class="dsTopics">${chips}</div><div class="dsTools">
