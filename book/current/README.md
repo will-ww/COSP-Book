@@ -1,6 +1,6 @@
 # 本轮编写与研究基线
 
-[审议范围](decisions.md) · [卷首与后记](front/README.md) · [目录](../../docs/outline.md) · [逐章工作页](../chapters/README.md) · [研究资料](../../research/README.md)
+[审议范围](decisions.md) · [十六章联读表](methods.md) · [卷首与卷末](front/README.md) · [目录](../../docs/outline.md) · [逐章工作页](../chapters/README.md) · [研究资料](../../research/README.md)
 
 [第一轮正文评审](round1.md) · [工作本与版本核验](workbook.md) · [学术文献库](../../research/literature/README.md)
 
@@ -11,8 +11,9 @@
 | 手工维护的来源 | 由工具生成的读本资料 |
 | --- | --- |
 | [篇章与逐节任务](data/outline.json) | [全书目录](../../docs/outline.md)、[16 章工作页](../chapters/README.md)、[57 节空白取材表](data/sections.csv) |
-| [37 个核心概念、16 个联读词与 2 项工具](data/concepts.json) | [释义与分工](concepts.md)、[概念矩阵 CSV](data/concepts.csv) |
+| [38 个核心概念、17 个联读词与 2 项工具](data/concepts.json) | [释义与分工](concepts.md)、[概念矩阵 CSV](data/concepts.csv) |
 | [学理分工](data/theories.json) | [学理矩阵](../../docs/theory-matrix.md)、[学理矩阵 CSV](data/theories.csv) |
+| [各章基本原理与方法](data/outline.json) | [联读表](methods.md)、[联读表 CSV](data/methods.csv)和各章的方法页入口 |
 | [合讲与辨析](data/index.json) | 概念页末尾及相关章节的提示 |
 | [来源](../../research/sources.json) 和 [论断](../../research/evidence.json) | [研究目录](../../research/catalog.md)与各章的材料入口 |
 
@@ -31,6 +32,6 @@ python book/print-baseline/check.py
 python research/literature/catalog.py --check
 ```
 
-第一行只预览。第二行按数据源刷新 24 份生成文件，不会写入正文。第三行只读核对分工、引用与生成文件。第四行检查错误数据能否被识别。第五行单独校验历史印样，输出该版 56 节与 36 个概念的统计。最后一行校验文献索引，材料变更时先去掉 --check 重新生成。
+第一行只预览。第二行按数据源刷新 27 份生成文件，不会写入正文。第三行只读核对分工、引用与生成文件。第四行检查错误数据能否被识别。第五行单独校验历史印样，输出该版 56 节与 36 个概念的统计。最后一行校验文献索引，材料变更时先去掉 --check 重新生成。
 
 卷首文字、SVG、审议范围、样例和正文由作者维护。章题变动查目录、后记和相关工作单。概念或学理变动查序言、学理图、十三份样例、索引和跨章应用。通过新一轮数量或层级调整时，连同审议记录更新检查条件。各章的 manuscript.md 和人工编辑的研究记录均不由生成器覆写。

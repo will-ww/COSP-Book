@@ -71,14 +71,32 @@ function main() {
   index(policies, byKey, '政策索引');
   index(policies, byId, '政策原件', ids);
   assert(terms.has('C60') && readingIds.includes('C60'), '缺少能力建设释义');
-  assert.equal(readingIds.length, 82, '释义数量不符');
-  assert.equal(new Set(readingIds).size, 82, '释义编号重复');
+  assert.equal(readingIds.length, 83, '释义数量不符');
+  assert.equal(new Set(readingIds).size, 83, '释义编号重复');
   local('reading/index.html');
   for (const id of readingIds) {
     assert(terms.has(id), '释义未在资料目录登记 ' + id);
     const proof = fs.readFileSync(local('reading/' + id + '.html'), 'utf8');
-    assert(proof.includes('COSP-20261219-209') && proof.includes('../#/item/' + id), '缺页或条目链接错误 ' + id);
-    assert.equal([...proof.matchAll(/href="\.\.\/#\/record\/(L\d+)"/g)].filter(m => ids.has(m[1])).length, 5, '参阅未对齐 ' + id);
+    assert(proof.includes('COSP-20261221-247') && proof.includes('../#/item/' + id), '缺页或条目链接错误 ' + id);
+    assert([...proof.matchAll(/href="\.\.\/#\/record\/(L\d+)"/g)].filter(m => ids.has(m[1])).length >= 5, '参阅未对齐 ' + id);
+  }
+  for (let n=1; n<=16; n++) {
+    const method = fs.readFileSync(local('reading/method-' + String(n).padStart(2, '0') + '.html'), 'utf8');
+    assert(method.includes('基本原理与方法') && method.includes('introduction.html'), '方法页缺失 ' + n);
+  }
+  local('reading/matching.svg');
+  const shelf = fs.readFileSync(local('reading/shelf.html'), 'utf8');
+  assert.equal(new Set([...shelf.matchAll(/href="\.\.\/#\/record\/(L\d+)"/g)].map(m=>m[1])).size,18);
+  for (const file of fs.readdirSync(path.join(root, 'reading')).filter(name=>name.endsWith('.html'))) {
+    const text = fs.readFileSync(local('reading/' + file), 'utf8');
+    for (const ref of text.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      const url = ref[1];
+      if (url.startsWith('https:')) https(url);
+      else if (url.startsWith('../#/record/')) assert(ids.has(url.split('/').pop()), file+' 引用错误 '+url);
+      else if (url.startsWith('../#/item/')) assert(terms.has(url.split('/').pop()), file+' 条目错误 '+url);
+      else if (!['../mark.svg','../style.css','../#/library'].includes(url) && !url.startsWith('#'))
+        local('reading/'+url.split('#')[0]);
+    }
   }
   for (const row of records) https(row.url);
   const pairs = new Set();

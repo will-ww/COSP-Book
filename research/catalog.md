@@ -296,6 +296,48 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S67　The Challenge of Capacity Development: Working Towards Good Practice](https://doi.org/10.1787/oecd_papers-v6-art2-en)
 
+## E23
+
+**何时可以说一项贡献改变了共同的技术选择**　3.3、12.3　·　已定位材料，解释及应用待独立复核
+
+**材料**　1.11 版公告将 Blink 列为 Table API 和 SQL 的默认查询处理器。1.9 版公告仍将它列作预览。1.14 版变更说明才记载移除旧方案。
+
+**判断边界**　从可以试用，到成为共同发行版的默认选择，再到旧方案退出，各有可以核对的时间与决定。考察跨机构协作的影响，可以追问共同维护的内容何时发生了变化。
+
+**继续核对**　对读 L573、L574 和 L588 的版本说明。要判断实际采用率、维护分工和谁改变了决定，还要查使用记录、讨论与评审材料。
+
+原件 [S68　Apache Flink 1.11.0 发布说明](https://flink.apache.org/2020/07/06/apache-flink-1.11.0-release-announcement/)
+
+[T21　返回正文](../book/chapters/12/manuscript.md#t21) · [L574](literature/README.md#l574)
+
+## E24
+
+**为什么每一方都有选择，共同试验仍有可能无法同时开展**　5.1、12.1、16.1　·　已定位材料，解释及应用待独立复核
+
+**材料**　在一对一匹配中，如果若干人的可选对象合在一起少于该组人数，便无法让每个人同时各得一个对象。
+
+**判断边界**　导论第 20 页把这一约束用于辨认创新机会。比较公共设施能支持多少项同时进行的试验，需要看各队可用的条件是否集中在同一处。
+
+**继续核对**　这是有前提的推演。设备能够分时使用、任务可以合并或每项试验需要多台设备时，应重新说明约束。书中的关系图不提供项目实测结果。
+
+原件 [S69　Easley & Kleinberg · Networks, Crowds, and Markets · Matching Markets](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch10.pdf)
+
+[T04　返回正文](../book/chapters/05/manuscript.md#t04) · [L607](literature/README.md#l607)
+
+## E25
+
+**一轮学习留下了哪些组织下一轮学习的条件**　4.3、12.2、16.3　·　已定位材料，解释及应用待独立复核
+
+**材料**　“一生一芯”计划的第二期回顾记载，第一期的五位同学都在第二期担任助教，参与关键开发节点的技术指导。
+
+**判断边界**　学员承担新的教学职责，使前一期获得的经验有机会进入后来者的学习过程。这给考察能力积累提供了一种可观察的关系。
+
+**继续核对**　对读 L560、L592。还要查由谁确定任务、作出判断、独立指导新人。任职记录本身不能证明教学成效和长期独立组织能力。
+
+原件 [S70　项目历程与往期回顾](https://ysyx.oscc.cc/project/intro-past.html)
+
+[T40　返回正文](../book/chapters/12/manuscript.md#t40) · [L571](literature/README.md#l571)
+
 ## 资料目录
 
 | 编号 | 原文 | 定位与用途 |
@@ -367,3 +409,6 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 | S65 | [全球数字契约](https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact) | A/RES/79/1，附件一第 14—16 段。开放、保护隐私、避免伤害以及本地可用分别核验。下载量不能证明人们的实际选择增加。 |
 | S66 | [人工智能能力建设普惠计划](https://www.mfa.gov.cn/wjb_673085/zzjg_673183/jks_674633/fywj_674643/202412/t20241218_11496414.shtml) | 愿景目标（一）至（五），中国行动（一）、（四）、（五）。区分倡议、已经实施的项目和伙伴自行确认的成效。本文不证明任何机构已接受新的分工。 |
 | S67 | [The Challenge of Capacity Development: Working Towards Good Practice](https://doi.org/10.1787/oecd_papers-v6-art2-en) | OECD Papers 6(1)，第 8—10、22 段。国际发展合作的分析框架。用于开源共同维护时仍须考察具体分工和持续投入。 |
+| S68 | [Apache Flink 1.11.0 发布说明](https://flink.apache.org/2020/07/06/apache-flink-1.11.0-release-announcement/) | Table API / SQL，FLINK-17339。对读 L573、L574 和 L588 的版本说明。要判断实际采用率、维护分工和谁改变了决定，还要查使用记录、讨论与评审材料。 |
+| S69 | [Easley & Kleinberg · Networks, Crowds, and Markets · Matching Markets](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch10.pdf) | 英文原书第 10 章第 10.1 节，图 10.2。这是有前提的推演。设备能够分时使用、任务可以合并或每项试验需要多台设备时，应重新说明约束。书中的关系图不提供项目实测结果。 |
+| S70 | [项目历程与往期回顾](https://ysyx.oscc.cc/project/intro-past.html) | 第二期回顾，助教与技术指导。对读 L560、L592。还要查由谁确定任务、作出判断、独立指导新人。任职记录本身不能证明教学成效和长期独立组织能力。 |

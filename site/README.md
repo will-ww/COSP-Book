@@ -6,6 +6,12 @@
 
 读者用题名、作者、DOI、编号或主题搜资料。书架存在本机，可将筛选结果导出为 JSON。专题和选材路径引用同一份目录。图谱只根据共读资料计算，首页的星系是一幅导览插图。所有页面均有可复制的地址，例如 [L141](https://will-ww.github.io/COSP-Book/#/record/L141)、[开源评价](https://will-ww.github.io/COSP-Book/#/item/C57) 和 [13.3 开源运营](https://will-ww.github.io/COSP-Book/#/section/13.3)。
 
+## 读本联读
+
+[公开阅读目录](https://will-ww.github.io/COSP-Book/reading/)包括[卷首导论](https://will-ww.github.io/COSP-Book/reading/introduction.html)、十六章方法页、83 组双页正文、结论、两篇后记及[榕下书架](https://will-ww.github.io/COSP-Book/reading/shelf.html)。在知识项上检索原件，在正文中对读随页参阅。旧页名仍能找到相应位置。
+
+[阅读页生成程序](../research/library/reading_pages.py)取材于[各章章稿](../book/chapters/README.md)、[卷首与卷末](../book/current/front/README.md)、[书架编号](../research/library/shelf.json)及[资料总库](../research/library/catalog.json)。目录、节次、页码和书目调整后请同时运行下列构建检查，核对网页与原有链接。
+
 ## 怎样贡献
 
 1. 读者在条目页或共建页选择推荐、补证、更正、展示、替换或撤下，预览后进入 GitHub 提交 Issue。公开前删除不宜公开的内容。网站不会直接开 Issue 或写入仓库。
@@ -31,4 +37,4 @@ python3 -m http.server 8080 --directory _public --bind 127.0.0.1
 
 ## 发布范围
 
-GitHub Pages 的 Source 选择 GitHub Actions。发布目录只有网站、专题、路径和由公开目录生成的 data.js。脚本和目录更新后自动构建，也可以手动运行工作流。不得放入私人联系方式、内审稿件、第三方受限全文与访问密钥。
+GitHub Pages 的 Source 选择 GitHub Actions。发布目录含网站、专题、路径、目录数据与公开联读页。更新 `site/` 或 `research/library/` 后自动构建。仅修改章稿时，可在 Actions 中手动运行 Open Source Atlas 发布。不得放入私人联系方式、内审稿件、第三方受限全文与访问密钥。

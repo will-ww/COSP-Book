@@ -993,7 +993,10 @@
       "C50",
       "C60",
       "T01",
-      "T02"
+      "T02",
+      "T38",
+      "T39",
+      "T40"
     ],
     "source": "",
     "accessed": "2026-12-18",
@@ -1023,11 +1026,16 @@
     "limit": "参加一次活动不能推定能力转移",
     "related": [
       "T08",
-      "C50"
+      "C50",
+      "C61",
+      "T38",
+      "T40"
     ],
     "source": "",
     "accessed": "2026-12-18",
     "sections": [
+      "1.1",
+      "3.2",
       "4.3",
       "12.2"
     ]
@@ -1103,7 +1111,8 @@
       "C17",
       "C04",
       "C48",
-      "C29"
+      "C29",
+      "C61"
     ],
     "source": "",
     "accessed": "2026-12-18",
@@ -2660,18 +2669,2221 @@
     ]
   },
   {
-    "id": "L501",
-    "subject": "能力建设与国际发展合作",
-    "kind": "研究资料",
-    "author": "联合国开发计划署（UNDP）",
-    "year": "2009",
-    "title": "Capacity Development: A UNDP Primer",
-    "locator": "三个能力层次与术语表 Capacity Building、Capacity Development 两条",
-    "url": "https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf",
+    "id": "L104",
+    "subject": "信息不对称与信号传递",
+    "kind": "研究文献",
+    "author": "Josh Lerner / Jean Tirole",
+    "year": "2002",
+    "title": "Some Simple Economics of Open Source",
+    "locator": "Journal of Industrial Economics 50(2)，197–234",
+    "url": "https://doi.org/10.1111/1467-6451.00174",
+    "doi": "10.1111/1467-6451.00174",
+    "scope": "职业声誉与企业参与",
+    "limit": "可解释部分参与动机，不能将所有贡献都归因于求职。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T41"
+    ],
+    "sections": [
+      "7.3",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L106",
+    "subject": "开源项目",
+    "kind": "著作或选章",
+    "author": "Steven Weber",
+    "year": "2004",
+    "title": "The Success of Open Source",
+    "locator": "Harvard University Press，2004，JSTOR 电子本",
+    "url": "https://www.jstor.org/stable/j.ctv26071g2",
+    "doi": "10.2307/j.ctv26071g2",
+    "scope": "分布式开发的组织难题",
+    "limit": "书中历史解释需与具体年代和项目对应。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C13",
+      "C01"
+    ],
+    "sections": [
+      "1.2",
+      "2.1"
+    ]
+  },
+  {
+    "id": "L108",
+    "subject": "开源是什么，又不是什么",
+    "kind": "著作或选章",
+    "author": "Stallman",
+    "year": "2002",
+    "title": "Free Software, Free Society",
+    "locator": "GNU Press，论文集初版",
+    "url": "https://ci.nii.ac.jp/ncid/BA61657272",
     "doi": "",
-    "scope": "比较初始建设和长期发展，区分个人、组织及其所处环境，考察谁能设定发展目标。",
-    "limit": "术语表的区分适用于该手册。联大决议中 capacity-building 的用法更广，按原件使用。",
-    "source": "S62",
+    "scope": "软件自由的伦理依据",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-19",
+    "related": [
+      "C01",
+      "C59"
+    ],
+    "level": "题录",
+    "sections": [
+      "2.1"
+    ]
+  },
+  {
+    "id": "L109",
+    "subject": "开源",
+    "kind": "研究文献",
+    "author": "Bruce Perens",
+    "year": "1999",
+    "title": "The Open Source Definition",
+    "locator": "Open Sources: Voices from the Open Source Revolution，O’Reilly，1999年1月",
+    "url": "https://www.oreilly.com/openbook/opensources/book/perens.html",
+    "doi": "",
+    "scope": "历史语境及各项条件的理由",
+    "limit": "讨论当前许可证时仍须回查相应版本的规则。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C01"
+    ],
+    "sections": [
+      "2.1"
+    ]
+  },
+  {
+    "id": "L110",
+    "subject": "开源项目",
+    "kind": "著作或选章",
+    "author": "Karl Fogel",
+    "year": "第2版",
+    "title": "Producing Open Source Software",
+    "locator": "Producing Open Source Software，第2版，参阅第3、4、7章",
+    "url": "https://www.producingoss.com/en/producingoss.html",
+    "doi": "",
+    "scope": "基础设施、治理和发布分工",
+    "limit": "可用作版本入口，具体规则要查所在项目当期原件。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C13",
+      "C07",
+      "C61",
+      "C17",
+      "C51"
+    ],
+    "sections": [
+      "1.2",
+      "2.2",
+      "3.2",
+      "4.1",
+      "13.3"
+    ]
+  },
+  {
+    "id": "L111",
+    "subject": "开源社区",
+    "kind": "研究文献",
+    "author": "Raymond",
+    "year": "1997",
+    "title": "The Cathedral and the Bazaar",
+    "locator": "作者文集，原讲演于Linux Kongress",
+    "url": "https://www.catb.org/esr/writings/cathedral-bazaar/",
+    "doi": "",
+    "scope": "分散试错与反馈的早期叙述",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C14",
+      "C29"
+    ],
+    "sections": [
+      "3.2",
+      "9.3"
+    ]
+  },
+  {
+    "id": "L112",
+    "subject": "国家创新体系",
+    "kind": "研究文献",
+    "author": "Christopher Freeman",
+    "year": "1995",
+    "title": "The ‘National System of Innovation’ in Historical Perspective",
+    "locator": "Cambridge Journal of Economics 19(1)，5–24",
+    "url": "https://academic.oup.com/cje/article-abstract/19/1/5/1708372",
+    "doi": "10.1093/oxfordjournals.cje.a035309",
+    "scope": "国家创新制度的历史差异",
+    "limit": "历史比较提供分析尺度，不能以仓库所在地替代国家创新体系。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C05",
+      "T38"
+    ],
+    "sections": [
+      "1.1"
+    ]
+  },
+  {
+    "id": "L113",
+    "subject": "国家创新体系",
+    "kind": "著作或选章",
+    "author": "Nelson 编",
+    "year": "1993",
+    "title": "National Innovation Systems: A Comparative Analysis",
+    "locator": "Oxford University Press",
+    "url": "https://academic.oup.com/book/52153",
+    "doi": "",
+    "scope": "跨国比较的对象和边界",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C05",
+      "T38",
+      "T21",
+      "C37"
+    ],
+    "sections": [
+      "1.1",
+      "12.1",
+      "12.3"
+    ]
+  },
+  {
+    "id": "L114",
+    "subject": "国家创新体系",
+    "kind": "著作或选章",
+    "author": "Lundvall 编",
+    "year": "1992",
+    "title": "National Systems of Innovation: Towards a Theory of Innovation and Interactive Learning",
+    "locator": "Pinter",
+    "url": "https://vbn.aau.dk/en/publications/national-systems-of-innovation-towards-a-theory-of-innovation-and/",
+    "doi": "",
+    "scope": "使用者与生产者的交互学习",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C05",
+      "T38"
+    ],
+    "sections": [
+      "1.1"
+    ]
+  },
+  {
+    "id": "L115",
+    "subject": "累积性创新",
+    "kind": "研究文献",
+    "author": "Arrow",
+    "year": "1962",
+    "title": "Economic Welfare and the Allocation of Resources for Invention",
+    "locator": "NBER，发明活动的速度与方向",
+    "url": "https://www.nber.org/books-and-chapters/rate-and-direction-inventive-activity-economic-and-social-factors/economic-welfare-and-allocation-resources-invention",
+    "doi": "",
+    "scope": "知识传播的社会收益与私人激励",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T02",
+      "T04"
+    ],
+    "sections": [
+      "1.2",
+      "5.1"
+    ]
+  },
+  {
+    "id": "L116",
+    "subject": "累积性创新",
+    "kind": "研究文献",
+    "author": "Bessen & Maskin",
+    "year": "2009",
+    "title": "Sequential Innovation, Patents, and Imitation",
+    "locator": "RAND Journal of Economics 40(4)",
+    "url": "https://doi.org/10.1111/j.1756-2171.2009.00081.x",
+    "doi": "10.1111/j.1756-2171.2009.00081.x",
+    "scope": "顺序创新的条件及激励",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T02"
+    ],
+    "sections": [
+      "1.2"
+    ]
+  },
+  {
+    "id": "L117",
+    "subject": "开源社区",
+    "kind": "研究文献",
+    "author": "Georg von Krogh / Sebastian Spaeth / Karim R. Lakhani",
+    "year": "2003",
+    "title": "Community, Joining, and Specialization in Open Source Software Innovation",
+    "locator": "Research Policy 32(7)，1217–1241",
+    "url": "https://doi.org/10.1016/S0048-7333(03)00050-7",
+    "doi": "10.1016/S0048-7333(03)00050-7",
+    "scope": "加入过程与专门知识形成",
+    "limit": "个案中的进入路径不代表普遍晋升顺序。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C14",
+      "C16"
+    ],
+    "sections": [
+      "3.2",
+      "4.1"
+    ]
+  },
+  {
+    "id": "L118",
+    "subject": "开源项目",
+    "kind": "研究文献",
+    "author": "Audris Mockus / Roy T. Fielding / James D. Herbsleb",
+    "year": "2002",
+    "title": "Two Case Studies of Open Source Software Development: Apache and Mozilla",
+    "locator": "ACM TOSEM 11(3)，309–346",
+    "url": "https://doi.org/10.1145/567793.567795",
+    "doi": "10.1145/567793.567795",
+    "scope": "从问题处理观察协作分工",
+    "limit": "两个项目的组织与时期不同，不宜汇成单一阈值。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C13"
+    ],
+    "sections": [
+      "1.2"
+    ]
+  },
+  {
+    "id": "L119",
+    "subject": "开源文化",
+    "kind": "研究文献",
+    "author": "Laura Dabbish / Colleen Stuart / Jason Tsay / Jim Herbsleb",
+    "year": "2012",
+    "title": "Social Coding in GitHub: Transparency and Collaboration in an Open Software Repository",
+    "locator": "CSCW 2012，1277页起",
+    "url": "https://doi.org/10.1145/2145204.2145396",
+    "doi": "10.1145/2145204.2145396",
+    "scope": "公开活动记录如何辅助判断",
+    "limit": "可见痕迹有助于形成判断，也可能引入归因错误。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C61"
+    ],
+    "sections": [
+      "3.2"
+    ]
+  },
+  {
+    "id": "L120",
+    "subject": "开源社区",
+    "kind": "研究文献",
+    "author": "Ducheneaut",
+    "year": "2005",
+    "title": "Socialization in an Open Source Software Community: A Socio-Technical Analysis",
+    "locator": "CSCW 14",
+    "url": "https://doi.org/10.1007/s10606-005-9000-1",
+    "doi": "10.1007/s10606-005-9000-1",
+    "scope": "新人获得认可的过程",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C14",
+      "C61",
+      "C16",
+      "T40"
+    ],
+    "sections": [
+      "3.2",
+      "4.1",
+      "12.2"
+    ]
+  },
+  {
+    "id": "L121",
+    "subject": "开源贡献",
+    "kind": "研究文献",
+    "author": "Gousios 等",
+    "year": "2014",
+    "title": "An Exploratory Study of the Pull-Based Software Development Model",
+    "locator": "ICSE",
+    "url": "https://doi.org/10.1145/2568225.2568260",
+    "doi": "10.1145/2568225.2568260",
+    "scope": "变更请求与接纳决定",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C15"
+    ],
+    "sections": [
+      "4.1"
+    ]
+  },
+  {
+    "id": "L123",
+    "subject": "开源创新",
+    "kind": "著作或选章",
+    "author": "Chesbrough",
+    "year": "2003",
+    "title": "Open Innovation: The New Imperative for Creating and Profiting from Technology",
+    "locator": "Harvard Business School Press",
+    "url": "https://ndlsearch.ndl.go.jp/en/books/R100000002-I026986876",
+    "doi": "",
+    "scope": "企业边界内外的知识流",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C03",
+      "T31"
+    ],
+    "sections": [
+      "3.3"
+    ]
+  },
+  {
+    "id": "L124",
+    "subject": "开源创新",
+    "kind": "研究文献",
+    "author": "Joel West / Scott Gallagher",
+    "year": "2006",
+    "title": "Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software",
+    "locator": "R&D Management 36(3)，319–331",
+    "url": "https://doi.org/10.1111/j.1467-9310.2006.00436.x",
+    "doi": "10.1111/j.1467-9310.2006.00436.x",
+    "scope": "企业为何投入可被同行利用的知识",
+    "limit": "跨企业知识外溢不意味着所有企业的收益相等。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C03",
+      "C27",
+      "C40",
+      "C31",
+      "T31"
+    ],
+    "sections": [
+      "3.3",
+      "6.1",
+      "6.3",
+      "14.1"
+    ]
+  },
+  {
+    "id": "L126",
+    "subject": "开源贡献者",
+    "kind": "研究文献",
+    "author": "Lakhani & Wolf",
+    "year": "2005",
+    "title": "Why Hackers Do What They Do: Understanding Motivation and Effort in Free/Open Source Software Projects",
+    "locator": "收录于 Perspectives on Free and Open Source Software",
+    "url": "https://ocw.mit.edu/courses/15-352-managing-innovation-emerging-trends-spring-2005/8733c45a525ebcede867a9fb282398ca_lakhaniwolf.pdf",
+    "doi": "",
+    "scope": "创造乐趣、报酬与投入",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C16"
+    ],
+    "sections": [
+      "4.1"
+    ]
+  },
+  {
+    "id": "L129",
+    "subject": "开源社区",
+    "kind": "研究文献",
+    "author": "Karim R. Lakhani / Eric von Hippel",
+    "year": "2003",
+    "title": "How Open Source Software Works: “Free” User-to-User Assistance",
+    "locator": "Research Policy 32(6)，923–943",
+    "url": "https://doi.org/10.1016/S0048-7333(02)00095-1",
+    "doi": "10.1016/S0048-7333(02)00095-1",
+    "scope": "使用者互助的形成条件",
+    "limit": "用户互助不能推定商业支持和服务承诺也可无偿提供。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C14",
+      "C15"
+    ],
+    "sections": [
+      "3.2",
+      "4.1"
+    ]
+  },
+  {
+    "id": "L130",
+    "subject": "用户创新",
+    "kind": "研究文献",
+    "author": "von Hippel",
+    "year": "1986",
+    "title": "Lead Users: A Source of Novel Product Concepts",
+    "locator": "Management Science 32(7)",
+    "url": "https://doi.org/10.1287/mnsc.32.7.791",
+    "doi": "10.1287/mnsc.32.7.791",
+    "scope": "率先遇到需求的使用者",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T30"
+    ],
+    "sections": [
+      "4.1"
+    ]
+  },
+  {
+    "id": "L132",
+    "subject": "用户创新",
+    "kind": "研究文献",
+    "author": "von Hippel",
+    "year": "1976",
+    "title": "The Dominant Role of Users in the Scientific Instrument Innovation Process",
+    "locator": "Research Policy 5(3)",
+    "url": "https://doi.org/10.1016/0048-7333(76)90028-7",
+    "doi": "10.1016/0048-7333(76)90028-7",
+    "scope": "从仪器研究辨认创新来源",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T30"
+    ],
+    "sections": [
+      "4.1"
+    ]
+  },
+  {
+    "id": "L133",
+    "subject": "模块化",
+    "kind": "研究文献",
+    "author": "Parnas",
+    "year": "1972",
+    "title": "On the Criteria to Be Used in Decomposing Systems into Modules",
+    "locator": "Communications of the ACM 15(12)",
+    "url": "https://doi.org/10.1145/361598.361623",
+    "doi": "10.1145/361598.361623",
+    "scope": "用信息隐藏划定模块边界",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T17"
+    ],
+    "sections": [
+      "7.1"
+    ]
+  },
+  {
+    "id": "L134",
+    "subject": "知识重组",
+    "kind": "著作或选章",
+    "author": "Baldwin & Clark",
+    "year": "2000",
+    "title": "Design Rules, Vol. 1: The Power of Modularity",
+    "locator": "MIT Press",
+    "url": "https://mitpress.mit.edu/9780262538206/design-rules-volume-1/",
+    "doi": "",
+    "scope": "设计规则与独立实验空间",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T39",
+      "T17"
+    ],
+    "sections": [
+      "3.3",
+      "7.1"
+    ]
+  },
+  {
+    "id": "L135",
+    "subject": "分工与协作",
+    "kind": "研究文献",
+    "author": "Conway",
+    "year": "1968",
+    "title": "How Do Committees Invent?",
+    "locator": "Datamation，作者存档",
+    "url": "https://www.melconway.com/Home/Committees_Paper.html",
+    "doi": "",
+    "scope": "组织沟通与系统结构的联系",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T26"
+    ],
+    "sections": [
+      "4.2"
+    ]
+  },
+  {
+    "id": "L136",
+    "subject": "知识重组",
+    "kind": "研究文献",
+    "author": "Sanchez & Mahoney",
+    "year": "1996",
+    "title": "Modularity, Flexibility, and Knowledge Management in Product and Organization Design",
+    "locator": "Strategic Management Journal 17",
+    "url": "https://doi.org/10.1002/smj.4250171107",
+    "doi": "10.1002/smj.4250171107",
+    "scope": "组织协作与产品接口的关系",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T39",
+      "T17"
+    ],
+    "sections": [
+      "3.3",
+      "7.1"
+    ]
+  },
+  {
+    "id": "L137",
+    "subject": "交易成本",
+    "kind": "研究文献",
+    "author": "Williamson",
+    "year": "1981",
+    "title": "The Economics of Organization: The Transaction Cost Approach",
+    "locator": "American Journal of Sociology 87(3)",
+    "url": "https://doi.org/10.1086/227496",
+    "doi": "10.1086/227496",
+    "scope": "交易特征与治理结构匹配",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T16"
+    ],
+    "sections": [
+      "6.2"
+    ]
+  },
+  {
+    "id": "L138",
+    "subject": "集体行动",
+    "kind": "著作或选章",
+    "author": "Olson",
+    "year": "1965",
+    "title": "The Logic of Collective Action",
+    "locator": "Harvard University Press",
+    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000006290545",
+    "doi": "",
+    "scope": "个人受益与集体供给的缺口",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T13"
+    ],
+    "sections": [
+      "6.3"
+    ]
+  },
+  {
+    "id": "L139",
+    "subject": "集体行动",
+    "kind": "著作或选章",
+    "author": "Ostrom",
+    "year": "1990",
+    "title": "Governing the Commons",
+    "locator": "Cambridge University Press",
+    "url": "https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79",
+    "doi": "",
+    "scope": "共同规则和监督条件",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T13",
+      "T33",
+      "C30"
+    ],
+    "sections": [
+      "6.3",
+      "9.3",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L140",
+    "subject": "网络效应",
+    "kind": "研究文献",
+    "author": "Katz & Shapiro",
+    "year": "1985",
+    "title": "Network Externalities, Competition, and Compatibility",
+    "locator": "American Economic Review 75(3)",
+    "url": "https://econpapers.repec.org/article/aeaaecrev/v_3a75_3ay_3a1985_3ai_3a3_3ap_3a424-40.htm",
+    "doi": "",
+    "scope": "兼容性改变使用者收益",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T14"
+    ],
+    "sections": [
+      "14.4"
+    ]
+  },
+  {
+    "id": "L141",
+    "subject": "技术标准",
+    "kind": "研究文献",
+    "author": "Farrell & Saloner",
+    "year": "1985",
+    "title": "Standardization, Compatibility, and Innovation",
+    "locator": "RAND Journal of Economics 16(1)",
+    "url": "https://doi.org/10.2307/2555589",
+    "doi": "10.2307/2555589",
+    "scope": "标准转换与协调困难",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C32",
+      "T14"
+    ],
+    "sections": [
+      "14.4"
+    ]
+  },
+  {
+    "id": "L142",
+    "subject": "网络效应",
+    "kind": "研究文献",
+    "author": "Economides",
+    "year": "1996",
+    "title": "The Economics of Networks",
+    "locator": "International Journal of Industrial Organization 14",
+    "url": "https://doi.org/10.1016/0167-7187(96)01015-6",
+    "doi": "10.1016/0167-7187(96)01015-6",
+    "scope": "网络互补、规模和竞争",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T14"
+    ],
+    "sections": [
+      "14.4"
+    ]
+  },
+  {
+    "id": "L143",
+    "subject": "开源生态",
+    "kind": "研究文献",
+    "author": "Ron Adner / Rahul Kapoor",
+    "year": "2010",
+    "title": "Value Creation in Innovation Ecosystems: How the Structure of Technological Interdependence Affects Firm Performance in New Technology Generations",
+    "locator": "Strategic Management Journal 31(3)，306–333",
+    "url": "https://doi.org/10.1002/smj.821",
+    "doi": "10.1002/smj.821",
+    "scope": "互补环节对交付的约束",
+    "limit": "生态伙伴间的依赖不能由单一项目的受欢迎程度衡量。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C21",
+      "T15"
+    ],
+    "sections": [
+      "4.4",
+      "6.1"
+    ]
+  },
+  {
+    "id": "L144",
+    "subject": "信息不对称与信号传递",
+    "kind": "研究文献",
+    "author": "Akerlof",
+    "year": "1970",
+    "title": "The Market for “Lemons”: Quality Uncertainty and the Market Mechanism",
+    "locator": "Quarterly Journal of Economics 84(3)",
+    "url": "https://doi.org/10.2307/1879431",
+    "doi": "10.2307/1879431",
+    "scope": "质量信息不均衡怎样影响选择",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T41"
+    ],
+    "sections": [
+      "7.3",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L145",
+    "subject": "信息不对称与信号传递",
+    "kind": "研究文献",
+    "author": "Spence",
+    "year": "1973",
+    "title": "Job Market Signaling",
+    "locator": "Quarterly Journal of Economics 87(3)",
+    "url": "https://doi.org/10.2307/1882010",
+    "doi": "10.2307/1882010",
+    "scope": "区分能力与可观察信号",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T41"
+    ],
+    "sections": [
+      "7.3",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L146",
+    "subject": "信息不对称与信号传递",
+    "kind": "研究文献",
+    "author": "Connelly 等",
+    "year": "2011",
+    "title": "Signaling Theory: A Review and Assessment",
+    "locator": "Journal of Management 37(1)",
+    "url": "https://doi.org/10.1177/0149206310388419",
+    "doi": "10.1177/0149206310388419",
+    "scope": "谁发出信号，谁解读信号",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T41"
+    ],
+    "sections": [
+      "7.3",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L147",
+    "subject": "开源软件",
+    "kind": "研究文献",
+    "author": "Lerner & Tirole",
+    "year": "2005",
+    "title": "The Scope of Open Source Licensing",
+    "locator": "Journal of Law, Economics, and Organization 21(1)",
+    "url": "https://doi.org/10.1093/jleo/ewi002",
+    "doi": "10.1093/jleo/ewi002",
+    "scope": "许可限制的选择与项目差异",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C07",
+      "C62"
+    ],
+    "sections": [
+      "2.2",
+      "10.2"
+    ]
+  },
+  {
+    "id": "L148",
+    "subject": "开源",
+    "kind": "著作或选章",
+    "author": "Lawrence Rosen",
+    "year": "2004",
+    "title": "Open Source Licensing: Software Freedom and Intellectual Property Law",
+    "locator": "Prentice Hall，第11至13章，作者在线目录",
+    "url": "https://www.rosenlaw.com/oslbook.htm",
+    "doi": "",
+    "scope": "授权的对象、权利与条件",
+    "limit": "较早的专著不能给出现行法律结论，按条款和法域另核。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C01",
+      "C09",
+      "C62",
+      "T05"
+    ],
+    "sections": [
+      "2.1",
+      "2.3",
+      "10.2"
+    ]
+  },
+  {
+    "id": "L149",
+    "subject": "开源软件",
+    "kind": "著作或选章",
+    "author": "St. Laurent",
+    "year": "2004",
+    "title": "Understanding Open Source and Free Software Licensing",
+    "locator": "O’Reilly",
+    "url": "https://www.oreilly.com/library/view/understanding-open-source/0596005814/",
+    "doi": "",
+    "scope": "不同许可证条款的比较",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C07",
+      "C62"
+    ],
+    "sections": [
+      "2.2",
+      "10.2"
+    ]
+  },
+  {
+    "id": "L150",
+    "subject": "开源合规",
+    "kind": "著作或选章",
+    "author": "Meeker",
+    "year": "2020",
+    "title": "Open (Source) for Business: A Practical Guide to Open Source Software Licensing",
+    "locator": "第3版",
+    "url": "https://books.google.com/books/about/Open_Source_for_Business.html?id=JyCMzQEACAAJ",
+    "doi": "",
+    "scope": "商业交付中的合规问题",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C62"
+    ],
+    "sections": [
+      "10.2"
+    ]
+  },
+  {
+    "id": "L151",
+    "subject": "开源许可证",
+    "kind": "研究文献",
+    "author": "Paul B. de Laat",
+    "year": "2005",
+    "title": "Copyright or Copyleft? An Analysis of Property Regimes for Software Development",
+    "locator": "Research Policy 34(10)，1511–1532",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0048733305001484",
+    "doi": "10.1016/j.respol.2005.07.003",
+    "scope": "排他性与共享规则的制度差异",
+    "limit": "制度类型与具体许可证文本分层处理。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C09",
+      "C62",
+      "T05"
+    ],
+    "sections": [
+      "2.3",
+      "10.2"
+    ]
+  },
+  {
+    "id": "L152",
+    "subject": "开源合规",
+    "kind": "研究文献",
+    "author": "Kapitsaki 等",
+    "year": "2017",
+    "title": "Automating the License Compatibility Process in Open Source Software with SPDX",
+    "locator": "Journal of Systems and Software 131",
+    "url": "https://doi.org/10.1016/j.jss.2016.06.064",
+    "doi": "10.1016/j.jss.2016.06.064",
+    "scope": "组合规则及自动判别的限度",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C62"
+    ],
+    "sections": [
+      "10.2"
+    ]
+  },
+  {
+    "id": "L153",
+    "subject": "开源合规",
+    "kind": "研究文献",
+    "author": "Vendome 等",
+    "year": "2015",
+    "title": "A Large Scale Study of License Usage on GitHub",
+    "locator": "ICSE，Java项目研究",
+    "url": "https://ieeexplore.ieee.org/abstract/document/7203066/",
+    "doi": "",
+    "scope": "版本沿革和许可变更",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C62"
+    ],
+    "sections": [
+      "10.2"
+    ]
+  },
+  {
+    "id": "L155",
+    "subject": "开源供应链",
+    "kind": "研究文献",
+    "author": "Cox 等",
+    "year": "2015",
+    "title": "Measuring Dependency Freshness in Software Systems",
+    "locator": "ICSE",
+    "url": "https://ieeexplore.ieee.org/abstract/document/7202955/",
+    "doi": "",
+    "scope": "依赖更新的测量与解释",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C33"
+    ],
+    "sections": [
+      "7.3"
+    ]
+  },
+  {
+    "id": "L161",
+    "subject": "开源硬件",
+    "kind": "研究报告",
+    "author": "Asanović & Patterson",
+    "year": "2014",
+    "title": "Instruction Sets Should Be Free: The Case for RISC-V",
+    "locator": "UC Berkeley EECS-2014-146",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-146.html",
+    "doi": "",
+    "scope": "指令集作为软硬件接口的意义",
+    "limit": "对照统计口径、适用范围及样本",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C42",
+      "C32"
+    ],
+    "sections": [
+      "7.1",
+      "14.4"
+    ]
+  },
+  {
+    "id": "L167",
+    "subject": "程序正义",
+    "kind": "研究文献",
+    "author": "Tyler & Lind",
+    "year": "1992",
+    "title": "A Relational Model of Authority in Groups",
+    "locator": "Advances in Experimental Social Psychology 25",
+    "url": "https://doi.org/10.1016/S0065-2601(08)60283-X",
+    "doi": "10.1016/S0065-2601(08)60283-X",
+    "scope": "成员对公平与权威的感受",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T19"
+    ],
+    "sections": [
+      "9.2"
+    ]
+  },
+  {
+    "id": "L168",
+    "subject": "制度安排",
+    "kind": "研究文献",
+    "author": "Siobhán O’Mahony",
+    "year": "2003",
+    "title": "Guarding the Commons: How Community Managed Software Projects Protect Their Work",
+    "locator": "Research Policy 32(7)，1179–1198",
+    "url": "https://doi.org/10.1016/S0048-7333(03)00048-9",
+    "doi": "10.1016/S0048-7333(03)00048-9",
+    "scope": "共同成果与标识如何受到保护",
+    "limit": "社区保护成果的具体安排仍以其法律文件为准。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C04",
+      "C30",
+      "T05",
+      "T33",
+      "T20"
+    ],
+    "sections": [
+      "2.3",
+      "9.1",
+      "9.3",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L169",
+    "subject": "利益协调",
+    "kind": "研究文献",
+    "author": "Siobhán O’Mahony / Beth A. Bechky",
+    "year": "2008",
+    "title": "Boundary Organizations: Enabling Collaboration among Unexpected Allies",
+    "locator": "Administrative Science Quarterly 53(3)，422–459",
+    "url": "https://doi.org/10.2189/asqu.53.3.422",
+    "doi": "10.2189/asqu.53.3.422",
+    "scope": "跨界组织怎样容纳差异",
+    "limit": "共同兴趣、承诺可信和执行有效需要分别验证。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C40",
+      "C29",
+      "C30"
+    ],
+    "sections": [
+      "6.3",
+      "9.3",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L170",
+    "subject": "共同治理",
+    "kind": "研究文献",
+    "author": "Siobhán O’Mahony",
+    "year": "2007",
+    "title": "The Governance of Open Source Initiatives: What Does It Mean to Be Community Managed?",
+    "locator": "Journal of Management & Governance 11(2)，139页起",
+    "url": "https://doi.org/10.1007/s10997-007-9024-7",
+    "doi": "10.1007/s10997-007-9024-7",
+    "scope": "社区自治的可观察条件",
+    "limit": "项目自称社区治理并不能证明实际控制权分散。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C29",
+      "C30"
+    ],
+    "sections": [
+      "9.3",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L171",
+    "subject": "共同治理",
+    "kind": "研究文献",
+    "author": "de Laat",
+    "year": "2007",
+    "title": "Governance of Open Source Software: State of the Art",
+    "locator": "Journal of Management and Governance 11",
+    "url": "https://doi.org/10.1007/s10997-007-9022-9",
+    "doi": "10.1007/s10997-007-9022-9",
+    "scope": "治理结构的类型和演化",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C29",
+      "C30"
+    ],
+    "sections": [
+      "9.3",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L175",
+    "subject": "可信承诺",
+    "kind": "研究文献",
+    "author": "Williamson",
+    "year": "1983",
+    "title": "Credible Commitments: Using Hostages to Support Exchange",
+    "locator": "American Economic Review 73(4)",
+    "url": "https://ios23.classes.ryansafner.com/files/readings/Williamson-1983.pdf#page=1",
+    "doi": "",
+    "scope": "对事后反悔的约束",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T20"
+    ],
+    "sections": [
+      "11.1"
+    ]
+  },
+  {
+    "id": "L176",
+    "subject": "开源生态",
+    "kind": "研究文献",
+    "author": "Star & Ruhleder",
+    "year": "1996",
+    "title": "Steps Toward an Ecology of Infrastructure: Design and Access for Large Information Spaces",
+    "locator": "Information Systems Research 7(1)",
+    "url": "https://doi.org/10.1287/isre.7.1.111",
+    "doi": "10.1287/isre.7.1.111",
+    "scope": "设施如何嵌入日常实践",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C21"
+    ],
+    "sections": [
+      "4.4"
+    ]
+  },
+  {
+    "id": "L177",
+    "subject": "社会再生产",
+    "kind": "著作或选章",
+    "author": "Eghbal",
+    "year": "2020",
+    "title": "Working in Public: The Making and Maintenance of Open Source Software",
+    "locator": "Stripe Press",
+    "url": "https://newsouthbooks.com.au/books/working-in-public/",
+    "doi": "",
+    "scope": "维护压力与注意力分配",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T12",
+      "C57"
+    ],
+    "sections": [
+      "5.4",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L184",
+    "subject": "开源评价",
+    "kind": "研究文献",
+    "author": "Fanyu Han / Shengyu Zhao / Wei Wang / Jiaheng Peng / Xiaoya Xia",
+    "year": "2026",
+    "title": "OpenRank: A Centrality Algorithm for High-Dimensional Heterogeneous Networks in Open Source Collaboration",
+    "locator": "Information Sciences 730，122893，2026年3月25日",
+    "url": "https://doi.org/10.1016/j.ins.2025.122893",
+    "doi": "10.1016/j.ins.2025.122893",
+    "scope": "协作网络中的中心性",
+    "limit": "网络中心性刻画特定网络中的协作位置，不能替代质量和实际收益。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C57"
+    ],
+    "sections": [
+      "8.1"
+    ]
+  },
+  {
+    "id": "L186",
+    "subject": "开源评价",
+    "kind": "研究文献",
+    "author": "Donald T. Campbell",
+    "year": "1979",
+    "title": "Assessing the Impact of Planned Social Change",
+    "locator": "Evaluation and Program Planning 2(1)，67–90",
+    "url": "https://doi.org/10.1016/0149-7189(79)90048-X",
+    "doi": "10.1016/0149-7189(79)90048-X",
+    "scope": "考核压力如何改变被观测行为",
+    "limit": "研究提出评估问题，不能单独证明某个项目已出现操纵。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C57"
+    ],
+    "sections": [
+      "8.1"
+    ]
+  },
+  {
+    "id": "L188",
+    "subject": "实践与能力积累",
+    "kind": "研究文献",
+    "author": "Frank Nagle",
+    "year": "2018",
+    "title": "Learning by Contributing: Gaining Competitive Advantage Through Contribution to Crowdsourced Public Goods",
+    "locator": "Organization Science 29(4)，2018年6月11日在线发表",
+    "url": "https://doi.org/10.1287/orsc.2018.1202",
+    "doi": "10.1287/orsc.2018.1202",
+    "scope": "贡献过程与企业学习",
+    "limit": "企业自我选择参与的差异需与学习效应区分。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T40"
+    ],
+    "sections": [
+      "12.2"
+    ]
+  },
+  {
+    "id": "L190",
+    "subject": "公共价值",
+    "kind": "著作或选章",
+    "author": "Sen",
+    "year": "1999",
+    "title": "Development as Freedom",
+    "locator": "Oxford University Press",
+    "url": "https://books.google.com/books/about/Development_as_Freedom.html?id=LFk3pHpFiG4C",
+    "doi": "",
+    "scope": "实质自由与发展目标",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C06",
+      "T24"
+    ],
+    "sections": [
+      "5.1",
+      "15.4"
+    ]
+  },
+  {
+    "id": "L191",
+    "subject": "可行能力方法",
+    "kind": "研究文献",
+    "author": "Ingrid Robeyns",
+    "year": "2005",
+    "title": "The Capability Approach: A Theoretical Survey",
+    "locator": "Journal of Human Development 6(1)，93–117",
+    "url": "https://doi.org/10.1080/146498805200034266",
+    "doi": "10.1080/146498805200034266",
+    "scope": "资源转为机会所需的条件",
+    "limit": "可获得资源与个人实际形成的选择机会需要分别测量。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T24"
+    ],
+    "sections": [
+      "15.4"
+    ]
+  },
+  {
+    "id": "L192",
+    "subject": "可行能力方法",
+    "kind": "著作或选章",
+    "author": "Sen",
+    "year": "1985",
+    "title": "Commodities and Capabilities",
+    "locator": "North-Holland",
+    "url": "https://sen.scholars.harvard.edu/publications/commodities-and-capabilities",
+    "doi": "",
+    "scope": "物品、功能与人的实际选择",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T24"
+    ],
+    "sections": [
+      "15.4"
+    ]
+  },
+  {
+    "id": "L193",
+    "subject": "公共价值",
+    "kind": "著作或选章",
+    "author": "Moore",
+    "year": "1995",
+    "title": "Creating Public Value: Strategic Management in Government",
+    "locator": "Harvard University Press",
+    "url": "https://markmoore.scholars.harvard.edu/publications/creating-public-value-strategic-management-government-0",
+    "doi": "",
+    "scope": "公共目标、授权与组织能力",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C06"
+    ],
+    "sections": [
+      "5.1"
+    ]
+  },
+  {
+    "id": "L195",
+    "subject": "公共品与外部性",
+    "kind": "著作或选章",
+    "author": "Bessen",
+    "year": "2006",
+    "title": "Open Source Software: Free Provision of Complex Public Goods",
+    "locator": "Elsevier，ISBN 9780444527691，论文集章节",
+    "url": "https://scholarship.law.bu.edu/faculty_scholarship/3170/",
+    "doi": "",
+    "scope": "复杂公共品的分散供给",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T04",
+      "T13"
+    ],
+    "sections": [
+      "5.1",
+      "6.3"
+    ]
+  },
+  {
+    "id": "L196",
+    "subject": "吸收能力",
+    "kind": "研究文献",
+    "author": "Zahra & George",
+    "year": "2002",
+    "title": "Absorptive Capacity: A Review, Reconceptualization, and Extension",
+    "locator": "Academy of Management Review 27(2)",
+    "url": "https://doi.org/10.5465/AMR.2002.6587995",
+    "doi": "10.5465/AMR.2002.6587995",
+    "scope": "潜在与已经实现的吸收能力",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T03"
+    ],
+    "sections": [
+      "3.4"
+    ]
+  },
+  {
+    "id": "L197",
+    "subject": "全球创新网络",
+    "kind": "研究文献",
+    "author": "Dieter Ernst / Linsu Kim",
+    "year": "2002",
+    "title": "Global Production Networks, Knowledge Diffusion, and Local Capability Formation",
+    "locator": "Research Policy 31(8–9)，1417–1429",
+    "url": "https://doi.org/10.1016/S0048-7333(02)00072-0",
+    "doi": "10.1016/S0048-7333(02)00072-0",
+    "scope": "全球生产关系和本地学习",
+    "limit": "跨国联系数量不能证明本地已掌握改进能力。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T21"
+    ],
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L198",
+    "subject": "全球创新网络",
+    "kind": "研究文献",
+    "author": "Gereffi 等",
+    "year": "2005",
+    "title": "The Governance of Global Value Chains",
+    "locator": "Review of International Political Economy 12(1)",
+    "url": "https://doi.org/10.1080/09692290500049805",
+    "doi": "10.1080/09692290500049805",
+    "scope": "交易复杂性、编码与供应者能力",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T21"
+    ],
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L207",
+    "subject": "价值创造",
+    "kind": "著作或选章",
+    "author": "马克思",
+    "year": "1857",
+    "title": "《政治经济学批判》导言",
+    "locator": "1857年导言，第一部分，生产、消费、分配、交换。另附中文对读入口",
+    "url": "https://www.marxists.org/archive/marx/works/download/pdf/grundrisse.pdf#page=17",
+    "doi": "",
+    "scope": "把生产条件与分配关系放在同一过程中",
+    "limit": "引语按所采用的正式中译版本复核，不混用不同版本页码。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C23",
+      "C25",
+      "T12"
+    ],
+    "sections": [
+      "5.2",
+      "5.4"
+    ]
+  },
+  {
+    "id": "L208",
+    "subject": "收益分配",
+    "kind": "著作或选章",
+    "author": "马克思",
+    "year": "1875",
+    "title": "哥达纲领批判",
+    "locator": "第一部分，英译本",
+    "url": "https://www.marxists.org/archive/marx/works/1875/gotha/",
+    "doi": "",
+    "scope": "社会总产品的扣除和共同需要",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C25",
+      "T12"
+    ],
+    "sections": [
+      "5.4"
+    ]
+  },
+  {
+    "id": "L210",
+    "subject": "有效市场与有为政府",
+    "kind": "研究文献",
+    "author": "林毅夫",
+    "year": "2011",
+    "title": "新结构经济学——重构发展经济学的框架",
+    "locator": "《经济学（季刊）》第1期",
+    "url": "https://ccj.pku.edu.cn/article/info?aid=301457556",
+    "doi": "",
+    "scope": "市场信号与政府因势利导的条件",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T25"
+    ],
+    "sections": [
+      "16.1"
+    ]
+  },
+  {
+    "id": "L213",
+    "subject": "开源生态",
+    "kind": "研究文献",
+    "author": "Linus Dahlander / Mats G. Magnusson",
+    "year": "2005",
+    "title": "Relationships between Open Source Software Companies and Communities: Observations from Nordic Firms",
+    "locator": "Research Policy 34(4)，481–493",
+    "url": "https://doi.org/10.1016/j.respol.2005.02.003",
+    "doi": "10.1016/j.respol.2005.02.003",
+    "scope": "企业和社区关系的不同类型",
+    "limit": "关系类型应随产品演化和投入变化重新核查。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C21",
+      "C27",
+      "C40"
+    ],
+    "sections": [
+      "4.4",
+      "6.1",
+      "6.3"
+    ]
+  },
+  {
+    "id": "L214",
+    "subject": "技术标准",
+    "kind": "研究文献",
+    "author": "Gamalielsson 等",
+    "year": "2015",
+    "title": "On Organisational Influences in Software Standards and Their Open Source Implementations",
+    "locator": "Information and Software Technology 67",
+    "url": "https://doi.org/10.1016/j.infsof.2015.06.006",
+    "doi": "10.1016/j.infsof.2015.06.006",
+    "scope": "标准制定与实现中的组织影响",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C32"
+    ],
+    "sections": [
+      "14.4"
+    ]
+  },
+  {
+    "id": "L215",
+    "subject": "开源硬件",
+    "kind": "研究文献",
+    "author": "Raasch 等",
+    "year": "2009",
+    "title": "On the Open Design of Tangible Goods",
+    "locator": "R&D Management 39(4)",
+    "url": "https://doi.org/10.1111/j.1467-9310.2009.00567.x",
+    "doi": "10.1111/j.1467-9310.2009.00567.x",
+    "scope": "实物设计复用的特殊约束",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C42"
+    ],
+    "sections": [
+      "7.1"
+    ]
+  },
+  {
+    "id": "L218",
+    "subject": "企业开源战略",
+    "kind": "研究文献",
+    "author": "Joachim Henkel",
+    "year": "2006",
+    "title": "Selective Revealing in Open Innovation Processes: The Case of Embedded Linux",
+    "locator": "Research Policy 35(7)，953–969",
+    "url": "https://doi.org/10.1016/j.respol.2006.04.010",
+    "doi": "10.1016/j.respol.2006.04.010",
+    "scope": "选择性公开的收益与代价",
+    "limit": "特定产业样本不能代表所有企业的开放策略。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C31",
+      "T31",
+      "T15",
+      "T16"
+    ],
+    "sections": [
+      "3.3",
+      "6.1",
+      "6.2",
+      "14.1"
+    ]
+  },
+  {
+    "id": "L219",
+    "subject": "协同生产",
+    "kind": "研究文献",
+    "author": "Thomas W. Malone / Kevin Crowston",
+    "year": "1994",
+    "title": "The Interdisciplinary Study of Coordination",
+    "locator": "ACM Computing Surveys 26(1)",
+    "url": "https://doi.org/10.1145/174666.174668",
+    "doi": "10.1145/174666.174668",
+    "scope": "协作如何管理任务依赖",
+    "limit": "组织关系与技术依赖应独立取证。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C39",
+      "T26"
+    ],
+    "sections": [
+      "1.2",
+      "4.2"
+    ]
+  },
+  {
+    "id": "L220",
+    "subject": "协同生产",
+    "kind": "研究文献",
+    "author": "Kevin Crowston / Kangning Wei / Qing Li / U. Y. Eseryel / James Howison",
+    "year": "2005",
+    "title": "Coordination of Free/Libre Open Source Software Development",
+    "locator": "ICIS 2005，第16篇，另见 Syracuse 机构库",
+    "url": "https://aisel.aisnet.org/icis2005/16/",
+    "doi": "",
+    "scope": "在实际开发中识别协调机制",
+    "limit": "线上活动记录并不覆盖全部组织协调。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C39",
+      "T26"
+    ],
+    "sections": [
+      "1.2",
+      "4.2"
+    ]
+  },
+  {
+    "id": "L221",
+    "subject": "开放式创新",
+    "kind": "研究文献",
+    "author": "Henry Chesbrough / Marcel Bogers",
+    "year": "2014",
+    "title": "Explicating Open Innovation",
+    "locator": "New Frontiers in Open Innovation，第1章，3–28",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199682461.003.0001",
+    "doi": "10.1093/acprof:oso/9780199682461.003.0001",
+    "scope": "知识跨越组织边界的受控流动",
+    "limit": "开放式创新的边界不能替代开源许可证判断。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T31"
+    ],
+    "sections": [
+      "3.3"
+    ]
+  },
+  {
+    "id": "L222",
+    "subject": "开源文化",
+    "kind": "研究文献",
+    "author": "Benkler & Nissenbaum",
+    "year": "2006",
+    "title": "Commons-Based Peer Production and Virtue",
+    "locator": "Journal of Political Philosophy 14(4)",
+    "url": "https://doi.org/10.1111/j.1467-9760.2006.00235.x",
+    "doi": "10.1111/j.1467-9760.2006.00235.x",
+    "scope": "共同生产的社会条件和伦理",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C61",
+      "T32"
+    ],
+    "sections": [
+      "3.2"
+    ]
+  },
+  {
+    "id": "L223",
+    "subject": "吸收能力",
+    "kind": "研究文献",
+    "author": "Cohen & Levinthal",
+    "year": "1989",
+    "title": "Innovation and Learning: The Two Faces of R&D",
+    "locator": "Economic Journal 99(397)",
+    "url": "https://doi.org/10.2307/2233763",
+    "doi": "10.2307/2233763",
+    "scope": "内部研发如何提高外部学习能力",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T03"
+    ],
+    "sections": [
+      "3.4"
+    ]
+  },
+  {
+    "id": "L224",
+    "subject": "用户创新",
+    "kind": "研究文献",
+    "author": "von Hippel",
+    "year": "1994",
+    "title": "“Sticky Information” and the Locus of Problem Solving",
+    "locator": "Management Science 40(4)",
+    "url": "https://doi.org/10.1287/mnsc.40.4.429",
+    "doi": "10.1287/mnsc.40.4.429",
+    "scope": "难以转移的现场知识",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T30",
+      "T21"
+    ],
+    "sections": [
+      "4.1",
+      "12.3"
+    ]
+  },
+  {
+    "id": "L226",
+    "subject": "网络效应",
+    "kind": "研究文献",
+    "author": "Liebowitz & Margolis",
+    "year": "1994",
+    "title": "Network Externality: An Uncommon Tragedy",
+    "locator": "Journal of Economic Perspectives 8(2)",
+    "url": "https://doi.org/10.1257/jep.8.2.133",
+    "doi": "10.1257/jep.8.2.133",
+    "scope": "区分网络效应与未内部化的外部性",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T14"
+    ],
+    "sections": [
+      "14.4"
+    ]
+  },
+  {
+    "id": "L227",
+    "subject": "开源商业模式",
+    "kind": "研究文献",
+    "author": "Teece",
+    "year": "2010",
+    "title": "Business Models, Business Strategy and Innovation",
+    "locator": "Long Range Planning 43",
+    "url": "https://doi.org/10.1016/j.lrp.2009.07.003",
+    "doi": "10.1016/j.lrp.2009.07.003",
+    "scope": "交付与获取收益的组织方式",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C27"
+    ],
+    "sections": [
+      "6.1"
+    ]
+  },
+  {
+    "id": "L229",
+    "subject": "集体行动",
+    "kind": "研究文献",
+    "author": "Ostrom",
+    "year": "1998",
+    "title": "A Behavioral Approach to the Rational Choice Theory of Collective Action",
+    "locator": "American Political Science Review 92(1)",
+    "url": "https://doi.org/10.2307/2585925",
+    "doi": "10.2307/2585925",
+    "scope": "信任、互惠和声誉",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T13"
+    ],
+    "sections": [
+      "6.3"
+    ]
+  },
+  {
+    "id": "L230",
+    "subject": "共同成果",
+    "kind": "著作或选章",
+    "author": "Brett M. Frischmann / Michael J. Madison / Katherine J. Strandburg",
+    "year": "2014",
+    "title": "Governing Knowledge Commons",
+    "locator": "Governing Knowledge Commons，Oxford University Press，三位为编者",
+    "url": "https://doi.org/10.1093/acprof:oso/9780199972036.001.0001",
+    "doi": "10.1093/acprof:oso/9780199972036.001.0001",
+    "scope": "从资源、参与者到规则和结果",
+    "limit": "引用具体章节需查章节作者，不能默认由三位编者合著。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C02",
+      "T33"
+    ],
+    "sections": [
+      "1.2",
+      "9.3"
+    ]
+  },
+  {
+    "id": "L231",
+    "subject": "程序正义",
+    "kind": "著作或选章",
+    "author": "Thibaut & Walker",
+    "year": "1975",
+    "title": "Procedural Justice: A Psychological Analysis",
+    "locator": "Lawrence Erlbaum Associates",
+    "url": "https://www.law.virginia.edu/scholarship/publication/w-laurens-walker/1563291",
+    "doi": "",
+    "scope": "对过程和决定的不同控制",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T19"
+    ],
+    "sections": [
+      "9.2"
+    ]
+  },
+  {
+    "id": "L233",
+    "subject": "全球创新网络",
+    "kind": "工作论文",
+    "author": "Crescenzi 等",
+    "year": "2019",
+    "title": "The Geography of Innovation: Local Hotspots and Global Innovation Networks",
+    "locator": "WIPO Economic Research Working Paper，2019",
+    "url": "https://www.wipo.int/publications/en/details.jsp?id=4471",
+    "doi": "",
+    "scope": "地域集聚如何连到跨境网络",
+    "limit": "国家内部的集聚不能替代跨国知识流动证据。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T21"
+    ],
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L234",
+    "subject": "可行能力方法",
+    "kind": "研究文献",
+    "author": "Sen",
+    "year": "1993",
+    "title": "Capability and Well-Being",
+    "locator": "The Quality of Life，Oxford University Press",
+    "url": "https://doi.org/10.1093/0198287976.003.0003",
+    "doi": "10.1093/0198287976.003.0003",
+    "scope": "实际成就与可选择的生活方式",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T24"
+    ],
+    "sections": [
+      "15.4"
+    ]
+  },
+  {
+    "id": "L239",
+    "subject": "社会再生产",
+    "kind": "著作或选章",
+    "author": "马克思",
+    "year": "1885",
+    "title": "资本论·第二卷·简单再生产",
+    "locator": "英译本第20章，联读第21章",
+    "url": "https://www.marxists.org/archive/marx/works/1885-c2/ch20_01.htm",
+    "doi": "",
+    "scope": "社会总资本再生产的比例关系",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T12"
+    ],
+    "sections": [
+      "5.4"
+    ]
+  },
+  {
+    "id": "L240",
+    "subject": "生产条件",
+    "kind": "著作或选章",
+    "author": "马克思",
+    "year": "1867",
+    "title": "资本论·第一卷·劳动过程和价值增殖过程",
+    "locator": "英译本第7章第1节",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+    "doi": "",
+    "scope": "劳动对象、劳动资料与劳动过程",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C22"
+    ],
+    "sections": [
+      "5.3"
+    ]
+  },
+  {
+    "id": "L242",
+    "subject": "有效市场与有为政府",
+    "kind": "理论论述",
+    "author": "习近平",
+    "year": "2025",
+    "title": "经济工作必须统筹好几对重要关系",
+    "locator": "《求是》第5期，第一组关系",
+    "url": "https://www.xjzx.gov.cn/2025/02/28/szyw/8738.html",
+    "doi": "",
+    "scope": "政府作用的范围与市场秩序",
+    "limit": "用于理论定位，实践成效须另证",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T25"
+    ],
+    "sections": [
+      "16.1"
+    ]
+  },
+  {
+    "id": "L243",
+    "subject": "互补性资产",
+    "kind": "研究文献",
+    "author": "Arora & Ceccagnoli",
+    "year": "2006",
+    "title": "Patent Protection, Complementary Assets, and Firms’ Incentives for Technology Licensing",
+    "locator": "Management Science 52(2)",
+    "url": "https://doi.org/10.1287/mnsc.1050.0437",
+    "doi": "10.1287/mnsc.1050.0437",
+    "scope": "互补能力与授权选择",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T15"
+    ],
+    "sections": [
+      "6.1"
+    ]
+  },
+  {
+    "id": "L245",
+    "subject": "持续维护",
+    "kind": "研究文献",
+    "author": "Lehman",
+    "year": "1980",
+    "title": "Programs, Life Cycles, and Laws of Software Evolution",
+    "locator": "Proceedings of the IEEE 68(9)",
+    "url": "https://ieeexplore.ieee.org/abstract/document/1456074/",
+    "doi": "",
+    "scope": "软件演化与持续适配",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C20"
+    ],
+    "sections": [
+      "1.3"
+    ]
+  },
+  {
+    "id": "L248",
+    "subject": "可信承诺",
+    "kind": "研究文献",
+    "author": "North",
+    "year": "1994",
+    "title": "Institutions and Credible Commitment",
+    "locator": "印第安纳大学机构库",
+    "url": "https://dlc.dlib.indiana.edu/dlc/items/5aeaa448-7c7d-4c6e-88a4-29b4e9fd8130",
+    "doi": "",
+    "scope": "制度怎样改变承诺的可信度",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T20"
+    ],
+    "sections": [
+      "11.1"
+    ]
+  },
+  {
+    "id": "L249",
+    "subject": "生产条件",
+    "kind": "理论论述",
+    "author": "习近平",
+    "year": "2024",
+    "title": "发展新质生产力是推动高质量发展的内在要求和重要着力点",
+    "locator": "《求是》第11期",
+    "url": "https://www.miit.gov.cn/xwdt/szyw/art/2024/art_b5bd362c3f494afa9364887fafca498e.html",
+    "doi": "",
+    "scope": "劳动者、劳动资料和劳动对象的组合",
+    "limit": "用于理论定位，实践成效须另证",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C22"
+    ],
+    "sections": [
+      "5.3"
+    ]
+  },
+  {
+    "id": "L250",
+    "subject": "交易成本",
+    "kind": "研究文献",
+    "author": "Hauge 等",
+    "year": "2010",
+    "title": "Adoption of Open Source Software in Software-Intensive Organizations: A Systematic Literature Review",
+    "locator": "Information and Software Technology 52",
+    "url": "https://doi.org/10.1016/j.infsof.2010.05.008",
+    "doi": "10.1016/j.infsof.2010.05.008",
+    "scope": "组织采用方式与研究证据",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T16"
+    ],
+    "sections": [
+      "6.2"
+    ]
+  },
+  {
+    "id": "L261",
+    "subject": "多任务激励",
+    "kind": "研究文献",
+    "author": "Kerr",
+    "year": "1975",
+    "title": "On the Folly of Rewarding A, While Hoping for B",
+    "locator": "Academy of Management Journal 18",
+    "url": "https://doi.org/10.2307/255378",
+    "doi": "10.2307/255378",
+    "scope": "显性奖励和期望行为的错位",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T37"
+    ],
+    "sections": [
+      "8.4"
+    ]
+  },
+  {
+    "id": "L262",
+    "subject": "信息不对称与信号传递",
+    "kind": "研究文献",
+    "author": "Holmström",
+    "year": "1979",
+    "title": "Moral Hazard and Observability",
+    "locator": "Bell Journal of Economics 10(1)",
+    "url": "https://doi.org/10.2307/3003320",
+    "doi": "10.2307/3003320",
+    "scope": "行动难以观察时的委托安排",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T41"
+    ],
+    "sections": [
+      "7.3",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L267",
+    "subject": "网络效应",
+    "kind": "研究文献",
+    "author": "Rochet & Tirole",
+    "year": "2003",
+    "title": "Platform Competition in Two-Sided Markets",
+    "locator": "Journal of the European Economic Association 1(4)",
+    "url": "https://doi.org/10.1162/154247603322493212",
+    "doi": "10.1162/154247603322493212",
+    "scope": "跨边参与和平台价格结构",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T14"
+    ],
+    "sections": [
+      "14.4"
+    ]
+  },
+  {
+    "id": "L323",
+    "subject": "中国开源发展的政策与全球路径",
+    "kind": "原始材料",
+    "author": "联合国",
+    "year": "2024",
+    "title": "全球数字契约",
+    "locator": "A/RES/79/1，附件一第 14—16 段",
+    "url": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "doi": "",
+    "scope": "辨认数字公共产品、数字公共基础设施与当地发展需求之间的关系。",
+    "limit": "开放、保护隐私、避免伤害以及本地可用分别核验。下载量不能证明人们的实际选择增加。",
+    "source": "S65",
     "accessed": "2026-12-19",
     "related": [
       "C60"
@@ -2704,6 +4916,1644 @@
     ]
   },
   {
+    "id": "L335",
+    "subject": "开源项目",
+    "kind": "研究文献",
+    "author": "Conradi & Westfechtel",
+    "year": "1998",
+    "title": "Version Models for Software Configuration Management",
+    "locator": "ACM Computing Surveys 30(2)",
+    "url": "https://doi.org/10.1145/280277.280280",
+    "doi": "10.1145/280277.280280",
+    "scope": "版本、变体与配置管理",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C13"
+    ],
+    "sections": [
+      "1.2"
+    ]
+  },
+  {
+    "id": "L336",
+    "subject": "共同成果",
+    "kind": "研究文献",
+    "author": "Krueger",
+    "year": "1992",
+    "title": "Software Reuse",
+    "locator": "ACM Computing Surveys 24(2)",
+    "url": "https://doi.org/10.1145/130844.130856",
+    "doi": "10.1145/130844.130856",
+    "scope": "复用的对象、选择与适配",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C02",
+      "C33"
+    ],
+    "sections": [
+      "1.2",
+      "7.3"
+    ]
+  },
+  {
+    "id": "L338",
+    "subject": "持续维护",
+    "kind": "研究文献",
+    "author": "Parnas",
+    "year": "1994",
+    "title": "Software Aging",
+    "locator": "ICSE 1994",
+    "url": "https://doi.org/10.1109/ICSE.1994.296790",
+    "doi": "10.1109/ICSE.1994.296790",
+    "scope": "环境演变与软件老化",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C20",
+      "C17"
+    ],
+    "sections": [
+      "1.3",
+      "4.1"
+    ]
+  },
+  {
+    "id": "L340",
+    "subject": "有效市场与有为政府",
+    "kind": "著作或选章",
+    "author": "Aoki、Kim、Okuno-Fujiwara 编",
+    "year": "1998",
+    "title": "The Role of Government in East Asian Economic Development: Comparative Institutional Analysis",
+    "locator": "Oxford University Press",
+    "url": "https://doi.org/10.1093/acprof:oso/9780198294917.001.0001",
+    "doi": "10.1093/acprof:oso/9780198294917.001.0001",
+    "scope": "政府与市场的比较制度分析",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T25"
+    ],
+    "sections": [
+      "16.1"
+    ]
+  },
+  {
+    "id": "L341",
+    "subject": "生产条件",
+    "kind": "理论论述",
+    "author": "马克思、恩格斯",
+    "year": "1845—1846",
+    "title": "德意志意识形态·第一卷第一章·费尔巴哈",
+    "locator": "写作年代，中文《马克思恩格斯文集》第一卷",
+    "url": "https://www.marxists.org/chinese/pdf/marx-engels/mea01.pdf#page=546",
+    "doi": "",
+    "scope": "现实的个人、物质生活条件与分工",
+    "limit": "用于理论定位，实践成效须另证",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C22",
+      "T10"
+    ],
+    "sections": [
+      "5.3"
+    ]
+  },
+  {
+    "id": "L342",
+    "subject": "生产条件",
+    "kind": "理论论述",
+    "author": "马克思",
+    "year": "1857—1858",
+    "title": "1857—1858年经济学手稿·固定资本和社会生产力的发展",
+    "locator": "写作年代，笔记本Ⅶ，中译本第102页",
+    "url": "https://www.marxists.org/chinese/pdf/marx-engels/me2/me2-31.pdf#page=126",
+    "doi": "",
+    "scope": "机器、社会知识与直接生产力",
+    "limit": "用于理论定位，实践成效须另证",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C22",
+      "T10"
+    ],
+    "sections": [
+      "5.3"
+    ]
+  },
+  {
+    "id": "L343",
+    "subject": "累积性创新",
+    "kind": "研究文献",
+    "author": "Romer",
+    "year": "1990",
+    "title": "Endogenous Technological Change",
+    "locator": "Journal of Political Economy 98(5)",
+    "url": "https://doi.org/10.1086/261725",
+    "doi": "10.1086/261725",
+    "scope": "技术知识的非竞争性与创新激励",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T02"
+    ],
+    "sections": [
+      "1.2"
+    ]
+  },
+  {
+    "id": "L345",
+    "subject": "开源硬件",
+    "kind": "研究文献",
+    "author": "von Hippel & Katz",
+    "year": "2002",
+    "title": "Shifting Innovation to Users via Toolkits",
+    "locator": "Management Science 48(7)",
+    "url": "https://doi.org/10.1287/mnsc.48.7.821.2817",
+    "doi": "10.1287/mnsc.48.7.821.2817",
+    "scope": "用户设计工具与知识转移",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C42",
+      "T30"
+    ],
+    "sections": [
+      "4.1",
+      "7.1"
+    ]
+  },
+  {
+    "id": "L346",
+    "subject": "公共价值",
+    "kind": "研究文献",
+    "author": "E. Ostrom",
+    "year": "1996",
+    "title": "Crossing the Great Divide: Coproduction, Synergy, and Development",
+    "locator": "World Development 24(6)",
+    "url": "https://doi.org/10.1016/0305-750X(96)00023-X",
+    "doi": "10.1016/0305-750X(96)00023-X",
+    "scope": "公共服务中的共同生产",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C06"
+    ],
+    "sections": [
+      "5.1"
+    ]
+  },
+  {
+    "id": "L347",
+    "subject": "共同成果",
+    "kind": "研究报告",
+    "author": "Buckheit & Donoho",
+    "year": "1995",
+    "title": "WaveLab and Reproducible Research",
+    "locator": "Stanford University，技术报告 EFS NSF 474",
+    "url": "https://statistics.stanford.edu/technical-reports/wavelab-and-reproducible-research",
+    "doi": "",
+    "scope": "把计算过程和结果放在一起复核",
+    "limit": "对照统计口径、适用范围及样本",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C02",
+      "C58"
+    ],
+    "sections": [
+      "1.2",
+      "15.1"
+    ]
+  },
+  {
+    "id": "L348",
+    "subject": "知识重组",
+    "kind": "研究文献",
+    "author": "James G. March",
+    "year": "1991",
+    "title": "Exploration and Exploitation in Organizational Learning",
+    "locator": "Organization Science 2(1)，1991",
+    "url": "https://doi.org/10.1287/orsc.2.1.71",
+    "doi": "10.1287/orsc.2.1.71",
+    "scope": "探索新知识与利用已有知识的冲突",
+    "limit": "理论模型不能给出开源项目固定的探索投入比例。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T39",
+      "T03",
+      "T40"
+    ],
+    "sections": [
+      "3.3",
+      "3.4",
+      "12.2"
+    ]
+  },
+  {
+    "id": "L349",
+    "subject": "开源生态",
+    "kind": "研究文献",
+    "author": "Lungu 等",
+    "year": "2010",
+    "title": "The Small Project Observatory: Visualizing Software Ecosystems",
+    "locator": "Science of Computer Programming 75(4)",
+    "url": "https://doi.org/10.1016/j.scico.2009.09.004",
+    "doi": "10.1016/j.scico.2009.09.004",
+    "scope": "软件生态中的观察单位和项目联系",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C21"
+    ],
+    "sections": [
+      "4.4"
+    ]
+  },
+  {
+    "id": "L350",
+    "subject": "制度安排",
+    "kind": "著作或选章",
+    "author": "E. Ostrom",
+    "year": "2005",
+    "title": "Understanding Institutional Diversity",
+    "locator": "Princeton University Press",
+    "url": "https://press.princeton.edu/books/paperback/9780691122380/understanding-institutional-diversity",
+    "doi": "",
+    "scope": "规则类型、参与者与行动情境",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C04",
+      "T19",
+      "T33"
+    ],
+    "sections": [
+      "9.1",
+      "9.2",
+      "9.3"
+    ]
+  },
+  {
+    "id": "L351",
+    "subject": "制度安排",
+    "kind": "研究文献",
+    "author": "Crawford & E. Ostrom",
+    "year": "1995",
+    "title": "A Grammar of Institutions",
+    "locator": "American Political Science Review 89(3)",
+    "url": "https://doi.org/10.2307/2082975",
+    "doi": "10.2307/2082975",
+    "scope": "比较策略、规范与规则的构成",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C04"
+    ],
+    "sections": [
+      "9.1"
+    ]
+  },
+  {
+    "id": "L352",
+    "subject": "开源是什么，又不是什么",
+    "kind": "研究文献",
+    "author": "Janssen 等",
+    "year": "2012",
+    "title": "Benefits, Adoption Barriers and Myths of Open Data and Open Government",
+    "locator": "Information Systems Management 29(4)",
+    "url": "https://doi.org/10.1080/10580530.2012.716740",
+    "doi": "10.1080/10580530.2012.716740",
+    "scope": "开放数据的使用障碍",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-19",
+    "related": [
+      "C55"
+    ],
+    "level": "题录",
+    "sections": [
+      "2.4"
+    ]
+  },
+  {
+    "id": "L354",
+    "subject": "开放数据",
+    "kind": "研究文献",
+    "author": "Borgman",
+    "year": "2012",
+    "title": "The Conundrum of Sharing Research Data",
+    "locator": "JASIST 63(6)",
+    "url": "https://doi.org/10.1002/asi.22634",
+    "doi": "10.1002/asi.22634",
+    "scope": "共享研究数据的动机和条件",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C55"
+    ],
+    "sections": [
+      "2.4"
+    ]
+  },
+  {
+    "id": "L355",
+    "subject": "开放数据",
+    "kind": "研究文献",
+    "author": "Bizer 等",
+    "year": "2009",
+    "title": "Linked Data – The Story So Far",
+    "locator": "IJSWIS 5(3)",
+    "url": "https://doi.org/10.4018/jswis.2009081901",
+    "doi": "10.4018/jswis.2009081901",
+    "scope": "连接和处理异源数据",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C55"
+    ],
+    "sections": [
+      "2.4"
+    ]
+  },
+  {
+    "id": "L357",
+    "subject": "开放数据",
+    "kind": "研究文献",
+    "author": "Wilkinson 等",
+    "year": "2016",
+    "title": "The FAIR Guiding Principles for Scientific Data Management and Stewardship",
+    "locator": "Scientific Data 3",
+    "url": "https://doi.org/10.1038/sdata.2016.18",
+    "doi": "10.1038/sdata.2016.18",
+    "scope": "可发现与可复用的条件，另查授权",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C55"
+    ],
+    "sections": [
+      "2.4"
+    ]
+  },
+  {
+    "id": "L358",
+    "subject": "开源如何进入重点产业",
+    "kind": "研究文献",
+    "author": "Bovens",
+    "year": "2007",
+    "title": "Analysing and Assessing Accountability: A Conceptual Framework",
+    "locator": "European Law Journal 13(4)",
+    "url": "https://doi.org/10.1111/j.1468-0386.2007.00378.x",
+    "doi": "10.1111/j.1468-0386.2007.00378.x",
+    "scope": "说明义务、追问者与后果",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-19",
+    "related": [
+      "C56"
+    ],
+    "level": "题录",
+    "sections": [
+      "7.3"
+    ]
+  },
+  {
+    "id": "L359",
+    "subject": "责任划分",
+    "kind": "研究文献",
+    "author": "Thompson",
+    "year": "1980",
+    "title": "Moral Responsibility of Public Officials: The Problem of Many Hands",
+    "locator": "APSR 74(4)",
+    "url": "https://doi.org/10.2307/1954312",
+    "doi": "10.2307/1954312",
+    "scope": "多人分工中的归责难题",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C56"
+    ],
+    "sections": [
+      "7.3"
+    ]
+  },
+  {
+    "id": "L360",
+    "subject": "责任划分",
+    "kind": "研究文献",
+    "author": "Nissenbaum",
+    "year": "1996",
+    "title": "Accountability in a Computerized Society",
+    "locator": "Science and Engineering Ethics 2",
+    "url": "https://doi.org/10.1007/BF02639315",
+    "doi": "10.1007/BF02639315",
+    "scope": "计算机系统中的责任障碍",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C56"
+    ],
+    "sections": [
+      "7.3"
+    ]
+  },
+  {
+    "id": "L361",
+    "subject": "责任划分",
+    "kind": "研究文献",
+    "author": "Fox",
+    "year": "2007",
+    "title": "The Uncertain Relationship between Transparency and Accountability",
+    "locator": "Development in Practice 17",
+    "url": "https://doi.org/10.1080/09614520701469955",
+    "doi": "10.1080/09614520701469955",
+    "scope": "信息公开与落实责任的差距",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C56"
+    ],
+    "sections": [
+      "7.3"
+    ]
+  },
+  {
+    "id": "L363",
+    "subject": "自我决定理论",
+    "kind": "研究文献",
+    "author": "Ryan & Deci",
+    "year": "2000",
+    "title": "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being",
+    "locator": "American Psychologist 55(1)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+    "doi": "",
+    "scope": "自主、胜任和关系需要",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T35"
+    ],
+    "sections": [
+      "4.3"
+    ]
+  },
+  {
+    "id": "L365",
+    "subject": "自我决定理论",
+    "kind": "研究文献",
+    "author": "Gagné & Deci",
+    "year": "2005",
+    "title": "Self-Determination Theory and Work Motivation",
+    "locator": "Journal of Organizational Behavior 26",
+    "url": "https://doi.org/10.1002/job.322",
+    "doi": "10.1002/job.322",
+    "scope": "工作环境中的动机内化",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T35"
+    ],
+    "sections": [
+      "4.3"
+    ]
+  },
+  {
+    "id": "L366",
+    "subject": "自我决定理论",
+    "kind": "研究文献",
+    "author": "Deci & Ryan",
+    "year": "2000",
+    "title": "The “What” and “Why” of Goal Pursuits: Human Needs and the Self-Determination of Behavior",
+    "locator": "Psychological Inquiry 11(4)",
+    "url": "https://doi.org/10.1207/S15327965PLI1104_01",
+    "doi": "10.1207/S15327965PLI1104_01",
+    "scope": "目标、需要与自主动机",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T35"
+    ],
+    "sections": [
+      "4.3"
+    ]
+  },
+  {
+    "id": "L367",
+    "subject": "公共品与外部性",
+    "kind": "研究文献",
+    "author": "Buchanan & Stubblebine",
+    "year": "1962",
+    "title": "Externality",
+    "locator": "Economica 29",
+    "url": "https://doi.org/10.2307/2551386",
+    "doi": "10.2307/2551386",
+    "scope": "外部影响与边际调节",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T04"
+    ],
+    "sections": [
+      "5.1"
+    ]
+  },
+  {
+    "id": "L369",
+    "subject": "马克思劳动价值论",
+    "kind": "研究文献",
+    "author": "谭祖谊、李蓉",
+    "year": "2024",
+    "title": "马克思劳动价值论的核心要义及对中国经济发展的启示",
+    "locator": "中国社会科学院大学学报 第6期，33–46",
+    "url": "https://xbbjb.ucass.edu.cn/info/1219/3264.htm",
+    "doi": "",
+    "scope": "劳动价值论与中国经济实践",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T36"
+    ],
+    "sections": [
+      "5.2"
+    ]
+  },
+  {
+    "id": "L370",
+    "subject": "多任务激励",
+    "kind": "研究文献",
+    "author": "George P. Baker",
+    "year": "1992",
+    "title": "Incentive Contracts and Performance Measurement",
+    "locator": "Journal of Political Economy 100(3)",
+    "url": "https://doi.org/10.1086/261831",
+    "doi": "10.1086/261831",
+    "scope": "考核尺度与实际目标的偏离",
+    "limit": "形式化模型的参数不能直接从提交量推算。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T37"
+    ],
+    "sections": [
+      "8.4"
+    ]
+  },
+  {
+    "id": "L371",
+    "subject": "多任务激励",
+    "kind": "研究文献",
+    "author": "V. F. Ridgway",
+    "year": "1956",
+    "title": "Dysfunctional Consequences of Performance Measurements",
+    "locator": "Administrative Science Quarterly 1(2)，240页起",
+    "url": "https://doi.org/10.2307/2390989",
+    "doi": "10.2307/2390989",
+    "scope": "业绩测量引起的行为偏移",
+    "limit": "存在副作用的可能不等于某套开源评价已经失效。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T37"
+    ],
+    "sections": [
+      "8.4"
+    ]
+  },
+  {
+    "id": "L372",
+    "subject": "如何正确衡量开源价值",
+    "kind": "研究文献",
+    "author": "Robert D. Behn",
+    "year": "2003",
+    "title": "Why Measure Performance? Different Purposes Require Different Measures",
+    "locator": "Public Administration Review 63(5)，586–606",
+    "url": "https://doi.org/10.1111/1540-6210.00322",
+    "doi": "10.1111/1540-6210.00322",
+    "scope": "评价用途与指标选择",
+    "limit": "监测、学习与奖惩的使用场景必须分开。",
+    "source": "",
+    "accessed": "2026-12-19",
+    "related": [
+      "C57"
+    ],
+    "level": "摘要",
+    "sections": [
+      "8.1"
+    ]
+  },
+  {
+    "id": "L373",
+    "subject": "开源评价",
+    "kind": "研究文献",
+    "author": "Barbara Kitchenham / Shari Lawrence Pfleeger / Norman Fenton",
+    "year": "1995",
+    "title": "Towards a Framework for Software Measurement Validation",
+    "locator": "IEEE Transactions on Software Engineering 21(12)，929–944",
+    "url": "https://doi.org/10.1109/32.489070",
+    "doi": "10.1109/32.489070",
+    "scope": "软件测量的构念与有效性",
+    "limit": "统计稳定不足以单独证明指标测到了所声称的属性。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C57"
+    ],
+    "sections": [
+      "8.1"
+    ]
+  },
+  {
+    "id": "L374",
+    "subject": "马克思劳动价值论",
+    "kind": "著作或选章",
+    "author": "马克思",
+    "year": "1859",
+    "title": "政治经济学批判·第一章 商品",
+    "locator": "英译本，第一章",
+    "url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/ch01.htm",
+    "doi": "",
+    "scope": "使用价值与交换关系",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T36"
+    ],
+    "sections": [
+      "5.2"
+    ]
+  },
+  {
+    "id": "L375",
+    "subject": "价值创造",
+    "kind": "著作或选章",
+    "author": "马克思",
+    "year": "1865",
+    "title": "工资、价格和利润",
+    "locator": "英译本，第六节",
+    "url": "https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm",
+    "doi": "",
+    "scope": "社会平均条件与劳动时间",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C23"
+    ],
+    "sections": [
+      "5.2"
+    ]
+  },
+  {
+    "id": "L377",
+    "subject": "马克思劳动价值论",
+    "kind": "著作或选章",
+    "author": "恩格斯",
+    "year": "1877",
+    "title": "反杜林论·简单劳动和复杂劳动",
+    "locator": "第二编，第六章，英译本",
+    "url": "https://www.marxists.org/archive/marx/works/1877/anti-duhring/ch18.htm",
+    "doi": "",
+    "scope": "不同形式劳动与价值量",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T36"
+    ],
+    "sections": [
+      "5.2"
+    ]
+  },
+  {
+    "id": "L378",
+    "subject": "价值创造",
+    "kind": "著作或选章",
+    "author": "马克思",
+    "year": "1861—1863",
+    "title": "剩余价值理论·关于生产劳动和非生产劳动的理论",
+    "locator": "《马克思恩格斯全集》26卷第1册，第四章",
+    "url": "https://www.marxists.org/chinese/marx-engels/26-1/006.htm",
+    "doi": "",
+    "scope": "区分生产劳动的分析条件",
+    "limit": "正式引文须核对所用版次与页码",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C23"
+    ],
+    "sections": [
+      "5.2"
+    ]
+  },
+  {
+    "id": "L379",
+    "subject": "开源运营",
+    "kind": "研究文献",
+    "author": "Martha S. Feldman / Brian T. Pentland",
+    "year": "2003",
+    "title": "Reconceptualizing Organizational Routines as a Source of Flexibility and Change",
+    "locator": "Administrative Science Quarterly 48(1)",
+    "url": "https://doi.org/10.2307/3556620",
+    "doi": "10.2307/3556620",
+    "scope": "成文惯例和具体执行的相互改变",
+    "limit": "操作记录、规则变更和新手重复执行需要三份不同证据。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C51"
+    ],
+    "sections": [
+      "13.3"
+    ]
+  },
+  {
+    "id": "L385",
+    "subject": "开源人工智能",
+    "kind": "研究文献",
+    "author": "Pineau 等",
+    "year": "2021",
+    "title": "Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program)",
+    "locator": "JMLR 22(164)",
+    "url": "https://www.jmlr.org/papers/v22/20-303.html",
+    "doi": "",
+    "scope": "复现计划与研究实践",
+    "limit": "引用结论前须回查原文、对象和适用条件",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C58"
+    ],
+    "sections": [
+      "15.1"
+    ]
+  },
+  {
+    "id": "L432",
+    "subject": "开源为什么成为国家创新的重要议题",
+    "kind": "学术论文",
+    "author": "张军、许庆瑞、张素平",
+    "year": "2014",
+    "title": "知识积累、知识激活与创新能力关系研究",
+    "locator": "中国管理科学 22(10)，142–148",
+    "url": "https://www.zgglkx.com/CN/abstract/abstract15069.shtml",
+    "doi": "",
+    "scope": "依据419份国内企业数据，区分已积累的知识及其在创新不同阶段被激活的方式。",
+    "limit": "企业层面的关联不能直接外推为社会层面的因果效应。跨组织扩散还要看接手记录。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T38"
+    ],
+    "sections": [
+      "1.1"
+    ]
+  },
+  {
+    "id": "L435",
+    "subject": "全球开源的演进与中国开源的成长",
+    "kind": "学术论文",
+    "author": "张宇霞、周明辉、张伟、赵海燕、金芝",
+    "year": "2017",
+    "title": "OpenStack开源社区中商业组织的参与模式",
+    "locator": "软件学报 28(6)，1343–1356",
+    "url": "https://www.sciengine.com/cfs/files/pdfs/view/1000-9825/2D8DD9F75D3F4E74950800F68BB87BA5.pdf#page=1",
+    "doi": "10.13328/j.cnki.jos.005227",
+    "scope": "对商业组织参与材料作定性归纳，比较四种模式背后的参与对象和组织安排。",
+    "limit": "作者归纳的类型与读本的四种行动维度分别使用，不能按数量直接等同。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C31"
+    ],
+    "sections": [
+      "14.1"
+    ]
+  },
+  {
+    "id": "L437",
+    "subject": "如何正确衡量开源价值",
+    "kind": "学术论文",
+    "author": "赵生宇、王伟、韩凡宇、彭佳恒、游兰",
+    "year": "2025",
+    "title": "开源评价学：基于评价学理论的开源生态系统评价框架与方法",
+    "locator": "华东师范大学学报（自然科学版）2025(5)，151–161",
+    "url": "https://xblk.ecnu.edu.cn/CN/10.3969/j.issn.1000-5641.2025.05.014",
+    "doi": "10.3969/j.issn.1000-5641.2025.05.014",
+    "scope": "从问题定义、任务、算法、实现和支撑系统五层核对评价条件，对读统计度量与网络度量。",
+    "limit": "方法有效性与评价改变行为是两个经验问题。后者另配激励变化研究。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C57"
+    ],
+    "sections": [
+      "8.1"
+    ]
+  },
+  {
+    "id": "L438",
+    "subject": "全球开源的演进与中国开源的成长",
+    "kind": "学术论文",
+    "author": "王哲、李志星、王涛、张洋、周明辉、刘旭东",
+    "year": "2026",
+    "title": "中国软件开源生态贡献者行为分析",
+    "locator": "中国科学：信息科学 56(7)，1635–1651",
+    "url": "https://files.sciengine.com/pdfs/1674-7267/959A4FFA978F49C3873EC69E467113FB-mark.pdf#page=1",
+    "doi": "10.1360/SSI-2025-0329",
+    "scope": "田野调查与在线调研结合，将项目级和生态级参与、行为动机及激励方式分开。",
+    "limit": "受访者对激励的认可不等于激励实施后的实际贡献增量。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C16"
+    ],
+    "sections": [
+      "4.1"
+    ]
+  },
+  {
+    "id": "L439",
+    "subject": "开源是什么，又不是什么",
+    "kind": "学术论文",
+    "author": "吴欣、武健宇、周明辉、王志强、杨丽蕴",
+    "year": "2022",
+    "title": "开源许可证的选择：挑战和影响因素",
+    "locator": "软件学报 33(1)，1–25",
+    "url": "https://rjxb.alljournals.cn/jos/article/pdf/6279#page=1",
+    "doi": "10.13328/j.cnki.jos.006279",
+    "scope": "从开发者的选择难点出发，追问哪些业务条件、权利要求和依赖约束可能改变选择。",
+    "limit": "对开发者行为的研究不能充当个别许可证的法律解释。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C07"
+    ],
+    "sections": [
+      "2.2"
+    ]
+  },
+  {
+    "id": "L440",
+    "subject": "开源是什么，又不是什么",
+    "kind": "学术论文",
+    "author": "王志强、伍胜、肖国强、张自力、刘志有、彭景",
+    "year": "2022",
+    "title": "开源许可证合规性研究",
+    "locator": "软件学报 33(8)，3035–3058",
+    "url": "https://jos.org.cn/html/2022/8/6374.htm",
+    "doi": "",
+    "scope": "从条款结构、兼容性推导和木兰宽松许可证案例中提取逐项核对方法。",
+    "limit": "模型输出服务于初筛，具体结论回查许可证、版本、组合方式及分发行为。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C62"
+    ],
+    "sections": [
+      "10.2"
+    ]
+  },
+  {
+    "id": "L441",
+    "subject": "开源是什么，又不是什么",
+    "kind": "学术论文",
+    "author": "喻玲、邵滨",
+    "year": "2024",
+    "title": "开源社区知识产权治理模式及变革——基于36个开源社区使用协议的考察",
+    "locator": "科学学研究 42(9)，1938–1945",
+    "url": "https://kxxyj.magtechjournal.com/kxxyj/EN/abstract/abstract24072.shtml",
+    "doi": "",
+    "scope": "通过36份使用协议区分权利归属规则与使用许可，观察不同治理文件如何组合。",
+    "limit": "文中关于组织法律性质的观点需与具体登记及适用法核对。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T05"
+    ],
+    "sections": [
+      "2.3"
+    ]
+  },
+  {
+    "id": "L443",
+    "subject": "开源如何创造和分配价值",
+    "kind": "学术论文",
+    "author": "严金强",
+    "year": "2022",
+    "title": "数字经济的价值来源与价值决定的理论解析",
+    "locator": "教学与研究 56(3)，33–42",
+    "url": "https://jxyyj.ruc.edu.cn/CN/abstract/abstract16552.shtml",
+    "doi": "",
+    "scope": "将数字经济中的价值来源与价值决定拆开讨论，与马克思原典、数字商品价格研究对读。",
+    "limit": "作者对数字劳动价值的区分是理论解释之一。不能直接据此给一段开源代码定价。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C23",
+      "T36"
+    ],
+    "sections": [
+      "5.2"
+    ]
+  },
+  {
+    "id": "L447",
+    "subject": "开源为什么成为国家创新的重要议题",
+    "kind": "学术论文",
+    "author": "Gabriel Szulanski",
+    "year": "1996",
+    "title": "Exploring Internal Stickiness: Impediments to the Transfer of Best Practice Within the Firm",
+    "locator": "Strategic Management Journal 17，冬季特刊，27–43",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/smj.4250171105",
+    "doi": "10.1002/smj.4250171105",
+    "scope": "研究8家企业的122次经验转移。对照吸收能力、因果关系是否清楚、双方关系三类阻碍。",
+    "limit": "源于企业内部转移。外推到开源项目时应补权限、环境和跨组织协调证据。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T03"
+    ],
+    "sections": [
+      "3.4"
+    ]
+  },
+  {
+    "id": "L448",
+    "subject": "开源为什么成为国家创新的重要议题",
+    "kind": "学术论文",
+    "author": "James P. Walsh / Gerardo Rivera Ungson",
+    "year": "1991",
+    "title": "Organizational Memory",
+    "locator": "Academy of Management Review 16(1)，57–91",
+    "url": "https://journals.aom.org/doi/10.5465/AMR.1991.4278992",
+    "doi": "10.5465/amr.1991.4278992",
+    "scope": "以获取、保存、调用三步区分做过一次、留下记录和后来者实际调用。",
+    "limit": "组织记忆的分析框架不能说明某条会议纪要已被执行。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C51"
+    ],
+    "sections": [
+      "13.3"
+    ]
+  },
+  {
+    "id": "L449",
+    "subject": "开源为什么成为国家创新的重要议题",
+    "kind": "工作论文",
+    "author": "Maurizio Zollo / Sidney G. Winter",
+    "year": "2001",
+    "title": "Deliberate Learning and the Evolution of Dynamic Capabilities",
+    "locator": "INSEAD Working Paper 2001/60/SM",
+    "url": "https://flora.insead.edu/fichiersti_wp/inseadwp2001/2001-60.pdf#page=3",
+    "doi": "",
+    "scope": "以经验积累、知识表达和规则化比较开源运营中反复处理例外的路径。",
+    "limit": "此处链接为工作论文版。经验只有在适当任务条件下才可能沉淀为组织能力。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T40"
+    ],
+    "sections": [
+      "12.2"
+    ]
+  },
+  {
+    "id": "L451",
+    "subject": "开源是什么，又不是什么",
+    "kind": "学术专著",
+    "author": "Christopher M. Kelty",
+    "year": "2008",
+    "title": "Two Bits: The Cultural Significance of Free Software",
+    "locator": "Duke University Press，自由软件史与 Creative Commons、Connexions 案例",
+    "url": "https://www.dukeupress.edu/two-bits",
+    "doi": "",
+    "scope": "沿自由软件运动追到知识共享许可与协作教材，区分软件代码和内容改编的制度安排。",
+    "limit": "采用出版社内容简介和目录作导读，具体历史细节须回原件。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C61"
+    ],
+    "sections": [
+      "3.2"
+    ]
+  },
+  {
+    "id": "L453",
+    "subject": "全球开源的演进与中国开源的成长",
+    "kind": "学术论文",
+    "author": "Juan Mateos-Garcia / W. Edward Steinmueller",
+    "year": "2008",
+    "title": "The Institutions of Open Source Software: Examining the Debian Community",
+    "locator": "Information Economics and Policy 20(4)，333–344",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167624508000346",
+    "doi": "10.1016/j.infoecopol.2008.06.001",
+    "scope": "同一组授权和分权安排既能促进扩展，也可能引出目标与交付冲突。追踪 Debian 的制度调整。",
+    "limit": "历史个案不能决定今天其他社区应采用哪种表决方式。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C29"
+    ],
+    "sections": [
+      "9.3"
+    ]
+  },
+  {
+    "id": "L455",
+    "subject": "开源为什么成为国家创新的重要议题",
+    "kind": "学术论文",
+    "author": "Matthijs den Besten / Jean-Michel Dalle / Fabrice Galia",
+    "year": "2008",
+    "title": "The Allocation of Collaborative Efforts in Open-Source Software",
+    "locator": "Information Economics and Policy 20(4)，316–322",
+    "url": "https://www.sciencedirect.com/science/article/pii/S016762450800036X",
+    "doi": "10.1016/j.infoecopol.2008.06.003",
+    "scope": "研究10个大型项目的维护日志，将协作分工与代码复杂性联系起来。",
+    "limit": "日志捕捉不到全部协调活动。复杂性与分工的关联不直接给出因果方向。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C39",
+      "T32"
+    ],
+    "sections": [
+      "1.2",
+      "3.2"
+    ]
+  },
+  {
+    "id": "L457",
+    "subject": "谁在开源生态中发挥作用",
+    "kind": "学术论文",
+    "author": "Patrick Mair / Eva Hofmann / Kathrin Gruber / Reinhold Hatzinger / Achim Zeileis / Kurt Hornik",
+    "year": "2015",
+    "title": "Motivation, Values, and Work Design as Drivers of Participation in the R Open Source Project for Statistical Computing",
+    "locator": "PNAS 112(48)，14788–14792",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4672828/",
+    "doi": "10.1073/pnas.1506047112",
+    "scope": "在 R 社区问卷中同时观察动机、价值取向和工作设计，校正单因素叙述。",
+    "limit": "自陈参与意愿与后续实际留存需分别测量。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T35"
+    ],
+    "sections": [
+      "4.3"
+    ]
+  },
+  {
+    "id": "L459",
+    "subject": "全球开源的演进与中国开源的成长",
+    "kind": "学术论文",
+    "author": "Joel West / Marcel Bogers",
+    "year": "2014",
+    "title": "Leveraging External Sources of Innovation: A Review of Research on Open Innovation",
+    "locator": "Journal of Product Innovation Management 31(4)，814–831",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jpim.12125",
+    "doi": "10.1111/jpim.12125",
+    "scope": "把外部来源的获取、整合与商业化以及贯穿各阶段的互动分别定位。",
+    "limit": "具备获取渠道不能证明组织已完成吸收与应用。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T31"
+    ],
+    "sections": [
+      "3.3"
+    ]
+  },
+  {
+    "id": "L461",
+    "subject": "谁在开源生态中发挥作用",
+    "kind": "学术论文",
+    "author": "Jon Perr / Melissa M. Appleyard / Patrick Sullivan",
+    "year": "2010",
+    "title": "Open for Business: Emerging Business Models in Open Source Software",
+    "locator": "International Journal of Technology Management 52(3/4)，432–456",
+    "url": "https://www.inderscience.com/info/inarticle.php?artid=35984",
+    "doi": "10.1504/IJTM.2010.035984",
+    "scope": "用企业和组织访谈追问谁为附加服务付费，哪些互补资源让企业获得收入。",
+    "limit": "早期商业模式样本不能代表今天托管云服务和模型服务的利润率。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C27"
+    ],
+    "sections": [
+      "6.1"
+    ]
+  },
+  {
+    "id": "L463",
+    "subject": "开源为什么成为国家创新的重要议题",
+    "kind": "学术论文",
+    "author": "Alan MacCormack / John Rusnak / Carliss Y. Baldwin",
+    "year": "2006",
+    "title": "Exploring the Structure of Complex Software Designs: An Empirical Study of Open Source and Proprietary Code",
+    "locator": "Management Science 52(7)，1015–1030",
+    "url": "https://cir.nii.ac.jp/crid/1360292621244471936",
+    "doi": "10.1287/mnsc.1060.0552",
+    "scope": "比较 Linux 与 Mozilla 的设计结构，追问组织边界与模块耦合如何影响分工。",
+    "limit": "架构差异会随版本和重构而变化，不能用许可证名称解释全部结构。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T17"
+    ],
+    "sections": [
+      "7.1"
+    ]
+  },
+  {
+    "id": "L464",
+    "subject": "谁在开源生态中发挥作用",
+    "kind": "预印本",
+    "author": "Anh Nguyen Duc / Daniela S. Cruzes / Geir K. Hanssen / Terje Snarby / Pekka Abrahamsson",
+    "year": "2017",
+    "title": "Coopetition of Software Firms in Open Source Software Ecosystems",
+    "locator": "arXiv 1711.07049，三个开源项目",
+    "url": "https://arxiv.org/abs/1711.07049",
+    "doi": "",
+    "scope": "对比企业共同创造价值和筛选共享代码的实际做法，区分共同建设和产品差异。",
+    "limit": "三个项目的观察并不代表全部行业，也不能据此判断竞争合规。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C40"
+    ],
+    "sections": [
+      "6.3"
+    ]
+  },
+  {
+    "id": "L466",
+    "subject": "开源如何形成可持续商业模式",
+    "kind": "会议论文",
+    "author": "Björn Lundell / Admir Abdurahmanovic / Stefan Andersson / Erik Bergström / Jonas Feist / Jonas Gamalielsson / Tomas Gustavsson / Roger Kahlbom / Konstantin Papaxanthis",
+    "year": "2012",
+    "title": "How Can Open Standards Be Effectively Implemented in Open Source? Challenges and the ORIOS Project",
+    "locator": "IFIP OSS 2012，ORIOS 项目",
+    "url": "https://dl.ifip.org/db/conf/oss/oss2012/LundellAABFGGKP12.pdf#page=1",
+    "doi": "",
+    "scope": "从互操作与锁定问题检查规范获取、可独立实现和迁移条件。",
+    "limit": "标准文本公开不能单独证明不同实现已能共同工作。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C32"
+    ],
+    "sections": [
+      "14.4"
+    ]
+  },
+  {
+    "id": "L467",
+    "subject": "开源如何进入重点产业",
+    "kind": "预印本",
+    "author": "Jérémy Bonvoisin / Jenny Molloy / Martin Haeuer / Tobias Wenzel",
+    "year": "2020",
+    "title": "Standardisation of Practices in Open Source Hardware",
+    "locator": "arXiv 2004.07143",
+    "url": "https://arxiv.org/abs/2004.07143",
+    "doi": "",
+    "scope": "对照开源硬件的工具链、模块化和接口标准需求。",
+    "limit": "研究建议不能当作已实施的行业标准。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C42"
+    ],
+    "sections": [
+      "7.1"
+    ]
+  },
+  {
+    "id": "L469",
+    "subject": "开源如何形成可持续商业模式",
+    "kind": "预印本",
+    "author": "Suhaib Mujahid / Rabe Abdalkareem / Emad Shihab",
+    "year": "2022",
+    "title": "What Are the Characteristics of Highly-Selected Packages? A Case Study on the npm Ecosystem",
+    "locator": "arXiv 2204.04562，问卷和软件包分析",
+    "url": "https://arxiv.org/abs/2204.04562",
+    "doi": "",
+    "scope": "结合118名开发者的调查检查企业选择软件包需要收集哪些信息。",
+    "limit": "常被选择与符合某个企业的约束是两个问题，且研究限定 npm。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C33",
+      "T41"
+    ],
+    "sections": [
+      "7.3",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L470",
+    "subject": "谁在开源生态中发挥作用",
+    "kind": "会议论文",
+    "author": "Jean-Gabriel Young / Amanda Casari / Katie McLaughlin / Milo Z. Trujillo / Laurent Hébert-Dufresne / James P. Bagrow",
+    "year": "2021",
+    "title": "Which Contributions Count? Analysis of Attribution in Open Source",
+    "locator": "MSR 2021，All Contributors 署名与代码记录对照",
+    "url": "https://bagrow.com/pdf/young2021-which-contributions.pdf#page=1",
+    "doi": "10.1109/MSR52588.2021.00036",
+    "scope": "以项目自己认可的贡献名单对照提交排名、平台事件，查外联、基础设施与社区管理工作被遗漏的原因。",
+    "limit": "采用署名工具的项目可能已更重视多样贡献，外推要说明样本选择。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C15",
+      "C16"
+    ],
+    "sections": [
+      "4.1"
+    ]
+  },
+  {
+    "id": "L471",
+    "subject": "谁在开源生态中发挥作用",
+    "kind": "预印本",
+    "author": "John Meluso / Amanda Casari / Katie McLaughlin / Milo Z. Trujillo",
+    "year": "2024",
+    "title": "Invisible Labor in Open Source Software Ecosystems",
+    "locator": "arXiv 2401.06889，142人问卷",
+    "url": "https://arxiv.org/abs/2401.06889",
+    "doi": "",
+    "scope": "从任务可见性和署名的自我评估出发，给评审、协调和文档工作设计补充问题。",
+    "limit": "调查对提问方式敏感，自陈比例不可直接换算成全球无偿工时。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C15",
+      "C25"
+    ],
+    "sections": [
+      "4.1",
+      "5.4"
+    ]
+  },
+  {
+    "id": "L472",
+    "subject": "开源为什么成为国家创新的重要议题",
+    "kind": "预印本",
+    "author": "Johan Linåker / Georg J. P. Link / Kevin Lumbard",
+    "year": "2024",
+    "title": "Sustaining Maintenance Labor for Healthy Open Source Software Projects through Human Infrastructure: A Maintainer Perspective",
+    "locator": "arXiv 2408.06723，9个项目10位维护者访谈",
+    "url": "https://arxiv.org/abs/2408.06723",
+    "doi": "",
+    "scope": "比较谁承担维护劳动、有哪些支持关系以及哪些条件使维护者难以持续参与。",
+    "limit": "维护者访谈可暴露机制和缺口，不给出总体流失率。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C20",
+      "C17"
+    ],
+    "sections": [
+      "1.3",
+      "4.1"
+    ]
+  },
+  {
+    "id": "L476",
+    "subject": "开源如何创造和分配价值",
+    "kind": "工作论文",
+    "author": "Annamaria Conti / Vansh Gupta / Jorge Guzman / Maria P. Roche",
+    "year": "2023",
+    "title": "Incentivizing Innovation in Open Source: Evidence from the GitHub Sponsors Program",
+    "locator": "NBER Working Paper 31668，链接为2023年11月修订稿",
+    "url": "https://www.nber.org/system/files/working_papers/w31668/w31668.pdf#page=2",
+    "doi": "10.3386/w31668",
+    "scope": "将登记接受赞助和真正获得资助分开，比较写代码、新建仓库和社区任务的变化。",
+    "limit": "版本和结果变量影响解释，不能推出资助普遍有害或普遍有效。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T13"
+    ],
+    "sections": [
+      "6.3"
+    ]
+  },
+  {
+    "id": "L477",
+    "subject": "如何正确衡量开源价值",
+    "kind": "学术论文",
+    "author": "Wendy Nelson Espeland / Michael Sauder",
+    "year": "2007",
+    "title": "Rankings and Reactivity: How Public Measures Recreate Social Worlds",
+    "locator": "American Journal of Sociology 113(1)，1–40",
+    "url": "https://researchportalplus.anu.edu.au/en/publications/rankings-and-reactivity-how-public-measures-recreate-social-world/",
+    "doi": "10.1086/517897",
+    "scope": "借法学院排名说明评价结果公开后，被评价者如何调整组织活动和自我理解。",
+    "limit": "跨领域理论迁移要另查开源场景的评价使用方、资源和行为变化。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C57"
+    ],
+    "sections": [
+      "8.1"
+    ]
+  },
+  {
+    "id": "L478",
+    "subject": "如何正确衡量开源价值",
+    "kind": "工作论文",
+    "author": "Roland G. Fryer, Jr. / Richard T. Holden",
+    "year": "2013",
+    "title": "Multitasking, Learning, and Incentives: A Cautionary Tale",
+    "locator": "哈佛大学作者公开稿，2月，模型及经验例证",
+    "url": "https://fryer.scholars.harvard.edu/sites/g/files/omnuum5986/files/fryer/files/fryerholden_multitasking.pdf#page=1",
+    "doi": "",
+    "scope": "在投入与结果关系需要学习的条件下，检查只奖励可计数任务的偏差。",
+    "limit": "模型假设和经验情境须说明，不能把其他领域的估计当作开源贡献效应。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T37"
+    ],
+    "sections": [
+      "8.4"
+    ]
+  },
+  {
+    "id": "L482",
+    "subject": "谁在开源生态中发挥作用",
+    "kind": "会议论文",
+    "author": "Dirk Riehle / Sebastian Berschneider",
+    "year": "2012",
+    "title": "A Model of Open Source Developer Foundations",
+    "locator": "IFIP OSS 2012，15–28",
+    "url": "https://dl.ifip.org/db/conf/oss/oss2012/RiehleB12.pdf#page=1",
+    "doi": "10.1007/978-3-642-33442-9_2",
+    "scope": "比较项目与基金会的代表关系、个人依赖和组织持续性，核查第三方承诺是否有制度支撑。",
+    "limit": "模型可作比较框架，中国基金会的法律人格和职权仍查中国制度与章程。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C30"
+    ],
+    "sections": [
+      "11.1"
+    ]
+  },
+  {
+    "id": "L483",
+    "subject": "开源社区如何组织共同决策",
+    "kind": "预印本",
+    "author": "Mahasweta Chakraborti / Curtis Atkisson / Stefan Stanciulescu / Vladimir Filkov / Seth Frey",
+    "year": "2023",
+    "title": "Do We Run How We Say We Run? Formalization and Practice of Governance in OSS Communities",
+    "locator": "arXiv 2309.14245，Apache 孵化器208个项目",
+    "url": "https://arxiv.org/abs/2309.14245",
+    "doi": "",
+    "scope": "核对正式政策、日常议事注意力和项目持续性三个不同变量。可检验“设了制度就会有效”的推断。",
+    "limit": "对 Apache 孵化项目的相关性研究，不能用来给中国项目直接定性。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T20"
+    ],
+    "sections": [
+      "11.1"
+    ]
+  },
+  {
+    "id": "L488",
+    "subject": "开源的法律基础与知识产权",
+    "kind": "预印本",
+    "author": "James Jewitt / Gopi Krishnan Rajbahadur / Hao Li / Bram Adams / Ahmed E. Hassan",
+    "year": "2026",
+    "title": "Permissive-Washing in the Open AI Supply Chain: A Large-Scale Audit of License Integrity",
+    "locator": "arXiv 2602.08816",
+    "url": "https://arxiv.org/abs/2602.08816",
+    "doi": "",
+    "scope": "将宽松许可标签和配套许可文件、声明逐层对照，对模型、数据、代码分别核验。",
+    "limit": "研究识别潜在文档缺口。个案授权效力仍回查权利人、原文和实际使用。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C58"
+    ],
+    "sections": [
+      "15.1"
+    ]
+  },
+  {
+    "id": "L490",
+    "subject": "谁在开源生态中发挥作用",
+    "kind": "报告章节",
+    "author": "Liv Marte Nordhaug / Lucy Harris",
+    "year": "2021",
+    "title": "Digital Public Goods: Enablers of Digital Sovereignty",
+    "locator": "OECD Development Co-operation Report 2021，第26章",
+    "url": "https://www.oecd.org/en/publications/development-co-operation-report-2021_ce08832f-en/full-report/component-41.html",
+    "doi": "",
+    "scope": "将可复用的数字公共品与落地运行的数字公共基础设施区分，查本地机构的选择权和实施能力。",
+    "limit": "入选公共品清单不意味着实际部署成功，也不能替代本地效益评估。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C38"
+    ],
+    "sections": [
+      "15.4"
+    ]
+  },
+  {
+    "id": "L491",
+    "subject": "开源如何创造和分配价值",
+    "kind": "学术论文",
+    "author": "Dorothea Kleine",
+    "year": "2010",
+    "title": "ICT4WHAT?—Using the Choice Framework to Operationalise the Capability Approach to Development",
+    "locator": "Journal of International Development 22(5)，674–692",
+    "url": "https://doi.org/10.1002/jid.1719",
+    "doi": "10.1002/jid.1719",
+    "scope": "借智利农村远程服务中心案例，区分技术接入、可选择机会和实际使用。",
+    "limit": "单个发展案例用于提出问题，不直接度量开源项目带来的社会普惠。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C06",
+      "T24"
+    ],
+    "sections": [
+      "5.1",
+      "15.4"
+    ]
+  },
+  {
+    "id": "L492",
+    "subject": "开源为什么成为国家创新的重要议题",
+    "kind": "工作论文",
+    "author": "Frank Nagle",
+    "year": "2019",
+    "title": "Government Technology Policy, Social Value, and National Competitiveness",
+    "locator": "Harvard Business School Working Paper 19-103，3月3日稿",
+    "url": "https://www.hbs.edu/ris/Publication%20Files/19-103_70f212c8-c4fe-4989-ac99-e03cf8bbf02d.pdf#page=3",
+    "doi": "",
+    "scope": "以法国采购政策变化为研究背景，比较差分与合成控制如何构造对照，追问公共需求的外溢。",
+    "limit": "作者稿的制度背景与估算口径需交代，不能套用为中国项目效益系数。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C37",
+      "T25"
+    ],
+    "sections": [
+      "12.1",
+      "16.1"
+    ]
+  },
+  {
+    "id": "L497",
+    "subject": "开源如何进入重点产业",
+    "kind": "预印本",
+    "author": "David Gray Widder / Dawn Nafus",
+    "year": "2022",
+    "title": "Dislocated Accountabilities in the AI Supply Chain: Modularity and Developers’ Notions of Responsibility",
+    "locator": "arXiv 2209.09780，27名人工智能工程师访谈",
+    "url": "https://arxiv.org/abs/2209.09780",
+    "doi": "",
+    "scope": "将开发者感知的可控范围、行动能力与责任归属区分，解释模块交接中的责任缺口。",
+    "limit": "受访者自述不能确定法定义务，需配合产品边界、协议和适用法律。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C56"
+    ],
+    "sections": [
+      "7.3"
+    ]
+  },
+  {
+    "id": "L501",
+    "subject": "能力建设与国际发展合作",
+    "kind": "研究资料",
+    "author": "联合国开发计划署（UNDP）",
+    "year": "2009",
+    "title": "Capacity Development: A UNDP Primer",
+    "locator": "三个能力层次与术语表 Capacity Building、Capacity Development 两条",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf",
+    "doi": "",
+    "scope": "比较初始建设和长期发展，区分个人、组织及其所处环境，考察谁能设定发展目标。",
+    "limit": "术语表的区分适用于该手册。联大决议中 capacity-building 的用法更广，按原件使用。",
+    "source": "S62",
+    "accessed": "2026-12-19",
+    "related": [
+      "C60"
+    ],
+    "level": "节选",
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
     "id": "L502",
     "subject": "能力建设与国际发展合作",
     "kind": "联合国大会决议",
@@ -2716,28 +6566,6 @@
     "scope": "考察合作伙伴的本地需求、基础设施与学习条件。第 7 段将开源人工智能的惠益与风险放在一起讨论。",
     "limit": "决议提出合作方向。不能据此推定具体模型符合开源定义，或某一培训已有长期效果。",
     "source": "S64",
-    "accessed": "2026-12-19",
-    "related": [
-      "C60"
-    ],
-    "level": "节选",
-    "sections": [
-      "12.3"
-    ]
-  },
-  {
-    "id": "L323",
-    "subject": "中国开源发展的政策与全球路径",
-    "kind": "原始材料",
-    "author": "联合国",
-    "year": "2024",
-    "title": "全球数字契约",
-    "locator": "A/RES/79/1，附件一第 14—16 段",
-    "url": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
-    "doi": "",
-    "scope": "辨认数字公共产品、数字公共基础设施与当地发展需求之间的关系。",
-    "limit": "开放、保护隐私、避免伤害以及本地可用分别核验。下载量不能证明人们的实际选择增加。",
-    "source": "S65",
     "accessed": "2026-12-19",
     "related": [
       "C60"
@@ -2792,92 +6620,714 @@
     ]
   },
   {
-    "id": "L108",
-    "subject": "开源是什么，又不是什么",
-    "kind": "著作或选章",
-    "author": "Stallman",
-    "year": "2002",
-    "title": "Free Software, Free Society",
-    "locator": "GNU Press，论文集初版",
-    "url": "https://ci.nii.ac.jp/ncid/BA61657272",
+    "id": "L557",
+    "subject": "知识重组",
+    "kind": "研究文献",
+    "author": "Lee Fleming",
+    "year": "2001",
+    "title": "Recombinant Uncertainty in Technological Search",
+    "locator": "读本第 73 页 · Management Science 47(1)",
+    "url": "https://doi.org/10.1287/mnsc.47.1.117.10671",
+    "doi": "10.1287/mnsc.47.1.117.10671",
+    "scope": "知识重组与探索的不确定性",
+    "limit": "技术组合的观察单位不能直接换成项目数量。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T39"
+    ],
+    "sections": [
+      "3.3"
+    ]
+  },
+  {
+    "id": "L558",
+    "subject": "知识重组",
+    "kind": "研究文献",
+    "author": "Brian Uzzi 等",
+    "year": "2013",
+    "title": "Atypical Combinations and Scientific Impact",
+    "locator": "读本第 74 页 · Science 342(6157)",
+    "url": "https://doi.org/10.1126/science.1240474",
+    "doi": "10.1126/science.1240474",
+    "scope": "比较文献组合与引用表现",
+    "limit": "引用表现不能直接推断技术效益。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T39"
+    ],
+    "sections": [
+      "3.3"
+    ]
+  },
+  {
+    "id": "L570",
+    "subject": "实践与能力积累",
+    "kind": "研究文献",
+    "author": "K. J. Arrow",
+    "year": "1962",
+    "title": "The Economic Implications of Learning by Doing",
+    "locator": "读本第 181 页 · Review of Economic Studies 29(3)",
+    "url": "https://doi.org/10.2307/2295952",
+    "doi": "10.2307/2295952",
+    "scope": "从生产实践考察能力积累",
+    "limit": "经验增加不能自动保证知识传给他人。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T40"
+    ],
+    "sections": [
+      "12.2"
+    ]
+  },
+  {
+    "id": "L571",
+    "subject": "能力建设",
+    "related": [
+      "T40"
+    ],
+    "sections": [
+      "12.2"
+    ],
     "doi": "",
-    "scope": "软件自由的伦理依据",
-    "limit": "正式引文须核对所用版次与页码",
-    "source": "",
-    "accessed": "2026-12-19",
+    "kind": "原始资料",
+    "author": "“一生一芯”计划",
+    "year": "所引版本未标年",
+    "title": "项目历程与往期回顾",
+    "locator": "读本第 182 页 · 第二期回顾，助教与技术指导",
+    "url": "https://ysyx.oscc.cc/project/intro-past.html",
+    "level": "节选",
+    "scope": "对读各期学员、助教与验收记录",
+    "limit": "参加和结业人数不能说明独立解决问题的能力。",
+    "source": "S70",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "L574",
+    "subject": "协作网络",
     "related": [
-      "C01",
-      "C59"
+      "T21"
     ],
-    "level": "题录",
     "sections": [
-      "2.1"
+      "12.3"
+    ],
+    "doi": "",
+    "kind": "原始资料",
+    "author": "Apache Flink",
+    "year": "2020",
+    "title": "Apache Flink 1.11.0 发布说明",
+    "locator": "读本第 186 页 · Table API / SQL，FLINK-17339",
+    "url": "https://flink.apache.org/2020/07/06/apache-flink-1.11.0-release-announcement/",
+    "level": "节选",
+    "scope": "查 FLINK-17339 与查询处理演进",
+    "limit": "需与前后版本对读。",
+    "source": "S68",
+    "accessed": "2026-12-21"
+  },
+  {
+    "id": "L576",
+    "subject": "共智协作",
+    "kind": "研究文献",
+    "author": "J. C. R. Licklider",
+    "year": "1960",
+    "title": "Man-Computer Symbiosis",
+    "locator": "读本第 213 页 · IRE Transactions on Human Factors in Electronics HFE-1(1)，4–11",
+    "url": "https://doi.org/10.1109/THFE2.1960.4503259",
+    "doi": "10.1109/THFE2.1960.4503259",
+    "scope": "追溯人机分工的早期构想",
+    "limit": "历史设想不能直接说明当代智能体能力。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C63"
+    ],
+    "sections": [
+      "15.3"
     ]
   },
   {
-    "id": "L352",
-    "subject": "开源是什么，又不是什么",
+    "id": "L577",
+    "subject": "共智协作",
     "kind": "研究文献",
-    "author": "Janssen 等",
-    "year": "2012",
-    "title": "Benefits, Adoption Barriers and Myths of Open Data and Open Government",
-    "locator": "Information Systems Management 29(4)",
-    "url": "https://doi.org/10.1080/10580530.2012.716740",
-    "doi": "10.1080/10580530.2012.716740",
-    "scope": "开放数据的使用障碍",
-    "limit": "引用结论前须回查原文、对象和适用条件",
+    "author": "M. Wooldridge、N. R. Jennings",
+    "year": "1995",
+    "title": "Intelligent Agents: Theory and Practice",
+    "locator": "读本第 213 页 · The Knowledge Engineering Review 10(2)，115–152",
+    "url": "https://doi.org/10.1017/S0269888900008122",
+    "doi": "10.1017/S0269888900008122",
+    "scope": "辨析智能体及其行动条件",
+    "limit": "概念分类不能证明实际可靠性。",
     "source": "",
-    "accessed": "2026-12-19",
-    "related": [
-      "C55"
-    ],
+    "accessed": "2026-12-21",
     "level": "题录",
+    "related": [
+      "C63"
+    ],
     "sections": [
-      "2.4"
+      "15.3"
     ]
   },
   {
-    "id": "L358",
-    "subject": "开源如何进入重点产业",
+    "id": "L579",
+    "subject": "共智协作",
     "kind": "研究文献",
-    "author": "Bovens",
-    "year": "2007",
-    "title": "Analysing and Assessing Accountability: A Conceptual Framework",
-    "locator": "European Law Journal 13(4)",
-    "url": "https://doi.org/10.1111/j.1468-0386.2007.00378.x",
-    "doi": "10.1111/j.1468-0386.2007.00378.x",
-    "scope": "说明义务、追问者与后果",
-    "limit": "引用结论前须回查原文、对象和适用条件",
+    "author": "Edwin Hutchins",
+    "year": "1995",
+    "title": "Cognition in the Wild",
+    "locator": "读本第 214 页 · MIT Press",
+    "url": "https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/",
+    "doi": "",
+    "scope": "从工具与分工考察分布式认知",
+    "limit": "跨场景解释要交代组织条件。",
     "source": "",
-    "accessed": "2026-12-19",
-    "related": [
-      "C56"
-    ],
+    "accessed": "2026-12-21",
     "level": "题录",
+    "related": [
+      "C63"
+    ],
     "sections": [
-      "7.3"
+      "15.3"
     ]
   },
   {
-    "id": "L372",
-    "subject": "如何正确衡量开源价值",
+    "id": "L580",
+    "subject": "共智协作",
     "kind": "研究文献",
-    "author": "Robert D. Behn",
-    "year": "2003",
-    "title": "Why Measure Performance? Different Purposes Require Different Measures",
-    "locator": "Public Administration Review 63(5)，586–606",
-    "url": "https://doi.org/10.1111/1540-6210.00322",
-    "doi": "10.1111/1540-6210.00322",
-    "scope": "评价用途与指标选择",
-    "limit": "监测、学习与奖惩的使用场景必须分开。",
+    "author": "G. Klein 等",
+    "year": "2004",
+    "title": "Ten Challenges for Making Automation a “Team Player” in Joint Human-Agent Activity",
+    "locator": "读本第 214 页 · IEEE Intelligent Systems 19(6)，91–95",
+    "url": "https://doi.org/10.1109/MIS.2004.74",
+    "doi": "10.1109/MIS.2004.74",
+    "scope": "识别共同工作的协调要求",
+    "limit": "框架用于提出问题，不能替代实际检验。",
     "source": "",
-    "accessed": "2026-12-19",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C63"
+    ],
+    "sections": [
+      "15.3"
+    ]
+  },
+  {
+    "id": "L581",
+    "subject": "共智协作",
+    "kind": "研究文献",
+    "author": "Lisanne Bainbridge",
+    "year": "1983",
+    "title": "Ironies of Automation",
+    "locator": "读本第 214 页 · Automatica 19(6)，775–779",
+    "url": "https://doi.org/10.1016/0005-1098(83)90046-8",
+    "doi": "10.1016/0005-1098(83)90046-8",
+    "scope": "自动化条件下人的判断与接管",
+    "limit": "须核查训练和接管的实际机会。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C63"
+    ],
+    "sections": [
+      "15.3"
+    ]
+  },
+  {
+    "id": "L582",
+    "subject": "共智协作",
+    "kind": "研究文献",
+    "author": "D. J. Mankowitz 等",
+    "year": "2023",
+    "title": "Faster sorting algorithms discovered using deep reinforcement learning",
+    "locator": "读本第 214 页",
+    "url": "https://doi.org/10.1038/s41586-023-06004-9",
+    "doi": "10.1038/s41586-023-06004-9",
+    "scope": "对照排序研究和工程评审",
+    "limit": "不同输入条件下的比较不能合并。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C63"
+    ],
+    "sections": [
+      "15.3"
+    ]
+  },
+  {
+    "id": "L589",
+    "subject": "能力建设",
+    "kind": "研究文献",
+    "author": "P. Gertler 等",
+    "year": "2011",
+    "title": "Impact Evaluation in Practice",
+    "locator": "读本第 21 页",
+    "url": "https://documents.worldbank.org/curated/en/823791468325239704/pdf/Impact-evaluation-in-practice.pdf#page=143",
+    "doi": "",
+    "scope": "第八章关于比较对象的选择",
+    "limit": "比较前需说明原有条件与选择差异。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C60"
+    ],
+    "sections": [
+      "12.3"
+    ]
+  },
+  {
+    "id": "L590",
+    "subject": "累积性创新",
+    "kind": "研究文献",
+    "author": "A. Nuvolari",
+    "year": "所引版本未标年",
+    "title": "英国工业革命中的集体发明研究（康沃尔蒸汽机）",
+    "locator": "读本第 22 页",
+    "url": "https://pure.tue.nl/ws/files/2139663/548631.pdf#page=3",
+    "doi": "",
+    "scope": "月报、共同记录与后续试验",
+    "limit": "历史比较不能倒推出当代许可安排。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T02"
+    ],
+    "sections": [
+      "1.2"
+    ]
+  },
+  {
+    "id": "L596",
+    "subject": "开源文化",
+    "kind": "作者文章",
+    "author": "赵生宇",
+    "year": "所引版本未标年",
+    "title": "开源点亮未来",
+    "locator": "读本第 243 页",
+    "url": "https://blog.frankzhao.cn/open_source_lighten_the_future/",
+    "doi": "",
+    "scope": "从合作与接续观察开源精神",
+    "limit": "作为思想启发，实际关系需独立查证。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C61"
+    ],
+    "sections": [
+      "3.2"
+    ]
+  },
+  {
+    "id": "L597",
+    "subject": "开源评价",
+    "kind": "作者文章",
+    "author": "赵生宇",
+    "year": "所引版本未标年",
+    "title": "如何评价一个开源项目（二）",
+    "locator": "读本第 243 页",
+    "url": "https://blog.frankzhao.cn/how_to_measure_open_source_2/",
+    "doi": "",
+    "scope": "从参与记录辨认协作影响力",
+    "limit": "评价依据和具体贡献要分开核对。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
     "related": [
       "C57"
     ],
-    "level": "摘要",
     "sections": [
       "8.1"
+    ]
+  },
+  {
+    "id": "L598",
+    "subject": "开源评价",
+    "kind": "作者文章",
+    "author": "赵生宇",
+    "year": "所引版本未标年",
+    "title": "如何评价一个开源项目（三）",
+    "locator": "读本第 243 页",
+    "url": "https://blog.frankzhao.cn/how_to_measure_open_source_3/",
+    "doi": "",
+    "scope": "追溯协作关系和价值流向",
+    "limit": "连接记录不能独自证明受益程度。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C57"
+    ],
+    "sections": [
+      "8.1"
+    ]
+  },
+  {
+    "id": "L599",
+    "subject": "收益分配",
+    "kind": "作者文章",
+    "author": "赵生宇",
+    "year": "2022",
+    "title": "开放协作的世界里，每一份贡献都值得回报",
+    "locator": "读本第 246 页",
+    "url": "https://blog.frankzhao.cn/how_to_measure_open_source_4/",
+    "doi": "",
+    "scope": "观察维护、贡献与回报的联系",
+    "limit": "价值主张与实际分配须分开考察。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C25"
+    ],
+    "sections": [
+      "5.4"
+    ]
+  },
+  {
+    "id": "L600",
+    "subject": "开源与创新",
+    "kind": "书架读物",
+    "author": "林纳斯·托瓦兹、戴维·戴蒙德 著",
+    "year": "所引版本未标年",
+    "title": "只是为了好玩 Linux 之父林纳斯自传",
+    "locator": "榕下书架 01 · 读本第 234 页 · 第 3、4 章",
+    "url": "https://book.douban.com/subject/25930025/",
+    "doi": "",
+    "scope": "个人参与与社区回应。追踪早期协作，区分作者回忆和过程记录。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C14",
+      "C16"
+    ],
+    "sections": [
+      "3.2",
+      "4.1"
+    ]
+  },
+  {
+    "id": "L601",
+    "subject": "开源与创新",
+    "kind": "书架读物",
+    "author": "卡尔·马克思 著",
+    "year": "所引版本未标年",
+    "title": "资本论（第一卷）",
+    "locator": "榕下书架 03 · 读本第 234 页 · 第 5 章",
+    "url": "https://book.douban.com/subject/1150503/",
+    "doi": "",
+    "scope": "协作和社会再生产。辨明共同劳动、生产条件和下一轮投入。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T26",
+      "T12"
+    ],
+    "sections": [
+      "4.2",
+      "5.4"
+    ]
+  },
+  {
+    "id": "L602",
+    "subject": "开源与创新",
+    "kind": "书架读物",
+    "author": "约翰·梅尔蒂卡 著 孙振华、林旅强 译",
+    "year": "所引版本未标年",
+    "title": "开源项目成功之道",
+    "locator": "榕下书架 06 · 读本第 235 页 · 第 9、11 章",
+    "url": "https://book.douban.com/subject/37385671/",
+    "doi": "",
+    "scope": "参与与治理。检验新成员能否影响一项决定。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C29",
+      "T20"
+    ],
+    "sections": [
+      "9.3",
+      "11.1"
+    ]
+  },
+  {
+    "id": "L603",
+    "subject": "开源与创新",
+    "kind": "书架读物",
+    "author": "陆首群 著",
+    "year": "所引版本未标年",
+    "title": "开源创新 数字化转型与智能化重构",
+    "locator": "榕下书架 07 · 读本第 235 页 · 第 3、12 章",
+    "url": "https://www.cbbr.com.cn/contents/533/83970.html",
+    "doi": "",
+    "scope": "中国的开源实践。对照时期和参与者的变化。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C03",
+      "T21"
+    ],
+    "sections": [
+      "3.3",
+      "12.3"
+    ]
+  },
+  {
+    "id": "L604",
+    "subject": "开源与创新",
+    "kind": "书架读物",
+    "author": "亨利·切萨布鲁夫、维姆·范哈佛贝克、乔·韦斯特 主编",
+    "year": "所引版本未标年",
+    "title": "开放创新的新范式",
+    "locator": "榕下书架 08 · 读本第 235 页 · 第 6、14 章",
+    "url": "https://thinktank.sciencereading.cn/booklib/v/bookPreview/122/0/1606576.html",
+    "doi": "",
+    "scope": "企业合作与竞争。比较共同投入和配套能力的边界。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T15",
+      "C31"
+    ],
+    "sections": [
+      "6.1",
+      "14.1"
+    ]
+  },
+  {
+    "id": "L605",
+    "subject": "开源与创新",
+    "kind": "书架读物",
+    "author": "郑永年 著",
+    "year": "所引版本未标年",
+    "title": "中国的知识重建",
+    "locator": "榕下书架 10 · 读本第 235 页 · 第 16 章、后记",
+    "url": "https://book.douban.com/subject/30247646/",
+    "doi": "",
+    "scope": "从实践形成知识。把本土经验写成其他人可以检验的解释。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T25",
+      "C05"
+    ],
+    "sections": [
+      "1.1",
+      "16.1"
+    ]
+  },
+  {
+    "id": "L606",
+    "subject": "协作网络",
+    "kind": "书架读物",
+    "author": "艾伯特-拉斯洛·巴拉巴西 著　沈华伟、黄俊铭 译",
+    "year": "所引版本未标年",
+    "title": "巴拉巴西网络科学 Network Science",
+    "locator": "榕下书架 11 · 读本第 236 页 · 第 7、8 章",
+    "url": "https://book.douban.com/subject/34970365/",
+    "doi": "",
+    "scope": "网络结构与韧性。从依赖追到维护，比较受到关注的程度和可替代性。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C33",
+      "C57"
+    ],
+    "sections": [
+      "7.3",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L607",
+    "subject": "协作网络",
+    "kind": "书架读物",
+    "author": "大卫·伊斯利、乔恩·克莱因伯格 著　李晓明等 译",
+    "year": "所引版本未标年",
+    "title": "网络、群体与市场 揭示高度互联世界的行为原理与效应机制",
+    "locator": "榕下书架 12 · 读本第 236 页 · 第 5、16 章 · 英文原书第 10 章第 10.1 节，图 10.2",
+    "url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_04003910.html",
+    "doi": "",
+    "scope": "匹配、相互影响与集体选择。辨别有可能合作的各方为何未必能共同工作。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "S69",
+    "accessed": "2026-12-21",
+    "level": "节选",
+    "related": [
+      "T04",
+      "C37"
+    ],
+    "sections": [
+      "5.1",
+      "12.1"
+    ],
+    "companion": "https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch10.pdf"
+  },
+  {
+    "id": "L608",
+    "subject": "协作网络",
+    "kind": "书架读物",
+    "author": "马修·杰克逊 著　余江 译",
+    "year": "所引版本未标年",
+    "title": "人类网络 社会位置决定命运",
+    "locator": "榕下书架 13 · 读本第 236 页 · 第 4、9 章",
+    "url": "https://book.douban.com/subject/33422844/",
+    "doi": "",
+    "scope": "关系位置与参与机会。区分被频繁请教、促成跨群体联系和正式决策三种作用。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C16",
+      "C29"
+    ],
+    "sections": [
+      "4.1",
+      "9.3"
+    ]
+  },
+  {
+    "id": "L609",
+    "subject": "协作网络",
+    "kind": "书架读物",
+    "author": "王大顺、艾伯特-拉斯洛·巴拉巴西 著　贾韬、汪小帆 译",
+    "year": "所引版本未标年",
+    "title": "给科学家的科学思维",
+    "locator": "榕下书架 14 · 读本第 236 页 · 第 4、8 章",
+    "url": "https://www.megbook.com.hk/mall/detail.jsp?proID=3700639",
+    "doi": "",
+    "scope": "合作网络与影响的积累。分开考察谁共同完成工作、谁后来采用了成果。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C15",
+      "C57"
+    ],
+    "sections": [
+      "4.1",
+      "8.1"
+    ]
+  },
+  {
+    "id": "L610",
+    "subject": "协作网络",
+    "kind": "书架读物",
+    "author": "刘志毅 著",
+    "year": "2022",
+    "title": "数字经济学 智能时代的创新理论",
+    "locator": "榕下书架 15 · 读本第 237 页 · 第 5、7 章",
+    "url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_09224201.html",
+    "doi": "",
+    "scope": "价值形成与网络组织。从使用倒查共同改进得以延续的生产条件。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C23",
+      "C43"
+    ],
+    "sections": [
+      "5.2",
+      "7.2"
+    ]
+  },
+  {
+    "id": "L611",
+    "subject": "协作网络",
+    "kind": "书架读物",
+    "author": "许小年 著",
+    "year": "所引版本未标年",
+    "title": "商业的本质和互联网 第 2 版",
+    "locator": "榕下书架 16 · 读本第 237 页 · 第 6、14 章",
+    "url": "https://book.douban.com/subject/36286735/",
+    "doi": "",
+    "scope": "规模经济、协同效应与双边市场。区分成本分摊、能力互补和使用者之间相互影响。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T15",
+      "T14"
+    ],
+    "sections": [
+      "6.1",
+      "14.4"
+    ]
+  },
+  {
+    "id": "L612",
+    "subject": "协作网络",
+    "kind": "书架读物",
+    "author": "罗家德、曾丰又 著",
+    "year": "所引版本未标年",
+    "title": "复杂治理 个人和组织的进化法则",
+    "locator": "榕下书架 17 · 读本第 237 页 · 第 9、13 章",
+    "url": "https://book.douban.com/subject/35258730/",
+    "doi": "",
+    "scope": "自组织与正式制度。观察协作惯例如何成为可讨论、可修改的共同规则。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "C29",
+      "C51"
+    ],
+    "sections": [
+      "9.3",
+      "13.3"
+    ]
+  },
+  {
+    "id": "L613",
+    "subject": "协作网络",
+    "kind": "书架读物",
+    "author": "安妮-玛丽·斯劳特 著　唐岚、牛帅 译",
+    "year": "所引版本未标年",
+    "title": "棋盘与网络 网络时代的大战略",
+    "locator": "榕下书架 18 · 读本第 237 页 · 第 12、16 章",
+    "url": "https://book.douban.com/subject/35562053/",
+    "doi": "",
+    "scope": "组织边界与跨境协作。把机构分工与共同解决问题的实际关系放在一起考察。",
+    "limit": "导读供提出问题，具体论断须回到原书及相应的开源材料。",
+    "source": "",
+    "accessed": "2026-12-21",
+    "level": "题录",
+    "related": [
+      "T21",
+      "T25"
+    ],
+    "sections": [
+      "12.3",
+      "16.1"
     ]
   }
 ]

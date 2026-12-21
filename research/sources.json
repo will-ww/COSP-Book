@@ -400,5 +400,23 @@
     "url": "https://doi.org/10.1787/oecd_papers-v6-art2-en",
     "title": "The Challenge of Capacity Development: Working Towards Good Practice",
     "note": "OECD Papers 6(1)，第 8—10、22 段。国际发展合作的分析框架。用于开源共同维护时仍须考察具体分工和持续投入。"
+  },
+  {
+    "id": "S68",
+    "url": "https://flink.apache.org/2020/07/06/apache-flink-1.11.0-release-announcement/",
+    "title": "Apache Flink 1.11.0 发布说明",
+    "note": "Table API / SQL，FLINK-17339。对读 L573、L574 和 L588 的版本说明。要判断实际采用率、维护分工和谁改变了决定，还要查使用记录、讨论与评审材料。"
+  },
+  {
+    "id": "S69",
+    "url": "https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch10.pdf",
+    "title": "Easley & Kleinberg · Networks, Crowds, and Markets · Matching Markets",
+    "note": "英文原书第 10 章第 10.1 节，图 10.2。这是有前提的推演。设备能够分时使用、任务可以合并或每项试验需要多台设备时，应重新说明约束。书中的关系图不提供项目实测结果。"
+  },
+  {
+    "id": "S70",
+    "url": "https://ysyx.oscc.cc/project/intro-past.html",
+    "title": "项目历程与往期回顾",
+    "note": "第二期回顾，助教与技术指导。对读 L560、L592。还要查由谁确定任务、作出判断、独立指导新人。任职记录本身不能证明教学成效和长期独立组织能力。"
   }
 ]

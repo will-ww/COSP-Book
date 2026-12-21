@@ -21,13 +21,20 @@ class Baseline(unittest.TestCase):
 
     def test_roles_and_order(self):
         self.bad(b.C['C32'],app='3.3')
-        self.bad(b.C['C53'],role='独立')
+        self.bad(b.C['C12'],role='独立')
         self.bad(b.T['T32'],main='1.1')
         self.bad(b.chapters[8],page=38)
+        self.bad(b.chapters[0]['method'], page=48)
+        self.bad(b.chapters[3]['method'], theory='T01')
+        self.bad(b.sections['7.2'], mode='条目')
+        self.bad(b.T['T41'], continued='8.2')
         self.assertIn('C32',b.related('16.1','app'))
         self.assertIn('C32',b.related('7.1','mention'))
         self.assertIn('C32',b.related('14.4','main'))
-        self.assertIn('C53',b.related('9.1','paired'))
+        self.assertIn('C53',b.related('9.1','index'))
+        self.assertIn('C12',b.related('10.2','paired'))
+        self.assertIn('T41',b.related('7.3','theory'))
+        self.assertIn('T41',b.related('8.1','theory'))
         self.assertIn('C54',b.related('15.1','paired'))
         self.assertIn('C58',b.related('15.1','main'))
 
@@ -42,7 +49,7 @@ class Baseline(unittest.TestCase):
         self.assertIn('C43',b.related('7.2','paired'))
         self.assertIn('C47',b.related('8.3','tools'))
         self.assertNotIn('C47',b.related('8.3','main'))
-        self.assertEqual(len([c for c in b.C.values() if c['role'] in ('统领','独立')]),37)
+        self.assertEqual(len([c for c in b.C.values() if c['role'] in ('统领','独立')]),38)
         self.assertNotIn('T22',b.T)
         self.assertEqual(b.E['E17']['term'],'C60')
 
@@ -61,7 +68,7 @@ class Baseline(unittest.TestCase):
         b.matrices()
         b.work()
         b.catalog()
-        self.assertEqual(len(b.outputs),24)
+        self.assertEqual(len(b.outputs),27)
         self.assertFalse(any('manuscript' in p or 'front/' in p for p in b.outputs))
 
 

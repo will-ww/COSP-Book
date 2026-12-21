@@ -50,43 +50,56 @@
       "claim": "从使用经验如何改变下一轮研究，观察一国的知识积累与社会创新能力积累。后来者既要找到前人的办法，也要能组织起新的试验。",
       "gold": "创新成果能够被多少人接着改进，也是观察一个国家创新能力的重要维度。",
       "chain": "可复用的成果 → 跨机构的项目 → 公共服务的责任",
-      "check": "若许多机构都在使用，却没有一家能在原团队退出后继续修复，国家创新体系积累了哪种能力，又缺少哪种能力？第十六章回应。",
+      "check": "许多机构都在使用同一项成果，却没有一家能在原团队退出后继续修复。一个国家在这个过程中积累了哪种能力，又缺少哪种能力？",
       "sections": [
         {
           "id": "1.1",
           "title": "开源软件、模型与数据如何成为产业创新基础",
           "task": "一项发现怎样经由共同试验和人员学习，成为更多机构持续创新的能力？",
-          "judgment": "把可复查的成果同能独立提问的人和组织分开观察。",
+          "judgment": "研究成果怎样进入生产，使用中的问题又怎样改变研究方向？把技术材料、判断方法和学习条件放在一起看，才能分清知识积累与社会创新能力积累。能力建设从改善这些条件入手，使更多人能从前人的工作出发继续创造。",
           "request": "分列程序、检验方法、跨机构复验记录与后来者独立提出的问题。",
           "exercise": "哪些知识保存了下来，谁又获得了过去没有的行动能力？",
           "reuse": "",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 33,
+          "mode": "条目"
         },
         {
           "id": "1.2",
           "title": "开源项目如何组织跨机构创新",
           "task": "合并一处修改，后来者究竟继承了什么？",
-          "judgment": "跨机构协作留下的共同财富，包括被采纳的方案，也包括下一次可以检验的理由。",
+          "judgment": "先找出各方共同改动的那份成果。有人指出一种例外情形，有人复现，有人写出修正办法，还有人负责评审和取舍。共同版本若同时留下改动理由和验证方法，下一次改进就能从这次工作结束的地方起步。",
           "request": "追踪同一问题的报告、跨机构复现、取舍和发布，保留未获采用的意见。",
           "exercise": "先辨认大家改的是哪一份成果。再找下一次改进能沿用的测试和理由。",
           "reuse": "",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 37,
+          "mode": "条目"
         },
         {
           "id": "1.3",
           "title": "公共服务中的开源依赖与维护责任",
           "task": "公共服务依赖的组件停更，谁来保证明天照常运行？",
-          "judgment": "一项公共服务的保障期限，可能比它所依赖的任何一个软件版本都长。",
+          "judgment": "从一项公共服务追溯到所依赖的项目，分清社区维护、供应商交付和服务机构保障的责任。一项服务可以依靠许多人的自愿贡献，公共机构仍须明确服务中断时谁负责接续。",
           "request": "从服务合同追到具体依赖版本，调取停更通知和接手安排。",
           "exercise": "一项公共服务用上了开源软件。发生故障后，谁负责恢复服务，谁维护共同版本？",
           "reuse": "",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 45,
+          "mode": "条目"
         }
       ],
-      "page": 23
+      "page": 31,
+      "method": {
+        "title": "共同的起点与不同的创造",
+        "page": 32,
+        "concept": "C02",
+        "theory": "T02",
+        "question": "既有成果中的哪些工作成为下一轮创新的起点？"
+      }
     },
     {
       "n": 2,
@@ -102,48 +115,63 @@
           "id": "2.1",
           "title": "从自由软件的四项自由到开源定义",
           "task": "作者今天愿意分享，后来取得副本的人能继续改吗？",
-          "judgment": "共享能越过熟人关系持续下去，靠的是后来者也能行使的自由。",
+          "judgment": "把运行、研究、修改和分享软件的自由与开源定义对读，解释取得源代码与行使这些权利的关系。要让后来者保有同样的自由，第一位作者的意愿还须落实为后来者可以行使的权利。",
           "request": "对读自由软件定义与开源定义原文，标出两者分别要解决的问题。",
           "exercise": "按材料与授权核对一项成果。先用软件讲清，其他对象分开查。",
           "reuse": "",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 49,
+          "mode": "条目"
         },
         {
           "id": "2.2",
           "title": "源代码可见、免费使用与开源的区别",
           "task": "点过“免费下载”，买到或取得了什么权利？",
-          "judgment": "软件开源资格取决于源代码和相应权利。价格只能回答取得副本的成本。",
+          "judgment": "区分源代码能否取得、使用是否收费、修改和再分发是否获准，说明三者为何不能相互推定。价格说明取得一份软件要付多少钱，许可才说明取得之后还能做什么。",
           "request": "找同版下载页、源码入口与许可原文，分开核实价格和用途限制。",
           "exercise": "面对免费版、仅能查看源代码的版本与开源版，逐一核对改动与分享的条件。",
           "reuse": "",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 51,
+          "mode": "条目"
         },
         {
           "id": "2.3",
           "title": "开源许可证如何规定使用、修改与再分发",
           "task": "修改后交给客户，哪些条件随副本一起走？",
-          "judgment": "授权约定了可以做的事，实际采取的行为决定哪些条件需要履行。",
+          "judgment": "辨认许可对使用、修改和再分发分别赋予的权利及附带条件，解释公开授权怎样减少逐次协商。公开许可让互不相识的人事先知道可以做什么，也能知道分享时要履行哪些条件。",
           "request": "对读修改说明、原版许可和交付包，确认再分发范围及履行条件。",
           "exercise": "对照版本和许可。可以自己修改，到什么条件下可以把改过的版本交给别人？",
           "reuse": "",
           "beside": "再分发",
-          "links": ""
+          "links": "",
+          "page": 53,
+          "mode": "条目"
         },
         {
           "id": "2.4",
           "title": "内容、数据、硬件与模型的开放边界",
           "task": "说明书允许改编，附带的数据能否合并后发布？",
-          "judgment": "开放数据的判断要落实到取得、处理、合并和再分享。相邻材料的许可各有边界。",
+          "judgment": "内容、数据、硬件设计和模型各要取得什么材料？先找可编辑的设计文件，再查模型许可覆盖哪些文件。公开的规范和成品照片，不能代替设计资料。模型权重也要另查授权。",
           "request": "对照数据字典、许可、来源与再发布条件，标明需要另行核定的个人信息。",
           "exercise": "把可浏览、可以申请、允许二次分析和允许合并后发布分开，逐项指出依据。",
           "reuse": "",
           "beside": "",
-          "links": "https://oshwa.org/resources/open-source-hardware-definition/"
+          "links": "https://oshwa.org/resources/open-source-hardware-definition/",
+          "page": 57,
+          "mode": "条目"
         }
       ],
-      "page": 38
+      "page": 47,
+      "method": {
+        "title": "谁有权改进，谁决定采纳",
+        "page": 48,
+        "concept": "C09",
+        "theory": "T05",
+        "question": "谁可以改进成果，谁决定是否采纳这项改进？"
+      }
     },
     {
       "n": 3,
@@ -153,54 +181,69 @@
       "claim": "软件生产方式、知识流通和组织规则相互影响。中国参与全球开源的过程，也不断提出如何把外部知识转为自身能力的新问题。",
       "gold": "每一代开发者都要回答，怎样让今天的创造者获得回报，也给明天的创造者留下空间。",
       "chain": "共享的条件 → 社区的成长 → 产业化 → 能力积累",
-      "check": "若平台记录增长主要来自工具变化，能否仍说协作深化了？用跨机构接续维护的历史材料检验，交由第十二章解释政策条件。",
+      "check": "平台上留下的记录增多，可能源于记录工具的变化。还可以从哪些工作和人员的接续中，辨明跨机构协作是否加深？",
       "sections": [
         {
           "id": "3.1",
           "title": "从程序共享到自由软件运动",
           "task": "一度习以为常的程序共享，为何需要写进许可？",
-          "judgment": "当共享越过原有组织边界，惯例的局限促使人们把自由写进可以传递的规则。",
+          "judgment": "说明软件生产和销售方式的变化怎样影响程序共享，解释自由软件运动为何强调以许可保障自由。当原本凭习惯就能分享的程序受到限制，人们才更清楚地看见这种自由依赖什么。",
           "request": "查早期共享声明、限制复制的条款和倡议原文，按日期核实转折。",
           "exercise": "找一次分享惯例遇到的障碍，再读当时的许可安排怎样回应它。",
           "reuse": "",
           "beside": "制度变迁",
-          "links": ""
+          "links": "",
+          "page": 61,
+          "mode": "综合论述"
         },
         {
           "id": "3.2",
           "title": "开源社区的兴起与全球协作",
           "task": "陌生人可以提交修改，谁把零散工作合成一个版本？",
-          "judgment": "开放参与扩大了发现问题的范围，也提高了对整合能力的要求。",
-          "request": "对读早期通信、修改记录和发布说明，找出谁提出、谁验证、谁整合。",
+          "judgment": "开源社区把分散在不同地区、各有专长的参与者联系起来。谁来检验和整合大家自选的工作？一位陌生人第一次提出不同意见时，得到怎样的回应？这也是观察开源文化的一个起点。",
+          "request": "对读早期通信、修改记录和发布说明，找出谁提出、谁回应、谁验证、谁整合。",
           "exercise": "用 Apache HTTP Server 说明自选任务、协同验证和整合。并行工作也要有人合在一起。",
           "reuse": "",
           "beside": "社会资本",
-          "links": "https://httpd.apache.org/ABOUT_APACHE  https://www.benkler.org/CoasesPenguin.PDF"
+          "links": "https://httpd.apache.org/ABOUT_APACHE  https://www.benkler.org/CoasesPenguin.PDF",
+          "page": 63,
+          "mode": "条目"
         },
         {
           "id": "3.3",
           "title": "开源的产业化与创新模式演进",
           "task": "企业向外开放一项技术，创新发生在哪一步？",
-          "judgment": "开放怎样促成创新，要从知识流入、设计改变和实际应用之间找证据。",
+          "judgment": "企业可以引入外部知识，也可以让别的机构利用自己的成果。定向合作同样能实现知识流动。要辨认开源创新，先看公众能取得的材料和权利，再看改进是否走进实际使用。原本分属不同领域的知识重新组合，又使哪些新用途成为可能？",
           "request": "对照同一成果的许可、前后版本和应用记录，核实开放怎样促成改进。",
           "exercise": "从双向知识流动辨认开放式创新，再核对开放给公众的材料和许可，最后核实有无实际创新。",
           "reuse": "累积性创新",
           "beside": "",
-          "links": "https://executive.berkeley.edu/thought-leadership/video/dr-henry-chesbrough-open-innovation"
+          "links": "https://executive.berkeley.edu/thought-leadership/video/dr-henry-chesbrough-open-innovation",
+          "page": 69,
+          "mode": "条目"
         },
         {
           "id": "3.4",
           "title": "中国开源的成长与创新能力积累",
           "task": "组织怎样把外部知识变成自己的改进能力？",
-          "judgment": "吸收能力解释已有知识如何影响新知识的利用。能力建设还要问怎样改善学习条件。",
+          "judgment": "采用相同的技术，机构之间形成的改进能力可能相差很大。既有知识怎样影响新的学习，可以用吸收能力解释。持续教育、共同研究与跨机构实践怎样改善起点，属于能力建设的问题。",
           "request": "核对采用前的专业积累、参与评审后的改动及独立复验记录。",
           "exercise": "原有基础较强的团队原本就更容易参与。怎样区分选择与学习？",
           "reuse": "国家创新体系理论",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 75,
+          "mode": "条目"
         }
       ],
-      "page": 53
+      "page": 59,
+      "method": {
+        "title": "从采用一种办法到提出新的问题",
+        "page": 60,
+        "concept": "C03",
+        "theory": "T03",
+        "question": "引进一项技术以后，怎样形成自主改进的能力？"
+      }
     },
     {
       "n": 4,
@@ -216,48 +259,63 @@
           "id": "4.1",
           "title": "贡献者与维护者的分工",
           "task": "谁发现了问题，谁提出了解法，谁承担采用后的后果？",
-          "judgment": "贡献看一项劳动改变了什么，维护责任还要看谁为采用后的结果持续作判断。",
+          "judgment": "从使用者亲手做成的改进追溯。谁提出需求，谁提供复现步骤，谁把办法做成可用的工具？使用者熟悉自己的难题，也能从解决问题中直接获益。提出问题、复核和带教都是贡献。判断用户创新，还要看使用者自己创造了什么。",
           "request": "对照讨论、补丁、评审和合并记录，辨明使用者与维护者各自的工作。",
           "exercise": "从使用者做成的改进切入。提需求、提供复现步骤和完成可用方案，分别贡献了什么？",
           "reuse": "",
           "beside": "分散知识",
-          "links": "https://handbook.chaoss.community/community-handbook/community-initiatives/metrics  https://mitpress.mit.edu/9780262720472/democratizing-innovation/"
+          "links": "https://handbook.chaoss.community/community-handbook/community-initiatives/metrics  https://mitpress.mit.edu/9780262720472/democratizing-innovation/",
+          "page": 79,
+          "mode": "条目"
         },
         {
           "id": "4.2",
           "title": "企业在开源生态中的作用",
           "task": "同一家公司为什么既在上游，也在下游？",
-          "judgment": "企业在一条依赖关系中的位置，决定了它能把哪一部分重复劳动变为共同劳动。",
+          "judgment": "同一家企业，采用组件时处在下游，向伙伴提供产品时又处在上游。几家企业分别完成设计和适配，整套系统也可能无法运行。怎样分工，怎样共同验证，才能做成各自做不成的事？",
           "request": "从联合开发记录追到适配修改与验收分工，比较独立完成所需的工时。",
           "exercise": "企业既使用别人开发的部件，也向上游贡献，追踪安排分工后多做成了什么。",
           "reuse": "基于公地的同行生产",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 87,
+          "mode": "条目"
         },
         {
           "id": "4.3",
           "title": "高校与科研机构的知识创新与人才培养",
           "task": "怎样看出学生已能独立判断并指导他人？",
-          "judgment": "教学和真实任务提供练习机会，人的成长还表现在新任务中能否迁移所学。",
+          "judgment": "学生能够在陌生任务上选择并检验方法，进而有机会指导后来者，说明学习有了可迁移的成果。能力建设还要让高校、企业和社区有条件长期提供这样的实践机会。",
           "request": "对读首轮指导记录、陌生任务的独立复验和下一轮带教记录。",
           "exercise": "换一个项目后，参与者仍能说明自己的判断吗？",
           "reuse": "吸收能力",
           "beside": "情境学习",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 89,
+          "mode": "条目"
         },
         {
           "id": "4.4",
           "title": "公共机构、基金会与平台的职责",
           "task": "托管平台保存记录，谁有权决定项目去向？",
-          "judgment": "看清生态中的分工，要分别辨认谁保管记录、谁作决定、谁保障服务。",
+          "judgment": "同一批维护者可能同时支撑许多产品。顺着一次改动往下追，哪些项目受影响，谁能调动设备验证它？再往回看，谁保存记录，谁决定共同版本，谁支持长期维护？这些联系使我们看清开源生态中的分工。",
           "request": "对读平台服务清单、基金会章程和委托文件，辨认社区依赖的共用设施。",
           "exercise": "同一份提案，谁提供协作场所，谁能批准，谁能长期托管？",
           "reuse": "",
           "beside": "",
-          "links": "https://infra.apache.org/team.html"
+          "links": "https://infra.apache.org/team.html",
+          "page": 91,
+          "mode": "条目"
         }
       ],
-      "page": 64
+      "page": 77,
+      "method": {
+        "title": "谁先知道问题，谁能使它得到解决",
+        "page": 78,
+        "concept": "C16",
+        "theory": "T30",
+        "question": "使用者的经验怎样改变了原有的研究方向？"
+      }
     },
     {
       "n": 5,
@@ -273,48 +331,63 @@
           "id": "5.1",
           "title": "开源成果的公共品属性与使用门槛",
           "task": "多一个人复制软件，多一个人请教维护者，差别在哪里？",
-          "judgment": "复制软件的机会可以普遍扩大，借它解决问题的能力却可能仍然集中。",
+          "judgment": "许多人可以同时使用同一份程序，检验和指导却会占用稀缺时间。分清成果的有用性、供给中的公共品属性和没有进入交易的影响，才能判断哪些群体的需要得到满足，哪些共同条件仍须改善。",
           "request": "分别核对副本取得条件、评审排队和不同群体的实际使用记录。",
           "exercise": "复制代码会少一份吗？排队请人评审又怎样？先区分资源，再查谁得到好处。",
           "reuse": "",
           "beside": "",
-          "links": "https://doi.org/10.1126/science.162.3859.1243"
+          "links": "https://doi.org/10.1126/science.162.3859.1243",
+          "page": 95,
+          "mode": "条目"
         },
         {
           "id": "5.2",
           "title": "低成本复用、劳动节约与价值形成",
           "task": "同样一批产品，一家企业节省了一天工时，说明了什么？",
-          "judgment": "个别企业省下的工时，不能直接换算为商品价值量的变化。",
+          "judgment": "一件产品用起来更方便了，企业制造它所花的时间也少了。运用马克思劳动价值论，要把使用价值的变化、个别企业的劳动节约和生产同种商品所需的社会必要劳动时间分开考察。",
           "request": "先限定同质商品、时期与生产条件，再查全流程工时、外包转移和行业普及程度。",
           "exercise": "画出个别劳动时间、社会必要劳动时间与市场价格之间的区别。",
           "reuse": "",
           "beside": "正外部性",
-          "links": ""
+          "links": "",
+          "page": 99,
+          "mode": "条目"
         },
         {
           "id": "5.3",
           "title": "开放创新中的劳动分工与资源控制",
           "task": "掌握知识的劳动者在什么条件下能够运用知识？",
-          "judgment": "教育形成劳动能力，生产资料的支配、可用工时与分工影响这种能力能否发挥。",
+          "judgment": "劳动者学会新技术以后，有没有设备、时间和决定方案的权限？把能力建设放回具体的劳动过程中，才能看见生产条件的支配如何影响知识转化为现实生产力。",
           "request": "核对设备排期、验证权限、劳动时间与改变技术方案的实际决定。",
           "exercise": "权利开放以后，谁还有困难把知识用于生产？",
           "reuse": "",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 103,
+          "mode": "条目"
         },
         {
           "id": "5.4",
           "title": "收益分配与开源创新的持续投入",
           "task": "下游省下的一个工作日，会变成上游的评审时间吗？",
-          "judgment": "下游节约劳动与上游获得维护时间之间，隔着收益分配、预算安排和岗位授权。",
+          "judgment": "沿生产、分配、交换和消费追问，谁获得报酬，工具和人才怎样得到补充？下游节省了工时，上游却可能多出评审任务。企业能否把节约的资源用来补充上游的劳动？这是开源创新的社会再生产问题。",
           "request": "对读两期预算、有效评审工时、带教和授权，查节约由谁支配。",
           "exercise": "从下游节约的成本追到下一轮预算。谁能让人手、设备和学习机会持续补充？",
           "reuse": "劳动价值论",
           "beside": "社会再生产、分配关系",
-          "links": ""
+          "links": "",
+          "page": 107,
+          "mode": "条目"
         }
       ],
-      "page": 81
+      "page": 93,
+      "method": {
+        "title": "社会节约的劳动怎样回到共同生产",
+        "page": 94,
+        "concept": "C25",
+        "theory": "T12",
+        "question": "下游节约的劳动怎样支持上游的持续维护？"
+      }
     },
     {
       "n": 6,
@@ -330,44 +403,57 @@
           "id": "6.1",
           "title": "开源产品与服务的收入来源",
           "task": "程序能够自由取得，客户为什么还会签服务合同？",
-          "judgment": "共同代码可以扩大需求，互补能力影响由谁把需求转化为收入。",
+          "judgment": "辨认客户购买的功能、集成、支持和风险保障，解释共享技术与差异化收费为何可以共存。共同的技术可以扩大市场，交付与服务能力影响企业能取得多少收益。",
           "request": "并读可自由取得的版本与实际付费合同，逐项标明客户购买什么。",
           "exercise": "先认出客户购买的产品或服务，再查共同代码之外还要什么交付条件。",
           "reuse": "开放式创新、劳动价值论",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 113,
+          "mode": "条目"
         },
         {
           "id": "6.2",
           "title": "企业采用开源的成本与收益",
           "task": "一次迁移便宜，三年以后哪种方案更省？",
-          "judgment": "企业选择的也是一种长期分工。比较成本要把协调、升级和退出放在同一期间。",
+          "judgment": "比较自行开发、外购、直接采用和参与共建，分别计算直接开发、协商、适配、迁移与退出成本。许可费低未必意味着总成本低。若能和上游共同维护，企业就要重新估算独自适配后续版本的代价。",
           "request": "按相同服务期限比较自研、采购与共建，计入迁移、协商和退出。",
           "exercise": "把开发成本同搜寻、谈判、监督和调整成本分列，按同一使用期限比较。",
           "reuse": "",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 117,
+          "mode": "条目"
         },
         {
           "id": "6.3",
           "title": "企业收益如何支持上游维护",
           "task": "受益企业很多，为什么仍然凑不齐一名长期评审者？",
-          "judgment": "能查到账款如何变成岗位和有效工时，才能说明商业回报怎样支持共同维护。",
+          "judgment": "好几家企业都需要同一项修复，为什么还会迟迟无人动手？从受益者追到有权安排工时和经费的人，比较轮值、共同出资与各自维护的条件。客户续费、企业盈利和上游有人维护，三件事各自需要证据。",
           "request": "对照企业收入、上游岗位和自愿支持，查实际分担办法和履行结果。",
           "exercise": "多人依赖同一项目，谁先承担维护支出？查有无可持续的出资或轮值安排。",
           "reuse": "公共品与外部性、社会再生产",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 119,
+          "mode": "条目"
         }
       ],
-      "page": 100
+      "page": 111,
+      "method": {
+        "title": "共同需要怎样成为长期投入",
+        "page": 112,
+        "concept": "C40",
+        "theory": "T13",
+        "question": "受益的企业怎样分担共同需要的长期投入？"
+      }
     },
     {
       "n": 7,
       "partn": 2,
       "title": "开源如何进入重点产业",
       "question": "共享的技术怎样成为产业的生产能力？",
-      "claim": "共同设计降低研发起点，专业分工扩大创新空间。产业能力最终体现在各方能否把共同成果集成为可验证、可交付、可接续的生产系统。",
+      "claim": "共同设计减少重复投入，专业分工扩大创新空间。产业能力最终体现在各方能否把共同成果集成为可验证、可交付、可接续的生产系统。",
       "gold": "企业可以共用一项设计，交付时仍要各自证明产品可靠。",
       "chain": "软硬件分工 → 工程验证与选型 → 供应链信息与责任",
       "check": "对照同类生产任务的质量、周期、技能和资源消耗。即使技术采用率上升，也须排除设备更新等因素，才能讨论新质生产力。",
@@ -376,37 +462,50 @@
           "id": "7.1",
           "title": "开源软件与开放硬件如何协同",
           "task": "处理器遵循同一套指令，为什么有的设计可以改，有的不能？",
-          "judgment": "开放的指令集给多种实现提供共同接口，每一种实现仍有自己的设计与许可边界。",
+          "judgment": "从 RISC-V 指令集架构看软硬件怎样遵守同一规范。再读香山的设计代码与许可，分清技术标准与具体实现。遵循公开规范的处理器可以有不同实现。判断硬件是否开源，要查设计是否可改、许可是否允许制造和分发。",
           "request": "对照 RISC-V 指令集规范、香山处理器设计文件与对应许可。",
           "exercise": "把接口规范与实际设计分开，看独立改造后怎样验证能否配合使用。",
           "reuse": "累积性创新、基于公地的同行生产、网络效应",
           "beside": "",
-          "links": "https://oshwa.org/resources/open-source-hardware-definition/ | https://riscv.org/about/faq/ | https://docs.xiangshan.cc/zh-cn/dev/"
+          "links": "https://oshwa.org/resources/open-source-hardware-definition/ | https://riscv.org/about/faq/ | https://docs.xiangshan.cc/zh-cn/dev/",
+          "page": 125,
+          "mode": "条目"
         },
         {
           "id": "7.2",
           "title": "开源成果的工程验证与产业选型",
           "task": "上游已经合入修改，下游为什么仍不能承诺交付？",
-          "judgment": "共同做出一次改进，只回答了协同生产的问题。产业协同还要让不同企业的产品接得上、故障有人管。",
+          "judgment": "共同版本得到认可，说明它通过了项目规定的检验。进入产业还需要不同企业完成适配、联合验证和交付。产业协同与协同生产相联系，特别关心分属不同主体的产品和长期责任能否衔接。",
           "request": "对照版本、工况与服务期限，区分上游合入、联合验证和客户验收。",
           "exercise": "把第1.2节的共同产出写在第一列，另列产品适配、联合验收、失效处置各由谁完成。",
           "reuse": "用户创新、分工与协作、生产力与生产关系、互补性资产、交易成本、模块化",
           "beside": "",
-          "links": "https://riscv.org/wp-content/uploads/2026/01/RISC-V-Annual-Report-2025.pdf#page=28"
+          "links": "https://riscv.org/wp-content/uploads/2026/01/RISC-V-Annual-Report-2025.pdf#page=28",
+          "page": 129,
+          "mode": "综合论述"
         },
         {
           "id": "7.3",
           "title": "开源供应链中的依赖、风险与责任",
           "task": "清单列出了有问题的组件，谁来证明它已经换掉？",
-          "judgment": "责任配置要追到最后一次交接。清单列出可能涉及的组件，现场复核才能确认更新真正抵达。",
+          "judgment": "物料清单说明产品包含哪些组件，维护记录说明改进发生在哪里。确认使用者能够得到更新，还要考察谁掌握信息，谁有权组织检验、交付和部署，以及未完成的工作由谁接手。",
           "request": "对照同一版本的清单、修复公告和部署记录，核查每一步由谁接手。",
           "exercise": "从软件物料清单核对版本与依赖。查清交付方和使用方各自知道什么，另查修复责任。",
           "reuse": "",
           "beside": "",
-          "links": "https://www.ntia.gov/sites/default/files/publications/sbom_at_a_glance_apr2021_0.pdf#page=1"
+          "links": "https://www.ntia.gov/sites/default/files/publications/sbom_at_a_glance_apr2021_0.pdf#page=1",
+          "page": 131,
+          "mode": "条目"
         }
       ],
-      "page": 113
+      "page": 123,
+      "method": {
+        "title": "可以分别改进的部分，为什么还要共同验证",
+        "page": 124,
+        "concept": "C42",
+        "theory": "T17",
+        "question": "哪些部分可以独立改进，哪些需要共同验证？"
+      }
     },
     {
       "n": 8,
@@ -422,55 +521,70 @@
           "id": "8.1",
           "title": "如何用数据衡量开源贡献与项目影响力",
           "task": "怎样辨明活动记录背后的贡献与能力变化？",
-          "judgment": "培训、提交和下载记录可以说明参与。能力变化要在不同任务和独立判断中检验。",
+          "judgment": "一项贡献改变了什么，项目影响了谁，参与者学会了哪些工作，需要分别查证。接续第七章的问题，哪些记录能让不了解内情的人作出可靠判断？当评价影响资源分配时，参与者又会怎样调整自己的工作？",
           "request": "将参与前后的同类任务、复核意见与换人后表现配对，保留未入榜劳动。",
           "exercise": "考核转向提交数量，参与者还愿意花时间教新人吗？",
           "reuse": "信息不对称",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 139,
+          "mode": "条目"
         },
         {
           "id": "8.2",
           "title": "开源经济价值的估算与边界",
           "task": "如果没有这份软件，使用者真会花钱重写吗？",
-          "judgment": "估值对假设最敏感的地方，往往是使用者失去这项成果后会选择什么。",
+          "judgment": "如果没有这项成果，会重写、购买替代品还是放弃？先找出可行的替代方案，再分清实际节约、企业收入和社会受益。重建成本、实际节约与使用者受益不能互换，也不能把贡献次数当作劳动价值量。",
           "request": "对照替代方案、实际支出和估算假设，排除重复加总。",
           "exercise": "没有这项成果，会选择什么替代办法？扣除实际适配和验证投入，防止重复计算。",
           "reuse": "劳动价值论",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 141,
+          "mode": "综合论述"
         },
         {
           "id": "8.3",
           "title": "开源发展指数的建设与使用",
           "task": "总分相同的两个地区，适合采取同一种政策吗？",
-          "judgment": "指数把多种变化合为一个数字，也把指标之间的取舍带进了判断。",
-          "request": "保留上述五对原始计数。另取同一观察期的开源发展指标，复算不同权重与缺失处理。",
+          "judgment": "开源发展指数把多项指标合成一个数。先说明评价范围、基期、权重及缺失值处理，再比较不同群体的变化。指数上升时，谁的处境有了改善？要判断原因，还须排除其他变化。",
+          "request": "选取同一观察期的开源发展指标，比较调整权重和缺失值处理办法前后的结果。",
           "exercise": "解释两种权重各给谁更大的影响。比较两地时，哪项短板不宜让其他指标抵消？",
           "reuse": "",
           "beside": "成效评价",
-          "links": "https://doi.org/10.1787/9789264043466-en"
+          "links": "https://doi.org/10.1787/9789264043466-en",
+          "page": 143,
+          "mode": "综合论述"
         },
         {
           "id": "8.4",
           "title": "开源评价如何影响贡献与资源分配",
           "task": "一旦贡献数量计入考核，哪些工作可能先被放下？",
-          "judgment": "即使每一笔提交都真实，偏重提交量的考核仍可能挤出评审、维护和带教。",
+          "judgment": "同一批人承担多项任务时，按提交数量分配报酬会改变各项工作的相对回报。从多任务激励的角度看，哪些工作会得到更多时间，哪些工作可能受到冷落？激励相容则进一步追问，参与者依自身利益作出的选择是否符合制度预期。",
           "request": "比较规则调整前后的提交、复核与带教，核对任务难度和质量差异。",
           "exercise": "把如实提交与合理分配精力分成两项检验。分别查虚报、任务拆细、评审等待和返工。",
           "reuse": "自我决定理论、信号传递",
           "beside": "激励相容",
-          "links": "https://doi.org/10.1093/jleo/7.special_issue.24"
+          "links": "https://doi.org/10.1093/jleo/7.special_issue.24",
+          "page": 145,
+          "mode": "条目"
         }
       ],
-      "page": 128
+      "page": 137,
+      "method": {
+        "title": "评价怎样改变人们共同从事的工作",
+        "page": 138,
+        "concept": "C57",
+        "theory": "T37",
+        "question": "奖励一种贡献，会怎样影响其他工作的投入？"
+      }
     },
     {
       "n": 9,
       "partn": 3,
       "title": "开源社区如何组织共同决策",
       "question": "一张反对票，能让一次发布停下来吗？",
-      "claim": "好主意可以来自任何人。让这些主意进入共同版本，既要给参与者检验和质疑的机会，也要说清谁有权决定、谁对决定负责。",
+      "claim": "Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责人撤回了候选版本。任何人都可能改变一次决定。谁有权正式批准发布，还要看项目如何授权。",
       "gold": "任何人都可能改变一次决定。谁有权正式批准发布，还要看项目如何授权。",
       "chain": "提议与决定权 → 议事与表决 → 比较共同治理的实际做法",
       "check": "技术异议改变了发布进程，是否也意味着提出异议的人具有正式否决权？回到具体提案和表决规则核对。",
@@ -479,38 +593,51 @@
           "id": "9.1",
           "title": "开源社区的决策权从何而来",
           "task": "能复制一份项目，为什么不能批准原项目发布？",
-          "judgment": "修改副本的自由、影响技术判断的能力和批准发布的权限，来源各不相同。",
+          "judgment": "参与者可以凭借许可修改自己的副本。哪些改动进入共同版本，由项目的授权和议事规则决定。独立延续另一条技术路线的自由，又会怎样影响原有决策者对异议的回应？",
           "request": "对读《大教堂与集市》、Flink 章程和项目管理委员会（PMC）的表决规则。",
           "exercise": "从《大教堂与集市》转到 Flink，分清改、提议和正式批准三件事。另起项目还要谁接手？",
           "reuse": "权利配置、基于公地的同行生产、生产力与生产关系",
           "beside": "",
-          "links": "https://nakamotoinstitute.org/library/the-cathedral-and-the-bazaar/ | https://cwiki.apache.org/confluence/spaces/FLINK/pages/120731026/Flink+Bylaws | https://www.mail-archive.com/dev@flink.apache.org/msg77881.html | https://www.mail-archive.com/dev@flink.apache.org/msg77878.html | https://www.apache.org/foundation/voting | https://catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s07.html | https://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s10.html | https://www.apache.org/foundation/governance/pmcs | https://cwiki.apache.org/confluence/spaces/FLINK/pages/73631092/Creating+a+Flink+Release  https://catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s07.html  https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22#:~:text=This%20RC%20is%20now%20cancelled  https://www.apache.org/foundation/voting"
+          "links": "https://nakamotoinstitute.org/library/the-cathedral-and-the-bazaar/ | https://cwiki.apache.org/confluence/spaces/FLINK/pages/120731026/Flink+Bylaws | https://www.mail-archive.com/dev@flink.apache.org/msg77881.html | https://www.mail-archive.com/dev@flink.apache.org/msg77878.html | https://www.apache.org/foundation/voting | https://catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s07.html | https://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s10.html | https://www.apache.org/foundation/governance/pmcs | https://cwiki.apache.org/confluence/spaces/FLINK/pages/73631092/Creating+a+Flink+Release  https://catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s07.html  https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22#:~:text=This%20RC%20is%20now%20cancelled  https://www.apache.org/foundation/voting",
+          "page": 149,
+          "mode": "条目"
         },
         {
           "id": "9.2",
           "title": "开源社区怎样议事和表决",
           "task": "技术争议应公开到哪里，行为投诉要保护什么？",
-          "judgment": "让决定可以复核，既需要公开可检验的技术理由，也需要保护投诉人的程序。",
+          "judgment": "没人反对就算同意吗？对读《罗伯特议事规则》和 Apache 规则，区分默认同意与正式表决。再读行为准则，看参与者遇到人身攻击时能向谁求助。议事规则说明怎样作决定。行为准则保护参与者。技术异议要公开检验，投诉处理须注意保密和回避。",
           "request": "对读 openEuler 第一号演进提案、Apache 行为准则和投诉程序，区分两类记录。",
           "exercise": "让读者判断一次反对意见如何得到处理，把技术异议与行为投诉分开。",
           "reuse": "",
           "beside": "同行评审",
-          "links": "https://www.apache.org/foundation/voting | https://www.openeuler.org/zh/oEEP/ | https://robertsrules.com/frequently-asked-questions/ | https://community.apache.org/committers/decisionMaking.html | https://www.openeuler.org/zh/oEEP/?name=oEEP-0001+%E9%80%9A%E8%BF%87+oEEP+%E8%A7%84%E8%8C%83%E5%8C%96%E7%A4%BE%E5%8C%BA%E6%BC%94%E8%BF%9B%E7%9A%84%E6%8A%80%E6%9C%AF%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B | https://www.openeuler.org/zh/oEEP/?name=oEEP-0000+oEEP++%E7%B4%A2%E5%BC%95 | https://www.openeuler.org/whitepaper/openEuler%2022.03%20LTS%20SP2%20%E6%8A%80%E6%9C%AF%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf#page=44 | https://cwiki.apache.org/confluence/spaces/FLINK/pages/73631092/Creating+a+Flink+Release | https://www.apache.org/foundation/policies/conduct | https://www.apache.org/foundation/policies/conduct-report | https://scholars.duke.edu/publication/784529"
+          "links": "https://www.apache.org/foundation/voting | https://www.openeuler.org/zh/oEEP/ | https://robertsrules.com/frequently-asked-questions/ | https://community.apache.org/committers/decisionMaking.html | https://www.openeuler.org/zh/oEEP/?name=oEEP-0001+%E9%80%9A%E8%BF%87+oEEP+%E8%A7%84%E8%8C%83%E5%8C%96%E7%A4%BE%E5%8C%BA%E6%BC%94%E8%BF%9B%E7%9A%84%E6%8A%80%E6%9C%AF%E5%86%B3%E7%AD%96%E6%B5%81%E7%A8%8B | https://www.openeuler.org/zh/oEEP/?name=oEEP-0000+oEEP++%E7%B4%A2%E5%BC%95 | https://www.openeuler.org/whitepaper/openEuler%2022.03%20LTS%20SP2%20%E6%8A%80%E6%9C%AF%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf#page=44 | https://cwiki.apache.org/confluence/spaces/FLINK/pages/73631092/Creating+a+Flink+Release | https://www.apache.org/foundation/policies/conduct | https://www.apache.org/foundation/policies/conduct-report | https://scholars.duke.edu/publication/784529",
+          "page": 151,
+          "mode": "条目"
         },
         {
           "id": "9.3",
           "title": "开源社区共同治理的典型模式与实践",
           "task": "一次有分歧的决定，怎样揭示社区真正的治理模式？",
-          "judgment": "同一社区可以按事务采用不同治理方式，关键是受影响者如何改变决定并要求纠错。",
-          "request": "对照 Flink 发布表决、Python 对 PEP 703 的附条件批准和 Debian 固件决议。",
+          "judgment": "在开源欧拉，谁可以申请成立一个新的工作小组，谁有权批准？在 Apache 项目中，同样一张反对票，对修改代码和正式发布各有什么效力？由一次决定看清参与、授权和监督，再看各方怎样共同照管积累起来的知识。",
+          "request": "对读开源欧拉技术委员会的决定和社区治理制度，查阅 Apache 的表决规则。对比 Flink 发布表决、Python 对 PEP 703 的附条件批准和 Debian 固件议案。",
           "exercise": "对照 Apache、Python 和 Debian 的实际决定，查谁能参与制定规则、谁能纠正错误。",
           "reuse": "",
           "beside": "",
-          "links": "https://cwiki.apache.org/confluence/spaces/FLINK/pages/120731026/Flink+Bylaws | https://peps.python.org/pep-0703/ | https://www.debian.org/vote/2022/vote_003 | https://www.mail-archive.com/dev@flink.apache.org/msg78082.html | https://www.apache.org/foundation/governance/pmcs | https://peps.python.org/pep-0013/ | https://www.debian.org/devel/constitution | https://www.debian.org/social_contract | https://www.mail-archive.com/dev@flink.apache.org/msg77881.html | https://issues.apache.org/jira/browse/FLINK-36082 | https://issues.apache.org/jira/browse/FLINK-36088 | https://www.mail-archive.com/dev@flink.apache.org/msg78037.html | https://www.mail-archive.com/dev@flink.apache.org/msg78066.html | https://flink.apache.org/2024/09/05/apache-flink-cdc-3.2.0-release-announcement/  https://flink.apache.org/2024/09/05/apache-flink-cdc-3.2.0-release-announcement/  https://gretchen.law.nyu.edu/fac-chapt/1666/"
+          "links": "https://cwiki.apache.org/confluence/spaces/FLINK/pages/120731026/Flink+Bylaws | https://peps.python.org/pep-0703/ | https://www.debian.org/vote/2022/vote_003 | https://www.mail-archive.com/dev@flink.apache.org/msg78082.html | https://www.apache.org/foundation/governance/pmcs | https://peps.python.org/pep-0013/ | https://www.debian.org/devel/constitution | https://www.debian.org/social_contract | https://www.mail-archive.com/dev@flink.apache.org/msg77881.html | https://issues.apache.org/jira/browse/FLINK-36082 | https://issues.apache.org/jira/browse/FLINK-36088 | https://www.mail-archive.com/dev@flink.apache.org/msg78037.html | https://www.mail-archive.com/dev@flink.apache.org/msg78066.html | https://flink.apache.org/2024/09/05/apache-flink-cdc-3.2.0-release-announcement/  https://flink.apache.org/2024/09/05/apache-flink-cdc-3.2.0-release-announcement/  https://gretchen.law.nyu.edu/fac-chapt/1666/",
+          "page": 153,
+          "mode": "条目"
         }
       ],
-      "page": 141,
-      "opening": "Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责人撤回了候选版本。"
+      "page": 147,
+      "opening": "Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责人撤回了候选版本。",
+      "method": {
+        "title": "不同意见怎样成为共同判断的依据",
+        "page": 148,
+        "concept": "C29",
+        "theory": "T19",
+        "question": "有不同意见的人，怎样参与一项共同决定？"
+      }
     },
     {
       "n": 10,
@@ -526,48 +653,63 @@
           "id": "10.1",
           "title": "著作权、专利与商标的保护范围",
           "task": "获得代码许可后，能把原项目的标识印在产品上吗？",
-          "judgment": "一款产品可以同时涉及作品、专利技术和标识，一份授权只在其覆盖范围内生效。",
+          "judgment": "辨认不同权利各自保护的对象、谁有权许可，为什么同一产品需要分别核查不同权利。获得一方面的授权后，仍应辨认其他权利及其主体。",
           "request": "分查同一产品的版权声明、专利条款和商标政策，限定行为与地区。",
           "exercise": "把作品、技术方案、标识和相应权利人逐一对照。",
           "reuse": "权利配置",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 159,
+          "mode": "综合论述"
         },
         {
           "id": "10.2",
           "title": "许可兼容与企业合规责任",
           "task": "两个组件单独都能分发，组合以后还能同时履约吗？",
-          "judgment": "兼容性是对一项具体组合与交付行为的判断，必须说清版本、方向和条件。",
+          "judgment": "沿软件物料清单找到实际交付的组件与版本，对照许可文本，看组合、修改和分发时能否同时履行各项条件。即使组件相同，改变组合或交付方式后，也要重新判断许可是否兼容。",
           "request": "对照清单、许可版本和交付方式，记录尚待法务核实处。",
           "exercise": "改变组合或交付方式后，原来的许可条件能否同时满足？",
           "reuse": "信息不对称",
           "beside": "再分发",
-          "links": ""
+          "links": "",
+          "page": 161,
+          "mode": "条目"
         },
         {
           "id": "10.3",
           "title": "开源许可的履行与争议解决",
           "task": "一方未尽许可义务，另一方就能随意复制其新增代码吗？",
-          "judgment": "争议中的权利基础、许可义务与被诉行为各有待证事实。",
+          "judgment": "读木兰许可证，看权利人如何设计授权条件。再读中国司法实践，查明案件适用的具体许可，了解法院怎样认定事实、提供救济。一份条款能否支持协作，还取决于哪些事实可以查明、哪些承诺能够落实。",
           "request": "分查木兰许可证原文和公开裁判文书，核实案件实际涉及的许可。",
           "exercise": "从交付物反查须履行的许可条件，再看出现争议时可拿出什么证据。",
           "reuse": "",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 163,
+          "mode": "综合论述"
         },
         {
           "id": "10.4",
           "title": "软件、数据与模型的授权差异",
           "task": "模型包中缺了哪一项授权，最可能改变再发布决定？",
-          "judgment": "模型许可约定了特定材料的使用条件，不能替所有上游材料作出授权。",
+          "judgment": "模型许可规定特定模型材料的使用、修改和再分发条件。按版本分别核对权重、运行代码与数据，另读在线服务约定。有模型许可，仍需核查材料和权利是否满足开源条件。",
           "request": "逐项列出许可覆盖的文件、适用主体、使用范围与分发条件。",
           "exercise": "分别找参数、程序和数据的许可。缺一项时说明哪一步判断还做不了。",
           "reuse": "权利配置",
           "beside": "",
-          "links": "https://opensource.org/ai/open-source-ai-definition"
+          "links": "https://opensource.org/ai/open-source-ai-definition",
+          "page": 165,
+          "mode": "综合论述"
         }
       ],
-      "page": 156
+      "page": 157,
+      "method": {
+        "title": "沿着成果的来路辨认权利与责任",
+        "page": 158,
+        "concept": "C62",
+        "theory": "T05",
+        "question": "成果经多方改进后，使用者须履行哪些义务？"
+      }
     },
     {
       "n": 11,
@@ -583,43 +725,56 @@
           "id": "11.1",
           "title": "中立治理如何建立多方信任",
           "task": "发起企业改变方向后，哪些共同承诺仍然可信？",
-          "judgment": "中立承诺是否可信，要看利益冲突时谁能单方改变关键资产的用途。",
+          "judgment": "辨认各方担心哪些单方变更，再判断独立托管、权限划分与透明程序能否降低这些风险。中立性要看关键利益发生冲突时，谁有权改变规则和资产用途。",
           "request": "对读托管前后关键资产的登记和变更规则，核实能否单方处置。",
           "exercise": "发起者变化后，谁能变更原先的承诺，谁有权提出异议？",
           "reuse": "集体行动、程序正义、知识公地治理",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 169,
+          "mode": "条目"
         },
         {
           "id": "11.2",
           "title": "开源基金会的治理模式与适用条件",
           "task": "选择基金会时，怎样判断一种治理模式是否合适？",
-          "judgment": "选择基金会，应从项目需要共同承担的事务和希望保留的自主权出发。",
+          "judgment": "比较 Apache、Eclipse 和 Linux Foundation 对项目自治与公共服务的安排。以违反行为准则的投诉为例，谁来受理，谁须回避？要知道一项事务由基金会还是项目负责，除了查授权，还要看实际的处理程序和申诉途径。",
           "request": "对读出资、资产托管、项目治理和行为准则文件，查申诉与执行记录。",
           "exercise": "比较治理规则授权谁作决定，同一决定由谁复核。",
           "reuse": "",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 173,
+          "mode": "综合论述"
         },
         {
           "id": "11.3",
           "title": "项目准入、孵化、毕业与归档",
           "task": "项目毕业了，为什么还要提前设计归档与接手？",
-          "judgment": "一个项目最需要交接时，往往也是最缺人整理交接材料的时候。",
+          "judgment": "从准入、孵化到毕业、归档，逐阶段核对身份、托管、测试与发布服务。开源运营由谁协调？原支持者退出后，谁有权接手？基金会可以协调服务。能否兑现长期承诺，要看记录能否迁移、权限能否移交、版本能否重新验证和发布。",
           "request": "对读服务约定、权限变更与恢复记录，再查下一轮维护的设备和工时从何而来。",
           "exercise": "从归档或交接查哪些材料、访问权限和维护职责能被带走。",
           "reuse": "可信承诺",
           "beside": "",
-          "links": "https://infra.apache.org/team.html | https://openatom.org/journalism/detail/37NqdIhd8JUc"
+          "links": "https://infra.apache.org/team.html | https://openatom.org/journalism/detail/37NqdIhd8JUc",
+          "page": 175,
+          "mode": "综合论述"
         }
       ],
-      "page": 163
+      "page": 167,
+      "method": {
+        "title": "承诺怎样越过组织的变动",
+        "page": 168,
+        "concept": "C30",
+        "theory": "T20",
+        "question": "发起方发生变化，原有承诺如何继续履行？"
+      }
     },
     {
       "n": 12,
       "partn": 4,
       "title": "中国开源发展的政策与全球路径",
-      "question": "中国参与全球开源，如何使各方都有条件继续创造？",
+      "question": "国家创新能力怎样在开放合作中成长？",
       "claim": "中国参与全球开源，本身就是中国开源实践。技术学习、人才培养、产业发展和全球贡献相互促进，政策的作用在于改善这种协作得以持续的条件。",
       "gold": "一项贡献留下的知识，既包括可以复用的成果，也包括合作者学会独立判断的根据。",
       "chain": "公共制度供给 → 企业、高校和社区共同学习 → 各方自主验证、改进和带教",
@@ -629,83 +784,109 @@
           "id": "12.1",
           "title": "中国开源政策的演进与体系建设",
           "task": "从建设开源社区到完善运行机制，政策要解决的困难有什么变化？",
-          "judgment": "政策要通过具体工具改变参与者面对的条件，才有可能形成新的协作能力。",
+          "judgment": "沿政策演进读“推进开源体系建设，完善开源运行机制”。先辨认哪些主体由规则、设施和服务联系起来，再问如何协调行动。规划说明要做什么。检验制度供给，还要查具体工具由谁实施、解决了什么协作难题。",
           "request": "对读“十五五”规划纲要与实施文件，区分政策目标、执行条件和实际结果。",
           "exercise": "沿一项协作障碍追查制度供给。政策目标与实施成效分开核实。",
           "reuse": "国家创新体系理论、有效市场与有为政府",
           "beside": "",
-          "links": "https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html"
+          "links": "https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html",
+          "page": 179,
+          "mode": "条目"
         },
         {
           "id": "12.2",
           "title": "企业、高校与社区如何协同创新",
           "task": "怎样把一次共同实践变成下一批人可用的学习机会？",
-          "judgment": "个人能够独立完成任务，组织还须安排复验、授权和带教，才能在人员流动中保持能力。",
+          "judgment": "高校提供知识和研究方法，企业带来生产要求，社区组织公开检验。考察能力建设，要追踪参加者如何学会独立判断、指导新人，也要看组织能否把个人经验变成可接续的工作条件。",
           "request": "核对高校教学、企业工时安排、社区评审及角色交接。",
           "exercise": "离开原团队的人，能在哪些工作中继续运用所学？",
           "reuse": "国家创新体系理论、吸收能力、用户创新、分工与协作、自我决定理论、信号传递、多任务激励理论、全球创新网络、可行能力",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 181,
+          "mode": "条目"
         },
         {
           "id": "12.3",
           "title": "面向全球的中国开源贡献",
           "task": "共同项目结束后，各方留下了什么独立行动和继续合作的能力？",
-          "judgment": "开放知识提供共同起点。伙伴能参与提出问题、验证和治理，组织能安排接续工作，互相学习才可能转为长期的社会创新能力。",
-          "request": "联读《2030年议程》17.9、联大第78/311号决议第7段和中国普惠计划的行动（四）。再查双方的议题记录、复验、交接、带教和反馈。",
+          "judgment": "中国团队在生产中形成的改进，怎样进入世界各地同行的日常工作？读 Apache Flink 的发布记录，分清企业决定贡献、社区提供选择、项目改变默认做法三个时刻。再看参加合作的人，谁从中学会了独立选题、检验和带教。",
+          "request": "把 Blink 贡献公告与 Flink 1.9、1.11 两份发布说明放在一起读。对照国际合作中的能力建设目标，追踪谁参与选题、试验和后续维护。联读《2030 年议程》17.9、联大第 78/311 号决议第 7 段和中国普惠计划的行动（四）。",
           "exercise": "若只留下代码和培训名单，怎样判断伙伴能否自主改进并影响共同规则？",
           "reuse": "",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 183,
+          "mode": "条目"
         }
       ],
-      "page": 170
+      "page": 177,
+      "method": {
+        "title": "在世界的共同创造中发展自己的能力",
+        "page": 178,
+        "concept": "C60",
+        "theory": "T21",
+        "question": "中国团队如何从参与研究到组织国际合作？"
+      }
     },
     {
       "n": 13,
       "partn": 4,
       "title": "开放原子国际开源基金会的制度探索与实践",
-      "question": "中国开源基金会怎样把公共服务和项目自治结合起来？",
-      "claim": "以开放原子国际开源基金会的中国实践，综合检验权利、决策、投入和责任。开源运营一面组织日常工作，一面使经验证的做法能够成为可修订、可接续的规则。",
+      "question": "公共组织怎样把制度承诺落实到项目？",
+      "claim": "开放原子国际开源基金会的实践，提供了综合考察权利、决策、投入和责任的机会。开源运营一面组织日常工作，一面使经验证的做法能够成为可修订、可接续的规则。",
       "gold": "运营怎样组织日常工作，也在塑造后来者可以依靠的制度。",
       "chain": "资产与公益责任 → 技术决策与争议处理 → 运营服务、授权交接与制度改进",
-      "check": "选择一项反复出现的例外。谁发现、谁有权修订、谁按新规则再办一次？缺少哪一环，判断应当停在哪里？",
+      "check": "日常服务中反复出现的困难，怎样经过项目和基金会的共同审议，成为下一批参与者可以遵循、也能够提出修改的规则？",
       "sections": [
         {
           "id": "13.1",
           "title": "产业协作需求与基金会的制度创新",
           "task": "产业伙伴为什么愿意把一部分共同事务交给基金会？",
-          "judgment": "中国开源基金会的一项制度作用，是把多家企业反复遇到的共同事务组织成可持续的公共服务。",
-          "request": "分列项目捐赠意向、实际交割、基金会服务和使用者反馈。不能用更名或签约日期替代交割日。",
+          "judgment": "从单个机构难以承担的资产托管、协调与服务需求出发，比较各方能选择哪些合作方式，解释基金会为何产生。判断一项制度是否创新，先看它解决了原先哪一个合作难题。",
+          "request": "对照捐赠协议、资产移交记录、公共服务范围与使用者反馈。",
           "exercise": "对照产业共同需要和基金会实际提供的服务。哪些安排能被其他项目沿用？",
           "reuse": "",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 189,
+          "mode": "综合论述"
         },
         {
           "id": "13.2",
           "title": "基金会与项目社区的决策分工",
           "task": "基金会评定项目毕业，谁来决定下一项技术修改？",
-          "judgment": "同一项目的毕业、品牌使用和技术提案，各自需要可核对的授权和责任。",
-          "request": "对读章程、提案、同行评审与执行记录，查清提议、批准和复议的权限。",
+          "judgment": "资产托管、技术取舍和经费使用各自需要明确的授权。一个决定同时涉及几方职责时，要说明谁提出、谁审议、谁负责执行。参加会议的主体有多少，不能说明各方实际拥有多大的决定权。",
+          "request": "对照基金会章程、项目管理制度与技术决策记录，辨认授权范围。",
           "exercise": "把资产托管和技术决策分开，对照章程与具体记录核实授权。",
           "reuse": "交易成本、程序正义、知识公地治理、可信承诺",
           "beside": "同行评审、多中心治理",
-          "links": "https://openatom.org/journalism/detail/37NqdIhd8JUc | https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html"
+          "links": "https://openatom.org/journalism/detail/37NqdIhd8JUc | https://www.locpg.gov.cn/20260314/4cab36f71ce14e90957ccd9cebbaf60c/c.html",
+          "page": 191,
+          "mode": "综合论述"
         },
         {
           "id": "13.3",
           "title": "项目孵化、资产托管与开源运营",
           "task": "开源运营怎样让一次服务成为可接续的工作能力？",
-          "judgment": "运营既组织日常服务，也参与制度建设。经验要经过授权、检验与修订，才能成为后来者可以运用的规则。",
-          "request": "对读项目管理制度、服务记录、修订程序以及换人后的实际处理记录。",
+          "judgment": "开源运营使项目得到持续的孵化、托管和协作服务。共性困难经过辨认、协商和授权，可以成为调整规则的理由。中国开源基金会的制度建设，需要同时经受权利依据、决策程序、资源投入和责任接续的检验。",
+          "request": "对照项目管理制度、服务记录和修订程序，考察授权、投入和责任。",
           "exercise": "同一困难再次出现，谁能依规处理，又由谁决定修改办法？",
           "reuse": "社会再生产",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 193,
+          "mode": "条目"
         }
       ],
-      "page": 179
+      "page": 187,
+      "method": {
+        "title": "公共组织怎样从共同实践中学习",
+        "page": 188,
+        "concept": "C51",
+        "theory": "T33",
+        "question": "基金会与项目社区怎样分担持续运营的责任？"
+      }
     },
     {
       "n": 14,
@@ -721,55 +902,70 @@
           "id": "14.1",
           "title": "企业参与开源的战略选择",
           "task": "企业什么时候值得发起项目，什么时候应先把改进送回上游？",
-          "judgment": "企业参与方式的选择，取决于技术依赖、共同需求和长期承诺能否匹配。",
+          "judgment": "将技术、产品、人才与生态目标同使用、贡献上游、发起项目、参与生态组织相联系，明确开放与保留范围。四种方式可以组合，参与深度要同承担维护的能力相称。",
           "request": "对照企业技术路线与实际投入，查哪些事由开源项目办公室统筹。",
           "exercise": "企业在使用、贡献、发起和支持公共组织之间怎样选择？比较向外提供和从外吸收知识的条件。",
           "reuse": "开放式创新、用户创新",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 197,
+          "mode": "条目"
         },
         {
           "id": "14.2",
           "title": "开源战略与企业组织能力",
           "task": "企业如何把少数人的经验变成稳定的开源治理能力？",
-          "judgment": "开源项目办公室可以协调专业分工。独立履职还依靠明确权限、工作时间和可复用的判断依据。",
+          "judgment": "开源项目办公室协调技术、法务、资源与流程，使开源合规落实到具体工作。企业的能力建设要让参与者知道日常工作怎样安排，遇到新的问题由谁判断。关键人员调离后，能否独立复核和接手，是检验这种分工的机会。",
           "request": "比较跨部门评审依据、人员交接、责任分工及复核结果。",
           "exercise": "关键人员调离后，谁仍能够说明并纠正一次许可判断？",
           "reuse": "吸收能力、自我决定理论、交易成本、信息不对称、信号传递、多任务激励理论",
           "beside": "动态能力",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 199,
+          "mode": "综合论述"
         },
         {
           "id": "14.3",
           "title": "竞争企业如何共同构建产业生态",
           "task": "竞争对手可以共同开发到哪一层？",
-          "judgment": "共建可以扩大差异化创新的空间，前提是参与者能够共同维护所依赖的技术基础。",
+          "judgment": "竞争企业可以共同维护基础技术，同时在产品和服务上形成差异。哪些工作可以合做，哪些投入仍须各自承担？应当核实共同成果节约了谁的工作，又让谁多承担了验证和维护。讨论平台生态时，要能指出共同的技术核心、连接各方的接口，以及独立提供互补产品的参与者。",
           "request": "对照联合验证记录、产品差异、人员工时和上游贡献。",
           "exercise": "企业共建了什么，又凭什么形成各自产品？有共同核心、接口和互补者时再讨论平台生态。",
           "reuse": "开放式创新、分工与协作、互补性资产、集体行动、全球创新网络",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 201,
+          "mode": "综合论述"
         },
         {
           "id": "14.4",
           "title": "开源与技术标准的相互促进",
           "task": "新增一种兼容实现，原有使用者为什么可能受益？",
-          "judgment": "标准把适配经验变成可复用的规则。新增参与者改变原有用户的选择时，才有理由讨论网络效应。",
+          "judgment": "标准为不同实现约定共同要求，开源实现使规范有机会得到反复检验。兼容扩大了可以互相配合的范围。新增使用者能否经由互补产品或直接联系使原有使用者受益，决定了这里能否产生网络效应。",
           "request": "对读技术标准、两种实现的许可、测试报告与标准修订提案。",
           "exercise": "把技术标准、开源实现和一致性测试并排核对。",
           "reuse": "模块化",
           "beside": "",
-          "links": "https://riscv.org/about/faq/ | https://docs.xiangshan.cc/zh-cn/dev/"
+          "links": "https://riscv.org/about/faq/ | https://docs.xiangshan.cc/zh-cn/dev/",
+          "page": 203,
+          "mode": "条目"
         }
       ],
-      "page": 182
+      "page": 195,
+      "method": {
+        "title": "企业为什么愿意扩大对方的选择",
+        "page": 196,
+        "concept": "C32",
+        "theory": "T14",
+        "question": "共同标准怎样影响企业和用户各自的选择？"
+      }
     },
     {
       "n": 15,
       "partn": 5,
       "title": "人工智能时代的开放创新",
       "question": "人工智能的开放怎样扩大创新机会？",
-      "claim": "把开放材料、可行使的权利和实际能力分开。在人机协作中，继续追问谁提出问题、谁验证结果、谁承担责任，以及谁学会了独立判断。",
+      "claim": "把开放材料、可行使的权利和实际能力分开。在共智协作中，继续追问谁提出问题、谁验证结果、谁承担责任，以及谁学会了独立判断。",
       "gold": "模型可以下载，谁有能力把它改成自己用得上的工具？",
       "chain": "对象与权利 → 评估框架 → 资源组合与产业能力 → 普惠结果",
       "check": "把任务难度、质量门槛和预算固定，再计复核、返工与错误。工具撤去后能否解释和修正结果，是人才培养的另一项检验。",
@@ -778,48 +974,63 @@
           "id": "15.1",
           "title": "开放权重与开源人工智能的区别",
           "task": "能把模型放在本地运行，能否独立改变它的训练过程？",
-          "judgment": "开放权重说明可以取得参数。判断开源人工智能，还要核查适合修改的材料与使用、研究、修改和分享的权利。",
+          "judgment": "公众能下载训练所得的参数文件，便可辨认开放权重。使用者要进一步理解和修改模型，还能否取得必要的代码和数据信息？许可允许怎样使用、修改和分享？判断开源人工智能，需要指明依据的定义，逐项核对材料与权利。",
           "request": "对读版本文件清单、模型许可与开源促进会《开源人工智能定义》1.0。",
           "exercise": "以同一版本为对象，从数据说明、训练代码、参数和各自授权分别取证，标明无法核定之处。",
           "reuse": "累积性创新、模块化",
           "beside": "",
-          "links": "https://opensource.org/ai/open-source-ai-definition"
+          "links": "https://opensource.org/ai/open-source-ai-definition",
+          "page": 209,
+          "mode": "条目"
         },
         {
           "id": "15.2",
           "title": "大模型开源开放分级体系",
           "task": "一个开放等级，究竟替使用者回答了哪些问题？",
-          "judgment": "开放等级应当能还原到一个确定版本、一组条件和一份可以复查的材料清单。",
+          "judgment": "比较开源开放分级与开源定义各自回答的问题。按具体模型版本，把级别还原成材料、权利和验证条件。等级说明采用特定口径的比较结果。谁能用得起、改得动，还须另查。",
           "request": "对照分级标准全文和模型发布清单，逐项核实该版本符合的条件。",
           "exercise": "同一版本按同一规则核对开放材料与权利，避免把等级当成质量结论。",
           "reuse": "网络效应",
           "beside": "",
-          "links": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/30c01f53adfe417fb25bf86f4b8a20d0.pdf#page=134 | https://opensource.org/ai/open-source-ai-definition"
+          "links": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20268/30c01f53adfe417fb25bf86f4b8a20d0.pdf#page=134 | https://opensource.org/ai/open-source-ai-definition",
+          "page": 211,
+          "mode": "综合论述"
         },
         {
           "id": "15.3",
           "title": "模型开放、产业应用与创新资源配置",
           "task": "生成一个方案更快，完成一次可靠交付也更快吗？",
-          "judgment": "生成成本下降后，独立复核和培养复核者的能力可能成为新的稀缺条件。",
+          "judgment": "以国产模型应用为线索，比较算力、数据与人力投入。在共智协作中，人怎样组织多个智能体分工、交接，怎样复核和纠错？生成方案越快，复核越可能成为瓶颈。若无暇带教，谁来培养下一批评审者？",
           "request": "将同一任务的算力、适配、验证与返工支出同实际收益对照。",
           "exercise": "模型开放后，谁承担计算、适配、复验与返工？谁能组织下一轮训练？",
           "reuse": "生产力与生产关系、互补性资产、网络效应",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 213,
+          "mode": "条目"
         },
         {
           "id": "15.4",
           "title": "数字公共品与人工智能普惠",
           "task": "开放的模型和数字公共品怎样扩展人们的真实选择？",
-          "judgment": "能力建设关注个人、组织与环境的改变。可行能力进一步检验人们能否选择采用、调整或拒绝技术。",
+          "judgment": "数字公共品能够为共享知识提供条件。能力建设还须考察当地人能否自主检验和改进。可行能力方法把判断进一步落到个人，看语言、设备、收入和参与规则怎样影响人们采用、改变或拒绝一项技术的机会。",
           "request": "对照本地语言、可负担的算力、隐私保护、替代方案和实际用户反馈。",
           "exercise": "设备和数据在手时，哪些人仍难以选择适合自己的服务？",
           "reuse": "公共品与外部性、全球创新网络",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 215,
+          "mode": "条目"
         }
       ],
-      "page": 191
+      "page": 207,
+      "method": {
+        "title": "技术进步给谁增加了创造的机会",
+        "page": 208,
+        "concept": "C38",
+        "theory": "T24",
+        "question": "模型开放以后，谁有条件用它解决实际问题？"
+      }
     },
     {
       "n": 16,
@@ -835,48 +1046,63 @@
           "id": "16.1",
           "title": "国家战略与开源制度供给",
           "task": "哪些共同需要值得动用公共资源？",
-          "judgment": "公共支持的依据，来自一项有公共价值、现有安排又难以持续供给的具体工作。",
+          "judgment": "从知识外溢、基础设施和集体行动难题判断何时需要支持，同时比较市场、自愿协作和公共介入的代价。决定是否介入以前，先说清现有安排使哪项有公共价值的工作难以持续。",
           "request": "比较服务采购、行业共建、公共设施与维持现状，查新增效果和退出安排。",
           "exercise": "市场和社区各自能支撑到哪里，公共政策介入的具体理由是什么？",
           "reuse": "公共品与外部性、集体行动",
           "beside": "",
-          "links": ""
+          "links": "",
+          "page": 221,
+          "mode": "条目"
         },
         {
           "id": "16.2",
           "title": "公共资金支持的成果如何开放与维护",
           "task": "公共支持结束后，哪些条件足以让维护延续？",
-          "judgment": "保存源文件和许可保障接手的可能。能否接手还取决于人员、经费、设施和实际授权。",
+          "judgment": "公共资助的硬件项目交付了哪些设计资料？资助结束后，谁能接手测试与发布？再看接手者能否带出下一批开源人才。公众要长期受益，既需要可修改的材料和持续的技术服务，也需要有人具备独立接手的能力。",
           "request": "对读资助范围、交接测试、公开的维护计划和后续复核记录。",
           "exercise": "更换团队以后，原有检验能否由接替者独立重复？",
           "reuse": "社会再生产、可信承诺、可行能力、有效市场与有为政府",
           "beside": "社会再生产",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 223,
+          "mode": "综合论述"
         },
         {
           "id": "16.3",
           "title": "公共投入的成效评价与问责",
           "task": "公共投入为谁增加了可持续的创新能力，又该如何核实？",
-          "judgment": "用知识积累与社会创新能力积累共同检验投入成效，既看公共成果，也看能独立改进、指导和参与决策的主体是否增加。",
+          "judgment": "能力建设的成效要从知识积累与社会创新能力积累两方面检验。比较支持前后的相近任务，考察谁能独立改进、组织接手和培养新人。在共智协作中，谁能复核和纠正智能体的判断？还要考虑原有基础和其他投入，给受影响的人留出复核与纠错的机会。",
           "request": "对照支持前后的相近任务、可比群体、接手与带教记录。核查原有基础、资源差别和人员流动。",
           "exercise": "如果没有这笔支持，哪些改进本来也会发生？实际受益人能否提出异议？",
           "reuse": "多任务激励理论、程序正义、可行能力",
           "beside": "成效评价",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 225,
+          "mode": "综合论述"
         },
         {
           "id": "16.4",
           "title": "从组织决策到开源共同行动",
           "task": "怎样把公共目标变成多方可执行、可检验的共同工作？",
-          "judgment": "合作各方共同确定任务与成效标准，明确对资源、交接、纠错和后续维护的责任。",
+          "judgment": "回到第一章的公共服务。原维护者离开后，谁有条件接手？使用者能把新发现的困难交给谁，谁有权要求复核？把共同治理落实到一次交接，才能看清公共支持为下一次创造保留了哪些条件。",
           "request": "核对组织授权、日常协作记录以及条件变化后的一次真实交接。",
           "exercise": "谁有权要求重新评估已经实施的合作安排？",
           "reuse": "知识公地治理、有效市场与有为政府",
           "beside": "",
-          "links": "https://will-ww.github.io/COSP-Book/#/item/C60"
+          "links": "https://will-ww.github.io/COSP-Book/#/item/C60",
+          "page": 227,
+          "mode": "综合论述"
         }
       ],
-      "page": 200
+      "page": 219,
+      "method": {
+        "title": "从共同需要出发，判断公共行动的范围",
+        "page": 220,
+        "concept": "C37",
+        "theory": "T25",
+        "question": "哪些共同需要可由市场满足，哪些需公共支持？"
+      }
     }
   ]
 }

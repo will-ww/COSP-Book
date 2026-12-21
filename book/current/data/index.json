@@ -128,5 +128,41 @@
       "13.2"
     ],
     "text": "只作制度背景辨析。需查各方的独立权限和相互协调程序。多个机构出现，不能直接推定具有多个决策中心。"
+  },
+  {
+    "id": "C53",
+    "name": "项目分叉",
+    "en": "Project Fork",
+    "sections": [
+      "9.1"
+    ],
+    "text": "保留历史检索，随文讨论分歧与共同治理。"
+  },
+  {
+    "id": "T01",
+    "name": "国家创新体系理论",
+    "en": "National Innovation Systems Approach",
+    "sections": [
+      "1.1"
+    ],
+    "text": "保留制度背景与原有证据，主讲国家创新体系与交互学习。"
+  },
+  {
+    "id": "T29",
+    "name": "信息不对称",
+    "en": "Information Asymmetry",
+    "sections": [
+      "7.3"
+    ],
+    "text": "与信号传递合讲，见 T41。"
+  },
+  {
+    "id": "T34",
+    "name": "信号传递",
+    "en": "Signaling",
+    "sections": [
+      "8.1"
+    ],
+    "text": "与信息不对称合讲，见 T41 续页。"
   }
 ]

@@ -1,0 +1,272 @@
+[
+  {
+    "no": "01",
+    "id": "L600",
+    "page": 234,
+    "title": "只是为了好玩 Linux 之父林纳斯自传",
+    "by": "林纳斯·托瓦兹、戴维·戴蒙德 著",
+    "url": "https://book.douban.com/subject/25930025/",
+    "returnTo": "第 3、4 章",
+    "items": [
+      "C14",
+      "C16"
+    ],
+    "lens": "个人参与与社区回应",
+    "question": "追踪早期协作，区分作者回忆和过程记录。"
+  },
+  {
+    "no": "02",
+    "id": "L111",
+    "page": 234,
+    "title": "大教堂与集市",
+    "by": "埃里克·雷蒙德 著",
+    "url": "https://book.douban.com/subject/25881855/",
+    "returnTo": "第 3、9 章",
+    "items": [
+      "C14",
+      "C29"
+    ],
+    "lens": "问题的提出与方案的采纳",
+    "question": "回到具体工作判断哪些建议改变了方案。"
+  },
+  {
+    "no": "03",
+    "id": "L601",
+    "page": 234,
+    "title": "资本论（第一卷）",
+    "by": "卡尔·马克思 著",
+    "url": "https://book.douban.com/subject/1150503/",
+    "returnTo": "第 5 章",
+    "items": [
+      "T26",
+      "T12"
+    ],
+    "lens": "协作和社会再生产",
+    "question": "辨明共同劳动、生产条件和下一轮投入。"
+  },
+  {
+    "no": "04",
+    "id": "L177",
+    "page": 234,
+    "title": "开放式协作 开源软件的生产与维护",
+    "by": "娜迪亚·埃格巴尔 著 X-lab 开放实验室 译",
+    "url": "https://book.douban.com/subject/36199828/",
+    "returnTo": "第 5、8 章",
+    "items": [
+      "T12",
+      "C57"
+    ],
+    "lens": "维护劳动与公共支持",
+    "question": "比较使用范围与负责维护的人力。"
+  },
+  {
+    "no": "05",
+    "id": "L139",
+    "page": 234,
+    "title": "公共事物的治理之道 集体行动制度的演进",
+    "by": "埃莉诺·奥斯特罗姆 著",
+    "url": "https://book.douban.com/subject/10545403/",
+    "returnTo": "第 9、11 章",
+    "items": [
+      "T33",
+      "C30"
+    ],
+    "lens": "规则与集体行动",
+    "question": "区分资源的使用和维持资源所需的劳动。"
+  },
+  {
+    "no": "06",
+    "id": "L602",
+    "page": 235,
+    "title": "开源项目成功之道",
+    "by": "约翰·梅尔蒂卡 著 孙振华、林旅强 译",
+    "url": "https://book.douban.com/subject/37385671/",
+    "returnTo": "第 9、11 章",
+    "items": [
+      "C29",
+      "T20"
+    ],
+    "lens": "参与与治理",
+    "question": "检验新成员能否影响一项决定。"
+  },
+  {
+    "no": "07",
+    "id": "L603",
+    "page": 235,
+    "title": "开源创新 数字化转型与智能化重构",
+    "by": "陆首群 著",
+    "url": "https://www.cbbr.com.cn/contents/533/83970.html",
+    "returnTo": "第 3、12 章",
+    "items": [
+      "C03",
+      "T21"
+    ],
+    "lens": "中国的开源实践",
+    "question": "对照时期和参与者的变化。"
+  },
+  {
+    "no": "08",
+    "id": "L604",
+    "page": 235,
+    "title": "开放创新的新范式",
+    "by": "亨利·切萨布鲁夫、维姆·范哈佛贝克、乔·韦斯特 主编",
+    "url": "https://thinktank.sciencereading.cn/booklib/v/bookPreview/122/0/1606576.html",
+    "returnTo": "第 6、14 章",
+    "items": [
+      "T15",
+      "C31"
+    ],
+    "lens": "企业合作与竞争",
+    "question": "比较共同投入和配套能力的边界。"
+  },
+  {
+    "no": "09",
+    "id": "L113",
+    "page": 235,
+    "title": "国家（地区）创新体系 比较分析",
+    "by": "理查德·R. 尼尔森 编著",
+    "url": "https://space.zjgsu.edu.cn/mspace/searchDetailLocal/m73a5367d5a211f7a856313da0f27a816",
+    "returnTo": "第 1、16 章",
+    "items": [
+      "C05",
+      "C37"
+    ],
+    "lens": "创新体系的比较",
+    "question": "追溯研究和生产之间的双向学习。"
+  },
+  {
+    "no": "10",
+    "id": "L605",
+    "page": 235,
+    "title": "中国的知识重建",
+    "by": "郑永年 著",
+    "url": "https://book.douban.com/subject/30247646/",
+    "returnTo": "第 16 章、后记",
+    "items": [
+      "T25",
+      "C05"
+    ],
+    "lens": "从实践形成知识",
+    "question": "把本土经验写成其他人可以检验的解释。"
+  },
+  {
+    "no": "11",
+    "id": "L606",
+    "page": 236,
+    "title": "巴拉巴西网络科学 Network Science",
+    "by": "艾伯特-拉斯洛·巴拉巴西 著　沈华伟、黄俊铭 译",
+    "url": "https://book.douban.com/subject/34970365/",
+    "returnTo": "第 7、8 章",
+    "items": [
+      "C33",
+      "C57"
+    ],
+    "lens": "网络结构与韧性",
+    "question": "从依赖追到维护，比较受到关注的程度和可替代性。"
+  },
+  {
+    "no": "12",
+    "id": "L607",
+    "page": 236,
+    "title": "网络、群体与市场 揭示高度互联世界的行为原理与效应机制",
+    "by": "大卫·伊斯利、乔恩·克莱因伯格 著　李晓明等 译",
+    "url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_04003910.html",
+    "returnTo": "第 5、16 章",
+    "items": [
+      "T04",
+      "C37"
+    ],
+    "lens": "匹配、相互影响与集体选择",
+    "question": "辨别有可能合作的各方为何未必能共同工作。"
+  },
+  {
+    "no": "13",
+    "id": "L608",
+    "page": 236,
+    "title": "人类网络 社会位置决定命运",
+    "by": "马修·杰克逊 著　余江 译",
+    "url": "https://book.douban.com/subject/33422844/",
+    "returnTo": "第 4、9 章",
+    "items": [
+      "C16",
+      "C29"
+    ],
+    "lens": "关系位置与参与机会",
+    "question": "区分被频繁请教、促成跨群体联系和正式决策三种作用。"
+  },
+  {
+    "no": "14",
+    "id": "L609",
+    "page": 236,
+    "title": "给科学家的科学思维",
+    "by": "王大顺、艾伯特-拉斯洛·巴拉巴西 著　贾韬、汪小帆 译",
+    "url": "https://www.megbook.com.hk/mall/detail.jsp?proID=3700639",
+    "returnTo": "第 4、8 章",
+    "items": [
+      "C15",
+      "C57"
+    ],
+    "lens": "合作网络与影响的积累",
+    "question": "分开考察谁共同完成工作、谁后来采用了成果。"
+  },
+  {
+    "no": "15",
+    "id": "L610",
+    "page": 237,
+    "title": "数字经济学 智能时代的创新理论",
+    "by": "刘志毅 著",
+    "url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_09224201.html",
+    "returnTo": "第 5、7 章",
+    "items": [
+      "C23",
+      "C43"
+    ],
+    "lens": "价值形成与网络组织",
+    "question": "从使用倒查共同改进得以延续的生产条件。"
+  },
+  {
+    "no": "16",
+    "id": "L611",
+    "page": 237,
+    "title": "商业的本质和互联网 第 2 版",
+    "by": "许小年 著",
+    "url": "https://book.douban.com/subject/36286735/",
+    "returnTo": "第 6、14 章",
+    "items": [
+      "T15",
+      "T14"
+    ],
+    "lens": "规模经济、协同效应与双边市场",
+    "question": "区分成本分摊、能力互补和使用者之间相互影响。"
+  },
+  {
+    "no": "17",
+    "id": "L612",
+    "page": 237,
+    "title": "复杂治理 个人和组织的进化法则",
+    "by": "罗家德、曾丰又 著",
+    "url": "https://book.douban.com/subject/35258730/",
+    "returnTo": "第 9、13 章",
+    "items": [
+      "C29",
+      "C51"
+    ],
+    "lens": "自组织与正式制度",
+    "question": "观察协作惯例如何成为可讨论、可修改的共同规则。"
+  },
+  {
+    "no": "18",
+    "id": "L613",
+    "page": 237,
+    "title": "棋盘与网络 网络时代的大战略",
+    "by": "安妮-玛丽·斯劳特 著　唐岚、牛帅 译",
+    "url": "https://book.douban.com/subject/35562053/",
+    "returnTo": "第 12、16 章",
+    "items": [
+      "T21",
+      "T25"
+    ],
+    "lens": "组织边界与跨境协作",
+    "question": "把机构分工与共同解决问题的实际关系放在一起考察。"
+  }
+]

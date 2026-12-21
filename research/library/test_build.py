@@ -79,7 +79,14 @@ class CatalogTest(unittest.TestCase):
             payload = json.loads(js[len("window.CATALOG="):-2])
             ids = payload.pop("readingIds")
             self.assertEqual(self.data, payload)
-            self.assertEqual(len(set(ids)), 82)
+            self.assertEqual(len(set(ids)), 83)
+            self.assertEqual(set(ids), {x["key"] for x in payload["items"]
+                                        if x["typ"] in {"核心概念", "重点学理", "综合应用"}})
+            self.assertEqual(len(list((out / "reading").glob("method-*.html"))), 16)
+            for file in ("shelf", "introduction", "conclusion", "afterword2", "C53", "T29", "T34"):
+                self.assertTrue((out / "reading" / f"{file}.html").is_file())
+            self.assertIn("选择一项技术还要选择什么", (out / "reading/7.2.html").read_text(encoding="utf-8"))
+            self.assertIn('href="T41.html"', (out / "reading/T29.html").read_text(encoding="utf-8"))
             self.assertIn("C60", ids)
             self.assertTrue((out / "reading" / "index.html").is_file())
             self.assertTrue(all((out / "reading" / f"{item}.html").is_file() for item in ids))

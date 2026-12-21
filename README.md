@@ -4,15 +4,23 @@
 
 > 开源是一种围绕共同成果，通过权利开放、协同生产、利益协调和共同治理，组织持续创新的制度安排。
 
-[写给读者](book/current/front/readers.md)　·　[前言](book/current/front/preface.md)　·　[全书目录](docs/outline.md)　·　[后记](book/current/front/afterword.md)　·　[编写宪法](docs/constitution.md)
+[写给读者](book/current/front/readers.md)　·　[前言](book/current/front/preface.md)　·　[全书目录](docs/outline.md)　·　[卷首导论](book/current/front/introduction.md)　·　[结论](book/current/front/conclusion.md)　·　[后记一](book/current/front/afterword.md)　·　[后记二](book/current/front/afterword2.md)　·　[编写宪法](docs/constitution.md)
 
 开放原子国际开源基金会牵头，奇点智能研究院参与。从中国实践出发，建构具有全球解释力的开源知识体系。全书追问，怎样使分散的创新活动形成持续的创新能力，使共同创造的成果能够长期造福社会。
+
+## 五篇十六章 · 三条线索
+
+**[247 页通过稿](book/current/workbook.md)　·　[在线阅读](https://will-ww.github.io/COSP-Book/reading/)　·　[十六章联读表](book/current/methods.md)　·　[榕下书架](book/current/front/bookshelf.md)**
+
+核心概念帮助读者认识开源世界，重点学理帮助读者理解开源世界如何运行。我们还希望读者获得一种**通过开源认识人类创新活动的思维方式**。这就是第三条线索的用意。
+
+[导论](book/current/front/introduction.md)由知识的积累谈到重新组织知识的自由与能力。每章从一个问题出发，把概念和学理用于判断。例如，[第五章](book/chapters/05/manuscript.md#p94)追问下游节约的劳动怎样回到共同生产，[第十二章](book/chapters/12/manuscript.md#p178)考察合作各方能否逐渐成为新问题的提出者和新合作的组织者。读到[后记二](book/current/front/afterword2.md)，再一起考虑我们愿意建设怎样的协作网络。
 
 ## 开源知识库 · Open Source Atlas
 
 **[探索知识库](https://will-ww.github.io/COSP-Book/)**　·　[资料检索](https://will-ww.github.io/COSP-Book/#/library)　·　[知识图谱](https://will-ww.github.io/COSP-Book/#/map)　·　[专题导读](https://will-ww.github.io/COSP-Book/#/topics)　·　[参与共建](https://will-ww.github.io/COSP-Book/#/join)
 
-读本、百科、课程、专题报告与《开源游学记》可以从同一份[增订资源库](research/library/README.md)选材。本版提供 552 条资料和 126 个知识条目。读者可以推荐、补证、纠错，也可以提出展示或撤下建议。[网站维护与发布](site/README.md)
+读本、百科、课程、专题报告与《开源游学记》可以从同一份[增订资源库](research/library/README.md)选材。本版提供 613 条资料和 139 个知识条目。[十八种书的选读与配读](research/library/network.md)连接书架、章节和原始资料。读者可以推荐、补证、纠错，也可以提出展示或撤下建议。[网站维护与发布](site/README.md)
 
 ## 编写与研究工作台
 
@@ -20,11 +28,9 @@
 
 开源说明后来者有权做什么，共同成果说明可从哪里接续，开源创新考察改进怎样进入实践。制度安排说明各方如何协作，国家创新体系说明学习怎样跨越机构，公共价值追问谁从中受益。能力建设把这六个问题落到人的行动上。有权使用一项技术的人，是否也有条件检验它、质疑它、改变它，并把这种能力传给后来者？
 
-[第一轮正文评审　六个统领概念与七项统领学理](book/current/round1.md)　·　[论断与证据](research/catalog.md#e04)　·　[按节查文献](research/literature/sections.md)
+[本轮决议](book/current/decisions.md)　·　[卷首与卷末](book/current/front/README.md)　·　[论断与证据](research/catalog.md#e04)　·　[学术文献库](research/literature/README.md)　·　[按节查文献](research/literature/sections.md)
 
-**五篇十六章，57 节。** [209 页合订评审稿 · 编写基准](book/current/workbook.md)　·　[宪法集](book/current/front/README.md)　·　[审议记录](book/current/decisions.md)　·　[学术文献库](research/literature/README.md)
-
-**核心概念让读者认识开源世界，重点学理让读者理解开源世界如何运行。** 五篇十六章、57 节，37 个核心概念中有 7 个统领概念，27 项重点学理中有 9 项统领学理。另设 16 个联读词和 2 项章内工具。
+五篇十六章、57 节，38 个核心概念中有 7 个统领概念，28 项重点学理中有 9 项统领学理。另设 17 个联读词和 2 项章内工具。各章的基本原理与方法共 16 页，另有 17 节综合论述。
 
 | 我要做什么 | 从这里开始 | 交付给下一位合作者 |
 | --- | --- | --- |
@@ -42,6 +48,8 @@
 <a href="docs/theory-matrix.md"><img src="book/current/figures/theory.svg" width="540" alt="开源知识树与学理脉络。七个统领概念和九项统领学理同图。"></a>
 
 ## 大榕书与历次样稿
+
+[第一轮正文评审](book/current/round1.md)保留当时的层级分工。现行名单与页码请查[本轮工作本](book/current/workbook.md)。
 
 <a href="book/v3.1/README.md"><img src="book/v3.1/art/cover.png" alt="《开源通识读本》视觉评审稿封面。源小榕与源小白在榕树下共读，右侧有大榕书朱印。" width="354"></a>
 

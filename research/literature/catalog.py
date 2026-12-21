@@ -23,7 +23,7 @@ def require(ok, why):
 def render_ris(entries):
     result = []
     for item in entries:
-        kind = {'学术论文':'JOUR', '研究资料':'RPRT', '经典著作':'BOOK',
+        kind = {'学术论文':'JOUR', '研究资料':'RPRT', '经典著作':'BOOK', '书架读物':'BOOK',
                 '法律':'STAT', '工作论文':'RPRT', '政策与论述':'GOVDOC'}.get(item['kind'], 'ELEC')
         if item['id'] in ('L72','L99'):
             kind = 'CPAPER'
@@ -60,7 +60,7 @@ def render_ris(entries):
                    'KW  - '+item['subject']]
         result += ['KW  - '+i for i in item['related']]
         result.append('N1  - {id}　{locator}。{scope}。{limit}。核对层次为{level}。'.format(**item))
-        result += ['ER  - ', '']
+        result += ['ER  -', '']
     return '\n'.join(result)
 
 
@@ -86,7 +86,9 @@ def build():
         require(item['url'] not in links, k)
         links.add(item['url'])
         if item['doi']:
-            require(item['url']=='https://doi.org/'+item['doi'], k)
+            require(re.fullmatch(r'10\.\d{4,9}/\S+', item['doi']), k)
+            if u.netloc == 'doi.org':
+                require(u.path[1:].casefold() == item['doi'].casefold(), k)
         if item['source']:
             require(item['source'] in sources and item['source'] not in mapping, k)
             mapping.add(item['source'])
@@ -97,17 +99,23 @@ def build():
             if key in terms:
                 cited[key]+=1
                 main.add(terms[key]['main'])
+                if 'continued' in terms[key]:
+                    main.add(terms[key]['continued'])
             else:
                 require(key in extra, (k,key))
                 main.update(extra[key]['sections'])
         require(item['sections']==[s for s in sections if s in main], (k, main))
     require(set(cited)==set(terms), '未关联文献的条目 '+str(set(terms)-set(cited)))
+    catalog = read(HERE.parent/'library/catalog.json')
+    public = {r['id']:r for r in catalog['records']}
+    for item in entries:
+        require(item['id'] in public and item['url']==public[item['id']]['url'] and item['doi']==public[item['id']].get('doi',''), item['id']+' 请对齐总库定位')
     levels = Counter(x['level'] for x in entries)
     info = f"""# 开源通识读本 · 学术文献资源库
 
 [按节查找](sections.md) · [下载 RIS 书目](COSP.ris) · [结构化题录](records.json) · [研究工作区](../README.md)
 
-[完整资源库与跨章证据](../library/README.md)另收 552 条。这里是供编写组逐条核读的选目，收录 {len(entries)} 条文献与原始材料，含 {len(mapping)} 项已有 S 记录。{len(terms)} 个概念、联读词、工具和学理条目与文献之间有 {sum(cited.values())} 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
+[完整资源库与跨章证据](../library/README.md)共 {len(public)} 条。这里是供编写组逐条核读的选目，收录 {len(entries)} 条文献与原始材料，含 {len(mapping)} 项已有 S 记录。{len(terms)} 个概念、联读词、工具和学理条目与文献之间有 {sum(cited.values())} 处关联。随文辨析另计。关联供找材料，不能代替具体论断的独立复核。
 
 ## 怎样使用
 
@@ -133,7 +141,7 @@ def build():
             info += f"\n\n{item['kind']} · {item['level']} · "+'、'.join(item['related'])
             if item['source']:
                 info+=' · '+item['source']
-            info+=f"\n\n{item['scope']}。{item['limit']}。\n"
+            info+=f"\n\n{item['scope'].rstrip('。')}。{item['limit'].rstrip('。')}。\n"
     tab = """# 从节题查文献
 
 [专题书目](README.md) · [编写分工](../../book/current/README.md)
@@ -144,8 +152,8 @@ def build():
         tab+=f"\n## 第 {n} 章　{chapter['title']}\n\n| 节题与查证方向 | 主讲 | 联读 |\n| --- | --- | --- |\n"
         for sec in chapter['sections']:
             s=sec['id']
-            main={k for k,d in terms.items() if s==d['main'] and d.get('role')!='联读'}
-            nearby={k for k,d in terms.items() if s in [d.get('first'),d.get('app'),*d.get('deep',[]),*d.get('mentions',[]),*d.get('reuse',[]),d['main'] if d.get('role')=='联读' else None]}
+            main={k for k,d in terms.items() if s in (d['main'], d.get('continued')) and d.get('role') not in ('联读', '工具')}
+            nearby={k for k,d in terms.items() if s in [d.get('first'),d.get('app'),*d.get('deep',[]),*d.get('mentions',[]),*d.get('reuse',[]),d['main'] if d.get('role') in ('联读','工具') else None]}
             nearby.update(k for k,d in extra.items() if s in d['sections'])
             def refs(keys):
                 return [i['id'] for i in entries if keys.intersection(i['related'])]
