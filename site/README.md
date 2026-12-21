@@ -37,4 +37,4 @@ python3 -m http.server 8080 --directory _public --bind 127.0.0.1
 
 ## 发布范围
 
-GitHub Pages 的 Source 选择 GitHub Actions。发布目录含网站、专题、路径、目录数据与公开联读页。更新 `site/` 或 `research/library/` 后自动构建。仅修改章稿时，可在 Actions 中手动运行 Open Source Atlas 发布。不得放入私人联系方式、内审稿件、第三方受限全文与访问密钥。
+GitHub Pages 的 Source 选择 GitHub Actions。发布目录含网站、专题、路径、目录数据与公开联读页。主分支更新网站、资料库、章稿、卷首与卷末、工作本数据或导论配图后自动构建。也可在 Actions 中手动运行 Open Source Atlas 发布。不得放入私人联系方式、内审稿件、第三方受限全文与访问密钥。

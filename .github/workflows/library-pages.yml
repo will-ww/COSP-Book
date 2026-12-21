@@ -5,6 +5,11 @@ on:
     paths:
       - 'site/**'
       - 'research/library/**'
+      - 'book/chapters/*/manuscript.md'
+      - 'book/current/front/*.md'
+      - 'book/current/workbook.json'
+      - 'book/current/data/*.json'
+      - 'book/current/figures/matching.svg'
   workflow_dispatch:
 
 permissions:

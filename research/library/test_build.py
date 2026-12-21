@@ -18,6 +18,16 @@ class CatalogTest(unittest.TestCase):
         cls.items = {i["key"]: i for i in cls.data["items"]}
         cls.sections = {s["id"]: s for s in cls.data["sections"]}
 
+    def test_shelf_matches_reading_notes(self):
+        shelf = build.reading_pages.annotated_shelf()
+        self.assertEqual(len(shelf), 18)
+        self.assertEqual([b["no"] for b in shelf if b["group"]], ["01", "06", "11", "15"])
+        self.assertEqual([b["id"] for b in shelf[10:]], [f"L{i}" for i in range(606, 614)])
+        for b in shelf:
+            self.assertTrue(b["note"] and b["items"])
+            self.assertIn(b["id"], self.records)
+            self.assertTrue(set(b["items"]) <= self.items.keys())
+
     def test_crosswalk(self):
         for n in range(1, 104):
             code = f"L{n:02}"

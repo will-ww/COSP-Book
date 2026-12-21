@@ -46,6 +46,31 @@ def parse_text(chunk, records):
     return body, refs, extra
 
 
+def annotated_shelf():
+    """Keep the printed reading notes and the web catalogue in the same order."""
+    shelf = load(HERE / "shelf.json")
+    source = (CURRENT / "front/bookshelf.md").read_text(encoding="utf-8")
+    n = 0
+    for part in source.split("\n## ")[1:]:
+        head, *books = part.split("\n### ")
+        heading, question = lines(head)
+        for offset, book in enumerate(books):
+            title, by, *note = lines(book)
+            if n >= len(shelf):
+                raise ValueError("榕下书架有新书未编入资料库")
+            b = shelf[n]
+            if (b["no"] != f"{n+1:02d}" or not note or
+                    title != "[{no} {title}]({url})".format(**b) or
+                    by != "{by}　回读 {returnTo}".format(**b)):
+                raise ValueError(f"书名、版本、回读章节或导读不符 {b['no']}")
+            b["group"] = (heading, question) if offset == 0 else None
+            b["note"] = note
+            n += 1
+    if not n or n != len(shelf):
+        raise ValueError("榕下书架的书目与导读数量不符")
+    return shelf
+
+
 def readings(data):
     known = {x["key"]: x for x in data["items"]}
     records = {x["id"] for x in data["records"]}
@@ -107,7 +132,7 @@ def readings(data):
     for x in entries.values():
         if len(x["refs"]) < 5 or len(x["pages"]) != 2:
             raise ValueError(f'双页或参阅不完整 {x["code"]}')
-    shelf = load(HERE / "shelf.json")
+    shelf = annotated_shelf()
     if (len(shelf) != len({b["id"] for b in shelf}) or len(shelf) != edition["counts"]["books"]
             or any(b["id"] not in records or set(b["items"]) - known.keys() for b in shelf)):
         raise ValueError("榕下书架和资料库不符")
@@ -190,15 +215,29 @@ def build_readings(target, entries, chapters):
         return link(url, known[code]["name"])
 
     books = []
-    for b in load(HERE / "shelf.json"):
-        books.append('<section id="b' + b["no"] + '"><h2>' +
+    groups = []
+    for b in annotated_shelf():
+        if b["group"]:
+            heading, question = b["group"]
+            label = "从开源实践读起" if heading == "榕下书架" else heading
+            groups.append(link("#group" + b["no"], label))
+            books.append(f'<h2 id="group{b["no"]}">{escape(label)}</h2><p>{escape(question)}</p>')
+        reading = re.sub(r"\d+", lambda m: link(f'index.html#ch{int(m[0]):02d}', m[0]),
+                         escape(b["returnTo"]))
+        reading = reading.replace("后记", link("afterword.html", "后记"))
+        books.append(f'<section id="b{b["no"]}"><h3>' +
                      link("../#/record/" + b["id"], b["no"] + "　" + b["title"]) +
-                     '</h2><p class="caption">' + escape(b["by"] + "　·　" + b["returnTo"]) +
-                     "</p><p><strong>" + escape(b["lens"]) + "</strong>　" + escape(b["question"]) +
-                     "</p><p>联读　" + " · ".join(map(item, b["items"])) + "</p></section>")
-    write_page(out, "shelf", "榕下书架", "<p>从十八种书回到具体章节。第十一至十八种书从不同学科讨论网络。</p><p>" +
-               link(SITE + "current/front/bookshelf.md", "读原书导读") + " · " +
-               link("afterword2.html", "从协作网络看开源") + "</p>" + "".join(books))
+                     '</h3><p class="caption">' + escape(b["by"]) + "　·　回读 " + reading +
+                     "</p>" + prose([("p", row) for row in b["note"]]) +
+                     '<details><summary>联读　' + escape(b["lens"]) + "</summary><p>" +
+                     escape(b["question"]) + "</p><p>" + " · ".join(map(item, b["items"])) +
+                     "</p></details></section>")
+    write_page(out, "shelf", "榕下书架",
+               "<p>十八本书，四组导读。书名可查资料，章号可回读相应章节。</p><p>" +
+               "　·　".join(groups) + "</p><p>" + link("afterword2.html", "从协作网络看开源") +
+               " · " + link(SITE + "current/front/bookshelf.md", "书架原文") +
+               " · " + link("https://github.com/will-ww/COSP-Book/blob/main/research/library/network.md",
+                             "跨学科配读") + "</p>" + "".join(books))
 
     sections = []
     for n, ch in chapters.items():

@@ -284,3 +284,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line
 .bookText .references{font-size:.9em;line-height:1.75}
 .bookText .caption{font-size:.86em}
 @media(max-width:580px){.bookText{padding-top:16px}.bookText .ghost{font-size:13px;padding:8px 10px}.bookLinks{gap:6px}.bookText li span{display:block}}
+
+.bookText h2[id^=group]{font-size:1.35em;margin-top:2.3em;scroll-margin:1rem}
+.bookText section h3{font-size:1.08em;line-height:1.65;margin:1.1em 0 .45em}
+.bookText section details{font-size:.92em;margin:1em 0}
+.bookText section summary{cursor:pointer;color:#215d52}

@@ -87,6 +87,11 @@ function main() {
   local('reading/matching.svg');
   const shelf = fs.readFileSync(local('reading/shelf.html'), 'utf8');
   assert.equal(new Set([...shelf.matchAll(/href="\.\.\/#\/record\/(L\d+)"/g)].map(m=>m[1])).size,18);
+  assert.equal([...shelf.matchAll(/<details><summary>联读/g)].length, 18, '书架联读不完整');
+  assert.equal([...shelf.matchAll(/<h2 id="group/g)].length, 4, '书架分组不完整');
+  const readingIndex = fs.readFileSync(local('reading/index.html'),'utf8');
+  for (const m of shelf.matchAll(/href="index.html#(ch\d+)"/g))
+    assert(readingIndex.includes('id="'+m[1]+'"'), '书架回读章节不存在 '+m[1]);
   for (const file of fs.readdirSync(path.join(root, 'reading')).filter(name=>name.endsWith('.html'))) {
     const text = fs.readFileSync(local('reading/' + file), 'utf8');
     for (const ref of text.matchAll(/(?:href|src)="([^"]+)"/g)) {
