@@ -412,3 +412,6 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 | S68 | [Apache Flink 1.11.0 发布说明](https://flink.apache.org/2020/07/06/apache-flink-1.11.0-release-announcement/) | Table API / SQL，FLINK-17339。对读 L573、L574 和 L588 的版本说明。要判断实际采用率、维护分工和谁改变了决定，还要查使用记录、讨论与评审材料。 |
 | S69 | [Easley & Kleinberg · Networks, Crowds, and Markets · Matching Markets](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch10.pdf) | 英文原书第 10 章第 10.1 节，图 10.2。这是有前提的推演。设备能够分时使用、任务可以合并或每项试验需要多台设备时，应重新说明约束。书中的关系图不提供项目实测结果。 |
 | S70 | [项目历程与往期回顾](https://ysyx.oscc.cc/project/intro-past.html) | 第二期回顾，助教与技术指导。对读 L560、L592。还要查由谁确定任务、作出判断、独立指导新人。任职记录本身不能证明教学成效和长期独立组织能力。 |
+| S71 | [2026 全球开源发展报告 · 中文精要版 v1.12（科协版）](https://github.com/will-ww/2026-GOSD-Report) | 资料库 L614。166 页。正文第 1 页为 PDF 第 25 页。随附 GOSD-2026-Evidence.zip。 编写组提供的 v1.12 为定位版本。主统计期为 2025 年 7 月至 2026 年 6 月。仓库提供分册与数据，按每张表注明的窗口使用。 |
+| S72 | [2026 中国开源发展报告 · 精要版 v1.0（电子查阅版）](https://github.com/will-ww/2026-COSD-Report) | 资料库 L615。152 页。正文第 1 页为 PDF 第 18 页。随附 COSD-Data-v1.0.zip 和 37 页模型分级索引。 2026 年 12 月 9 日送审版本。国内常规实测截至 11 月 30 日，全年测算含 12 月估计。全球比较、模型快照和各榜单按原表时段区分。 |
+| S73 | [OpenDigger · 开源数据与指标服务](https://open-digger.cn/) | 资料库 L616。按平台、仓库、指标、时间键和快照指纹定位。2026 年 12 月 21 日保存。 项目数据持续更新。缺值不填零，镜像仓库不合并。使用前核对平台的事件覆盖、身份处理及指标定义，不能用最新值覆盖报告冻结值。 |

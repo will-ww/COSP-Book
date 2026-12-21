@@ -20,5 +20,6 @@
 - 按 [研究规范](research/README.md)追溯原件、观察范围和反证。公开仓库只放可公开的内容，内部稿件、签字、受限资料和印样在仓外流转。
 - 修改 `book/current/data/` 下的 JSON 或 `research/` 的来源、证据原始记录后，执行 `python tools/baseline.py` 与 `python tools/baseline.py --check`。文献变更另运行 <code>python research/literature/catalog.py</code> 及其 <code>--check</code> 检查。单章预览用 `python tools/baseline.py --chapter 5`。另运行 `python book/print-baseline/check.py` 核查历史版式。正文写入各章的 manuscript.md，勿直接在生成的 README 或空白取材表上提交正文。
 - 用有时代感、认知冲突和现实意义的真实案例解释难点。新增及修订的案例、现场和引语只取自[资源库可核对的原件](research/library/fulltext/README.md)。记录编号、版本、页段及对应 S、E 记录。不得编造、拼接或用 AI 生成经历、动作、对白和动机。缺证留在工作单，不写入正文。旧稿复审时逐项回查。压缩操作细节，保留影响判断的技术事实。暂去案例和提示，检查正文能否独立讲清知识。
+- 读本的数据案例、数据故事及其图表只从[数据与指标库](research/library/data/README.md)取证。限定全球报告 L614 / S71、中国报告 L615 / S72 和 OpenDigger L616 / S73。核对原件版次、底表和页段或快照、平台与对象、统计期、单位、分母和计算过程。按原表区分实测、估计、试算和建议。缺值留空，不拼接同名仓库，不跨期替换，未核实不入稿。
 - 逐篇回读，核查原件、数据、授权和跨章一致性。AI 输出不能充当证据或真人审读意见。重要变更写入[修订记录](docs/editorial-history.md)。
 - v3.2 及更早版、历史印样和旧提示词供回查。PDF 和 Word 单独交付。

@@ -5,7 +5,7 @@ const proseLink=(path,label)=>'<a class="ghost" href="reading/'+path+'">'+label+
 const group=(xs,k='id')=>new Map(xs.map(x=>[x[k],x]));
 const bookLinks=()=>reading.size?'<div class="buttons bookLinks">'+
  proseLink('index.html','读本目录')+proseLink('introduction.html','认识开源的基本原理与方法')+
- proseLink('shelf.html','榕下书架 · 18 种')+hit('archive','全文库与补件','ghost')+'</div>':'';
+ proseLink('shelf.html','榕下书架 · 18 种')+hit('topic/data','数据与指标库','ghost')+hit('archive','全文库与补件','ghost')+'</div>':'';
 const methodLink=n=>proseLink('method-'+String(n).padStart(2,'0')+'.html','第 '+n+' 章 · 基本原理与方法');
 const R=group(records), I=group(items,'key'), S=group(sections), P=group(policies), T=group(TOPICS), A=group(PATHS);
 const distinct=xs=>Array.from(new Set(xs)), chapters=distinct(sections.map(x=>x.chapter)), parts=distinct(sections.map(x=>x.part));
@@ -74,7 +74,7 @@ const bread=(links,label)=>'<div class="bread">'+hit('','探索')+join(links,([d
 const search=(value='')=>'<form role="search" class="search">'+icon('search',23)+'<input name="q" type="search" maxlength="160" autocapitalize="off" aria-label="搜索开源知识库" placeholder="搜索资料、资讯、概念、作者或 DOI" value="'+h(value)+'"><kbd>/</kbd><button class="btn">搜索</button></form>';
 const day=n=>String(n+1).padStart(2,'0');
 const covers=TOPICS.map((x,j)=>'<a class="feature c'+j+'" href="#/topic/'+x.id+'"><div class="art">'+cover(j)+'</div><div class="fcat"><span>0'+(j+1)+'</span> '+['基金会治理','开源评价','创新能力','能力建设'][j]+'</div><h3>'+['谁能决定项目的<br>技术方向？','贡献榜上，谁的<br>工作看不见？','原团队离开后，<br>谁能接手？','谁能提出<br>下一个问题？'][j]+'</h3><div class="fend">'+new Set(x.parts.flatMap(p=>p.refs.map(y=>y.id))).size+' 条资料 '+arrow+'</div></a>');
-const shelf=()=>'<div class="features">'+covers.join('')+'</div>';
+const shelf=()=>dataEntry()+'<div class="features">'+covers.join('')+'</div>';
 const paths=()=>'<div class="paths">'+join(PATHS,x=>hit('path/'+x.id,icon(x.id,26)+'<strong>'+x.name+'</strong><span>'+x.title+'</span>'+arrow))+'</div>';
 function home(){
   const pins=[['C39',16,42,'#57d7ff'],['C51',48,15,'#ab94ff'],['C57',80,27,'#46caff'],['C58',67,70,'#d195fe'],['C60',29,82,'#69ecd5']];
@@ -336,7 +336,7 @@ async function readPrivate(file){
  if(file.size>128*1024*1024)throw new Error('索引过大，请核对文件版本。');
  const bytes=await file.arrayBuffer();
  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
- if(hash!==archive.hash)throw new Error('版本与本页不匹配。可用同包的离线 index.html 检索。');
+ if(hash!==archive.hash&&hash!==DR.previous)throw new Error('版本与本页不匹配。可用同包的离线 index.html 检索。');
  return new TextDecoder('utf-8',{fatal:true}).decode(bytes).trim().split('\n').map(line=>JSON.parse(line));
 }
 let readSerial=0;
@@ -351,7 +351,7 @@ function bindLocal(){
   try{
    const docs=await readPrivate(file);
    if(serial!==readSerial)return;
-   localDocs=docs;msg.textContent='已校验 '+docs.length+' 份文档。试搜“技术监督委员会”或“L513#B0014”。';
+   localDocs=docs;msg.textContent='已校验 '+docs.length+' 份文档。'+(docs.length===archive.docs.length?'试搜“L615#P0147”或“L513#B0014”。':'首轮索引未含新入库的两份报告、附件和指标文档。');
    $('.localBox summary').textContent='编写组 · 在本机检索全文　已载入 '+docs.length+' 份文档';
   }catch(err){if(serial===readSerial)msg.textContent=err.message}
  };
@@ -412,7 +412,7 @@ function library(){
  const select='<div class="selects">'+pick('kind','全部类型',distinct(records.map(x=>x.kind)),v('kind'))+pick('ch','全部章节',chapters,v('ch'),k=>'第 '+k+' 章')+
  pick('level','查阅层次',distinct(records.map(x=>x.level)),v('level'))+pick('sort','默认排序',['year'],v('sort'),()=>'年份从新到旧')+hit('library','重置','more')+'</div>';
  const focus=!v('saved')&&(relevant.length||sc.length)?'<div class="matches"><b>相关知识与章节</b>'+tags(relevant.slice(0,8).map(x=>x.key),ik)+tags(sc.slice(0,3).map(x=>x.id),sk)+'</div>':'';
- return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+newsMatches(q,tokens)+f+select+
+ return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+newsMatches(q,tokens)+dataRelated(q)+f+select+
  (v('sec')?change({sec:''},'第 '+h(v('sec'))+' 节 ×'):'')+focus+
  '<div class="results"><strong>'+current.length+' 条结果</strong>'+(v('saved')?'<span>书架只保存在当前浏览器</span>':'')+(current.length?button('export',icon('download',16)+' 导出 JSON','bare'):'')+'</div>'+
  (current.length?list(current.slice((n-1)*12,n*12)):empty(v('saved')&&!memo.size?'点击资料右侧的书签图标，把想读的资料收到书架。':undefined))+
@@ -481,6 +481,165 @@ function sectionPage(x){
  '<div class="rowHead">'+(adj(seq-1)?hit('section/'+adj(seq-1).id,'上一节 '+adj(seq-1).id,'more'):'')+(adj(seq+1)?hit('section/'+adj(seq+1).id,'下一节 '+adj(seq+1).id+arrow,'more'):'')+'</div>','reading');
 }
 const dt=(k,v)=>v?'<div><dt>'+h(k)+'</dt><dd>'+h(v)+'</dd></div>':'';
+// Dedicated reading room for source material. It has no chapter or narrative assignments.
+const DS=window.CATALOG.datasets, DR=DS.registry, tablesByKey=group(DR.files,'key'), directions=group(DR.directions);
+const dataRoute='topic/data';
+const datap=(name,fallback='')=>params.get(name)||fallback;
+const datago=(tab,label,cls='',opts={})=>hit(dataRoute,label,cls,{tab,...opts});
+const dataEntry=()=>hit(dataRoute,'<div><small>GOSD　 /　 COSD　 /　 OpenDigger</small><strong>数据与指标库</strong>'+
+ '<span>核对两份年度报告，查阅指标口径与仓库月度数据。</span></div><b>进入专题 '+arrow+'</b>','dataEntry');
+const datatabs=[['','来源与底表'],['metrics','指标字典'],['monthly','仓库月度数据'],['models','模型索引'],['verify','核对数据']];
+const groupNames={G:'OSDI 候选指标',C:'中国观察量',O:'OpenDigger 月度指标'};
+const dataBack=(tab,opts={})=>datago(tab,'清除筛选','more',opts);
+const dataQuery=(...s)=>datap('q').trim().split(/\s+/).map(fmt).every(q=>fmt(s.join(' ')).includes(q));
+const dataResult=(label)=>'<div class="results"><strong>'+h(label)+'</strong>'+
+  (current.length?button('export',icon('download',16)+' 导出当前结果','bare'):'')+'</div>';
+const dataNo=()=>'<p class="dzBlank">没有相符的记录。可调整条件或清除筛选。</p>';
+function dataRef(ref){
+ const [key,part]=ref.split('#P'),id=key.split('-')[0];
+ const caption=part&&key===id?' · 印刷第 '+(Number(part)-(key==='L614'?24:17))+' 页':'';
+ return hit('record/'+id,h(ref+caption),'tag');
+}
+const publicTable=k=>{
+ const r=tablesByKey.get(k);
+ return r.url?ext(r.url,h(k+' '+r.name)+' ↗','tag'):datago('',h(k+' '+r.name),'tag',{table:k});
+};
+function dataPage(){
+ const t=datap('tab'),tab=datatabs.some(x=>x[0]===t)?t:'';
+ const top=bread([['topics','专题导读']],'数据与指标库')+
+  '<header class="dzHeader"><div><div class="overline">OPEN SOURCE ATLAS　/　DATA</div><h1>数据与指标库</h1>'+
+  '<p>读本的数据案例和数据故事只从这三项来源取证。先查版本、统计期与口径，再回到原表核数。</p></div>'+
+  '<aside><small>归档于 '+h(DR.date)+'</small>'+hit('archive','在本机检索全文 '+arrow,'ghost')+'</aside></header>'+
+  '<div class="dzTabs" aria-label="专题栏目">'+join(datatabs,([k,text])=>datago(k,text,k===tab?'chosen':''))+'</div>';
+ const body=tab==='metrics'?metricsView():tab==='monthly'?monthlyView():tab==='models'?modelsView():tab==='verify'?verifyView():sourcesView();
+ return wrap(top+body+'<div class="dzFoot">定位码中的 P 表示从封面起算的 PDF 物理页，B 表示归档段落。图表和估算请回查存档原件。'+
+   ext(base+'/tree/main/research/library/data','查看取证规则 '+arrow,'more')+'</div>','dz');
+}
+function sourcesView(){
+ const sources=[
+  ['L614','GOSD','全球开源发展报告','中文精要版 v1.12 · 科协版','常规统计期为 2025 年 7 月至 2026 年 6 月。另列的模型快照按各表日期查阅。','166 页 · 1 份数据包','G'],
+  ['L615','COSD','中国开源发展报告','精要版 v1.0 · 电子查阅版','国内常规实测至 2026 年 11 月底。全年测算含 12 月估计。按 12 月 9 日送审版定位。','152 页 · 1 份数据包 · 37 页附件','C'],
+  ['L616','OpenDigger','开源数据与指标服务','官方说明与仓库快照','按平台和仓库保存月值。各序列覆盖时段不同，缺失月份留空。首次收录 7 个仓库。','14 份文档 · 54 份 JSON','O']
+ ];
+ const chosen=tablesByKey.get(datap('table'));
+ current=chosen?[chosen]:DR.files;
+ const nav=[['metrics','29 + 18 + 8','候选指标、观察量与月度指标'],['monthly','5,263','条月度读数'],['models','889','个模型版本与 8 期百强榜'],['verify','6','组原表与页码对照']];
+ return '<div class="dzGrid">'+join(sources,([id,code,title,edition,note,amount,type])=>{
+  const r=R.get(id),url=code==='OpenDigger'?'https://github.com/X-lab2017/open-digger':r.url;
+  return '<article class="dzCard"><div class="dzCap"><b>'+code+'</b><span>'+id+' / '+h(r.source)+'</span></div><h2>'+title+'</h2><strong>'+edition+'</strong><p>'+note+'</p>'+
+    '<small>'+amount+'</small><div class="buttons">'+hit('record/'+id,'查看档案','ghost')+datago('metrics','查指标 '+next,'more',{family:type})+'</div>'+
+    '<div class="dzVersion">'+ext(r.url,'原始来源 ↗','more')+ext(url+'/tree/'+DR.heads[code],'仓库版本 '+DR.heads[code].slice(0,8),'more')+'</div></article>';
+ })+'</div><div class="dzStats">'+join(nav,([k,n,label])=>datago(k,'<strong>'+n+'</strong><span>'+label+' '+next+'</span>'))+
+ '</div><div class="dzIntro"><h2>报告底表</h2><p>有公开版本的表可直接打开。其余表按下列路径在编写组资料包的 Data 目录内查找。G04 与 C11、G05 与 C07 分别共用一份底表。</p></div>'+
+ dataResult(current.length+' 个底表入口')+(chosen?datago('','显示全部底表','more'):'')+
+ '<div class="dzFiles">'+join(current,r=>'<details'+(chosen?' open':'')+'><summary><b>'+h(r.key)+'</b> '+h(r.name)+'<span>'+r.rows.toLocaleString('zh-CN')+' 行</span></summary>'+
+ '<p>'+hit('record/'+r.source,h(r.source),'more')+'　Data/'+(r.source==='L614'?'GOSD':'COSD')+'/'+h(r.path)+'</p><code>SHA-256　'+h(r.sha256)+'</code>'+
+ (r.url?ext(r.url,'打开固定版本 ↗','more'):'<small>随刊数据包</small>')+'</details>')+'</div>'+
+ '<details class="dzAttach"><summary>核对原始附件指纹</summary>'+join(DR.attachments,a=>'<p>'+dataRef(a.id)+' '+h(a.name)+'<code>SHA-256　'+h(a.sha256)+'</code></p>')+'</details>';
+}
+function metricsView(){
+ const family=datap('family'),dim=datap('dim'),status=datap('status');
+ const dimTitle=k=>directions.get(k).name;
+ current=DS.metrics.filter(m=>(!family||m.group===family)&&(!dim||m.dims.includes(dim))&&(!status||m.status===status)&&
+  dataQuery(m.id,m.name,m.note,m.status,m.role,m.unit,m.ref,m.stage,m.calendar,m.quality,groupNames[m.group],m.dims.join(' '),...m.dims.map(k=>directions.get(k).pillar+' '+dimTitle(k))));
+ const controls=newsSearch(datap('q'),'搜索指标名、代码、方向或口径')+
+  '<div class="selects">'+pick('family','全部来源',Object.keys(groupNames),family,k=>groupNames[k])+pick('dim','报告的十个方向',[...directions.keys()],dim,dimTitle)+
+  pick('status','全部状态',distinct(DS.metrics.map(m=>m.status)),status)+dataBack('metrics')+'</div>';
+ return '<div class="dzIntro"><h2>指标字典</h2><p>两份报告共用 29 项 OSDI 候选指标。中国报告另列 18 项观察量，按原表关联到十个方向。8 项 OpenDigger 指标按仓库查阅。建议口径不能当作实测值。</p></div>'+
+  controls+dataResult(current.length+' 条口径')+(current.length?'<div class="dzPairs">'+join(current,m=>{
+   const d=m.dims.map(k=>directions.get(k).pillar+' · '+dimTitle(k)).join(' / ');
+   return '<article class="dzItem"><div class="dzCap"><b>'+h(m.id)+'</b>'+pill(m.status)+'</div><h3>'+h(m.name)+'</h3><small>'+h(groupNames[m.group]+'　·　'+m.role)+'</small>'+
+   (d?'<p>'+h(d)+'</p>':'')+'<p>'+h(m.note)+'</p><p class="dzUnit">'+(m.group==='G'?'拟议单位':'单位与口径')+'　'+h(m.unit)+'</p>'+
+   (m.stage?'<details><summary>年度条件与核查提示</summary><p>'+h([m.stage,m.calendar,m.quality].join('。'))+'</p></details>':'')+
+   '<div class="tags">'+dataRef(m.ref)+(m.group==='O'?ext(m.url,'指标原文 ↗','tag')+datago('monthly','查看月值 '+next,'tag',{metric:m.id}):
+    publicTable(m.table)+pill('数据行 '+m.row)+(m.group==='G'?publicTable('C01'):publicTable('C03')))+'</div></article>';
+  })+'</div>':dataNo());
+}
+function monthlyView(){
+ const metrics=DS.metrics.filter(x=>x.group==='O'),repos=distinct(DS.monthly.map(r=>r.repo));
+ const repo=repos.includes(datap('repo'))?datap('repo'):'github/pytorch/pytorch';
+ const m=metrics.find(r=>r.id===datap('metric'))||metrics[0];
+ const row=DS.monthly.find(r=>r.repo===repo&&r.metric===m.id);
+ const intervals=[['report','全球报告年度 · 2025.07–2026.06'],['all','所有已存月份']];
+ for(let y=2026;y>=2015;y--)intervals.push([String(y),y===2026?'2026 年 · 至 11 月':y+' 年']);
+ const span=intervals.some(x=>x[0]===datap('period'))?datap('period'):'report';
+ const select=(name,label,entries,selected)=>'<select name="'+name+'" aria-label="'+label+'">'+join(entries,([v,t])=>option(v,t,selected))+'</select>';
+ const pickers='<div class="selects">'+select('repo','平台与仓库',repos.map(x=>[x,x]),repo)+select('metric','月度指标',metrics.map(x=>[x.id,x.name]),m.id)+select('period','时间范围',intervals,span)+'</div>';
+ const url='https://oss.open-digger.cn/'+repo+'/'+m.id+'.json';
+ const prefix='<div class="dzIntro"><h2>OpenDigger 月度快照</h2><p>按平台、仓库和月份查找。保留下载时的数值，最晚收至 2026 年 11 月。缺月用空格标记，已记录的零值照原样显示。</p></div>'+
+  pickers+'<h3>'+h(repo)+'　'+h(m.name)+'</h3><p class="dzNote">'+h(m.note)+' '+ext(m.url,'查看定义 ↗','more')+'</p>';
+ current=[];
+ if(!row)return prefix+'<p class="dzBlank">本次未取到该仓库的此项序列，无法判断各月数值。请改选仓库或指标。</p>';
+ const months=Object.keys(row.months).sort();
+ const first=span==='report'?'2025-07':span==='all'?months[0]:span+'-01';
+ const end=span==='report'?'2026-06':span==='all'?months.at(-1):span==='2026'?'2026-11':span+'-12';
+ const cells=[];
+ for(let k=first;k<=end;){
+  let v=row.months[k];
+  cells.push([k,v]);
+  if(v!==undefined)current.push({source:'L616',repo,metric:m.id,unit:m.unit,month:k,value:v,url,sha256:row.sha256,date:DR.date});
+  const [y,n]=k.split('-').map(Number);
+  k=n===12?(y+1)+'-01':y+'-'+String(n+1).padStart(2,'0');
+ }
+ const max=Math.max(...current.map(x=>x.value),1e-8);
+ return prefix+dataResult(current.length+' / '+cells.length+' 个月有记录 · 单位为'+m.unit)+
+  (current.length?'<div class="dzBars">'+join(cells,([k,v])=>'<div><time>'+k+'</time><span>'+(v===undefined?'':'<i style="width:'+100*v/max+'%"></i>')+'</span><b>'+(v===undefined?'缺值':v.toLocaleString('zh-CN',{maximumFractionDigits:10}))+'</b></div>')+'</div>':
+  '<p class="dzBlank">所选期间没有记录。'+datago('monthly','查看此序列全部月份','more',{repo,metric:m.id,period:'all'})+'</p>')+
+  '<div class="dzSource">此序列已存 '+months[0]+' 至 '+months.at(-1)+' 的 '+months.length+' 个月份。平台不同的同名仓库分别保存。'+
+  '<code>SHA-256　'+row.sha256+'</code>'+ext(url,'查看上游 JSON（可能更新）↗','more')+'　'+dataRef(m.ref)+'</div>';
+}
+function modelsView(){
+ const ranking=datap('view')==='rank',view=ranking?'rank':'grade';
+ const month=DS.rankmonths.find(x=>x.month===datap('month'))||DS.rankmonths[5];
+ const switcher='<div class="dzTabs small">'+datago('models','OpenGauge 分级',ranking?'':'chosen')+datago('models','ModelRank 百强',ranking?'chosen':'',{view:'rank'})+'</div>';
+ const caption=ranking?'按 2026 年 1–8 月的各月名次查找版本。只在 6 月显示已核对的冻结分值与派生数。':'2026 年 11 月 11 日快照。按版本计，L 表示训练材料，O 表示许可。13 个版本的分项与等级仍需复核，保留原表记录。';
+ const head='<div class="dzIntro"><h2>模型版本索引</h2><p>'+caption+'</p></div>'+switcher+newsSearch(datap('q'),'输入完整或部分模型标识');
+ const opts=Object.fromEntries(params);
+ const filters=ranking?'<select name="month" aria-label="月榜">'+join(DS.rankmonths,x=>option(x.month,x.month,month.month))+'</select>':
+   pick('grade','全部等级',distinct(DS.models.map(x=>x.grade)).sort(),datap('grade'))+pick('place','全部发布地',distinct(DS.models.map(x=>x.place)),datap('place'))+
+   pick('task','全部任务',distinct(DS.models.map(x=>x.task)),datap('task'))+pick('review','全部状态',['check'],datap('review'),()=>'分项待复核');
+ const controls='<div class="selects">'+filters+dataBack('models',{view})+'</div>';
+ const tableKeys=ranking?(month.month==='2026-06'?['C12','C11','G04']:['C12']):['C08','C07','C09','G05'];
+ const refs='<div class="tags">'+join(tableKeys,publicTable)+'</div>';
+ const june=ranking&&month.month==='2026-06';
+ current=ranking?month.ids.map((id,i)=>({id,position:i+1,...(june?DS.modelrank[i]:{}),month:month.month,source:'L615',tables:tableKeys})).filter(x=>dataQuery(x.id)):
+  DS.models.filter(x=>dataQuery(x.id,x.grade,x.task,x.place)&&['grade','place','task'].every(k=>!datap(k)||datap(k)===x[k])&&
+    (datap('review')!=='check'||x.check)).map(x=>({...x,ref:'L615-OpenGauge#P'+String(x.page).padStart(4,'0'),date:'2026-11-11',tables:tableKeys}));
+ const per=16,count=Math.ceil(current.length/per),page=Math.max(1,Math.min(count,parseInt(datap('page'),10)||1));
+ const jump=(i,label)=>datago('models',label,i===page?'chosen':'',{...opts,page:i});
+ const pages=count<=1?'':'<div class="pager">'+(page>1?jump(page-1,'上一页'):'')+
+ join(distinct([1,page-1,page,page+1,count]).filter(i=>i>=1&&i<=count).sort((a,b)=>a-b),i=>jump(i,i))+(page<count?jump(page+1,'下一页'):'')+'</div>';
+ return head+controls+refs+dataResult(current.length+' 个版本')+(current.length?
+ '<div class="dzModels">'+join(current.slice((page-1)*per,page*per),x=>'<article><b>'+h(ranking?'#'+x.position:x.grade)+'</b><div><strong>'+h(x.id)+'</strong><p>'+
+   (ranking?month.month+'　'+(june?'ModelRank '+h(x.score)+' 分　派生数 '+h(x.derivatives):'按原月表名次'):
+    h(x.place+'　·　'+x.task)+(x.check?'<em>分项待复核</em>':''))+'</p></div>'+
+   (ranking?pill('C12 · '+x.month):dataRef(x.ref))+'</article>')+'</div>'+pages:dataNo());
+}
+function verifyView(){
+ const formula={
+  active:'基期设为 100，本期 ÷ 基期 × 100 = 109.3。',
+  accounts:'地区基准加国内平台净补充，估计合计 387.1 万账号。',
+  oh:'2026 年三个月合计 ÷ 上年同期合计 × 100 ≈ 136.6。基期为 100。',
+  flow:'五项合计 10,943 对，其中中国占比为 5,888 ÷ 10,943 ≈ 53.8%。',
+  gauge:'依次筛选 O ≥ 2、L ≥ 3，得到两层子集。三个计数不能相加。',
+  rank:'以完整模型标识匹配六月冻结表，再按同月百强表核对名次。'
+ };
+ current=DS.facts.map(f=>({...f,method:formula[f.id]}));
+ return '<div class="dzIntro"><h2>原表与页码对照</h2><p>以下六组保留原始读数、计算方法和适用范围。点击表号可查底表，定位码可在编写组全文包中检索。</p></div>'+
+ dataResult(current.length+' 组核对记录')+'<div class="dzPairs">'+join(current,f=>'<article class="dzItem"><div class="dzCap"><b>'+h(f.period)+'</b>'+pill(f.kind)+'</div>'+
+ '<h3>'+h(f.title)+'</h3><small>单位　'+h(f.unit)+'</small><dl>'+join(f.values,([label,value])=>'<div><dt>'+h(label)+'</dt><dd>'+h(value)+'</dd></div>')+'</dl>'+
+ '<p>'+h(f.method)+'</p><p class="dzUnit">'+h(f.limit)+'</p><div class="tags">'+join(f.refs,dataRef)+join(f.tables,publicTable)+'</div></article>')+'</div>';
+}
+function dataRelated(q){
+ if(!fmt(q))return '';
+ const count=DS.metrics.filter(r=>dataQuery(r.id,r.name,r.note,r.ref,groupNames[r.group])).length;
+ const models=DS.models.filter(r=>dataQuery(r.id,r.grade,r.task,r.place)).length;
+ const matches=DS.rankmonths.some(r=>r.ids.some(id=>dataQuery(id)));
+ return !count&&!models&&!matches?'':'<div class="matches"><b>数据与指标库</b><div class="tags">'+
+  (count?datago('metrics',count+' 条相关口径','tag',{q}):'')+(models?datago('models',models+' 个分级版本','tag',{q}):'')+
+  join(DS.rankmonths.filter(r=>r.ids.some(id=>dataQuery(id))).slice(-1),r=>datago('models','查 '+r.month+' 百强榜','tag',{q,view:'rank',month:r.month}))+'</div></div>';
+}
+
 function recordPage(r){
  const p=P.get(r.id);
  currentDoc=r.author+'. '+r.title+'. '+r.year+'. '+(r.doi?'https://doi.org/'+r.doi:r.url);
@@ -491,7 +650,7 @@ function recordPage(r){
  archiveInfo(r)+'<dl class="facts">'+dt('初编查阅层次',r.level+(r.level.startsWith('题录')?'　请先核对原文，再引用研究结论。':''))+dt('原件定位',r.locator)+dt('查阅方向',r.scope)+dt('使用边界',r.limit)+dt('DOI',r.doi)+dt('目录记录日期',r.accessed)+'</dl>'+
  (p?panel(p.key+' · '+p.type,'<dl class="facts">'+dt('版本与时期',p.period)+dt('查找位置',p.match)+dt('适用范围',p.scope)+dt('复核提示',p.review)+'</dl><p class="caption">引用前请到发布机关确认现行文本和适用日期。</p>'):'')+
  (used.length?block('如何使用这条资料',join(used,y=>'<div class="relatedRow">'+ik(y.item)+'<span>'+h([y.classicRole,y.directRole].filter(Boolean).join(' · ')||y.role)+'</span></div>')):'')+
- block('相关章节',tags(r.sections,sk))+(mentions.length?block('专题与选材路径',join(mentions,y=>hit((y.parts?'topic/':'path/')+y.id,h(y.title)+next,'chapter'))):'')+
+ (r.topic==='data'?dataEntry():'')+(r.sections.length?block('相关章节',tags(r.sections,sk)):'')+(mentions.length?block('专题与选材路径',join(mentions,y=>hit((y.parts?'topic/':'path/')+y.id,h(y.title)+next,'chapter'))):'')+
  panel('参与维护','<p>修订本条可能影响 '+used.length+' 个知识条目和 '+r.sections.length+' 节。请附可复查的页码、条文或记录。</p><div class="buttons">'+join(['补充证据','更正资料','推荐展示','替换或撤下'],a=>propose(a,r.id,a))+'</div>')+
  '<div class="buttons">'+button('prev',icon('back')+' 返回')+hit('library','浏览全部','more')+'</div>','reading');
 }
@@ -554,7 +713,9 @@ async function copy(){
  try{await navigator.clipboard.writeText(currentDoc);notify('已复制')}catch{window.prompt('可手动复制以下内容',currentDoc)}
 }
 function download(){
- const data=tabKey==='news'?{sources:sources.filter(s=>current.some(r=>r.source===s.id)),issues:current}:current;
+ const data=tabKey==='data'?{asOf:DR.date,collection:'COSP / 数据与指标库',tab:datap('tab','sources'),
+   sources:['L614','L615','L616'].map(id=>({id,title:R.get(id).title,url:R.get(id).url,reference:R.get(id).source})),
+   registry:DR,results:current}:tabKey==='news'?{sources:sources.filter(s=>current.some(r=>r.source===s.id)),issues:current}:current;
  const a=document.createElement('a'),href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=href;a.download='open-source-atlas-'+tabKey+'-'+current.length+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(href),1000);
 }
 let last='',pos=new Map();
@@ -580,7 +741,8 @@ function render(){
   case 'section':page=v&&sectionPage(v);active='map';break;
   case 'record':page=v&&recordPage(v);active='library';break;
   case 'topics':page=guides();break;
-  case 'topic':case 'path':page=v&&guide(v);active='topics';break;
+  case 'topic':if(id==='data'){tabKey='data';page=dataPage()}else page=v&&guide(v);active='topics';break;
+  case 'path':page=v&&guide(v);active='topics';break;
   case 'join':page=joinPage();break;
   case 'propose':page=proposePage();active='join';break;
   case 'about':page=about();break;
@@ -595,7 +757,8 @@ function render(){
  const searchBar=$('.search');if(searchBar)searchBar.onsubmit=e=>{
    e.preventDefault();
    const q=new FormData(e.target).get('q').trim();
-   if(view==='news'||view==='sources'||view==='archive')go(view,{...Object.fromEntries(params),page:'',q});
+   if(tabKey==='data')go(dataRoute,{...Object.fromEntries(params),page:'',q});
+   else if(view==='news'||view==='sources'||view==='archive')go(view,{...Object.fromEntries(params),page:'',q});
    else go('library',{...Object.fromEntries(params),saved:'',page:'',sec:'',q});
  };
  if(restore)scrollTo(0,pos.get(hash)||0);else scrollTo(0,0);
@@ -621,6 +784,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('change',e=>{
  if(e.target.matches('.selects select')){
   if(tabKey==='map')drawItems();
+  else if(tabKey==='data')go(dataRoute,{...Object.fromEntries(params),page:'',[e.target.name]:e.target.value});
   else if(tabKey==='archive'){
    const field=e.target.name;
    go('archive',{...Object.fromEntries(params),page:'',...(field==='cat'?{src:''}:field==='src'&&e.target.value?{cat:'资讯'}:{}),[field]:e.target.value});

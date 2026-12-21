@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-21",
+  "heads": {
+    "GOSD": "8a3679057e20a2e5bfe2a737d71e6a622f9d9064",
+    "COSD": "3dde766fa1e74dec1fff56aef6a995b7e5f14b5a",
+    "OpenDigger": "facf12f68e29f5ca0aef68e0d2e4415502dde339"
+  },
+  "previous": "235389bab70488ecebc5bc459dea1beba7e80cf2ef94e93377e624e16150bfe7",
+  "directions": [
+    {
+      "id": "D01",
+      "name": "规模与密度",
+      "pillar": "人才规模与多样性",
+      "code": "X1"
+    },
+    {
+      "id": "D02",
+      "name": "生态多样性",
+      "pillar": "人才规模与多样性",
+      "code": "X1"
+    },
+    {
+      "id": "D03",
+      "name": "代码产出",
+      "pillar": "技术产出与开放供给",
+      "code": "X2"
+    },
+    {
+      "id": "D04",
+      "name": "模型开放供给",
+      "pillar": "技术产出与开放供给",
+      "code": "X2"
+    },
+    {
+      "id": "D05",
+      "name": "数据开放供给",
+      "pillar": "技术产出与开放供给",
+      "code": "X2"
+    },
+    {
+      "id": "D06",
+      "name": "代码影响力",
+      "pillar": "全球连接与网络效应",
+      "code": "X3"
+    },
+    {
+      "id": "D07",
+      "name": "模型影响力",
+      "pillar": "全球连接与网络效应",
+      "code": "X3"
+    },
+    {
+      "id": "D08",
+      "name": "数据集影响力",
+      "pillar": "全球连接与网络效应",
+      "code": "X3"
+    },
+    {
+      "id": "D09",
+      "name": "治理成熟度",
+      "pillar": "开源善治与公共价值",
+      "code": "X4"
+    },
+    {
+      "id": "D10",
+      "name": "公共福祉",
+      "pillar": "开源善治与公共价值",
+      "code": "X4"
+    }
+  ],
+  "files": [
+    {
+      "key": "G01",
+      "source": "L614",
+      "name": "OSDI 指标词典",
+      "path": "附录A/指标词典_29项.csv",
+      "sha256": "25bba05e7f8db0387de0a86e01f5d40e33a3f4773e16aeaed6f28d24e8d4b2f4",
+      "rows": 29
+    },
+    {
+      "key": "G02",
+      "source": "L614",
+      "name": "活跃账号与基期试算",
+      "path": "附录A/活跃账号_基期试算.csv",
+      "sha256": "0c4ecd684be424431689cb7ab977df633db675e7cab9e7c85537100872155408",
+      "rows": 2
+    },
+    {
+      "key": "G03",
+      "source": "L614",
+      "name": "跨国模型直接派生关系",
+      "path": "仓库冻结底表/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv",
+      "sha256": "d60ab0efcc1f24297b690330b5b3eb216b09be63ab04c70348948ab6db32dc59",
+      "rows": 186,
+      "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/flow-all.csv"
+    },
+    {
+      "key": "G04",
+      "source": "L614",
+      "name": "六月 ModelRank 百强",
+      "path": "仓库冻结底表/editions/insights/distributions/shared/chapter5/v0.3/source/data/rank-june.csv",
+      "sha256": "05b152c9ca08ad7e8378e3224db26383e6d8b7d64831672431075e99f36ced80",
+      "rows": 100,
+      "url": "https://github.com/will-ww/2026-GOSD-Report/blob/8a3679057e20a2e5bfe2a737d71e6a622f9d9064/editions/insights/distributions/shared/chapter5/v0.3/source/data/rank-june.csv"
+    },
+    {
+      "key": "G05",
+      "source": "L614",
+      "name": "受评模型分级",
+      "path": "附录A/模型开放分级_889个版本.csv",
+      "sha256": "515249d0dad293c050e66ad9592c66fc8feafeb8aec402925f46a4c0380c35b4",
+      "rows": 889
+    },
+    {
+      "key": "G06",
+      "source": "L614",
+      "name": "附录逐页证据索引",
+      "path": "附录A/逐页证据索引.csv",
+      "sha256": "803b422efae440c9ca305c567d381ab4aa8652dfb9567bcf1c6e7c40e528c7d9",
+      "rows": 44
+    },
+    {
+      "key": "C01",
+      "source": "L615",
+      "name": "候选指标对照",
+      "path": "tables/OSDI_29_candidates.csv",
+      "sha256": "670f5b0f387c1f20cd0c9bf96addeedc60386059bc319770a40605d58b6b433a",
+      "rows": 29,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/OSDI_29_candidates.csv"
+    },
+    {
+      "key": "C02",
+      "source": "L615",
+      "name": "国内观察量字典",
+      "path": "tables/osdi-dictionary.csv",
+      "sha256": "af460ffd92615cbcb0ca7f1b81e0f6355083373095dd3ef5538cbc5cbf714c60",
+      "rows": 18,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/osdi-dictionary.csv"
+    },
+    {
+      "key": "C03",
+      "source": "L615",
+      "name": "十个方向与观察量对应表",
+      "path": "tables/osdi-crosswalk.csv",
+      "sha256": "b0dbfe83e605f7bda5db1ac8934503e36868b43e656afaf3651ad02b2d97e836",
+      "rows": 10,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/osdi-crosswalk.csv"
+    },
+    {
+      "key": "C04",
+      "source": "L615",
+      "name": "开源鸿蒙文档仓库分项试算",
+      "path": "tables/OpenHarmony_OSIDX_example.csv",
+      "sha256": "03fdd224bf40f84a6cde617f51e733f8d9b8c90d31a12c833add88f3c41d6e69",
+      "rows": 6,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/OpenHarmony_OSIDX_example.csv"
+    },
+    {
+      "key": "C05",
+      "source": "L615",
+      "name": "跨平台账号年度估计",
+      "path": "tables/跨平台账号_年度估计.csv",
+      "sha256": "3ab8ec9378965273b96e34bf00d479424c53ee8b50000585b753d297e2e7c768",
+      "rows": 5,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E8%B7%A8%E5%B9%B3%E5%8F%B0%E8%B4%A6%E5%8F%B7_%E5%B9%B4%E5%BA%A6%E4%BC%B0%E8%AE%A1.csv"
+    },
+    {
+      "key": "C06",
+      "source": "L615",
+      "name": "跨国模型直接派生方向汇总",
+      "path": "tables/跨境模型复用_方向.csv",
+      "sha256": "bd455da9f69e2dea809f16fd416e643387f3f657233ce37d75104c5a460573e3",
+      "rows": 5,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E8%B7%A8%E5%A2%83%E6%A8%A1%E5%9E%8B%E5%A4%8D%E7%94%A8_%E6%96%B9%E5%90%91.csv"
+    },
+    {
+      "key": "C07",
+      "source": "L615",
+      "name": "受评模型分级",
+      "path": "tables/模型开放分级_889个版本.csv",
+      "sha256": "515249d0dad293c050e66ad9592c66fc8feafeb8aec402925f46a4c0380c35b4",
+      "rows": 889,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E6%A8%A1%E5%9E%8B%E5%BC%80%E6%94%BE%E5%88%86%E7%BA%A7_889%E4%B8%AA%E7%89%88%E6%9C%AC.csv"
+    },
+    {
+      "key": "C08",
+      "source": "L615",
+      "name": "模型分级、发布者与材料",
+      "path": "tables/模型分级_发布者与材料.csv",
+      "sha256": "fc4a1dd71b7ed5368167e95640d0adae9f3b28ccdf77730ada0756ee34b635f1",
+      "rows": 889,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E6%A8%A1%E5%9E%8B%E5%88%86%E7%BA%A7_%E5%8F%91%E5%B8%83%E8%80%85%E4%B8%8E%E6%9D%90%E6%96%99.csv"
+    },
+    {
+      "key": "C09",
+      "source": "L615",
+      "name": "分项与等级待核版本",
+      "path": "evidence/分项与等级待复核的13个版本.csv",
+      "sha256": "ad40433cba3bbd9919bd6b7441e0bbf96f8c3ee4aa3d1666a578f1acfea7bed5",
+      "rows": 13,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/evidence/%E5%88%86%E9%A1%B9%E4%B8%8E%E7%AD%89%E7%BA%A7%E5%BE%85%E5%A4%8D%E6%A0%B8%E7%9A%8413%E4%B8%AA%E7%89%88%E6%9C%AC.csv"
+    },
+    {
+      "key": "C10",
+      "source": "L615",
+      "name": "全书逐页来源",
+      "path": "tables/全书逐页来源.csv",
+      "sha256": "c89d56c33e8bb41904656990c8086931dffa516d0fc7631d87ee9451323f3cdb",
+      "rows": 1118,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E5%85%A8%E4%B9%A6%E9%80%90%E9%A1%B5%E6%9D%A5%E6%BA%90.csv"
+    },
+    {
+      "key": "C11",
+      "source": "L615",
+      "name": "六月冻结表",
+      "path": "tables/六月模型排名_冻结表.csv",
+      "sha256": "05b152c9ca08ad7e8378e3224db26383e6d8b7d64831672431075e99f36ced80",
+      "rows": 100,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E5%85%AD%E6%9C%88%E6%A8%A1%E5%9E%8B%E6%8E%92%E5%90%8D_%E5%86%BB%E7%BB%93%E8%A1%A8.csv"
+    },
+    {
+      "key": "C12",
+      "source": "L615",
+      "name": "模型百强逐月名次",
+      "path": "tables/模型百强_逐月.csv",
+      "sha256": "5940ff55c7557d6ac56327216769eeae3911794f71250dd46e585f6b141ba864",
+      "rows": 251,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E6%A8%A1%E5%9E%8B%E7%99%BE%E5%BC%BA_%E9%80%90%E6%9C%88.csv"
+    },
+    {
+      "key": "C13",
+      "source": "L615",
+      "name": "第六章复算检查",
+      "path": "tables/COSD-Chapter06-Checks.csv",
+      "sha256": "224d9eb6bf0bb9d634bdeee0b142b572789d682dbcc1fdce07bf0516ca0e42ff",
+      "rows": 20,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/COSD-Chapter06-Checks.csv"
+    },
+    {
+      "key": "C14",
+      "source": "L615",
+      "name": "模型与数据集供给月表",
+      "path": "tables/模型供给_按月.csv",
+      "sha256": "01b63473afc8ad3b73f8619f5cbc56b61634766e41e951550a26d345a75d4eec",
+      "rows": 24,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E6%A8%A1%E5%9E%8B%E4%BE%9B%E7%BB%99_%E6%8C%89%E6%9C%88.csv"
+    },
+    {
+      "key": "C15",
+      "source": "L615",
+      "name": "地区三种观察",
+      "path": "tables/地区三项_28.csv",
+      "sha256": "372be426f86dc625afd180b43b28a336eb37e9558f2ae5c573d972f3515a4f8d",
+      "rows": 28,
+      "url": "https://github.com/will-ww/2026-COSD-Report/blob/3dde766fa1e74dec1fff56aef6a995b7e5f14b5a/data/editions/v1.0/tables/%E5%9C%B0%E5%8C%BA%E4%B8%89%E9%A1%B9_28.csv"
+    }
+  ],
+  "attachments": [
+    {
+      "id": "L614",
+      "name": "GOSD-2026-Evidence.zip",
+      "sha256": "0e64319673f7cdcab85deee692e180fd301893aae4808a797baaae6d39f6b3d2",
+      "bytes": 239911
+    },
+    {
+      "id": "L615",
+      "name": "COSD-Data-v1.0.zip",
+      "sha256": "620d0b657134cf935e7eaf2a1d9199fc0ea55c30a538980dfe07039356a5c93d",
+      "bytes": 1814366
+    },
+    {
+      "id": "L615-OpenGauge",
+      "name": "OpenGauge-889.pdf",
+      "sha256": "197e4cb4c5bb3be0f519f3ec1bd6ccd19216c161537cd80b70b0f0c199aaeeb6",
+      "bytes": 407965
+    }
+  ]
+}

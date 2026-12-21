@@ -151,8 +151,15 @@ function main() {
       }
     }
   }
+  const ds = window.CATALOG.datasets;
+  assert(!window.TOPICS.some(x=>x.id==='data'), '数据专题路径与导读冲突');
+  assert.deepEqual(records.filter(x=>x.topic==='data').map(x=>x.id).sort(), ['L614','L615','L616']);
+  assert.equal(ds.metrics.length, 55);
+  assert.equal(ds.models.length, 889);
+  assert.equal(ds.monthly.reduce((n,r)=>n+Object.keys(r.months).length,0),5263);
+  ds.registry.files.filter(x=>x.url).forEach(x=>https(x.url));
   console.log('站点校验通过 · ' + [assets.size+' 个本地资源', ids.size+' 条资料', terms.size+' 个知识条目',
-    numbers.size+' 节', pairs.size+' 处关联', window.TOPICS.length+' 个专题',
+    numbers.size+' 节', pairs.size+' 处关联', (window.TOPICS.length+1)+' 个专题',
     window.PATHS.length+' 条路线', count+' 处导读引用', feeds.size+' 个资讯源', issues.length+' 条资讯', receipts.length+' 份文档状态'].join(' · '));
 }
 

@@ -136,6 +136,29 @@ class CatalogTest(unittest.TestCase):
                     dst.write_text(json.dumps(dict(data, docs=[dict(first, **delta)])), encoding="utf-8")
                     build.compile_archive(dst, codes)
 
+    def test_data_topic_boundaries(self):
+        import copy
+        compiled = build.build()
+        ds = compiled["datasets"]
+        self.assertEqual({r["id"] for r in compiled["records"] if r.get("topic") == "data"},
+                         {"L614", "L615", "L616"})
+        self.assertEqual(len([x for x in ds["metrics"] if x["group"] == "C"]), 18)
+        self.assertEqual(len([x for x in ds["metrics"] if x["group"] == "G"]), 29)
+        self.assertEqual(sum(len(x["months"]) for x in ds["monthly"]), 5263)
+        for mutate in (
+            lambda x: x["facts"][0].update(refs=["L272#P0001"]),
+            lambda x: x["facts"][0].update(refs=["L614#P0167"]),
+            lambda x: x["facts"][2]["values"][0].__setitem__(1, 0),
+            lambda x: x["models"][0].update(grade="L9O9"),
+            lambda x: x["monthly"][0].update(repo="outside/owner/project"),
+            lambda x: x["monthly"][0]["months"].update({"2026-12": 0}),
+            lambda x: x["rankmonths"][5]["ids"].reverse(),
+        ):
+            altered = copy.deepcopy(ds)
+            mutate(altered)
+            with self.assertRaises(ValueError):
+                build.data_library.validate(altered, compiled["records"], compiled["archive"])
+
     def test_static_build(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "public"
@@ -145,6 +168,9 @@ class CatalogTest(unittest.TestCase):
             payload = json.loads(js[len("window.CATALOG="):-2])
             news = payload.pop("news")
             self.assertEqual(len(news["issues"]), len({r["url"] for r in news["issues"]}))
+            ds = payload.pop("datasets")
+            self.assertEqual(len(ds["metrics"]), 55)
+            self.assertEqual(len(ds["models"]), 889)
             archive = payload.pop("archive")
             self.assertGreater(len(archive["docs"]), 0)
             self.assertEqual(len(archive["hash"]), 64)

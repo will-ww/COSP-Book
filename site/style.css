@@ -394,3 +394,98 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line
  .arcRow{grid-template-columns:1fr;gap:5px}.arcMark{flex-direction:row;align-items:baseline;gap:8px;flex-wrap:wrap}
  .arcInfo,.localBox{padding:14px}.arcTabs{gap:6px}.arcTabs a{font-size:13px;padding:5px 9px}
 }
+
+/* 数据与指标库 */
+.dataEntry,.dzHeader{color:white;background:linear-gradient(110deg,#0e1e41 20%,#133b58 66%,#086960);border-radius:20px;display:flex;justify-content:space-between;align-items:center;gap:22px;padding:30px clamp(22px,3vw,42px);margin-bottom:24px}
+.dataEntry small,.dzHeader .overline{display:block;color:#89e8db;font-size:13px;letter-spacing:.1em;font-weight:650}
+.dataEntry strong{display:block;font-size:26px;line-height:1.4;margin:5px 0}
+.dataEntry span,.dzHeader p{font-size:15px;color:#d8e7f6}
+.dataEntry b{color:#122644;background:#fff;border-radius:10px;padding:9px 17px;white-space:nowrap;font-size:15px}
+.dataEntry:hover b{background:#bbfff0}
+.dzHeader{margin-bottom:18px}
+.dzHeader h1{font-size:clamp(27px,4vw,42px);letter-spacing:.02em;margin:8px 0}
+.dzHeader aside{display:grid;gap:10px;text-align:center;flex:none;color:#bcf5eb}
+.dzHeader p{max-width:650px}
+.dzTabs{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);margin:0 0 24px;padding-bottom:15px}
+.dzTabs a{font-size:16px;line-height:1.5;font-weight:600;color:#52627a;padding:9px 18px;border-radius:9px}
+.dzTabs a:hover{color:#0a6559;background:#e8f5f4}
+.dzTabs a.chosen{background:#0c645e;color:#fff}
+.dzTabs.small{border:0;margin-bottom:0}
+.dzTabs.small a{font-size:14px}
+.dzGrid,.dzStats,.dzPairs,.dzFiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.dzCard,.dzItem,.dzFiles details,.dzAttach,.dzModels,.dzBars{border:1px solid #d8e2ec;background:#fff;border-radius:16px}
+.dzCard,.dzItem{padding:clamp(18px,1.9vw,26px);display:flex;flex-direction:column;align-items:stretch}
+.dzCard h2,.dz h3{font-size:21px;line-height:1.45;margin:11px 0 4px}
+.dzCard strong{font-size:14px;color:var(--dim)}
+.dzCard small,.dzItem small,.dzSource,.dzNote,.dzModels p,.dzFiles small,.dzFoot{font-size:14px;color:var(--dim)}
+.dzCard p,.dzItem p,.dzIntro p{color:#364965;margin:12px 0;font-size:15px;line-height:1.85}
+.dzCard p{flex:1}
+.dzCard .buttons{gap:15px;margin:18px 0 14px}
+.dzCard .ghost{padding:9px 14px}
+.dzCap,.dzVersion,.dzFoot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--dim)}
+.dzCap b{font-size:14px;color:#0c6a64;letter-spacing:.025em}
+.dzCap .pill{background:#e7f5f2;color:#106059}
+.dzVersion,.dzFoot{padding-top:14px;border-top:1px solid var(--line)}
+.dzVersion a{font-size:13px}
+.dzStats{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 40px}
+.dzStats a{background:#f0f5fa;padding:18px 20px;border-radius:12px}
+.dzStats a:hover{background:#e3f3f0}
+.dzStats strong{font-size:25px;color:#143960;letter-spacing:.015em}
+.dzStats span{display:block;font-size:14px;color:#365571}
+.dzIntro{margin:24px 0 18px;max-width:870px}
+.dzIntro h2{font-size:23px}
+.dzIntro p{margin:7px 0}
+.dzPairs,.dzFiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dzPairs .dzUnit{background:#f3f7fc;border-left:3px solid #78adaf;color:#324a67;padding:9px 14px;font-size:14px;margin:0 0 10px}
+.dzItem .tags{margin-top:auto;padding-top:12px}
+.dz .tag{font-size:13px;white-space:normal;max-width:100%}
+.dzFiles{gap:10px 16px;align-items:start}
+.dzFiles details,.dzAttach,.dzSource{padding:15px 18px;font-size:14px;background:#f9fbfe;border-radius:10px}
+.dz summary{cursor:pointer;color:#264a74}
+.dzFiles summary b{margin:0 8px 0 3px;color:#0a6966}
+.dzFiles summary span{float:right;color:var(--dim);font-size:13px}
+.dzFiles p,.dzAttach p{margin-top:12px}
+.dz code{display:block;overflow-wrap:anywhere;white-space:normal;font-size:12px;line-height:1.65;color:#53647d;margin:9px 0}
+.dzAttach,.dzSource{margin-top:20px}
+.dzFoot{margin-top:35px;padding-top:22px}
+.dz dl{margin:15px 0 0}
+.dz dl>div,.dzModels article{display:flex;align-items:center;gap:14px;padding:8px 0;justify-content:space-between;border-bottom:1px solid var(--line);font-size:15px}
+.dz dd,.dzBars b{font-weight:650;font-variant-numeric:tabular-nums;color:#155c60}
+.dzModels article{padding:14px 23px;gap:22px}
+.dzModels article:last-child{border:0}
+.dzModels article>b{color:#0e675e;width:52px}
+.dzModels article>div{flex:1}
+.dzModels em{font-style:normal;font-size:13px;color:#9b560b;margin-left:10px}
+.dzBars{padding:12px 24px}
+.dzBars>div{display:grid;grid-template-columns:70px 1fr 105px;align-items:center;gap:12px;padding:7px 0;font-size:14px;font-variant-numeric:tabular-nums}
+.dzBars span,.dzBars i{display:block;height:12px;border-radius:0 5px 5px 0;background:#edf2f6}
+.dzBars i{background:linear-gradient(90deg,#23568c,#0b8b81)}
+.dzBars b{text-align:right}
+.dzBlank{padding:32px;background:#f2f6fb;border-radius:16px;margin-top:20px;color:var(--dim)}
+.dz .results{margin:22px 0 15px}
+.dz .selects{flex-wrap:wrap}
+@media(max-width:980px){
+ .dzGrid{grid-template-columns:1fr}
+ .dzStats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dzCard .buttons{margin:14px 0}
+ .dzTabs a{font-size:15px;padding:8px 14px}
+}
+@media(max-width:720px){
+ .dzHeader,.dataEntry{flex-direction:column;align-items:start;border-radius:14px;padding:23px 19px;gap:16px}
+ .dzHeader aside{display:flex;gap:14px;align-items:center;text-align:left;flex-wrap:wrap}
+ .dzHeader .ghost,.dataEntry b{padding:8px 11px;font-size:13px}
+ .dzHeader .overline,.dataEntry small{font-size:11px}
+ .dzPairs,.dzFiles{grid-template-columns:1fr}
+ .dzStats{gap:8px;margin:16px 0 24px}
+ .dzStats a{padding:12px}
+ .dzStats strong{font-size:20px}
+ .dzTabs{gap:4px;margin-bottom:15px}
+ .dzTabs a{font-size:14px;padding:8px 10px}
+ .dz .selects select{width:100%;flex:auto}
+ .dzFiles summary span{float:none;margin-left:8px}
+ .dzModels article{display:grid;grid-template-columns:48px 1fr;gap:6px 12px;padding:13px 14px}
+ .dzModels article .tag,.dzModels article .pill{grid-column:2;justify-self:start}
+ .dzBars{padding:10px 12px}
+ .dzBars>div{grid-template-columns:56px 1fr 76px;gap:8px;font-size:13px}
+ .dz .dzFoot{font-size:13px}
+}

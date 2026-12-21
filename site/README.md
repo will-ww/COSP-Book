@@ -1,5 +1,9 @@
 # 开源知识库 · Open Source Atlas
 
+[数据与指标库](https://will-ww.github.io/COSP-Book/#/topic/data)　·　[指标字典](https://will-ww.github.io/COSP-Book/#/topic/data?tab=metrics)　·　[仓库月度数据](https://will-ww.github.io/COSP-Book/#/topic/data?tab=monthly)　·　[模型索引](https://will-ww.github.io/COSP-Book/#/topic/data?tab=models)
+
+数据专题在首页、专题导读和 L614 至 L616 档案中可达。检索和导出使用构建时的[固定快照](../research/library/data/README.md)，不依赖上游实时接口。导出保留版本、表号、单位或定位信息。全文库兼容首轮和本次两个指纹，首轮索引不含数据专题的 17 份新文档。
+
 [全文库与补件](https://will-ww.github.io/COSP-Book/#/archive)　·　[优先查找](https://will-ww.github.io/COSP-Book/#/archive?view=priority)　·　[全部待补](https://will-ww.github.io/COSP-Book/#/archive?view=need)
 
 编目编号连接书目、资讯与[存档状态](../research/library/archive.json)。公开站点不发布内部文档。编写组可选择与当前清单对应的本地 COSP.jsonl。文件指纹匹配后，在浏览器内存中按原文或页段检索，刷新或清除后移除。公开清单导出只含所选题录与保存情况。[完整说明](../research/library/fulltext/README.md)列出续编和校验步骤。

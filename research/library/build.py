@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 import reading_pages
+import data_library
 
 SOURCE = Path(__file__).with_name("catalog.json")
 FAMILIES = {"研究与论述", "原始材料", "政策与法规"}
@@ -95,7 +96,7 @@ def compile_catalog(source=SOURCE):
     used = {key: set() for key in ("doi", "source", "url")}
     for code, row in records.items():
         fields(row, "id family kind title author year locator url level scope limit",
-               "subject authorRole accessed doi arxiv source", other="evidenceLinks")
+               "subject authorRole accessed doi arxiv source topic", other="evidenceLinks")
         require(row["family"] in FAMILIES, f"{code} 分类错误")
         require("source" not in row or re.fullmatch("S" + NUMBER, row["source"]), f"{code} 旧编号无效")
         require("doi" not in row or re.fullmatch(r"10\.\d{4,9}/\S+", row["doi"]), f"{code} DOI 无效")
@@ -191,11 +192,16 @@ def compile_catalog(source=SOURCE):
         links.extend(pairs.values())
 
     for code, row in records.items():
-        require(row["sections"], f"{code} 没有关联章节")
+        # A source can enter the dedicated collection before an editor selects it for a chapter.
+        if "topic" in row:
+            require(row["topic"] == "data" and code in data_library.IDS and row.get("source") == data_library.IDS[code]
+                    and row["url"] == data_library.URLS[code] and row.get("subject"), "专题来源或主题不符")
+        require(row["sections"] or row.get("topic") == "data", f"{code} 没有关联章节或已登记专题")
         require(row["family"] != "政策与法规" or "pcode" in row, f"{code} 缺政策索引")
         row["sections"] = sorted(row["sections"], key=lambda x: tuple(map(int, x.split("."))))
         row["subjectFromChapter"] = "subject" not in row
-        row.setdefault("subject", sections[row["sections"][0]]["chapterTitle"])
+        if row["subjectFromChapter"]:
+            row["subject"] = sections[row["sections"][0]]["chapterTitle"]
     for sid, sec in sections.items():
         require(sec["groups"] or sec["extended"], f"{sid} 没有关联知识项")
     for code, policy in policies.items():
@@ -301,6 +307,8 @@ def build(target=None, source=SOURCE):
                                     {s["id"] for s in data["sections"]})
         all_ids = {r["id"] for r in data["records"] + data["news"]["issues"]}
         data["archive"] = compile_archive(SOURCE.with_name("archive.json"), all_ids)
+        data["datasets"] = data_library.compile_data(SOURCE.parent / "data", data["records"],
+                                                     data["archive"], unique_keys)
         entries, chapters = reading_pages.readings(data)
         data["readingIds"] = [item["code"] for item in entries]
     else:
@@ -324,6 +332,7 @@ if __name__ == "__main__":
         parser.error("请指定一个输出目录，或使用 --check")
     try:
         result = build(args.output)
+        result["metrics"] = result.pop("datasets")["metrics"]
         result["documents"] = result.pop("archive")["docs"]
         news = result.pop("news", {})
         print("校验通过", " ".join(f"{key}={len(value)}" for key, value in {**result, **news}.items()))
