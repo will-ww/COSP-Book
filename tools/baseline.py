@@ -50,7 +50,7 @@ def check():
                 list(range(p['start'], p['end']+1)), p['title'])
     require(len(keys) == 57 and len(terms['groups']) == 6, '节数或分组变动，先核准新基线')
     proof = read(BOOK+'workbook')
-    require(proof['edition']=='COSP-20261221-247' and proof['pages']==247, '通过稿版本')
+    require(proof['edition']=='COSP-20261222-247' and proof['pages']==247, '通过稿版本')
     require(proof['counts']==dict(parts=5, chapters=16, sections=57, independent=38,
             leadingConcepts=7, paired=17, tools=2, theories=28, leadingTheories=9,
             methods=16, syntheses=17, books=18), '通过稿规模')

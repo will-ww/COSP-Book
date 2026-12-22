@@ -9,7 +9,7 @@ HERE = Path(__file__).resolve().parent
 BOOK = HERE.parents[1] / "book"
 CURRENT = BOOK / "current"
 SITE = "https://github.com/will-ww/COSP-Book/blob/main/book/"
-EDITION = "COSP-20261221-247"
+EDITION = "COSP-20261222-247"
 PAGE = re.compile(r'(?m)^<a id="p(\d+)"></a>$')
 META = re.compile(r"(?m)^\*\*(?:([CT]\d+|\d+\.\d+)　｜　)?(.+?)　｜　合订稿第 (\d+) 页\*\*$")
 CITE = re.compile(r"\[(L\d+)(?:　([^\]]+))?\]\((https://[^\s]+?)\)(?= · |$|[。 ，、])")
@@ -145,6 +145,7 @@ def link(url, label, style=""):
 
 def write_page(out, name, title, body, links=""):
     menu = link("../#/library", "资料库", "ghost")
+    menu += link("../cases/index.html", "全书案例与出处", "ghost")
     if name != "index":
         menu += link("index.html", "读本目录", "ghost")
     if name != "shelf":
@@ -182,10 +183,16 @@ def publish_front(out):
         title = title.removeprefix("# ")
         body = []
         for row in blocks:
+            if re.fullmatch(r'<a id="p\d+"></a>', row):
+                body.append(row)
+                continue
             if row.startswith('<a id="'):
                 continue
             if row.startswith("## "):
                 body.append(f"<h2>{escape(row[3:])}</h2>")
+            elif row.startswith("![") and row.endswith("(../figures/apache.svg)"):
+                shutil.copyfile(CURRENT / "figures/apache.svg", out / "apache.svg")
+                body.append('<img src="apache.svg" alt="' + escape(row[2:row.index("](")]) + '">')
             elif row.startswith("![") and row.endswith("(../figures/matching.svg)"):
                 shutil.copyfile(CURRENT / "figures/matching.svg", out / "matching.svg")
                 body.append('<img src="matching.svg" alt="' + escape(row[2:row.index("](")]) + '">')
@@ -231,7 +238,9 @@ def build_readings(target, entries, chapters):
                      "</p>" + prose([("p", row) for row in b["note"]]) +
                      '<details><summary>联读　' + escape(b["lens"]) + "</summary><p>" +
                      escape(b["question"]) + "</p><p>" + " · ".join(map(item, b["items"])) +
-                     "</p></details></section>")
+                     "</p>" + ('<p class="caption">查阅出处　' +
+                     " · ".join(link(url, label) for label, url in b["sources"]) +
+                     "</p>" if b.get("sources") else "") + "</details></section>")
     write_page(out, "shelf", "榕下书架",
                "<p>十八本书，四组导读。书名可查资料，章号可回读相应章节。</p><p>" +
                "　·　".join(groups) + "</p><p>" + link("afterword2.html", "从协作网络看开源") +

@@ -161,8 +161,14 @@
       "C33",
       "C57"
     ],
-    "lens": "网络结构与韧性",
-    "question": "从依赖追到维护，比较受到关注的程度和可替代性。"
+    "lens": "共同的人与共同的项目",
+    "question": "从项目找共同的贡献者，再从贡献者找可能相互借鉴的项目。",
+    "sources": [
+      [
+        "电影的演员表",
+        "https://networksciencebook.com/chapter/2/"
+      ]
+    ]
   },
   {
     "no": "12",
@@ -176,8 +182,18 @@
       "T04",
       "C37"
     ],
-    "lens": "匹配、相互影响与集体选择",
-    "question": "辨别有可能合作的各方为何未必能共同工作。"
+    "lens": "共同活动与联系的形成",
+    "question": "比较首次交谈以前的共同编辑与 Apache 管理员各自改程序的经历。",
+    "sources": [
+      [
+        "维基百科",
+        "https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch04.pdf#page=22"
+      ],
+      [
+        "Apache",
+        "https://httpd.apache.org/ABOUT_APACHE"
+      ]
+    ]
   },
   {
     "no": "13",
@@ -191,8 +207,14 @@
       "C16",
       "C29"
     ],
-    "lens": "关系位置与参与机会",
-    "question": "区分被频繁请教、促成跨群体联系和正式决策三种作用。"
+    "lens": "熟人如何引见新伙伴",
+    "question": "沿转交的路径，分清能回答问题的人与能帮忙找到他的人。",
+    "sources": [
+      [
+        "麦农",
+        "https://web.stanford.edu/~jacksonm/HumanNetworkJackson_Chapter3_Contagion.pdf#page=17"
+      ]
+    ]
   },
   {
     "no": "14",
@@ -206,8 +228,14 @@
       "C15",
       "C57"
     ],
-    "lens": "合作网络与影响的积累",
-    "question": "分开考察谁共同完成工作、谁后来采用了成果。"
+    "lens": "团队规模与探索方向",
+    "question": "项目做大以后，怎样给尝试另一条路的小团队留下空间？",
+    "sources": [
+      [
+        "GitHub",
+        "https://www.dashunwang.com/s/part-2-the-science-of-collaboration-jfdn.pdf#page=46"
+      ]
+    ]
   },
   {
     "no": "15",
@@ -221,8 +249,18 @@
       "C23",
       "C43"
     ],
-    "lens": "价值形成与网络组织",
-    "question": "从使用倒查共同改进得以延续的生产条件。"
+    "lens": "已有技术的重新组合",
+    "question": "用户提出的办法，如何让维护者删去原本需要自己完成的工作？",
+    "sources": [
+      [
+        "技术的重新组合",
+        "https://www.tup.tsinghua.edu.cn/upload/books/yz/092242-01.pdf#page=8"
+      ],
+      [
+        "雷蒙德",
+        "https://nakamotoinstitute.org/library/the-cathedral-and-the-bazaar/"
+      ]
+    ]
   },
   {
     "no": "16",
@@ -236,8 +274,22 @@
       "T15",
       "T14"
     ],
-    "lens": "规模经济、协同效应与双边市场",
-    "question": "区分成本分摊、能力互补和使用者之间相互影响。"
+    "lens": "新用户带来的新办法",
+    "question": "从使用 Flink 到贡献 Blink，哪些工作使其他使用者也能受益？",
+    "sources": [
+      [
+        "电话的例子",
+        "https://cn.ceibs.edu/node/22921"
+      ],
+      [
+        "阿里巴巴用上",
+        "https://flink.apache.org/2019/02/13/batch-as-a-special-case-of-streaming-and-alibabas-contribution-of-blink/"
+      ],
+      [
+        "阿里巴巴的办法",
+        "https://flink.apache.org/2019/08/22/apache-flink-1.9.0-release-announcement/"
+      ]
+    ]
   },
   {
     "no": "17",
@@ -251,8 +303,18 @@
       "C29",
       "C51"
     ],
-    "lens": "自组织与正式制度",
-    "question": "观察协作惯例如何成为可讨论、可修改的共同规则。"
+    "lens": "从受助者到组织者",
+    "question": "把参与学习、承担指导与独立发起合作分开考察。",
+    "sources": [
+      [
+        "教堂",
+        "https://qks.sufe.edu.cn/J/j00002/Article/Html/2473b5cc-b0c6-472a-a349-f7292b8abe72"
+      ],
+      [
+        "一生一芯",
+        "https://ysyx.oscc.cc/project/intro-past.html"
+      ]
+    ]
   },
   {
     "no": "18",
@@ -266,7 +328,13 @@
       "T21",
       "T25"
     ],
-    "lens": "组织边界与跨境协作",
-    "question": "把机构分工与共同解决问题的实际关系放在一起考察。"
+    "lens": "跨境参与与再次合作",
+    "question": "从参与者分布追问哪些人在相识以后又共同发起了工作。",
+    "sources": [
+      [
+        "两幅世界地图",
+        "https://gatewayhouse.in/how-to-succeed-in-the-networked-world/"
+      ]
+    ]
   }
 ]

@@ -1,5 +1,11 @@
 # 《开源通识读本》编写修订记录
 
+## 2026 年 12 月 22 日　网络思维、榕下书架与全书案例索引
+
+[247 页合订稿](../book/current/workbook.md)登记为 COSP-20261222-247，保留[上一版](https://github.com/will-ww/COSP-Book/blob/5bf8c297365cde74a699aee277d4e44ecb290b1e/book/current/workbook.json)的版号和校验值。同步[导论第 18—21 页](../book/current/front/introduction.md#p18)与[书架第 11—18 种](../book/current/front/bookshelf.md)，核对 Apache、Flink 页码及第 104 页设例。十六章正文未改。
+
+[八组联读和 57 节选目](../research/library/cases/README.md)单独编目。候选的案例、现场、数据故事分别按小节计数，空位保留。未新增正式论断，未变更原件存档等级。原始印样、审查报告与补证意见另存。
+
 ## 2026 年 12 月 22 日　开源数据故事库
 
 [开源数据故事库](https://will-ww.github.io/COSP-Book/#/stories)首期发布 100 则。保留 DS01 至 DS30，新增 70 则，分五个方向，各 20 则。每则附读数、计算条件、解释边界与来源定位，联读建议覆盖 37 节。数据仍来自 L614、L615 与 L616。DS 表示故事编号，独立于书目和正式论断。本轮不调整章稿、研究原件和印刷基线。

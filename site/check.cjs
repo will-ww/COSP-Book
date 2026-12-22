@@ -97,14 +97,24 @@ function main() {
   for (const id of readingIds) {
     assert(terms.has(id), '释义未在资料目录登记 ' + id);
     const proof = fs.readFileSync(local('reading/' + id + '.html'), 'utf8');
-    assert(proof.includes('COSP-20261221-247') && proof.includes('../#/item/' + id), '缺页或条目链接错误 ' + id);
+    assert(proof.includes('COSP-20261222-247') && proof.includes('../#/item/' + id), '缺页或条目链接错误 ' + id);
     assert([...proof.matchAll(/href="\.\.\/#\/record\/(L\d+)"/g)].filter(m => ids.has(m[1])).length >= 5, '参阅未对齐 ' + id);
   }
   for (let n=1; n<=16; n++) {
     const method = fs.readFileSync(local('reading/method-' + String(n).padStart(2, '0') + '.html'), 'utf8');
     assert(method.includes('基本原理与方法') && method.includes('introduction.html'), '方法页缺失 ' + n);
   }
-  local('reading/matching.svg');
+  local('reading/apache.svg');
+  const intro = fs.readFileSync(local('reading/introduction.html'), 'utf8');
+  for (const label of ['谁能和谁合作？','谁向谁学习？','谁能发起下一次合作？','id="p19"','apache.svg','../#/record/L76'])
+    assert(intro.includes(label), '导论缺少 ' + label);
+  const cases = JSON.parse(fs.readFileSync(local('cases/index.json'), 'utf8'));
+  const casePage = fs.readFileSync(local('cases/index.html'), 'utf8');
+  assert.equal(cases.routes.length, 8);
+  assert.equal(cases.sections.length, 57);
+  for (const r of cases.sections)
+    assert(casePage.includes('id="s' + r.id.replace('.', '-') + '"'), '缺少案例页入口 ' + r.id);
+  local('cases/sections.csv');
   const shelf = fs.readFileSync(local('reading/shelf.html'), 'utf8');
   assert.equal(new Set([...shelf.matchAll(/href="\.\.\/#\/record\/(L\d+)"/g)].map(m=>m[1])).size,18);
   assert.equal([...shelf.matchAll(/<details><summary>联读/g)].length, 18, '书架联读不完整');
@@ -119,7 +129,7 @@ function main() {
       if (url.startsWith('https:')) https(url);
       else if (url.startsWith('../#/record/')) assert(ids.has(url.split('/').pop()), file+' 引用错误 '+url);
       else if (url.startsWith('../#/item/')) assert(terms.has(url.split('/').pop()), file+' 条目错误 '+url);
-      else if (!['../mark.svg','../style.css','../#/library'].includes(url) && !url.startsWith('#'))
+      else if (!['../mark.svg','../style.css','../#/library','../cases/index.html'].includes(url) && !url.startsWith('#'))
         local('reading/'+url.split('#')[0]);
     }
   }

@@ -1,5 +1,7 @@
 # 开源知识库的公开数据
 
+[全书案例与出处](https://will-ww.github.io/COSP-Book/cases/)　·　[八组跨章联读与 57 节索引](cases/README.md)　·　[下载逐节表](https://will-ww.github.io/COSP-Book/cases/sections.csv)
+
 [开源数据故事库](https://will-ww.github.io/COSP-Book/#/stories)　·　[五个主题及复核办法](stories/README.md)　·　[下载公开故事包](https://will-ww.github.io/COSP-Book/stories/COSP-Data-Stories.zip)
 
 按故事编号、统计期和原件定位复查。首期 100 则与原始资料分开计数，读本小节用于联读。

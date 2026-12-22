@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 205" role="img" aria-labelledby="title desc">
+  <title id="title">先看软件从哪里来，再看讨论由谁发起</title>
+  <desc id="desc">NCSA 团队开发的服务器软件由各地网站管理员使用。其中两位管理员发起邮件列表，原团队两名成员加入。</desc>
+  <rect width="880" height="205" fill="#f0f5f2"/>
+  <g font-family="system-ui,sans-serif" fill="#143c34" font-size="21">
+    <text x="24" y="34" font-weight="600">先看软件从哪里来，再看讨论由谁发起</text>
+    <path stroke="#a9c7ba" d="M24 51H856"/>
+    <g text-anchor="middle">
+      <text x="128" y="101">NCSA 团队</text><text x="440" y="101">服务器软件</text><text x="752" y="101">各地网站管理员</text>
+      <text x="128" y="169">原团队两名成员</text><text x="440" y="169">邮件列表</text><text x="752" y="169" fill="#973c19">其中两位管理员</text>
+      <g fill="#973c19" font-size="18"><text x="291" y="84">开发</text><text x="589" y="152">发起</text>
+        <path d="M234 93h103v-5l12 6-12 6v-5H234zM646 161H543v-5l-12 6 12 6v-5h103z"/></g>
+      <g fill="#006452" font-size="18"><text x="589" y="84">使用</text><text x="291" y="152">加入</text>
+        <path d="M646 93H543v-5l-12 6 12 6v-5h103zM234 161h103v-5l12 6-12 6v-5H234z"/></g>
+    </g>
+  </g>
+</svg>

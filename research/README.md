@@ -8,7 +8,7 @@
 
 [数据与指标库](https://will-ww.github.io/COSP-Book/#/topic/data)收录全球报告 L614 / S71、中国报告 L615 / S72、OpenDigger L616 / S73。数据案例、数据故事和相关图表只从这三项取材。先查[版本和取证步骤](library/data/README.md)，按原表登记单位、期间、统计对象和推算条件。无底表或可查原页时暂缓采用。归档不代表已将材料分配给章节。
 
-[能力建设跨章线索](capacity-building.md) · [616 条资料总库](library/README.md) · [307 条编校选目](literature/README.md) · [榕下书架与跨学科配读](library/network.md) · [导论三组证据 E23—E25](catalog.md#e23)
+[全书案例与出处](library/cases/README.md) · [能力建设跨章线索](capacity-building.md) · [616 条资料总库](library/README.md) · [307 条编校选目](literature/README.md) · [榕下书架与跨学科配读](library/network.md) · [跨章材料与推演 E23—E25](catalog.md#e23)
 
 [57 节取材表](../book/current/data/sections.csv) · [原件与论断记录](catalog.md) · [开源创新的政治经济学](political-economy.md) · [章节工作页](../book/chapters/README.md)
 

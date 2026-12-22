@@ -5,7 +5,7 @@ const proseLink=(path,label)=>'<a class="ghost" href="reading/'+path+'">'+label+
 const group=(xs,k='id')=>new Map(xs.map(x=>[x[k],x]));
 const bookLinks=()=>reading.size?'<div class="buttons bookLinks">'+
  proseLink('index.html','读本目录')+proseLink('introduction.html','认识开源的基本原理与方法')+
- proseLink('shelf.html','榕下书架 · 18 种')+hit('stories','开源数据故事库','ghost')+hit('topic/data','数据与指标库','ghost')+hit('archive','全文库与补件','ghost')+'</div>':'';
+ proseLink('shelf.html','榕下书架 · 18 种')+'<a class="ghost" href="cases/index.html">全书案例与出处</a>'+hit('stories','开源数据故事库','ghost')+hit('topic/data','数据与指标库','ghost')+hit('archive','全文库与补件','ghost')+'</div>':'';
 const methodLink=n=>proseLink('method-'+String(n).padStart(2,'0')+'.html','第 '+n+' 章 · 基本原理与方法');
 const R=group(records), I=group(items,'key'), S=group(sections), P=group(policies), T=group(TOPICS), A=group(PATHS);
 const distinct=xs=>Array.from(new Set(xs)), chapters=distinct(sections.map(x=>x.chapter)), parts=distinct(sections.map(x=>x.part));
@@ -473,7 +473,7 @@ function sectionPage(x){
  const rest=all.filter(r=>!leading.includes(r.id)),seq=sections.indexOf(x),adj=k=>sections[k];
  return wrap(bread([['chapters','按章阅读']],x.id)+plain(x.title,x.question,'第 '+x.chapter+' 章   /   '+x.id)+
  tags([...x.groups,...x.extended],ik)+
- '<div class="buttons">'+methodLink(x.chapter)+(reading.has(x.id)?proseLink(x.id+'.html','阅读本节综合论述'):'')+
+ '<div class="buttons">'+methodLink(x.chapter)+'<a class="ghost" href="cases/index.html#s'+x.id.replace('.','-')+'">本节案例与出处</a>'+(reading.has(x.id)?proseLink(x.id+'.html','阅读本节综合论述'):'')+
  (x.id==='8.1'?proseLink('T41.html','与 7.3 合讲 · 信息不对称与信号传递'):'')+hit('library','筛选本节 '+all.length+' 条资料','btn',{sec:x.id})+propose('补充证据','第 '+x.id+' 节','补充本节资料')+'</div>'+
  StoryDesk.refs('sec',x.id)+
  (sectionFeeds.length?block('相关资讯源',tags(sectionFeeds,s=>hit('news',h(s.name),'tag',{source:s.id,sec:x.id})),hit('news','按刊期查找 '+arrow,'more',{sec:x.id})):'')+
