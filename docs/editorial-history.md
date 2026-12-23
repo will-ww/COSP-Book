@@ -1,5 +1,9 @@
 # 《开源通识读本》编写修订记录
 
+## 2026 年 12 月 23 日　确立全书目录与文字风格基线
+
+[编写宪法第九条](constitution.md#目录与文字风格基线)增列写作总则和十条准则，以卷首、结论与后记为文字样本。[章节工作单](chapter-workbook.md#起稿先确定本章要教会读者什么)加入独立通读三级目录的审读方法。保留十二条宪法和五篇十六章的结构。此次修订只涉及编写规范，现行目录、章节分工与正文均未变动。
+
 ## 2026 年 12 月 22 日　网络思维、榕下书架与全书案例索引
 
 [247 页合订稿](../book/current/workbook.md)登记为 COSP-20261222-247，保留[上一版](https://github.com/will-ww/COSP-Book/blob/5bf8c297365cde74a699aee277d4e44ecb290b1e/book/current/workbook.json)的版号和校验值。同步[导论第 18—21 页](../book/current/front/introduction.md#p18)与[书架第 11—18 种](../book/current/front/bookshelf.md)，核对 Apache、Flink 页码及第 104 页设例。十六章正文未改。
