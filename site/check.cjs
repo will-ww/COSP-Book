@@ -119,8 +119,14 @@ function main() {
   for (const row of newSections)
     assert(row.related.length && row.related.every(s=>numbers.has(s)), '取材索引缺失 '+row.id);
   const lead = fs.readFileSync(local('reading/introduction.html'),'utf8');
-  assert(lead.includes('id="p21"') && lead.includes('开源创新的基本规律') &&
-         lead.includes('cycle.svg') && (lead.match(/<img /g)||[]).length===1);
+  const leaves = [...lead.matchAll(/<section class="leaf" id="p(\d+)">([\s\S]*?)<\/section>/g)];
+  assert.deepEqual(leaves.map(m=>Number(m[1])), [17,18,19,20,21,22], '导论页码');
+  assert(!lead.includes('<img '), '导论六节沿用文字版');
+  assert(leaves[3][2].includes('继承一项开源成果，可以不以原有合作的延续为前提。'));
+  const principle = leaves[4][2];
+  for (const t of ['开源创新的基本规律','参与者原有能力相近的条件下','第一重放大','第二重放大',
+                   '还不足以判明因果','map.html#p24','conclusion.html#p287','afterword2.html#p307'])
+    assert(principle.includes(t), '导论第 21 页缺少 '+t);
   const closing = fs.readFileSync(local('reading/afterword2.html'),'utf8');
   for (const t of ['id="p304"','id="p305"','id="p308"','五种网络各能说明什么','从网络的位置，到作出选择的能力','奥斯特罗姆'])
     assert(closing.includes(t),'后记二缺少 '+t);

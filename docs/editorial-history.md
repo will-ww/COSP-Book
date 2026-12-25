@@ -1,5 +1,11 @@
 # 《开源通识读本》编写修订记录
 
+## 2026 年 12 月 25 日　导论增量精修稿并入合订本
+
+[《认识开源的基本原理与方法》](../book/current/front/introduction.md#p17)第 17—22 页按验收稿更新。[第四节](../book/current/front/introduction.md#p20)阐明继承一项开源成果可以不以原有合作的延续为前提。[第五节](../book/current/front/introduction.md#p21)用文字说明两重放大及各自的检验条件，撤下原图。第 19 页保留资料出处，正文从五种网络展开论述。
+
+[合订本](../book/current/workbook.md)仍为 308 页，426 个书签及其余 302 页保持不变。同步更新在线正文、页间联读与[印本校验值](../book/current/workbook.json)。
+
 ## 2026 年 12 月 25 日　同步 308 页合订本与开源知识库
 
 合订本 `COSP-20261225-308` 成为[本轮工作本](../book/current/workbook.md)。[全书目录](outline.md)按五篇十六章、49 节、148 目定位，纳入篇章导读和逐目取材线索。第 17—22 页保留六页导论，第 21 页为[开源创新的基本规律](../book/current/front/introduction.md#p21)。后记二在原有五节间加入[两页联读表](../book/current/front/afterword2.md#p304)。

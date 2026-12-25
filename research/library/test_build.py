@@ -216,7 +216,13 @@ class CatalogTest(unittest.TestCase):
             self.assertEqual((len(chapters), len(sections)), (16, 49))
             self.assertEqual({key for s in sections for key in s["related"]},
                              {s["id"] for s in self.data["sections"]})
-            self.assertIn("五、开源创新的基本规律", (out / "reading/introduction.html").read_text(encoding="utf-8"))
+            intro = (out / "reading/introduction.html").read_text(encoding="utf-8")
+            self.assertIn("五、开源创新的基本规律", intro)
+            self.assertEqual(intro.count('<section class="leaf"'), 6)
+            self.assertNotIn("cycle.svg", intro)
+            for ref in "①②③④⑤⑥⑦⑧⑨":
+                self.assertEqual(intro.count(ref), 2, ref)
+                self.assertIn("<aside>" + ref, intro)
             self.assertEqual((out / "reading/afterword2.html").read_text(encoding="utf-8").count("<table>"), 2)
             self.assertEqual(self.data, payload)
             self.assertEqual(len(set(ids)), 83)

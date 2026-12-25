@@ -4,7 +4,7 @@
 
 **[在线阅读](https://will-ww.github.io/COSP-Book/reading/)　·　[全书三级目录](../../docs/outline.md)　·　[版本与 426 个书签](workbook.json)　·　[上一版与取材索引](workbook-247.md)**
 
-本版标识 `COSP-20261225-308`。正文按合订本页码定位。两篇推荐序保留导读，PDF 与印前文件按原有方式单独交付。
+本版标识 `COSP-20261225-308`。[导论《认识开源的基本原理与方法》](front/introduction.md#p17)第 17—22 页已按验收稿更新。正文按合订本页码定位。两篇推荐序保留导读，PDF 与印前文件按原有方式单独交付。
 
 [开源创新的基本规律](front/introduction.md#p21)　·　[五种网络各能说明什么](front/afterword2.md#p304)　·　[从网络的位置，到作出选择的能力](front/afterword2.md#p305)
 
@@ -160,4 +160,4 @@
 
 `python tools/baseline.py --check --proof 文件路径`
 
-SHA-256　`96b5bc8706ae1411562afb76d338e477314d8b368f118f5bb1941ef5392b3041`
+SHA-256　`8646dc86a1b5659f1c2695332c38d407a09a00e65e05c7ba98ff5f3d6d7a8cd4`
