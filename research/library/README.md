@@ -1,5 +1,7 @@
 # 开源知识库的公开数据
 
+[开源通识读本 · 308 页版](https://will-ww.github.io/COSP-Book/reading/)按 49 节、148 目编排。[按章阅读](https://will-ww.github.io/COSP-Book/#/chapters)从新版查相关资料。[前版 57 节索引](https://will-ww.github.io/COSP-Book/#/chapters?edition=247)保留原材料与编号。
+
 [全书案例与出处](https://will-ww.github.io/COSP-Book/cases/)　·　[八组跨章联读与 57 节索引](cases/README.md)　·　[下载逐节表](https://will-ww.github.io/COSP-Book/cases/sections.csv)
 
 [开源数据故事库](https://will-ww.github.io/COSP-Book/#/stories)　·　[五个主题及复核办法](stories/README.md)　·　[下载公开故事包](https://will-ww.github.io/COSP-Book/stories/COSP-Data-Stories.zip)
@@ -87,7 +89,7 @@ C60 是第七个统领概念，在第 12.3 节主讲。新增 L501—L504。2030
 | --- | ---: | --- |
 | 文献 | 616 | 397 条研究与论述、161 条原始材料、58 条政策与法规 |
 | 知识项 | 139 | 38 个核心概念、17 个联读词、28 项重点学理、17 个综合应用、2 个章内工具、31 个随文辨析、6 个评价方法 |
-| 章节 | 57 节 | 16 章，合计 1,602 对章节与文献 |
+| 前版取材索引 | 57 节 | 16 章，合计 1,602 对章节与文献 |
 | 配读 | 1,747 对 | 905 对经典与直接配读，另有 476 对补充研究、366 对补充材料 |
 | 政策索引 | 58 项 | 其中含标准、国际建议书等。193 对章节与政策查阅关系，已计入章节与文献的对应关系 |
 
@@ -148,5 +150,5 @@ python3 -B research/library/build.py ./_site
 
 ## 读本释义
 
-[Web 阅读目录](https://will-ww.github.io/COSP-Book/reading/)按十六章收录 [247 页通过稿](../../book/current/workbook.md)的 83 组双页正文和 16 页基本原理与方法。
+[Web 阅读目录](https://will-ww.github.io/COSP-Book/reading/)按十六章收录 [308 页合订本](../../book/current/workbook.md)的 83 组双页正文和 16 页基本原理与方法。
 [分章源文](../../book/chapters/README.md)保留条目编号与随页参阅。旧版路径见[迁移说明](reading/README.md)。公开的是知识正文及引用链接，不附评审 PDF 或评审记录。

@@ -26,9 +26,11 @@
 
 ## 读本联读
 
-[公开阅读目录](https://will-ww.github.io/COSP-Book/reading/)包括[卷首导论](https://will-ww.github.io/COSP-Book/reading/introduction.html)、十六章方法页、83 组双页正文、结论、两篇后记及[榕下书架](https://will-ww.github.io/COSP-Book/reading/shelf.html)。在知识项上检索原件，在正文中对读随页参阅。旧页名仍能找到相应位置。
+[现行阅读目录](https://will-ww.github.io/COSP-Book/reading/)与 [308 页工作本](../book/current/workbook.md)一致。五篇十六章的 49 节、148 目来自各章稿件，可按页回读[开源创新的基本规律](https://will-ww.github.io/COSP-Book/reading/introduction.html#p21)与[后记二联读表](https://will-ww.github.io/COSP-Book/reading/afterword2.html#p304)。卷首、卷末、篇章图的文字版和各章正文均提供页码锚点，推荐序仅提供导读。
 
-[阅读页生成程序](../research/library/reading_pages.py)取材于[各章章稿](../book/chapters/README.md)、[卷首与卷末](../book/current/front/README.md)、[书架编号](../research/library/shelf.json)及[资料总库](../research/library/catalog.json)。目录、节次、页码和书目调整后请同时运行下列构建检查，核对网页与原有链接。
+[当前构建程序](../research/library/primer.py)按 [workbook.json](../book/current/workbook.json) 白名单读取 Markdown。标题、页码、书签、83 组双页与取材索引在构建时核对。页面地址形如 `reading/ch01.html#p36`。修改目录时，核对各节的 `related` 与资料主题。
+
+[前版](https://will-ww.github.io/COSP-Book/reading/index-247.html)保留 57 节资料索引与案例。原条目号和书目由 [reading_pages.py](../research/library/reading_pages.py) 校验。前版与现行版的节号请分开使用。
 
 ## 怎样贡献
 

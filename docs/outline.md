@@ -1,184 +1,350 @@
-# 全书目录与逐节任务
+# 全书三级目录
 
-五篇十六章 · 247 页合订本　｜　57 节 · 38 个核心概念（含 7 个统领概念） · 28 项重点学理（含 9 项统领学理） · 16 页基本原理与方法 · 17 节综合论述
+五篇十六章　·　49 节　·　148 目　·　38 个核心概念　·　28 项重点学理
 
-[逐章工作页](../book/chapters/README.md) · [逐节取材表](../book/current/data/sections.csv) · [概念分工](../book/current/concepts.md) · [学理分工](theory-matrix.md)
+[308 页合订本](../book/current/workbook.md)　·　[在线阅读](https://will-ww.github.io/COSP-Book/reading/)　·　[前版逐节任务](outline-247.md)
 
-## 第一篇　认识开源　·　认识创新现象
+## 卷首
 
-### [第一章　开源为什么成为国家创新的重要议题](../book/chapters/01/README.md)
+[榕下共读](../book/current/front/opening.md#p2)　·　[写给读者](../book/current/front/readers.md#p4)　·　[推荐序导读](../book/current/front/forewords.md#p5)　·　[前言](../book/current/front/preface.md#p9)　·　[目录](../book/current/front/contents.md#p12)　·　[阅读导引](../book/current/front/guide.md#p14)　·　[联读表](../book/current/methods.md#p16)　·　[导论](../book/current/front/introduction.md#p17)　·　[全书知识总图](../book/current/front/map.md#p23)　·　[思想线](../book/current/front/map.md#p24)　·　[开源知识树](../book/current/front/matrix.md#p25)　·　[概念矩阵](../book/current/front/matrix.md#p26)　·　[学理矩阵](../book/current/front/matrix.md#p27)　·　[开源知识体系](../book/current/front/glossary.md#p28)　·　[页码索引](../book/current/front/glossary.md#p32)
 
-从使用经验如何改变下一轮研究，观察一国的知识积累与社会创新能力积累。后来者既要找到前人的办法，也要能组织起新的试验。
+## [第一篇 认识开源](../book/current/front/part1.md#p33)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 1.1 | 开源软件、模型与数据如何成为产业创新基础 | 一项发现怎样经由共同试验和人员学习，成为更多机构持续创新的能力？ |
-| 1.2 | 开源项目如何组织跨机构创新 | 合并一处修改，后来者究竟继承了什么？ |
-| 1.3 | 公共服务中的开源依赖与维护责任 | 公共服务依赖的组件停更，谁来保证明天照常运行？ |
+### [第一章 开源为什么成为国家创新的重要议题](../book/chapters/01/manuscript.md#p34)　·　[基本原理与方法](../book/chapters/01/manuscript.md#p38)
 
-### [第二章　开源是什么，又不是什么](../book/chapters/02/README.md)
+[1.1　从开源成果到产业创新能力](../book/chapters/01/manuscript.md#p35)　35
 
-判断软件是否开源，先查取得的材料和许可赋予的权利。进一步判断谁能用好它，还要考察技术条件和实际能力。
+- [一、开源成果背后的国家创新体系](../book/chapters/01/manuscript.md#p35)
+- [二、知识可以跨越国界，创新能力积累在哪里](../book/chapters/01/manuscript.md#p35)
+- [三、开源成果如何汇集成产业创新力量](../book/chapters/01/manuscript.md#p35)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 2.1 | 从自由软件的四项自由到开源定义 | 作者今天愿意分享，后来取得副本的人能继续改吗？ |
-| 2.2 | 源代码可见、免费使用与开源的区别 | 点过“免费下载”，买到或取得了什么权利？ |
-| 2.3 | 开源许可证如何规定使用、修改与再分发 | 修改后交给客户，哪些条件随副本一起走？ |
-| 2.4 | 内容、数据、硬件与模型的开放边界 | 说明书允许改编，附带的数据能否合并后发布？ |
+[1.2　开源项目如何组织跨机构创新](../book/chapters/01/manuscript.md#p36)　36
 
-### [第三章　全球开源的演进与中国开源的成长](../book/chapters/03/README.md)
+- [一、共同成果如何促成新的合作](../book/chapters/01/manuscript.md#p36)
+- [二、从共同使用到协同生产](../book/chapters/01/manuscript.md#p36)
+- [三、开源成为跨机构创新的新范式](../book/chapters/01/manuscript.md#p36)
 
-软件生产方式、知识流通和组织规则相互影响。中国参与全球开源的过程，也不断提出如何把外部知识转为自身能力的新问题。
+[1.3　开源软件、模型与数据如何成为产业创新的基石](../book/chapters/01/manuscript.md#p37)　37
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 3.1 | 从程序共享到自由软件运动 | 一度习以为常的程序共享，为何需要写进许可？ |
-| 3.2 | 开源社区的兴起与全球协作 | 陌生人可以提交修改，谁把零散工作合成一个版本？ |
-| 3.3 | 开源的产业化与创新模式演进 | 企业向外开放一项技术，创新发生在哪一步？ |
-| 3.4 | 中国开源的成长与创新能力积累 | 组织怎样把外部知识变成自己的改进能力？ |
+- [一、软件吞噬世界，开源吞噬软件](../book/chapters/01/manuscript.md#p37)
+- [二、从开放模型到人与智能体的共同创造](../book/chapters/01/manuscript.md#p37)
+- [三、行业数据怎样转化为公共知识](../book/chapters/01/manuscript.md#p37)
 
-### [第四章　谁在开源生态中发挥作用](../book/chapters/04/README.md)
+### [第二章 开源是什么，又不是什么](../book/chapters/02/manuscript.md#p53)　·　[基本原理与方法](../book/chapters/02/manuscript.md#p58)
 
-使用者知道问题怎样发生，研究者和工程师各有所长。要让这些知识汇合，既要有分工和信任，也要有人组织反馈、指导与交接。
+[2.1　从自由软件到开源定义](../book/chapters/02/manuscript.md#p54)　54
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 4.1 | 贡献者与维护者的分工 | 谁发现了问题，谁提出了解法，谁承担采用后的后果？ |
-| 4.2 | 企业在开源生态中的作用 | 同一家公司为什么既在上游，也在下游？ |
-| 4.3 | 高校与科研机构的知识创新与人才培养 | 怎样看出学生已能独立判断并指导他人？ |
-| 4.4 | 公共机构、基金会与平台的职责 | 托管平台保存记录，谁有权决定项目去向？ |
+- [一、运行、研究、修改和分享的自由](../book/chapters/02/manuscript.md#p54)
+- [二、《开源定义》给后来者的保障](../book/chapters/02/manuscript.md#p54)
+- [三、开源定义在人工智能时代的拓展](../book/chapters/02/manuscript.md#p54)
 
-## 第二篇　理解价值　·　解释价值机制
+[2.2　免费又公开源码，就算开源吗](../book/chapters/02/manuscript.md#p55)　55
 
-### [第五章　开源如何创造和分配价值](../book/chapters/05/README.md)
+- [一、看得见源代码，未必有权修改](../book/chapters/02/manuscript.md#p55)
+- [二、开源软件也可以卖钱](../book/chapters/02/manuscript.md#p55)
+- [三、一件产品中，开源的是哪一部分](../book/chapters/02/manuscript.md#p55)
 
-复用改变同一成果能满足的需要和社会劳动的耗费。辨清商品生产中价值由何种劳动形成，才能继续追问谁获得收益、谁为下一轮劳动补足条件。
+[2.3　开源许可证中的权利与义务](../book/chapters/02/manuscript.md#p56)　56
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 5.1 | 开源成果的公共品属性与使用门槛 | 多一个人复制软件，多一个人请教维护者，差别在哪里？ |
-| 5.2 | 低成本复用、劳动节约与价值形成 | 同样一批产品，一家企业节省了一天工时，说明了什么？ |
-| 5.3 | 开放创新中的劳动分工与资源控制 | 掌握知识的劳动者在什么条件下能够运用知识？ |
-| 5.4 | 收益分配与开源创新的持续投入 | 下游省下的一个工作日，会变成上游的评审时间吗？ |
+- [一、写给陌生人的一份许可](../book/chapters/02/manuscript.md#p56)
+- [二、再分发软件时要履行哪些义务](../book/chapters/02/manuscript.md#p56)
+- [三、谁有权修改，谁决定采纳](../book/chapters/02/manuscript.md#p56)
 
-### [第六章　开源如何形成可持续商业模式](../book/chapters/06/README.md)
+[2.4　内容、数据、硬件与模型的开放边界](../book/chapters/02/manuscript.md#p57)　57
 
-企业用互补能力提供客户愿意付费的产品和服务。只有把收益、技术依赖和维护安排联系起来，商业上的成功才可能为共同成果提供长期支持。
+- [一、论文公开之后，数据能否再用](../book/chapters/02/manuscript.md#p57)
+- [二、图纸公开了，就能照图生产吗](../book/chapters/02/manuscript.md#p57)
+- [三、能下载模型，就能改进它吗](../book/chapters/02/manuscript.md#p57)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 6.1 | 开源产品与服务的收入来源 | 程序能够自由取得，客户为什么还会签服务合同？ |
-| 6.2 | 企业采用开源的成本与收益 | 一次迁移便宜，三年以后哪种方案更省？ |
-| 6.3 | 企业收益如何支持上游维护 | 受益企业很多，为什么仍然凑不齐一名长期评审者？ |
+### [第三章 全球开源的演进与中国开源的成长](../book/chapters/03/manuscript.md#p69)　·　[基本原理与方法](../book/chapters/03/manuscript.md#p74)
 
-### [第七章　开源如何进入重点产业](../book/chapters/07/README.md)
+[3.1　从程序共享到自由软件运动](../book/chapters/03/manuscript.md#p70)　70
 
-共同设计减少重复投入，专业分工扩大创新空间。产业能力最终体现在各方能否把共同成果集成为可验证、可交付、可接续的生产系统。
+- [一、程序员之间的礼物](../book/chapters/03/manuscript.md#p70)
+- [二、斯托曼为何发起 GNU 计划](../book/chapters/03/manuscript.md#p70)
+- [三、自由怎样随程序一起传递](../book/chapters/03/manuscript.md#p70)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 7.1 | 开源软件与开放硬件如何协同 | 处理器遵循同一套指令，为什么有的设计可以改，有的不能？ |
-| 7.2 | 开源成果的工程验证与产业选型 | 上游已经合入修改，下游为什么仍不能承诺交付？ |
-| 7.3 | 开源供应链中的依赖、风险与责任 | 清单列出了有问题的组件，谁来证明它已经换掉？ |
+[3.2　开源社区的兴起与全球协作](../book/chapters/03/manuscript.md#p71)　71
 
-### [第八章　如何正确衡量开源价值](../book/chapters/08/README.md)
+- [一、从同行间的默契到社区规则](../book/chapters/03/manuscript.md#p71)
+- [二、分歧中的开源文化](../book/chapters/03/manuscript.md#p71)
+- [三、没有共同的雇主，何以共同生产](../book/chapters/03/manuscript.md#p71)
 
-开源评价既是认识开源世界的方法，也是影响开源世界运行的制度力量。把衡量对象、判断依据和使用后果放在一起，识别评价对下一轮劳动的影响。
+[3.3　开源如何改变企业创新](../book/chapters/03/manuscript.md#p72)　72
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 8.1 | 如何用数据衡量开源贡献与项目影响力 | 怎样辨明活动记录背后的贡献与能力变化？ |
-| 8.2 | 开源经济价值的估算与边界 | 如果没有这份软件，使用者真会花钱重写吗？ |
-| 8.3 | 开源发展指数的建设与使用 | 总分相同的两个地区，适合采取同一种政策吗？ |
-| 8.4 | 开源评价如何影响贡献与资源分配 | 一旦贡献数量计入考核，哪些工作可能先被放下？ |
+- [一、企业为何既引进知识又向外开放](../book/chapters/03/manuscript.md#p72)
+- [二、开放式创新与开源创新有何不同](../book/chapters/03/manuscript.md#p72)
+- [三、旧知识的新组合](../book/chapters/03/manuscript.md#p72)
 
-## 第三篇　读懂治理　·　揭示制度原理
+[3.4　中国如何在开源合作中积累创新能力](../book/chapters/03/manuscript.md#p73)　73
 
-### [第九章　开源社区如何组织共同决策](../book/chapters/09/README.md)
+- [一、吸收技术的本领从何而来](../book/chapters/03/manuscript.md#p73)
+- [二、从解题到出题](../book/chapters/03/manuscript.md#p73)
+- [三、如何建设开源创新能力](../book/chapters/03/manuscript.md#p73)
 
-Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责人撤回了候选版本。任何人都可能改变一次决定。谁有权正式批准发布，还要看项目如何授权。
+### [第四章 谁在创造和维护开源世界](../book/chapters/04/manuscript.md#p91)　·　[基本原理与方法](../book/chapters/04/manuscript.md#p96)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 9.1 | 开源社区的决策权从何而来 | 能复制一份项目，为什么不能批准原项目发布？ |
-| 9.2 | 开源社区怎样议事和表决 | 技术争议应公开到哪里，行为投诉要保护什么？ |
-| 9.3 | 开源社区共同治理的典型模式与实践 | 一次有分歧的决定，怎样揭示社区真正的治理模式？ |
+[4.1　使用者、贡献者与项目维护者](../book/chapters/04/manuscript.md#p92)　92
 
-### [第十章　开源的法律基础与知识产权](../book/chapters/10/README.md)
+- [一、用户也会发明](../book/chapters/04/manuscript.md#p92)
+- [二、没写一行代码，也能成为贡献者吗](../book/chapters/04/manuscript.md#p92)
+- [三、开源产业链的竞争力从何而来](../book/chapters/04/manuscript.md#p92)
+- [四、智能体能否成为新的贡献主体](../book/chapters/04/manuscript.md#p92)
 
-权利人可以借助公开许可组织知识共享。读者需要沿着保护对象、授权来源、实际行为与责任认定理解制度怎样运行。
+[4.2　开源产业链上的分工与协作](../book/chapters/04/manuscript.md#p93)　93
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 10.1 | 著作权、专利与商标的保护范围 | 获得代码许可后，能把原项目的标识印在产品上吗？ |
-| 10.2 | 许可兼容与企业合规责任 | 两个组件单独都能分发，组合以后还能同时履约吗？ |
-| 10.3 | 开源许可的履行与争议解决 | 一方未尽许可义务，另一方就能随意复制其新增代码吗？ |
-| 10.4 | 软件、数据与模型的授权差异 | 模型包中缺了哪一项授权，最可能改变再发布决定？ |
+- [一、产品走向下游，经验回到上游](../book/chapters/04/manuscript.md#p93)
+- [二、协作能做成哪些分头做不成的事](../book/chapters/04/manuscript.md#p93)
 
-### [第十一章　为什么需要开源基金会](../book/chapters/11/README.md)
+[4.3　高校与科研机构如何在开源中育人](../book/chapters/04/manuscript.md#p94)　94
 
-当共同资产、品牌与长期投入可能受单一主体变化影响时，基金会能够提供相对稳定的治理和服务。效果取决于实际授权、资产安排和退出机制。
+- [一、当智能体先交了卷](../book/chapters/04/manuscript.md#p94)
+- [二、从“模拟考题”到“开源真战场”](../book/chapters/04/manuscript.md#p94)
+- [三、贡献导向的开源人才评价](../book/chapters/04/manuscript.md#p94)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 11.1 | 中立治理如何建立多方信任 | 发起企业改变方向后，哪些共同承诺仍然可信？ |
-| 11.2 | 开源基金会的治理模式与适用条件 | 选择基金会时，怎样判断一种治理模式是否合适？ |
-| 11.3 | 项目准入、孵化、毕业与归档 | 项目毕业了，为什么还要提前设计归档与接手？ |
+[4.4　公共机构、基金会与平台各司何职](../book/chapters/04/manuscript.md#p95)　95
 
-## 第四篇　中国实践与国际合作　·　观察实践运行
+- [一、协作平台连接了谁](../book/chapters/04/manuscript.md#p95)
+- [二、哪些事务值得由基金会统筹](../book/chapters/04/manuscript.md#p95)
+- [三、公共机构怎样听见沉默的大多数](../book/chapters/04/manuscript.md#p95)
 
-### [第十二章　中国开源发展的政策与全球路径](../book/chapters/12/README.md)
+## [第二篇 理解价值](../book/current/front/part2.md#p111)
 
-中国参与全球开源，本身就是中国开源实践。技术学习、人才培养、产业发展和全球贡献相互促进，政策的作用在于改善这种协作得以持续的条件。
+### [第五章 开源如何创造和分配价值](../book/chapters/05/manuscript.md#p112)　·　[基本原理与方法](../book/chapters/05/manuscript.md#p117)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 12.1 | 中国开源政策的演进与体系建设 | 从建设开源社区到完善运行机制，政策要解决的困难有什么变化？ |
-| 12.2 | 企业、高校与社区如何协同创新 | 怎样把一次共同实践变成下一批人可用的学习机会？ |
-| 12.3 | 面向全球的中国开源贡献 | 共同项目结束后，各方留下了什么独立行动和继续合作的能力？ |
+[5.1　开源成果的公共品属性与价值](../book/chapters/05/manuscript.md#p113)　113
 
-### [第十三章　开放原子国际开源基金会的制度探索与实践](../book/chapters/13/README.md)
+- [一、软件可以复制，专家的时间却有限](../book/chapters/05/manuscript.md#p113)
+- [二、一项改进怎样惠及合作之外的人](../book/chapters/05/manuscript.md#p113)
+- [三、开源作为数字公共品](../book/chapters/05/manuscript.md#p113)
 
-开放原子国际开源基金会的实践，提供了综合考察权利、决策、投入和责任的机会。开源运营一面组织日常工作，一面使经验证的做法能够成为可修订、可接续的规则。
+[5.2　劳动节约与商品价值的形成](../book/chapters/05/manuscript.md#p114)　114
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 13.1 | 产业协作需求与基金会的制度创新 | 产业伙伴为什么愿意把一部分共同事务交给基金会？ |
-| 13.2 | 基金会与项目社区的决策分工 | 基金会评定项目毕业，谁来决定下一项技术修改？ |
-| 13.3 | 项目孵化、资产托管与开源运营 | 开源运营怎样让一次服务成为可接续的工作能力？ |
+- [一、开发一套软件与复制一份软件](../book/chapters/05/manuscript.md#p114)
+- [二、从个别劳动时间到社会必要劳动时间](../book/chapters/05/manuscript.md#p114)
+- [三、新办法普及后，单位商品价值量怎样变化](../book/chapters/05/manuscript.md#p114)
 
-### [第十四章　企业开源战略与产业生态](../book/chapters/14/README.md)
+[5.3　谁掌握开源创新的生产条件](../book/chapters/05/manuscript.md#p115)　115
 
-企业可以通过共建基础技术扩大差异化创新的空间。战略能否持续，取决于劳动时间、资源与责任能否进入企业的日常决策。
+- [一、今天的劳动成果，明天的生产资料](../book/chapters/05/manuscript.md#p115)
+- [二、发展新质生产力需要怎样的协作关系](../book/chapters/05/manuscript.md#p115)
+- [三、智能作为新的生产资料](../book/chapters/05/manuscript.md#p115)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 14.1 | 企业参与开源的战略选择 | 企业什么时候值得发起项目，什么时候应先把改进送回上游？ |
-| 14.2 | 开源战略与企业组织能力 | 企业如何把少数人的经验变成稳定的开源治理能力？ |
-| 14.3 | 竞争企业如何共同构建产业生态 | 竞争对手可以共同开发到哪一层？ |
-| 14.4 | 开源与技术标准的相互促进 | 新增一种兼容实现，原有使用者为什么可能受益？ |
+[5.4　收益分配与开源创新的持续投入](../book/chapters/05/manuscript.md#p116)　116
 
-## 第五篇　开放创新与公共行动　·　推动制度创新
+- [一、企业的收益与共同劳动的报酬](../book/chapters/05/manuscript.md#p116)
+- [二、从今天的节约到明天的生产条件](../book/chapters/05/manuscript.md#p116)
+- [三、智能体应该得到收益吗？](../book/chapters/05/manuscript.md#p116)
 
-### [第十五章　人工智能时代的开放创新](../book/chapters/15/README.md)
+### [第六章 开源如何形成可持续商业模式](../book/chapters/06/manuscript.md#p134)　·　[基本原理与方法](../book/chapters/06/manuscript.md#p138)
 
-把开放材料、可行使的权利和实际能力分开。在共智协作中，继续追问谁提出问题、谁验证结果、谁承担责任，以及谁学会了独立判断。
+[6.1　开源软件可以分享，客户为何付费](../book/chapters/06/manuscript.md#p135)　135
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 15.1 | 开放权重与开源人工智能的区别 | 能把模型放在本地运行，能否独立改变它的训练过程？ |
-| 15.2 | 大模型开源开放分级体系 | 一个开放等级，究竟替使用者回答了哪些问题？ |
-| 15.3 | 模型开放、产业应用与创新资源配置 | 生成一个方案更快，完成一次可靠交付也更快吗？ |
-| 15.4 | 数字公共品与人工智能普惠 | 开放的模型和数字公共品怎样扩展人们的真实选择？ |
+- [一、红帽的订阅生意](../book/chapters/06/manuscript.md#p135)
+- [二、谁在用，谁付费，谁承担成本](../book/chapters/06/manuscript.md#p135)
+- [三、企业开源盈利的五个环节](../book/chapters/06/manuscript.md#p135)
 
-### [第十六章　开源的制度建设与共同行动](../book/chapters/16/README.md)
+[6.2　企业采用开源的成本与收益](../book/chapters/06/manuscript.md#p136)　136
 
-有效市场与有为政府如何配合，要在具体的公共服务上回答。用知识积累与社会创新能力积累检验公共支持，同时说明异议、纠偏和退出条件。
+- [一、自己做，还是请别人做](../book/chapters/06/manuscript.md#p136)
+- [二、受益企业如何分担上游维护成本](../book/chapters/06/manuscript.md#p136)
+- [三、模型开源背后的词元经济学](../book/chapters/06/manuscript.md#p136)
 
-| 节 | 节题 | 本节要解释什么 |
-| --- | --- | --- |
-| 16.1 | 国家战略与开源制度供给 | 哪些共同需要值得动用公共资源？ |
-| 16.2 | 公共资金支持的成果如何开放与维护 | 公共支持结束后，哪些条件足以让维护延续？ |
-| 16.3 | 公共投入的成效评价与问责 | 公共投入为谁增加了可持续的创新能力，又该如何核实？ |
-| 16.4 | 从组织决策到开源共同行动 | 怎样把公共目标变成多方可执行、可检验的共同工作？ |
+[6.3　开放大模型，企业靠什么盈利](../book/chapters/06/manuscript.md#p137)　137
+
+- [一、模型可以下载，调用为什么收费](../book/chapters/06/manuscript.md#p137)
+- [二、从通用模型到行业服务](../book/chapters/06/manuscript.md#p137)
+- [三、用得越多，赚得越多吗](../book/chapters/06/manuscript.md#p137)
+
+### [第七章 开源如何进入重点产业](../book/chapters/07/manuscript.md#p149)　·　[基本原理与方法](../book/chapters/07/manuscript.md#p153)
+
+[7.1　开源硬件如何走进芯片产业](../book/chapters/07/manuscript.md#p150)　150
+
+- [一、从 RISC-V 规范到香山处理器](../book/chapters/07/manuscript.md#p150)
+- [二、图纸公开之后，离造出芯片还有多远](../book/chapters/07/manuscript.md#p150)
+- [三、智能体如何助力软硬件协同](../book/chapters/07/manuscript.md#p150)
+
+[7.2　企业如何验证和选用开源成果](../book/chapters/07/manuscript.md#p151)　151
+
+- [一、选择一项技术，也选择了一批伙伴](../book/chapters/07/manuscript.md#p151)
+- [二、选开源软件，先看谁在长期维护](../book/chapters/07/manuscript.md#p151)
+- [三、选开放模型，大家究竟关注什么](../book/chapters/07/manuscript.md#p151)
+
+[7.3　从软件供应链到模型供应链](../book/chapters/07/manuscript.md#p152)　152
+
+- [一、不同行业背后的同一款开源成果](../book/chapters/07/manuscript.md#p152)
+- [二、软件供应链上，一个漏洞的影响究竟有多大](../book/chapters/07/manuscript.md#p152)
+- [三、模型供应链上，训练材料从哪里来](../book/chapters/07/manuscript.md#p152)
+
+### [第八章 如何正确衡量开源价值](../book/chapters/08/manuscript.md#p166)　·　[基本原理与方法](../book/chapters/08/manuscript.md#p171)
+
+[8.1　如何衡量开源贡献与项目影响力](../book/chapters/08/manuscript.md#p167)　167
+
+- [一、社区背后的开发者行为科学](../book/chapters/08/manuscript.md#p167)
+- [二、活跃度、贡献度与项目影响力的区别](../book/chapters/08/manuscript.md#p167)
+- [三、人工智能时代，为什么更需要 OpenRank](../book/chapters/08/manuscript.md#p167)
+
+[8.2　开源经济价值能算清吗](../book/chapters/08/manuscript.md#p168)　168
+
+- [一、没有这套软件，从头再写的代价有多大](../book/chapters/08/manuscript.md#p168)
+- [二、如何测算供给侧的开源经济价值](../book/chapters/08/manuscript.md#p168)
+- [三、如何测算消费侧的开源经济价值](../book/chapters/08/manuscript.md#p168)
+
+[8.3　从开源发展目标到开源发展指数](../book/chapters/08/manuscript.md#p169)　169
+
+- [一、从 SDG 到 OSDG](../book/chapters/08/manuscript.md#p169)
+- [二、哪些指标入选，各占多大分量](../book/chapters/08/manuscript.md#p169)
+- [三、OSDI 如何促进全球开源发展](../book/chapters/08/manuscript.md#p169)
+
+[8.4　开源评价如何影响贡献与资源分配](../book/chapters/08/manuscript.md#p170)　170
+
+- [一、开发者的劳动怎样获得回报](../book/chapters/08/manuscript.md#p170)
+- [二、开源激励如何影响开发者的行为](../book/chapters/08/manuscript.md#p170)
+- [三、开发者经济与词元经济如何形成闭环](../book/chapters/08/manuscript.md#p170)
+
+## [第三篇 读懂治理](../book/current/front/part3.md#p180)
+
+### [第九章 谁有权决定开源项目的方向](../book/chapters/09/manuscript.md#p181)　·　[基本原理与方法](../book/chapters/09/manuscript.md#p185)
+
+[9.1　开源社区的决策权从何而来](../book/chapters/09/manuscript.md#p182)　182
+
+- [一、谁发起，谁出力，谁说了算](../book/chapters/09/manuscript.md#p182)
+- [二、决定权从何而来，又受什么约束](../book/chapters/09/manuscript.md#p182)
+- [三、智能体能够参与社区决策吗](../book/chapters/09/manuscript.md#p182)
+
+[9.2　带上你的智能体来参与议事吧](../book/chapters/09/manuscript.md#p183)　183
+
+- [一、公开议事与平等参与](../book/chapters/09/manuscript.md#p183)
+- [二、如何形成共识，何时付诸表决](../book/chapters/09/manuscript.md#p183)
+- [三、智能体能投票吗](../book/chapters/09/manuscript.md#p183)
+
+[9.3　开源社区共同治理的典型模式与实践](../book/chapters/09/manuscript.md#p184)　184
+
+- [一、谁定方向，谁管经费，谁来监督](../book/chapters/09/manuscript.md#p184)
+- [二、开源欧拉的专业分工与分层授权](../book/chapters/09/manuscript.md#p184)
+- [三、Apache 的项目自治与共识决策](../book/chapters/09/manuscript.md#p184)
+
+### [第十章 开源合作中的知识产权与法律责任](../book/chapters/10/manuscript.md#p194)　·　[基本原理与方法](../book/chapters/10/manuscript.md#p197)
+
+[10.1　著作权、专利权与商标权各保护什么](../book/chapters/10/manuscript.md#p195)　195
+
+- [一、著作权保护程序的表达](../book/chapters/10/manuscript.md#p195)
+- [二、技术方案与专利授权](../book/chapters/10/manuscript.md#p195)
+- [三、能改程序，就能沿用商标吗](../book/chapters/10/manuscript.md#p195)
+
+[10.2　开源许可与合规责任](../book/chapters/10/manuscript.md#p196)　196
+
+- [一、许可兼容为什么有方向之分](../book/chapters/10/manuscript.md#p196)
+- [二、开源许可的履行与争议解决](../book/chapters/10/manuscript.md#p196)
+- [三、软件、数据与模型的授权差异](../book/chapters/10/manuscript.md#p196)
+
+### [第十一章 为什么需要开源基金会](../book/chapters/11/manuscript.md#p206)　·　[基本原理与方法](../book/chapters/11/manuscript.md#p209)
+
+[11.1　中立治理如何赢得多方信任](../book/chapters/11/manuscript.md#p207)　207
+
+- [一、谁来保管大家共同使用的资产](../book/chapters/11/manuscript.md#p207)
+- [二、谁能改变共同的规则](../book/chapters/11/manuscript.md#p207)
+- [三、企业为什么愿意向开源基金会捐赠](../book/chapters/11/manuscript.md#p207)
+
+[11.2　全球开源基金会与项目自治](../book/chapters/11/manuscript.md#p208)　208
+
+- [一、项目自治需要哪些共同服务](../book/chapters/11/manuscript.md#p208)
+- [二、项目准入、孵化、毕业与归档](../book/chapters/11/manuscript.md#p208)
+- [三、全球开源基金会的发展格局](../book/chapters/11/manuscript.md#p208)
+
+## [第四篇 中国实践与国际合作](../book/current/front/part4.md#p218)
+
+### [第十二章 中国开源的制度建设与全球路径](../book/chapters/12/manuscript.md#p219)　·　[基本原理与方法](../book/chapters/12/manuscript.md#p222)
+
+[12.1　中国开源体系的形成](../book/chapters/12/manuscript.md#p220)　220
+
+- [一、从“十四五”到“十五五”的开源议题](../book/chapters/12/manuscript.md#p220)
+- [二、企业、高校与社区如何相互学习](../book/chapters/12/manuscript.md#p220)
+- [三、打造全球领先的人工智能开源社区](../book/chapters/12/manuscript.md#p220)
+
+[12.2　中国开源的全球贡献](../book/chapters/12/manuscript.md#p221)　221
+
+- [一、从贡献代码到共同维护](../book/chapters/12/manuscript.md#p221)
+- [二、谁来制定跨国协作的规则](../book/chapters/12/manuscript.md#p221)
+- [三、中国提出的问题怎样成为世界同行的课题](../book/chapters/12/manuscript.md#p221)
+
+### [第十三章 开放原子国际开源基金会的制度探索](../book/chapters/13/manuscript.md#p231)　·　[基本原理与方法](../book/chapters/13/manuscript.md#p234)
+
+[13.1　开放原子如何组织产业协作](../book/chapters/13/manuscript.md#p232)　232
+
+- [一、从企业间的约定到多方共同托付](../book/chapters/13/manuscript.md#p232)
+- [二、基金会与项目社区的协作分工](../book/chapters/13/manuscript.md#p232)
+- [三、项目孵化、资产托管与开源运营](../book/chapters/13/manuscript.md#p232)
+
+[13.2　开放原子开源项目全景图](../book/chapters/13/manuscript.md#p233)　233
+
+- [一、开源鸿蒙和开源欧拉的“毕业”](../book/chapters/13/manuscript.md#p233)
+- [二、开源鸿蒙的生态建设与发展](../book/chapters/13/manuscript.md#p233)
+- [三、世界同行能从中国实践中学到什么](../book/chapters/13/manuscript.md#p233)
+
+### [第十四章 企业如何形成开源战略与组织能力](../book/chapters/14/manuscript.md#p241)　·　[基本原理与方法](../book/chapters/14/manuscript.md#p245)
+
+[14.1　企业参与开源的四种方式](../book/chapters/14/manuscript.md#p242)　242
+
+- [一、使用开源，哪些本领要留在自己手里](../book/chapters/14/manuscript.md#p242)
+- [二、贡献上游，让改进随项目延续](../book/chapters/14/manuscript.md#p242)
+- [三、发起项目，邀请同行共同开发](../book/chapters/14/manuscript.md#p242)
+- [四、参与生态组织，共同制定规则](../book/chapters/14/manuscript.md#p242)
+
+[14.2　企业开源战略的形成](../book/chapters/14/manuscript.md#p243)　243
+
+- [一、个人的开源经验如何转化为组织能力](../book/chapters/14/manuscript.md#p243)
+- [二、竞争对手为何共建产业生态](../book/chapters/14/manuscript.md#p243)
+- [三、为什么需要企业开源管理办公室（OSPO）](../book/chapters/14/manuscript.md#p243)
+
+[14.3　开源与技术标准的相互促进](../book/chapters/14/manuscript.md#p244)　244
+
+- [一、开源与技术标准共同支撑开放生态](../book/chapters/14/manuscript.md#p244)
+- [二、工信部电子标准院开源治理系列标准解读](../book/chapters/14/manuscript.md#p244)
+- [三、人工智能时代需要怎样的技术标准](../book/chapters/14/manuscript.md#p244)
+
+## [第五篇 开放创新与公共行动](../book/current/front/part5.md#p256)
+
+### [第十五章 人工智能时代的开放创新](../book/chapters/15/manuscript.md#p257)　·　[基本原理与方法](../book/chapters/15/manuscript.md#p262)
+
+[15.1　开放权重与开源人工智能的区别](../book/chapters/15/manuscript.md#p258)　258
+
+- [一、当我们在说模型开源的时候，我们究竟在期待什么](../book/chapters/15/manuscript.md#p258)
+- [二、从运行一个模型到研究和改进它](../book/chapters/15/manuscript.md#p258)
+- [三、开源人工智能系统的定义与特点](../book/chapters/15/manuscript.md#p258)
+
+[15.2　大模型开源开放分级与评估](../book/chapters/15/manuscript.md#p259)　259
+
+- [一、模型开源开放的分级标准是什么](../book/chapters/15/manuscript.md#p259)
+- [二、如何使用大模型开源开放分级评估规范](../book/chapters/15/manuscript.md#p259)
+- [三、通过分级看中美两国在人工智能开源战略上的差异](../book/chapters/15/manuscript.md#p259)
+
+[15.3　人与智能体的共智协作](../book/chapters/15/manuscript.md#p260)　260
+
+- [一、一个人能带多大的研究团队](../book/chapters/15/manuscript.md#p260)
+- [二、开源如何成为智能体的基础设施](../book/chapters/15/manuscript.md#p260)
+- [三、开源彻底改变共智协作的边界与模式](../book/chapters/15/manuscript.md#p260)
+
+[15.4　从数字公共品到人工智能普惠](../book/chapters/15/manuscript.md#p261)　261
+
+- [一、数字公共品的开放条件与公共用途](../book/chapters/15/manuscript.md#p261)
+- [二、如何通过开源实现人工智能普惠](../book/chapters/15/manuscript.md#p261)
+- [三、我们需要怎样的人工智能普惠工程](../book/chapters/15/manuscript.md#p261)
+
+### [第十六章 从国家创新战略到开源共同行动](../book/chapters/16/manuscript.md#p273)　·　[基本原理与方法](../book/chapters/16/manuscript.md#p276)
+
+[16.1　国家如何支持开源创新](../book/chapters/16/manuscript.md#p274)　274
+
+- [一、国家战略与开源制度供给](../book/chapters/16/manuscript.md#p274)
+- [二、开源发展中的有效市场与有为政府](../book/chapters/16/manuscript.md#p274)
+- [三、公共资助如何兼顾成果开放与长期维护](../book/chapters/16/manuscript.md#p274)
+
+[16.2　中国开源创新社会工程](../book/chapters/16/manuscript.md#p275)　275
+
+- [一、开源作为数字经济时代的新商业文明](../book/chapters/16/manuscript.md#p275)
+- [二、构建中国特色的开源理论与知识体系](../book/chapters/16/manuscript.md#p275)
+- [三、共同行动为下一代留下创新遗产](../book/chapters/16/manuscript.md#p275)
+
+## 卷末
+
+[结论](../book/current/front/conclusion.md#p285)　·　[问题索引](../book/current/front/questions.md#p290)　·　[榕下书架](../book/current/front/bookshelf.md#p293)　·　[后记一](../book/current/front/afterword.md#p297)　·　[后记二](../book/current/front/afterword2.md#p302)　·　[五种网络](../book/current/front/afterword2.md#p304)　·　[相关学理](../book/current/front/afterword2.md#p305)

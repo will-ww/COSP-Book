@@ -1,48 +1,248 @@
-# 第一章　开源为什么成为国家创新的重要议题
+# 第一章 开源为什么成为国家创新的重要议题
 
-[十六章联读](../../current/methods.md) · [本章工作页](README.md)
+<a id="p34"></a>
 
-<a id="p31"></a>
+## 34　第一章 开源为什么成为国家创新的重要议题
 
-**一项创新怎样成为下一轮创新的起点？**
+> 衡量一国的创新能力，还要看一项成果能让多少后来者继续创造。
 
-从使用经验如何改变下一轮研究，观察一国的知识积累与社会创新能力积累。后来者既要找到前人的办法，也要能组织起新的试验。
+- 基本判断　[知识要点](../../current/front/questions.md#p290)　[学理阐释](../../current/front/questions.md#p292)　跨章联读
 
-**[1.1　开源软件、模型与数据如何成为产业创新基础](#s1-1)**
+### [1.1 从开源成果到产业创新能力](#p35)
 
-研究成果怎样进入生产，使用中的问题又怎样改变研究方向？把技术材料、判断方法和学习条件放在一起看，才能分清知识积累与社会创新能力积累。能力建设从改善这些条件入手，使更多人能从前人的工作出发继续创造。
+- [研读](#p39)（第39页）　社会广度　谁能提出新问题？
 
-取材　分列程序、检验方法、跨机构复验记录与后来者独立提出的问题。
+中国企业向世界同行学习，也能把生产中的难题变成各国共同研究的课题。
 
-**[1.2　开源项目如何组织跨机构创新](#s1-2)**
+#### [一、开源成果背后的国家创新体系](#p35)
 
-先找出各方共同改动的那份成果。有人指出一种例外情形，有人复现，有人写出修正办法，还有人负责评审和取舍。共同版本若同时留下改动理由和验证方法，下一次改进就能从这次工作结束的地方起步。
+[国家创新体系](#p39)（第39页）中的[交互学习](#p41)（第41页）既改变生产，也改变研究方向。
 
-取材　追踪同一问题的报告、跨机构复现、取舍和发布，保留未获采用的意见。
+#### [二、知识可以跨越国界，创新能力积累在哪里](#p35)
 
-**[1.3　公共服务中的开源依赖与维护责任](#s1-3)**
+企业的[吸收能力](../03/manuscript.md#p89)（第89页）影响它能否用外部知识解决新问题。
 
-从一项公共服务追溯到所依赖的项目，分清社区维护、供应商交付和服务机构保障的责任。一项服务可以依靠许多人的自愿贡献，公共机构仍须明确服务中断时谁负责接续。
+#### [三、开源成果如何汇集成产业创新力量](#p35)
 
-取材　从服务合同追到具体依赖版本，调取停更通知和接手安排。
+[分工与协作](../04/manuscript.md#p105)（第105页）能把企业各自的专长汇集成产业创新能力。
 
-**章末回看**　许多机构都在使用同一项成果，却没有一家能在原团队退出后继续修复。一个国家在这个过程中积累了哪种能力，又缺少哪种能力？
+### [1.2 开源项目如何组织跨机构创新](#p36)
 
-<a id="p32"></a>
+- [研读](#p43)（第43页）　组织多样性　谁能另辟新路？
 
-## 共同的起点与不同的创造
+维护者为共同版本把关。未获采纳的方案，提出者仍可依许可另行检验。
 
-**基本原理与方法　｜　合订稿第 32 页**
+#### [一、共同成果如何促成新的合作](#p36)
+
+有了[共同成果](#p43)（第43页），人们可以先作改进，再寻找合作者。
+
+#### [二、从共同使用到协同生产](#p36)
+
+[开源项目](#p45)（第45页）把分散的开发、检验和维护组织成[协同生产](#p47)（第47页）。
+
+#### [三、开源成为跨机构创新的新范式](#p36)
+
+[累积性创新](#p49)（第49页）让后来者能从同一起点探索不同方向。
+
+### [1.3 开源软件、模型与数据如何成为产业创新的基石](#p37)
+
+- [研读](#p51)（第51页）　人的主体性　谁作判断，谁负责？
+
+产业越依赖开源，越要有人接手维护、检验成果，并对自己的判断负责。
+
+#### [一、软件吞噬世界，开源吞噬软件](#p37)
+
+节约的劳动能否支持[持续维护](#p51)（第51页）和育人，关系到[社会再生产](../05/manuscript.md#p132)（第132页）。
+
+#### [二、从开放模型到人与智能体的共同创造](#p37)
+
+在[共智协作](../15/manuscript.md#p267)（第267页）中，智能体发现的线索经人复核才能成为新知。
+
+#### [三、行业数据怎样转化为公共知识](#p37)
+
+复用[开放数据](../02/manuscript.md#p67)（第67页），还须了解样本来源与指标的测定方法。
+
+### 创新的起点
+
+知识的积累　设计、方法和判断依据得以留存
+
+社会创新能力的积累　更多人能提出问题、组织合作、验证设想
+
+- 知识的积累 → 社会创新能力的积累　在实践中学会创造
+
+- 社会创新能力的积累 → 知识的积累　把新发现留给后来者
+
+> “后来者即使不同意前人的选择，也不必放弃前人的成果。”
+
+- [《结论》 第 289 页](../../current/front/conclusion.md#p289)
+
+<a id="p35"></a>
+
+<a id="s1-1"></a>
+
+## 35　1.1 从开源成果到产业创新能力
+
+衡量一国的创新能力，要看这个国家能否组织力量取得重大成果，也要看任务完成以后，有多少人能够从这些成果出发，自主选择方向，发起新的合作。开源如何将人类知识的积累，转化为社会创新能力的积累？这是贯穿全书的问题。
+
+- [研读](#p39)（第39页）
+
+科研成果从实验室走向生产现场，生产中的新发现又怎样回到实验室，改变研究的方向？从支持开源社区等创新联合体，到推进开源体系建设、完善开源运行机制，我国的开源政策要为这样的双向学习创造条件。
+
+### 一、开源成果背后的国家创新体系
+
+- 联读　[国家创新体系](#p39)（第39页）　[交互学习](#p41)（第41页）
+
+**基本判断**　生产一线的发现能够改变科研选题，是国家创新体系有效运转的重要标志。
+
+**知识要点**　把企业、高校、科研机构和政府放在同一项成果的来路和去向中，辨明各自掌握的知识与资源。
+
+**学理阐释**　科研改变生产，生产中的例外又促使研究者修正原有假设。两次改变连起来，才看得清各方怎样相互学习。
+
+**取材线索**　对读原课题任务书、企业试用报告与后续立项依据，找出由现场发现引起的一次选题变化。
+
+### 二、知识可以跨越国界，创新能力积累在哪里
+
+- 联读　[开源创新](../03/manuscript.md#p83)（第83页）　[吸收能力](../03/manuscript.md#p89)（第89页）
+
+**基本判断**　知识可以随成果越过国界，辨别和运用知识的本领要在当地长成。
+
+**知识要点**　把引进、适配、自主改进和提出新问题分开，辨认每一步由哪支队伍作出判断。
+
+**学理阐释**　已有的研究积累使企业看得出外来成果的用处，也看得出哪些假设经不起本地生产条件的检验。
+
+**取材线索**　沿 Flink 与 Blink 的演进查企业改进提案和同行评议，追问中国团队在引进前已有何种积累。
+
+### 三、开源成果如何汇集成产业创新力量
+
+- 联读　[协同生产](#p47)（第47页）　[分工与协作](../04/manuscript.md#p105)（第105页）
+
+**基本判断**　越来越多的企业能发起联合试验，产业就有了更多创新的组织者。
+
+**知识要点**　区分各家原有的专长、个人在合作中学到的本领，以及多方配合才具备的联合验证能力。
+
+**学理阐释**　设计、制造和试验相互衔接，使分散的专长可以共同发挥。有人接续这套分工，一次合作才可能留下长期能力。
+
+**取材线索**　对照“一生一芯”相邻两期的任务分工、试制安排和助教名册，核实个人与合作各方分别增长了什么能力。
+
+> 决策思考　公共科研项目验收后，哪些原来只使用成果的机构已能独立提出并验证新方案？
+
+- 联读　[12.2 中国开源的全球贡献](../12/manuscript.md#p221)（第221页）　[前言](../../current/front/preface.md#p9)（第9页）
+
+<a id="p36"></a>
+
+<a id="s1-2"></a>
+
+## 36　1.2 开源项目如何组织跨机构创新
+
+- [研读](#p43)（第43页）
+
+一项共同成果怎样成为各方愿意长期维护的共同事业？维护者要为共同版本的质量负责，使用者也有理由试验不同的办法。谁有权改进，谁决定采纳，涉及创新选择权的分配。技术成果的继承，可以不以原有合作关系的延续为前提。
+
+### 一、共同成果如何促成新的合作
+
+- 联读　[共同成果](#p43)（第43页）　[开放式创新](../03/manuscript.md#p85)（第85页）
+
+**基本判断**　开源让合作有了另一种起点。参与者可以先拿出改进，再寻找伙伴。
+
+**知识要点**　辨明共同使用、共同创作和权利共有。后来者得以接手，先要知道可取得什么、可怎样改进。
+
+**学理阐释**　改进办法连同验证依据走出原机构，陌生同行就有机会识别彼此的需要和专长，重组合作关系。
+
+**取材线索**　对读使用者的报告与开发者的试验，查明 Dart Code 的一个疑问怎样促成 Flutter 的修改，又给后来者留下了怎样的检验办法。
+
+### 二、从共同使用到协同生产
+
+- 联读　[开源项目](#p45)（第45页）　[协同生产](#p47)（第47页）　[基于公地的同行生产](../03/manuscript.md#p81)（第81页）
+
+**基本判断**　使用同一项成果的人很多，彼此的工作能否接上，决定了共同生产的范围。
+
+**知识要点**　沿一项修改辨认问题提出者、复核者、开发者和维护者，说明谁把各方的劳动合成共同版本。
+
+**学理阐释**　自选任务便于发挥分散的专长。评审、取舍和整合使分别完成的工作相互适用，也使冲突获得解决。
+
+**取材线索**　对照问题报告、修改意见和发布说明，标出一方的证据在哪一步改变了另一方的工作。
+
+### 三、开源成为跨机构创新的新范式
+
+- 联读　[开源创新](../03/manuscript.md#p83)（第83页）　[共同成果](#p43)（第43页）　[累积性创新](#p49)（第49页）
+
+**基本判断**　一项成果所能支持的创新，可以超出原项目所能组织的合作范围。
+
+**知识要点**　区分成果的继承与合作关系的延续。参加者可以留在原项目，也可以依许可另组团队检验不同方向。
+
+**学理阐释**　沿用已有成果降低了另试一条路的代价。倘若各方仍须等候同一套稀缺设备，探索方向就未必增加。
+
+**取材线索**　查 GCC 与 EGCS 的分合及版本记录，分清继承了什么、另行试了什么、哪些成果后来重新汇合。
+
+> 决策思考　原项目未采纳的方案，谁还有条件组织试验？新的证据怎样回到共同版本？
+
+- 联读　[9.3 开源社区共同治理的典型模式与实践](../09/manuscript.md#p184)（第184页）　[导论](../../current/front/introduction.md#p19)（第19页）
+
+<a id="p37"></a>
+
+<a id="s1-3"></a>
+
+## 37　1.3 开源软件、模型与数据如何成为产业创新的基石
+
+- [研读](#p51)（第51页）
+
+开源软件是前一轮劳动的成果，也可以成为下一轮劳动的生产资料。企业因复用软件而节约的时间，并不会自动成为维护者培养新人的时间。软件、模型和数据越是为众多行业所依赖，越需要明确谁来投入、谁作判断、谁负责任。
+
+### 一、软件吞噬世界，开源吞噬软件
+
+- 联读　[持续维护](#p51)（第51页）　[社会再生产](../05/manuscript.md#p132)（第132页）
+
+**基本判断**　依赖同一套软件的行业越多，保障它的长期维护就越具有公共意义。
+
+**知识要点**　从产品对基础软件的依赖追到修复、适配、检验和交接，辨明哪些岗位保障了跨行业的连续使用。
+
+**学理阐释**　复用节约了下游劳动。节约归谁支配、怎样转为上游的维护和带教投入，影响下一轮生产能否顺利进行。
+
+**取材线索**　沿 OpenSSL 事件对照公共服务停用与恢复记录，再查后续维护资助。把应急支出和常设岗位分开。
+
+### 二、从开放模型到人与智能体的共同创造
+
+- 联读　[共智协作](../15/manuscript.md#p267)（第267页）　[知识重组](../03/manuscript.md#p87)（第87页）
+
+**基本判断**　智能体拓宽个人探索的范围，同行能接着研究，发现才有了更广的价值。
+
+**知识要点**　区分可取得的模型、可调用的工具和可复核的发现。标明谁设题、谁验证、谁决定采用。
+
+**学理阐释**　已有知识为智能体寻找新组合提供条件。人把发现整理成可解释、可重复检验的方法，又扩展了共同知识。
+
+**取材线索**　对读 AlphaDev 论文与 LLVM 评审材料，辨认机器的发现、研究者的改写和社区的判断。
+
+### 三、行业数据怎样转化为公共知识
+
+- 联读　[开放数据](../02/manuscript.md#p67)（第67页）　[交互学习](#p41)（第41页）
+
+**基本判断**　行业数据未必都能公开，行业经验仍可通过共享检验办法成为公共知识。
+
+**知识要点**　分清原始记录、样本说明、指标口径和检验方法，逐项说明开放范围及复用条件。
+
+**学理阐释**　各地按同一办法独立检验，结果的分歧能暴露原先忽略的条件，促使同行修正对行业规律的认识。
+
+**取材线索**　选同一指标的两地测评报告，核对抽样和计量办法。把无法取得的原始材料及其影响写明。
+
+> 决策思考　企业复用成果节约的资源，如何支持共同维护、独立评测和新一代人才成长？
+
+- 联读　[16.1 国家如何支持开源创新](../16/manuscript.md#p274)（第274页）　[结论](../../current/front/conclusion.md#p288)（第288页）
+
+<a id="p38"></a>
+
+## 38　共同的起点与不同的创造
+
+#### [基本原理与方法](../../current/front/introduction.md#p17)
 
 一项研究取得成果，通常可以说这项工作已经完成。把时间放长一些，许多研究之所以重要，恰恰因为有了这项成果，别的工作才得以开始。后来的研究者可以沿着原来的方向走得更远，也可以提出前人未曾想到的问题。由一项成果能引出多少种不同的探索，是认识国家创新能力的一个角度。
 
-#### 从知识的继承看创新的自由
+### 从知识的继承看创新的自由
 
 人们不必每次都从头做起，才有可能把有限的时间和才智用于新的创造。前人的选择也会限制后人的眼界。若只知道一项办法行之有效，却不知道当初在什么条件下舍弃过别的办法，环境变了，人们也容易把原来的选择当作唯一的选择。
 
 共同成果能够留下曾经作出的判断及其依据。后来者由此可以知道，哪些问题已经解决，哪些结论值得在新的条件下重作检验。累积性创新既有沿原有方向不断深入的一面，也有从同一基础上开辟不同方向的一面。
 
-#### 从一项成果看一个国家的创新体系
+### 从一项成果看一个国家的创新体系
 
 考察一项成果，先看哪些机构共同完成了它，彼此提供了哪些知识。再看利用这项成果的人遇到了什么新问题，原来的研究机构能否了解到这些问题，使用者能否自己组织研究。两次考察所涉及的人和机构，常有很大的不同。
 
@@ -52,27 +252,21 @@
 
 一国的创新能力，既表现在能够组织力量完成重要任务，也表现在任务完成以后，分散在社会各处的人能够利用共同的积累，自主地选择和组织新的创造。
 
-联读　[共同成果](../01/manuscript.md#c02) · [累积性创新](../01/manuscript.md#t02) · [卷首导论](../../current/front/introduction.md)
+- 联读　[共同成果 43](#p43)　[累积性创新 49](#p49)　[卷首导论 17](../../current/front/introduction.md#p17)
 
-<a id="s1-1"></a>
-
-## 1.1　开源软件、模型与数据如何成为产业创新基础
-
-<a id="t01"></a>
-
-<a id="p33"></a>
+<a id="p39"></a>
 
 <a id="c05"></a>
 
-### 国家创新体系
+## 39　国家创新体系
 
-**C05　｜　统领概念　｜　合订稿第 33 页**
+#### [统领概念](../../current/front/matrix.md#p26)
 
 国家创新体系（National Innovation System）是由一国创造、传播和应用知识与技术的各类主体、彼此的联系及相关制度构成的整体。
 
 国家创新体系包含三个可以分别考察的方面。主体承担创新活动中的各项职能，联系使知识、人才和资源在主体之间流动，制度规定这些活动得以进行的条件。三者的结合，使一国能够在持续的社会分工中创造和利用知识。
 
-#### 创新活动的分工与联系
+### 创新活动的分工与联系
 
 企业、高等学校、科研机构和政府部门在创新活动中承担不同职能。企业组织生产和应用，高等学校培养人才并开展研究，科研机构从事知识创造和技术开发，政府部门制定公共规则并提供公共服务。这些职能可以由多类主体共同承担，同一主体也可以同时参与知识的生产、传播和应用。
 
@@ -82,7 +276,7 @@
 
 知识产权制度影响知识的利用条件，教育制度影响专业知识的传授，科研评价制度影响研究人员在不同任务之间如何分配时间。这些制度也影响着各类机构愿意同谁合作，能够为合作投入多少资源。
 
-#### 国家范围与跨国协作
+### 国家范围与跨国协作
 
 “国家”指明了考察创新活动的范围。一国的教育、科研、产业和公共政策具有一定的制度联系，因而可以把它们放在一起考察。知识的来源和利用范围则经常跨越国界。同一项国际协作可以同时影响多个国家的创新能力。
 
@@ -92,16 +286,17 @@
 
 #### 参阅
 
-- [L73　经济合作与发展组织（OECD），National Innovation Systems，1997 年，Summary。](https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/32/324f1552d2a9b722a01e2d2c8f890a9c7e27beaed504e78e0479e0decf57c6d0.pdf#page=8)
-- [L19　经济合作与发展组织（OECD），Managing National Innovation Systems，1999 年，OECD Publishing。](https://doi.org/10.1787/9789264189416-en)
+- [经济合作与发展组织（OECD），National Innovation Systems，1997 年，Summary。](https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/32/324f1552d2a9b722a01e2d2c8f890a9c7e27beaed504e78e0479e0decf57c6d0.pdf#page=8)
 
-<a id="p34"></a>
+- [经济合作与发展组织（OECD），Managing National Innovation Systems，1999 年，OECD Publishing。](https://doi.org/10.1787/9789264189416-en)
 
-### 国家创新体系（续）
+<a id="p40"></a>
 
-**C05　｜　统领概念　｜　合订稿第 34 页**
+## 40　国家创新体系（续）
 
-#### 国家、区域与产业三种观察范围
+#### [统领概念](../../current/front/matrix.md#p26)
+
+### 国家、区域与产业三种观察范围
 
 考察创新体系，先要说明把哪些联系放在一起研究。国家创新体系着重考察一国的教育、科研、生产和公共制度怎样共同影响创新。区域创新体系关心空间上的接近、本地劳动力市场和专业服务怎样影响知识交流。产业创新体系则沿特定技术、产品和需求，辨认在同一产业中相互依赖的主体。
 
@@ -109,7 +304,7 @@
 
 研究一国的创新能力，还要分清创新活动发生的地点、参加者所在的组织和能力最终留存的地方。跨国合作中，三者可能分处不同地区。只按成果发布机构的地址归属全部创新，很难说明谁学会了新的方法，又有哪些地方具备了把这种方法用于别处的条件。
 
-#### 知识积累与社会创新能力积累
+### 知识积累与社会创新能力积累
 
 前人留下的原理、设计、程序和检验方法，使后来者有可能从更高的起点出发。能够查明这些知识怎样形成、在什么条件下有效，是知识积累的重要内容。保存一次未能成立的判断及其理由，也能减少以后重复的探索。
 
@@ -121,23 +316,25 @@
 
 #### 参阅
 
-- [L112　Christopher Freeman，The ‘National System of Innovation’ in Historical Perspective，1995年，Cambridge Journal of Economics 19(1)，5–24。](https://academic.oup.com/cje/article-abstract/19/1/5/1708372)
-- [L114　Bengt-Åke Lundvall 编，National Systems of Innovation: Towards a Theory of Innovation and Interactive Learning，1992 年，Pinter。](https://vbn.aau.dk/en/publications/national-systems-of-innovation-towards-a-theory-of-innovation-and/)
-- [L113　Richard R. Nelson 编，National Innovation Systems: A Comparative Analysis，1993 年，Oxford University Press。](https://academic.oup.com/book/52153)
+- [Christopher Freeman，The ‘National System of Innovation’ in Historical Perspective，1995 年，Cambridge Journal of Economics 19(1)，5–24。](https://academic.oup.com/cje/article-abstract/19/1/5/1708372)
 
-<a id="p35"></a>
+- [Bengt-Åke Lundvall 编，National Systems of Innovation: Towards a Theory of Innovation and Interactive Learning，1992 年，Pinter。](https://vbn.aau.dk/en/publications/national-systems-of-innovation-towards-a-theory-of-innovation-and/)
+
+- [Richard R. Nelson 编，National Innovation Systems: A Comparative Analysis，1993 年，Oxford University Press。](https://academic.oup.com/book/52153)
+
+<a id="p41"></a>
 
 <a id="t38"></a>
 
-### 交互学习
+## 41　交互学习
 
-**T38　｜　重点学理　｜　合订稿第 35 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 交互学习（Interactive Learning）是指各方在共同研究和解决问题的过程中，相互影响，分别改进原有认识，取得新知识的过程。在国家创新体系的研究中，人们常从生产者和使用者之间的联系考察这种学习。
 
 把研究、开发、生产和应用依次排列，可以描述一项技术从形成到应用的过程。实际的知识流动还会沿着相反方向发生。使用中发现的问题能够促使研究者重新审视技术原理，生产中积累的经验也能成为新的研究方法的来源。
 
-#### 知识在相互作用中形成
+### 知识在相互作用中形成
 
 参与创新的各方掌握着不同的知识。使用者往往熟悉技术在运行中受到的限制。研究者了解这些限制后，可以修正原有判断。使用者在检验新判断的过程中，也可以加深对技术原理的理解。
 
@@ -145,7 +342,7 @@
 
 学习能否持续，还与制度有关。研究成果的公开规则影响其他人接触知识的机会，研究人员的评价办法影响他们是否愿意把时间用于重复检验。制度由此通过改变机构之间的学习条件，影响整个体系的创新能力。
 
-#### 开源协作中的学习与扩散
+### 开源协作中的学习与扩散
 
 在开源协作中，各机构可以分别研究同一版本的程序，检验同一组模型参数在不同数据上的表现。要比较各自得到的结果，须先查明材料的来源、使用条件和检验方法。使用者发现的问题一旦连同产生问题的条件一起公开，其他机构就有可能重复检验。经过核实的改进进入共同版本后，原先没有参加讨论的机构也可以从中受益。
 
@@ -155,15 +352,15 @@
 
 #### 参阅
 
-- [L112　Christopher Freeman，The ‘National System of Innovation’ in Historical Perspective，1995年，Cambridge Journal of Economics 19(1)，5–24。](https://academic.oup.com/cje/article-abstract/19/1/5/1708372)
+- [Christopher Freeman，The ‘National System of Innovation’ in Historical Perspective，1995 年，Cambridge Journal of Economics 19(1)，5–24。](https://academic.oup.com/cje/article-abstract/19/1/5/1708372)
 
-<a id="p36"></a>
+<a id="p42"></a>
 
-### 交互学习（续）
+## 42　交互学习（续）
 
-**T38　｜　重点学理　｜　合订稿第 36 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 为什么同样的投入会有不同的结果
+### 为什么同样的投入会有不同的结果
 
 弗里曼从技术学习的历史考察一国的制度如何形成。伦德瓦尔把生产者与使用者之间的交互学习放在分析的中心。纳尔逊主持的国别比较则表明，企业、大学和公共研究机构的相对作用，在不同国家有不同的组合。这三条研究路径共同拓宽了理解创新投入的方式。
 
@@ -171,7 +368,7 @@
 
 这也说明，机构之间的联系有内容上的区别。单向传递一份完成的设计，可以使接收者省去一部分工作。共同确定要解决的问题、解释未曾预料的结果，则可能改变双方原先的认识。只有把交往的内容辨明，才能判断联系增加究竟促进了哪一种学习。
 
-#### 从交互学习可以推出什么
+### 从交互学习可以推出什么
 
 在取得同一开源成果、具备相近技术基础的条件下，持续参与共同验证的组织，有机会知道一种办法为什么有效，也更有机会接触它失效的条件。由此可以推知，面对没有现成答案的新问题时，这些组织更可能独立提出解释，并设计能够区别不同解释的试验。
 
@@ -183,28 +380,27 @@
 
 #### 参阅
 
-- [L114　Bengt-Åke Lundvall 编，National Systems of Innovation: Towards a Theory of Innovation and Interactive Learning，1992 年，Pinter。](https://vbn.aau.dk/en/publications/national-systems-of-innovation-towards-a-theory-of-innovation-and/)
-- [L113　Richard R. Nelson 编，National Innovation Systems: A Comparative Analysis，1993 年，Oxford University Press。](https://academic.oup.com/book/52153)
-- [L39　W. M. Cohen、D. A. Levinthal，Absorptive Capacity: A New Perspective on Learning and Innovation，1990 年，Administrative Science Quarterly 35(1), 128–152。](https://doi.org/10.2307/2393553)
-- [L432　张军、许庆瑞、张素平，知识积累、知识激活与创新能力关系研究，2014 年，中国管理科学 22(10)，142–148。](https://www.zgglkx.com/CN/abstract/abstract15069.shtml)
+- [Bengt-Åke Lundvall 编，National Systems of Innovation: Towards a Theory of Innovation and Interactive Learning，1992 年，Pinter。](https://vbn.aau.dk/en/publications/national-systems-of-innovation-towards-a-theory-of-innovation-and/)
 
-<a id="s1-2"></a>
+- [Richard R. Nelson 编，National Innovation Systems: A Comparative Analysis，1993 年，Oxford University Press。](https://academic.oup.com/book/52153)
 
-## 1.2　开源项目如何组织跨机构创新
+- [W. M. Cohen、D. A. Levinthal，Absorptive Capacity: A New Perspective on Learning and Innovation，1990 年，Administrative Science Quarterly 35(1), 128–152。](https://doi.org/10.2307/2393553)
 
-<a id="p37"></a>
+- [张军、许庆瑞、张素平，知识积累、知识激活与创新能力关系研究，2014 年，中国管理科学 22(10)，142–148。](https://www.zgglkx.com/CN/abstract/abstract15069.shtml)
+
+<a id="p43"></a>
 
 <a id="c02"></a>
 
-### 共同成果
+## 43　共同成果
 
-**C02　｜　核心概念　｜　合订稿第 37 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 共同成果（Shared Artifact）在本书中指不同参与者可以依照一定规则使用、检验并接续改进的同一项知识或技术成果。
 
 “共同成果”是本书用来分析协作对象的概念。参与者可以分属不同机构，在不同时间接续工作。要核对彼此的判断，首先要指明各自所依据的是哪一项成果，以及它在当时处于什么状态。
 
-#### 同一项成果与不同版本
+### 同一项成果与不同版本
 
 版本（version）是一项成果在特定阶段可以明确辨认的状态。成果经过修改，内容随之改变，人们仍可根据前后版本的承接关系辨认它的演变过程。因而，所谓同一项成果，既允许内容随时间变化，也要求人们能够说明新内容与原有内容之间的关系。
 
@@ -212,7 +408,7 @@
 
 从同一版本出发，各方可以分别维护自己的版本，也可以将部分修改重新合并。各个版本中仍由多方接续改进的部分，构成彼此的共同技术基础。各方独立增加的内容，则可以保留在自己的版本中。
 
-#### 成果、项目与社区
+### 成果、项目与社区
 
 开源项目（open source project）是围绕特定开源成果组织起来的开发和维护活动。开源社区（open source community）是围绕这些活动形成的参与者群体。成果具有可以检验的内容，项目组织有关工作，社区成员则在参加工作的过程中形成分工和协作关系。三者可以各自延续和变化。
 
@@ -222,16 +418,17 @@
 
 #### 参阅
 
-- [L35　C. Hess、E. Ostrom（编），Understanding Knowledge as a Commons: From Theory to Practice，2007 年，MIT Press。](https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/)
-- [L230　Brett M. Frischmann 等编，Governing Knowledge Commons，2014 年，Oxford University Press。](https://doi.org/10.1093/acprof:oso/9780199972036.001.0001)
+- [C. Hess、E. Ostrom（编），Understanding Knowledge as a Commons: From Theory to Practice，2007 年，MIT Press。](https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/)
 
-<a id="p38"></a>
+- [Brett M. Frischmann 等编，Governing Knowledge Commons，2014 年，Oxford University Press。](https://doi.org/10.1093/acprof:oso/9780199972036.001.0001)
 
-### 共同成果（续）
+<a id="p44"></a>
 
-**C02　｜　核心概念　｜　合订稿第 38 页**
+## 44　共同成果（续）
 
-#### “共同”包含哪些关系
+#### [核心概念](../../current/front/matrix.md#p26)
+
+### “共同”包含哪些关系
 
 一项成果可以由多人共同创作，也可以先由一方完成，再供各方共同使用和改进。前一种说法着眼于成果的形成过程，后一种说法着眼于后来者和成果的关系。本书采用后一层含义，使一项成果在不同阶段可以沿同一条线索加以辨认。
 
@@ -241,11 +438,11 @@
 
 追溯哪些人一起完成了这项成果，可以辨认当初的协作网络。再追溯哪些新的成果利用了它，可以看出知识在不同工作之间传递的路径。两者并不重合。一个人可以从未参加前人的合作，却在自己的创造中接续了前人的工作。
 
-#### 能够共同检验的知识
+### 能够共同检验的知识
 
 共同成果之所以能把不同时期的劳动联系起来，在于各方可以指明自己讨论的是哪一份材料，知道对方改变了什么，并有办法检验这种改变。版本标识确定比较对象，修改记录说明前后差别，检验方法使不同的人能够对结果作出有根据的判断。
 
-斯坦福大学的研究人员利用 WaveLab 生成论文中的图表，同时向读者提供了生成这些图表的程序。读者可以重做计算，还可以改变其中一个条件，考察图中呈现的关系能否重现。
+斯坦福大学的研究人员利用 [WaveLab](https://statistics.stanford.edu/technical-reports/wavelab-and-reproducible-research) 生成论文中的图表，同时向读者提供了生成这些图表的程序。读者可以重做计算，还可以改变其中一个条件，考察图中呈现的关系能否重现。
 
 有些知识只在熟练操作中表现出来。掌握这些知识的人可以共同完成工作，后来者却未必能从交付物中看出其中的判断。把关键选择、适用范围和失败的条件同成果一并保存，会扩大共同成果能够传递的知识范围。
 
@@ -253,25 +450,25 @@
 
 #### 参阅
 
-- [L20　E. von Hippel、G. von Krogh，Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science，2003 年，Organization Science 14(2)，209–223。](https://doi.org/10.1287/orsc.14.2.209.14992)
-- [L336　Krueger，Software Reuse，1992 年，ACM Computing Surveys 24(2)。](https://doi.org/10.1145/130844.130856)
-- [L347　Buckheit & Donoho，WaveLab and Reproducible Research，1995 年，Stanford University。](https://statistics.stanford.edu/technical-reports/wavelab-and-reproducible-research)
+- [E. von Hippel、G. von Krogh，Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science，2003 年，Organization Science 14(2)，209–223。](https://doi.org/10.1287/orsc.14.2.209.14992)
 
-文中材料　[L347　WaveLab and Reproducible Research](https://statistics.stanford.edu/technical-reports/wavelab-and-reproducible-research)
+- [Krueger，Software Reuse，1992 年，ACM Computing Surveys 24(2)。](https://doi.org/10.1145/130844.130856)
 
-<a id="p39"></a>
+- [Buckheit & Donoho，WaveLab and Reproducible Research，1995 年，Stanford University。](https://statistics.stanford.edu/technical-reports/wavelab-and-reproducible-research)
+
+<a id="p45"></a>
 
 <a id="c13"></a>
 
-### 开源项目
+## 45　开源项目
 
-**C13　｜　核心概念　｜　合订稿第 39 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源项目（Open Source Project）是围绕特定开源成果组织开发、验证、发布和维护的一项持续工作。项目确定要解决的问题、共同维护的内容以及接受修改的办法。参与者可以来自不同机构，所完成的工作依据项目规则汇集到一起。
 
 开源软件是人们可以取得和使用的成果。开源项目则包括产生和维护这一成果的活动。两者的存续时间可能不同。一个项目可以陆续发布多个版本，停止维护其中的早期版本。即使整个项目停止活动，已经发布的软件也可能继续得到使用。
 
-#### 项目怎样组织分散的工作
+### 项目怎样组织分散的工作
 
 参与者要能分别开展工作，先要有一个共同的起点。代码仓库（code repository）是保存源代码及其修改历史的地方。依据仓库中的记录，参与者可以取出特定版本，比较修改前后的差异，查明一项修改与其他工作的先后关系。
 
@@ -279,7 +476,7 @@
 
 项目依照规定的权限，将通过评审的修改并入共同版本。发布（release）则是选定一个可辨认的版本，按规定程序把它提供给使用者。已经并入的修改可能还要和其他改动一起接受检验，因而并入与发布是两个可以分开作出的决定。
 
-#### 跨机构协作的连续性
+### 跨机构协作的连续性
 
 各机构采用同一项目的成果，往往有各自的使用目的。某一机构提出的改进在本机构内有效，能否由项目共同维护，还取决于它是否符合项目的目标，其他参与者能否验证，以及今后由谁处理相关问题。
 
@@ -289,15 +486,15 @@
 
 #### 参阅
 
-- [L110　Karl Fogel，Producing Open Source Software，第 2 版，第 3、4、7 章。](https://www.producingoss.com/en/producingoss.html)
+- [Karl Fogel，Producing Open Source Software，第 2 版，第 3、4、7 章。](https://www.producingoss.com/en/producingoss.html)
 
-<a id="p40"></a>
+<a id="p46"></a>
 
-### 开源项目（续）
+## 46　开源项目（续）
 
-**C13　｜　核心概念　｜　合订稿第 40 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
-#### 项目的连续性由什么维持
+### 项目的连续性由什么维持
 
 开源项目在时间上具有连续性。前一次工作的结果会成为后一次工作的起点，已经接受的决定也会影响以后可以作出的选择。共同维护的范围、对外发布的办法和仍然有效的承诺，使参加者能够辨认哪些工作属于同一项目。
 
@@ -305,7 +502,7 @@
 
 项目的边界还同维护范围有关。有些文件随成果一并保存，只是为了交代技术来源。它们由别的项目继续维护。当这些文件需要更改时，原有分工决定了意见首先应当送到哪里。
 
-#### 项目与产品的边界
+### 项目与产品的边界
 
 项目组织一系列工作，版本保存某个时点已经形成的结果，产品则围绕使用者的需要把相应功能和服务结合起来。同一个版本能够进入多种产品。同一种产品也会包含来自许多项目的成果。项目确定下一版接收哪些改动，产品提供者决定在何时、以什么组合向使用者交付。各机构实际使用的版本及其更新进度仍可能不同。
 
@@ -313,30 +510,31 @@
 
 当一批参与者依靠已有材料另行安排发布和维护，并开始独立决定未来方向，同一项技术成果就可能成为两个项目的共同起点。
 
-1997 年，几支开发队伍以编译器 GCC 的源代码为基础，共同发起了 EGCS 项目。1999年，自由软件基金会委任 EGCS 指导委员会负责维护 GCC。开发者可以依据已有许可另行组织开发。主持原项目的维护工作，则有赖于原项目的授权。
+[1997 年](https://gcc.gnu.org/news/announcement.html)，几支开发队伍以编译器 GCC 的源代码为基础，共同发起了 EGCS 项目。[1999 年](https://gcc.gnu.org/steering.html)，自由软件基金会委任 EGCS 指导委员会负责维护 GCC。开发者可以依据已有许可另行组织开发。主持原项目的维护工作，则有赖于原项目的授权。
 
 #### 参阅
 
-- [L106　Steven Weber，The Success of Open Source，2004 年，Harvard University Press。](https://www.jstor.org/stable/j.ctv26071g2)
-- [L118　Audris Mockus 等，Two Case Studies of Open Source Software Development: Apache and Mozilla，2002 年，ACM TOSEM 11(3)，309–346。](https://doi.org/10.1145/567793.567795)
-- [L43　S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5)，1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
-- [L335　Conradi & Westfechtel，Version Models for Software Configuration Management，1998 年，ACM Computing Surveys 30(2)。](https://doi.org/10.1145/280277.280280)
+- [Steven Weber，The Success of Open Source，2004 年，Harvard University Press。](https://www.jstor.org/stable/j.ctv26071g2)
 
-文中材料　[L553　EGCS 发起信](https://gcc.gnu.org/news/announcement.html) · [L554　GCC Steering Committee](https://gcc.gnu.org/steering.html) · [L554　GCC Steering Committee](https://gcc.gnu.org/steering.html)
+- [Audris Mockus 等，Two Case Studies of Open Source Software Development: Apache and Mozilla，2002 年，ACM TOSEM 11(3)，309–346。](https://doi.org/10.1145/567793.567795)
 
-<a id="p41"></a>
+- [S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5)，1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
+
+- [Conradi & Westfechtel，Version Models for Software Configuration Management，1998 年，ACM Computing Surveys 30(2)。](https://doi.org/10.1145/280277.280280)
+
+<a id="p47"></a>
 
 <a id="c39"></a>
 
-### 协同生产
+## 47　协同生产
 
-**C39　｜　核心概念　｜　合订稿第 41 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 协同生产（Collaborative Production）是各方依照能够相互衔接的分工和规则，把不同的劳动结合起来，形成、检验或改进共同成果的过程。它描述的是各项工作之间的关系。人们可以分别利用同一项成果，彼此的工作却互不影响。各方可以接续完成同一项工作，也可以分别进行检验，再把结果汇集起来，作为共同判断的依据。
 
 共同成果既可以是协同生产的起点，也可以是协同生产的结果。参与者从某一版本开始工作，分别形成对问题的认识、拟议的修改和检验结论。项目把这些工作结合起来，形成可供下一轮工作使用的新版本。
 
-#### 任务之间的依赖关系
+### 任务之间的依赖关系
 
 任务依赖（task dependence）是指一项工作的完成需要另一项工作提供条件。识别某个问题发生的条件有助于其他人重复观察，重复观察所得的结果又会影响修改方案的选择。检验中发现的偏差，还可能使参与者回到先前的步骤，重新界定问题。
 
@@ -344,7 +542,7 @@
 
 任务划分影响协作所需的劳动。划分得较细，参与者比较容易找到自己有条件完成的工作。各部分之间联系紧密时，划分越细，需要互相说明、协调和复查的事项也可能越多。一项检验即使只需一个人完成，若许多工作都要依据检验的结果作出决定，这个人的工作就会影响整个项目的进度。
 
-#### 不同机构的劳动如何结合
+### 不同机构的劳动如何结合
 
 机构内部的工作安排通常只对本机构的人员有效。跨机构协作需要各方都能理解的工作依据。公开的问题记录说明要解决什么，版本记录说明各项工作基于什么，评审规则说明接受一项改进需要哪些证据。各方据此可以自行安排劳动，并检查彼此的结果。
 
@@ -354,15 +552,15 @@
 
 #### 参阅
 
-- [L219　Thomas W. Malone、Kevin Crowston，The Interdisciplinary Study of Coordination，1994 年，ACM Computing Surveys 26(1)。](https://doi.org/10.1145/174666.174668)
+- [Thomas W. Malone、Kevin Crowston，The Interdisciplinary Study of Coordination，1994 年，ACM Computing Surveys 26(1)。](https://doi.org/10.1145/174666.174668)
 
-<a id="p42"></a>
+<a id="p48"></a>
 
-### 协同生产（续）
+## 48　协同生产（续）
 
-**C39　｜　核心概念　｜　合订稿第 42 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
-#### 共同使用怎样转为共同生产
+### 共同使用怎样转为共同生产
 
 多方从同一项成果中获益，可以形成共同需求。只有当一方的劳动进入另一方的工作过程，彼此通过一定的分工把这些劳动结合起来，才形成这里所说的协同生产。检验者给出一项判断所依据的条件，开发者据此改变设计，新的设计又改变了检验需要覆盖的范围。两类劳动相互规定着对方的内容。
 
@@ -370,9 +568,9 @@
 
 生产中的联系有不同形式。有些任务须按先后次序完成，有些任务争用同一套设备，有些任务可以分别进行，却要满足相同的接口要求。相应地，参与者需要约定交接的条件、设备的使用次序或各部分组合的规则。协调工作本身也会占用劳动时间。
 
-从 GCC 项目看，一部分开发工作在 1997 年分了出去。从参与 EGCS 的几支队伍看，原先各自进行的改进却有了共同检验和发布的条件。一次分开，同时也是一次联合。只看项目数目的增减，很难了解实际分工发生的变化。
+从 GCC 项目看，一部分开发工作在 1997 年分了出去。从[参与 EGCS 的几支队伍](https://gcc.gnu.org/news/announcement.html)看，原先各自进行的改进却有了共同检验和发布的条件。一次分开，同时也是一次联合。只看项目数目的增减，很难了解实际分工发生的变化。
 
-#### 生产方式与治理方式
+### 生产方式与治理方式
 
 协同生产着眼于劳动怎样结合。由谁分派任务、谁有权改变分工、成果由谁支配，则涉及组织和治理。企业内部的计划安排、企业之间的合同和社区中的自主选取，都可以使劳动相互配合。它们利用参与者知识的办法以及处理失误的程序有所不同。
 
@@ -382,20 +580,21 @@
 
 #### 参阅
 
-- [L220　Kevin Crowston 等，Coordination of Free/Libre Open Source Software Development，2005 年，ICIS 2005。](https://aisel.aisnet.org/icis2005/16/)
-- [L02　马克思，《资本论》第一卷 协作，1867 年。](https://www.marxists.org/chinese/marx/capital/11.htm)
-- [L86　Yochai Benkler，Coase’s Penguin, or, Linux and The Nature of the Firm，2002 年，Yale Law Journal 112(3)。](https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b)
-- [L455　Matthijs den Besten 等，The Allocation of Collaborative Efforts in Open-Source Software，2008年，Information Economics and Policy 20(4)，316–322。](https://www.sciencedirect.com/science/article/pii/S016762450800036X)
+- [Kevin Crowston 等，Coordination of Free/Libre Open Source Software Development，2005 年，ICIS 2005。](https://aisel.aisnet.org/icis2005/16/)
 
-文中材料　[L553　EGCS 发起信](https://gcc.gnu.org/news/announcement.html)
+- [马克思，《资本论》第一卷 协作，1867 年。](https://www.marxists.org/chinese/marx/capital/11.htm)
 
-<a id="p43"></a>
+- [Yochai Benkler，Coase’s Penguin, or, Linux and The Nature of the Firm，2002 年，Yale Law Journal 112(3)。](https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b)
+
+- [Matthijs den Besten 等，The Allocation of Collaborative Efforts in Open-Source Software，2008 年，Information Economics and Policy 20(4)，316–322。](https://www.sciencedirect.com/science/article/pii/S016762450800036X)
+
+<a id="p49"></a>
 
 <a id="t02"></a>
 
-### 累积性创新
+## 49　累积性创新
 
-**T02　｜　统领学理　｜　合订稿第 43 页**
+#### [统领学理](../../current/front/matrix.md#p27)
 
 累积性创新（Cumulative Innovation）指后续创新利用先前创新所形成的知识、技术或方法，并在此基础上继续发展的过程。创新经济学用它研究不同时期的创新活动怎样相互依赖，以及这种依赖怎样影响先行者和后来者投入研究的意愿。
 
@@ -403,7 +602,7 @@
 
 同一位创新者可以兼有两种身份。相对于已有研究，他是后来者，关心能以什么条件使用先前的成果。相对于后续研究，他又是先行者，关心自己能从本次投入中获得多少回报。
 
-#### 知识积累与创新的连续性
+### 知识积累与创新的连续性
 
 一项创新的作用可以延伸到它最初的用途之外。先前研究取得的结论，能够缩小后来者需要探索的范围。先前形成的工具和方法，能够改变后来者检验新设想的成本。不同研究方向分别积累的知识，还可能在新的组合中产生原来各自不具备的功能。
 
@@ -411,7 +610,7 @@
 
 这种积累能否发生，取决于后来者能否辨认已有结论成立的条件。只知道某种方法曾经有效，很难据此判断它在条件改变后是否仍然适用。保留采用这种方法的理由和检验过程，可以使后来者有根据地沿用部分结论，把研究力量集中于条件已经改变的部分。
 
-#### 开源改变了后续创新的起点
+### 开源改变了后续创新的起点
 
 开源向后来者同时提供可供研究的材料和继续修改的权利。后来者可以直接在先前成果上试验，比较修改前后的差异，也可以将修改后的成果交给其他人检验。每一次创新都要把分散的知识与能力组织起来。下一次创新又可能需要打破原有的组合，使已有的知识同新的能力结合起来。
 
@@ -421,15 +620,15 @@
 
 #### 参阅
 
-- [L36　Suzanne Scotchmer，Standing on the Shoulders of Giants: Cumulative Research and the Patent Law，1991 年，Journal of Economic Perspectives 5(1)，29–41。](https://doi.org/10.1257/jep.5.1.29)
+- [Suzanne Scotchmer，Standing on the Shoulders of Giants: Cumulative Research and the Patent Law，1991 年，Journal of Economic Perspectives 5(1)，29–41。](https://doi.org/10.1257/jep.5.1.29)
 
-<a id="p44"></a>
+<a id="p50"></a>
 
-### 累积性创新（续）
+## 50　累积性创新（续）
 
-**T02　｜　统领学理　｜　合订稿第 44 页**
+#### [统领学理](../../current/front/matrix.md#p27)
 
-#### 先行投入与后续选择
+### 先行投入与后续选择
 
 在斯科奇默对累积性研究的分析中，先行者可能掌握一项用途尚不明确的基础成果，后来者更了解它在特定方向上的用途。要使两次投入都有实现的机会，既要让先行者能够预期一定回报，也要给后来者留下继续试验的空间。事前难以预料的用途越多，逐一约定未来的合作条件越困难。
 
@@ -437,7 +636,7 @@
 
 先行者仍可能从别人补充的知识、共同分担的维护和配套产品中取得回报。回报能否形成，还取决于改进以何种方式回流，以及先行者有没有能力利用它。
 
-#### 累积的深度和方向
+### 累积的深度和方向
 
 一项基础成果容易被许多人复制，表明扩散范围可能很广。要判断创新积累得有多深，则要辨认接续发生的改进分别解决了哪些新问题。几项研究独立利用同一个起点，与后一项研究进一步利用前一项研究所得，构成两种不同的知识联系。
 
@@ -451,28 +650,27 @@
 
 #### 参阅
 
-- [L116　Bessen & Maskin，Sequential Innovation, Patents, and Imitation，2009 年，RAND Journal of Economics 40(4)。](https://doi.org/10.1111/j.1756-2171.2009.00081.x)
-- [L115　Kenneth J. Arrow，Economic Welfare and the Allocation of Resources for Invention，1962 年，The Rate and Direction of Inventive Activity。](https://www.nber.org/books-and-chapters/rate-and-direction-inventive-activity-economic-and-social-factors/economic-welfare-and-allocation-resources-invention)
-- [L343　Romer，Endogenous Technological Change，1990 年，Journal of Political Economy 98(5)。](https://doi.org/10.1086/261725)
-- [L39　W. M. Cohen、D. A. Levinthal，Absorptive Capacity: A New Perspective on Learning and Innovation，1990 年，Administrative Science Quarterly 35(1)，128–152。](https://doi.org/10.2307/2393553)
+- [Bessen & Maskin，Sequential Innovation, Patents, and Imitation，2009 年，RAND Journal of Economics 40(4)。](https://doi.org/10.1111/j.1756-2171.2009.00081.x)
 
-<a id="s1-3"></a>
+- [Kenneth J. Arrow，Economic Welfare and the Allocation of Resources for Invention，1962 年，The Rate and Direction of Inventive Activity。](https://www.nber.org/books-and-chapters/rate-and-direction-inventive-activity-economic-and-social-factors/economic-welfare-and-allocation-resources-invention)
 
-## 1.3　公共服务中的开源依赖与维护责任
+- [Romer，Endogenous Technological Change，1990 年，Journal of Political Economy 98(5)。](https://doi.org/10.1086/261725)
 
-<a id="p45"></a>
+- [W. M. Cohen、D. A. Levinthal，Absorptive Capacity: A New Perspective on Learning and Innovation，1990 年，Administrative Science Quarterly 35(1)，128–152。](https://doi.org/10.2307/2393553)
+
+<a id="p51"></a>
 
 <a id="c20"></a>
 
-### 持续维护
+## 51　持续维护
 
-**C20　｜　核心概念　｜　合订稿第 45 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 持续维护（Ongoing Maintenance）是成果发布或交付以后，为使其在使用条件变化时仍能可靠运行而持续进行的修复、适配、验证和交接工作。原有功能能够正常运行，往往依赖一定的设备、其他软件和使用条件。即使成果本身没有改动，这些条件的变化也会产生新的维护需要。
 
 软件工程区分纠正已有错误的维护与适应环境变化的维护。前者使软件恢复预期的行为，后者使软件在新的运行条件下仍能完成原有任务。为减少以后出现故障的可能性，维护者还会主动改进难以理解、难以检验的部分。
 
-#### 共同版本与在用版本
+### 共同版本与在用版本
 
 维护首先要确定对象。同一项开源成果可以有多个版本，一项公共服务实际采用的版本还可能经过适配。判明问题影响哪些使用者，需要查清服务所用的版本、加入的修改以及它运行时所依赖的其他部分。
 
@@ -480,7 +678,7 @@
 
 承担这些工作的主体也可能不同。项目是否承诺维护某一版本、承诺维持多久，要查阅项目的维护政策和发布说明。供应商对交付的产品承担哪些更新和支持责任，须另查交付约定。提供公共服务的机构还需组织运行保障，明确服务中断时由谁恢复、怎样通知使用者以及如何核验恢复结果。
 
-#### 维护工作的接续
+### 维护工作的接续
 
 维护交接（maintenance handover）是原承担者把继续工作所需的材料、知识和相应权限移交给接替者的过程。源代码有助于接替者了解程序的构造。确定实际运行的版本、复现故障、检验修正并交付更新，还需要操作记录、检验条件、人员工时和相应授权。
 
@@ -490,15 +688,15 @@
 
 #### 参阅
 
-- [L311　ISO/IEC/IEEE，14764:2022 Software Engineering — Software Life Cycle Processes —Maintenance。](https://www.iso.org/standard/80710.html)
+- [ISO/IEC/IEEE，14764:2022 Software Engineering — Software Life Cycle Processes — Maintenance。](https://www.iso.org/standard/80710.html)
 
-<a id="p46"></a>
+<a id="p52"></a>
 
-### 持续维护（续）
+## 52　持续维护（续）
 
-**C20　｜　核心概念　｜　合订稿第 46 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
-#### 维护工作的时间范围
+### 维护工作的时间范围
 
 修正已经发现的错误、适应外部条件的变化、改善使用性能和减少将来发生问题的可能，都是软件维护的重要内容。几类工作的区别在于修改的目的。一次调整可以兼有几种作用，评价它时应当说明原来要保障的功能以及使用条件发生了什么变化。
 
@@ -506,7 +704,7 @@
 
 维护还包含对变化的选择。有些新办法眼下更方便，却会使已有使用者不得不同时改动其他系统。保持哪些性质不变、允许哪些性质逐步改变，决定了维护工作要保护的具体对象，也决定了它与继续开发怎样配合。
 
-#### 维护能力与服务承诺
+### 维护能力与服务承诺
 
 持续维护首先是一种能够反复完成工作的能力。有人熟悉原来的判断，有人可以审查替代办法，有人有权发布正式版本，几方面条件要能同时具备。只保存一份可修改的源代码，还不足以保存这种能力。
 
@@ -518,7 +716,10 @@
 
 #### 参阅
 
-- [L245　Lehman，Programs, Life Cycles, and Laws of Software Evolution，1980 年，Proceedings of the IEEE 68(9)。](https://ieeexplore.ieee.org/abstract/document/1456074/)
-- [L338　David L. Parnas，Software Aging，1994 年，ICSE 1994。](https://doi.org/10.1109/ICSE.1994.296790)
-- [L70　Nadia Eghbal，Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure，2016年，Ford Foundation。](https://www.fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/)
-- [L472　Johan Linåker 等，Sustaining Maintenance Labor for Healthy Open Source Software Projects through Human Infrastructure: A Maintainer Perspective，2024 年，arXiv 2408.06723。](https://arxiv.org/abs/2408.06723)
+- [Lehman，Programs, Life Cycles, and Laws of Software Evolution，1980 年，Proceedings of the IEEE 68(9)。](https://ieeexplore.ieee.org/abstract/document/1456074/)
+
+- [David L. Parnas，Software Aging，1994 年，ICSE 1994。](https://doi.org/10.1109/ICSE.1994.296790)
+
+- [Nadia Eghbal，Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure，2016 年，Ford Foundation。](https://www.fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/)
+
+- [Johan Linåker 等，Sustaining Maintenance Labor for Healthy Open Source Software Projects through Human Infrastructure: A Maintainer Perspective，2024 年，arXiv 2408.06723。](https://arxiv.org/abs/2408.06723)

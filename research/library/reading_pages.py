@@ -1,4 +1,4 @@
-"""Publish the approved chapters from their Markdown sources. No PDF is required."""
+"""Preserve the 247-page reference edition and its stable bibliography IDs."""
 from html import escape
 from pathlib import Path
 import json
@@ -49,7 +49,7 @@ def parse_text(chunk, records):
 def annotated_shelf():
     """Keep the printed reading notes and the web catalogue in the same order."""
     shelf = load(HERE / "shelf.json")
-    source = (CURRENT / "front/bookshelf.md").read_text(encoding="utf-8")
+    source = (CURRENT / "front/bookshelf-247.md").read_text(encoding="utf-8")
     n = 0
     for part in source.split("\n## ")[1:]:
         head, *books = part.split("\n### ")
@@ -74,7 +74,7 @@ def annotated_shelf():
 def readings(data):
     known = {x["key"]: x for x in data["items"]}
     records = {x["id"] for x in data["records"]}
-    edition = load(CURRENT / "workbook.json")
+    edition = load(CURRENT / "workbook-247.json")
     if edition["edition"] != EDITION:
         raise ValueError("请核对合订本版本")
     items = load(CURRENT / "data/concepts.json")["items"] + load(CURRENT / "data/theories.json")
@@ -85,7 +85,7 @@ def readings(data):
     entries, chapters, pages = {}, {}, []
     for ch in outline:
         n, method = ch["n"], ch["method"]
-        source = (BOOK / f"chapters/{n:02d}/manuscript.md").read_text(encoding="utf-8")
+        source = (BOOK / f"chapters/{n:02d}/manuscript-247.md").read_text(encoding="utf-8")
         title = lines(source)[0].removeprefix("# ")
         blocks = PAGE.split(source)[1:]
         if int(blocks[0]) != ch["page"] or not title.endswith(ch["title"]):
@@ -145,11 +145,15 @@ def link(url, label, style=""):
 
 def write_page(out, name, title, body, links=""):
     menu = link("../#/library", "资料库", "ghost")
-    menu += link("../cases/index.html", "全书案例与出处", "ghost")
+    menu += link("../cases/index.html", "案例与出处", "ghost")
     if name != "index":
         menu += link("index.html", "读本目录", "ghost")
+    if name != "index-247":
+        menu += link("index-247.html", "247 页资料版", "ghost")
     if name != "shelf":
         menu += link("shelf.html", "榕下书架", "ghost")
+    if name.startswith("legacy-") or name.endswith("-247"):
+        body = '<p class="caption">2026 年 12 月 22 日资料版 · 57 节　' + link("index.html", "阅读 308 页新版") + "</p>" + body
     (out / f"{name}.html").write_text(f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -179,7 +183,7 @@ def publish_front(out):
     """Render only the front and back matter listed in FRONT. No raw HTML passes through."""
     nav = []
     for name in FRONT:
-        title, *blocks = lines((CURRENT / f"front/{name}.md").read_text(encoding="utf-8"))
+        title, *blocks = lines((CURRENT / f"front/{name}-247.md").read_text(encoding="utf-8"))
         title = title.removeprefix("# ")
         body = []
         for row in blocks:
@@ -204,9 +208,9 @@ def publish_front(out):
             else:
                 text = CITE.sub(lambda m: link("../#/record/" + m[1], m[1]), escape(row))
                 body.append("<p>" + text + "</p>")
-        body.append('<p class="caption">' + link(SITE + f"current/front/{name}.md", "原文与出处") + "</p>")
-        write_page(out, name, title, "".join(body))
-        nav.append(link(name + ".html", title))
+        body.append('<p class="caption">' + link(SITE + f"current/front/{name}-247.md", "原文与出处") + "</p>")
+        write_page(out, name + "-247", title, "".join(body))
+        nav.append(link(name + "-247.html", title))
     return nav
 
 
@@ -218,7 +222,7 @@ def build_readings(target, entries, chapters):
     known = chapters[1]["names"]
 
     def item(code):
-        url = code + ".html" if code in codes else "../#/item/" + code
+        url = "legacy-" + code + ".html" if code in codes else "../#/item/" + code
         return link(url, known[code]["name"])
 
     books = []
@@ -229,9 +233,9 @@ def build_readings(target, entries, chapters):
             label = "从开源实践读起" if heading == "榕下书架" else heading
             groups.append(link("#group" + b["no"], label))
             books.append(f'<h2 id="group{b["no"]}">{escape(label)}</h2><p>{escape(question)}</p>')
-        reading = re.sub(r"\d+", lambda m: link(f'index.html#ch{int(m[0]):02d}', m[0]),
+        reading = re.sub(r"\d+", lambda m: link(f'index-247.html#ch{int(m[0]):02d}', m[0]),
                          escape(b["returnTo"]))
-        reading = reading.replace("后记", link("afterword.html", "后记"))
+        reading = reading.replace("后记", link("afterword-247.html", "后记"))
         books.append(f'<section id="b{b["no"]}"><h3>' +
                      link("../#/record/" + b["id"], b["no"] + "　" + b["title"]) +
                      '</h3><p class="caption">' + escape(b["by"]) + "　·　回读 " + reading +
@@ -241,23 +245,23 @@ def build_readings(target, entries, chapters):
                      "</p>" + ('<p class="caption">查阅出处　' +
                      " · ".join(link(url, label) for label, url in b["sources"]) +
                      "</p>" if b.get("sources") else "") + "</details></section>")
-    write_page(out, "shelf", "榕下书架",
+    write_page(out, "shelf-247", "榕下书架",
                "<p>十八本书，四组导读。书名可查资料，章号可回读相应章节。</p><p>" +
-               "　·　".join(groups) + "</p><p>" + link("afterword2.html", "从协作网络看开源") +
-               " · " + link(SITE + "current/front/bookshelf.md", "书架原文") +
+               "　·　".join(groups) + "</p><p>" + link("afterword2-247.html", "从协作网络看开源") +
+               " · " + link(SITE + "current/front/bookshelf-247.md", "书架原文") +
                " · " + link("https://github.com/will-ww/COSP-Book/blob/main/research/library/network.md",
                              "跨学科配读") + "</p>" + "".join(books))
 
     sections = []
     for n, ch in chapters.items():
         m = ch["method"]
-        path = f"method-{n:02d}"
-        source = SITE + f"chapters/{n:02d}/manuscript.md"
+        path = f"legacy-method-{n:02d}"
+        source = SITE + f"chapters/{n:02d}/manuscript-247.md"
         method = (f'<p class="caption">第 {n} 章　·　基本原理与方法　·　合订稿第 {m["page"]} 页</p>' +
                   prose(ch["body"]) + '<p>联读　' + item(m["concept"]) + ' · ' + item(m["theory"]) +
-                  ' · ' + link("introduction.html", "卷首导论") + '</p><p class="caption">' +
+                  ' · ' + link("introduction-247.html", "卷首导论") + '</p><p class="caption">' +
                   link(source, "查看本章全文") + '</p>')
-        back = link(f"index.html#ch{n:02d}", f"第 {n} 章", "ghost")
+        back = link(f"index-247.html#ch{n:02d}", f"第 {n} 章", "ghost")
         write_page(out, path, m["title"], method, back)
         rows = []
         for x in entries:
@@ -265,7 +269,7 @@ def build_readings(target, entries, chapters):
             if x["chapter"] != n:
                 continue
             label = known[code]["name"] if x["kind"] == "综合论述" else x["title"]
-            rows.append("<li>" + link(f"{code}.html", x["section"] + "　" + label) +
+            rows.append("<li>" + link(f"legacy-{code}.html", x["section"] + "　" + label) +
                         f' <span class="caption">{x["kind"]} · 第 {x["start"]}–{x["end"]} 页</span></li>')
             location = "7.3、8.1" if code == "T41" else x["section"]
             meta = f'{location}　·　{x["kind"]}　·　合订稿第 {x["start"]}–{x["end"]} 页'
@@ -273,7 +277,7 @@ def build_readings(target, entries, chapters):
                        + citations(x["refs"], "参阅") + citations(x["extra"], "文中材料")
                        + '<p>' + link(path + ".html", m["title"]) + ' · ' + link(source, "本章全文")
                        + f'</p><p class="caption">{code} · {EDITION}</p>')
-            write_page(out, code, x["title"], article, back + link("../#/item/" + code, "配读资料", "ghost"))
+            write_page(out, "legacy-" + code, x["title"], article, back + link("../#/item/" + code, "配读资料", "ghost"))
         if n == 8:
             rows.insert(0, '<li>' + item("T41") + ' <span class="caption">与 7.3 合讲 · 第 136 页</span></li>')
         sections.append(f'<section id="ch{n:02d}"><h2>{escape(ch["title"])}</h2><p>' +
@@ -283,8 +287,8 @@ def build_readings(target, entries, chapters):
              "从每章的“基本原理与方法”出发，可以把一个概念、一项学理与一个值得追问的问题联系起来。</p>"
              "<h2>卷首</h2><p>" + "　·　".join(front[:4]) + "</p>" +
              "<p>" + "　".join(link(f"#ch{n:02d}", f"第{n}章") for n in chapters) + "</p>")
-    outro = '<h2>卷末</h2><p>' + '　·　'.join(front[4:] + [link("shelf.html", "榕下书架")]) + '</p>'
-    write_page(out, "index", "开源通识读本", intro + "".join(sections) + outro)
+    outro = '<h2>卷末</h2><p>' + '　·　'.join(front[4:] + [link("shelf-247.html", "榕下书架")]) + '</p>'
+    write_page(out, "index-247", "开源通识读本 · 247 页资料版", intro + "".join(sections) + outro)
     # Old deep links still reach the corresponding entry and its current chapter.
     for code, x in known.items():
         if code not in codes and re.fullmatch(r"[CT]\d+", code):
@@ -292,5 +296,5 @@ def build_readings(target, entries, chapters):
             target_item = {"T29": "T41", "T34": "T41", "T01": "T38", "C53": "C29"}.get(code)
             paragraph = "<p>本版在第 " + x["s"] + " 节" + escape(x["typ"]) + "中保留这一主题。</p>"
             write_page(out, code, x["name"], paragraph + "<p>" + item(code) + " · " +
-                       link(f"index.html#ch{n:02d}", "本章目录") +
-                       (" · " + item(target_item) if target_item else "") + "</p>")
+                       link(f"index-247.html#ch{n:02d}", "本章目录") +
+                       (" · " + link(target_item + ".html", known[target_item]["name"]) if target_item else "") + "</p>")

@@ -1,48 +1,250 @@
-# 第六章　开源如何形成可持续商业模式
+# 第六章 开源如何形成可持续商业模式
 
-[十六章联读](../../current/methods.md) · [本章工作页](README.md)
+<a id="p134"></a>
 
-<a id="p111"></a>
+## 134　第六章 开源如何形成可持续商业模式
 
-**企业靠开源取得收益，什么条件下能支持上游？**
+> 服务能给企业带来收入。共同项目能否延续，要看谁把收入变成维护的岗位和工时。
 
-企业用互补能力提供客户愿意付费的产品和服务。只有把收益、技术依赖和维护安排联系起来，商业上的成功才可能为共同成果提供长期支持。
+- 基本判断　[知识要点](../../current/front/questions.md#p290)　[学理阐释](../../current/front/questions.md#p292)　跨章联读
 
-**[6.1　开源产品与服务的收入来源](#s6-1)**
+### [6.1 开源软件可以分享，客户为何付费](#p135)
 
-辨认客户购买的功能、集成、支持和风险保障，解释共享技术与差异化收费为何可以共存。共同的技术可以扩大市场，交付与服务能力影响企业能取得多少收益。
+- [研读](#p139)（第139页）　经营的对象　可以分享，何必付费？
 
-取材　并读可自由取得的版本与实际付费合同，逐项标明客户购买什么。
+用户要的不只是一份软件，还要有人在约定的时间内把问题解决。
 
-**[6.2　企业采用开源的成本与收益](#s6-2)**
+#### [一、红帽的订阅生意](#p135)
 
-比较自行开发、外购、直接采用和参与共建，分别计算直接开发、协商、适配、迁移与退出成本。许可费低未必意味着总成本低。若能和上游共同维护，企业就要重新估算独自适配后续版本的代价。
+红帽的[开源商业模式](#p139)（第139页）依托技术支持等[互补性资产](#p141)（第141页）。
 
-取材　按相同服务期限比较自研、采购与共建，计入迁移、协商和退出。
+#### [二、谁在用，谁付费，谁承担成本](#p135)
 
-**[6.3　企业收益如何支持上游维护](#s6-3)**
+[价值实现](../../current/front/glossary.md#p29)（第29页）要看谁为产品和服务付费、收入归谁。
 
-好几家企业都需要同一项修复，为什么还会迟迟无人动手？从受益者追到有权安排工时和经费的人，比较轮值、共同出资与各自维护的条件。客户续费、企业盈利和上游有人维护，三件事各自需要证据。
+#### [三、企业开源盈利的五个环节](#p135)
 
-取材　对照企业收入、上游岗位和自愿支持，查实际分担办法和履行结果。
+识别需求、开发产品、交付服务、取得收入，再核算成本。
 
-**章末回看**　核对客户合同、企业预算和维护岗位。若没有收入回流，仍应调查实物支持、公共投入或雇员贡献，避免漏算。
+### [6.2 企业采用开源的成本与收益](#p136)
 
-<a id="p112"></a>
+- [研读](#p143)（第143页）　成本与分担　哪笔账容易漏算？
 
-## 共同需要怎样成为长期投入
+企业各自计算采用成本时，容易漏掉共同依赖却无人承诺承担的工作。
 
-**基本原理与方法　｜　合订稿第 112 页**
+#### [一、自己做，还是请别人做](#p136)
+
+自建和采购的选择，也受甄选、谈判等[交易成本](#p143)（第143页）影响。
+
+#### [二、受益企业如何分担上游维护成本](#p136)
+
+[利益协调](#p145)（第145页）要让受益各方商定分担办法，促成[集体行动](#p147)（第147页）。
+
+#### [三、模型开源背后的词元经济学](#p136)
+
+词元是用量单位。核算任务成本还要计入重试与复核。
+
+### [6.3 开放大模型，企业靠什么盈利](#p137)
+
+- [研读](#p141)（第141页）　模型的经营　用得多就赚得多吗？
+
+用户可以取得模型，服务商仍要提供稳定算力、行业适配和错误处置。
+
+#### [一、模型可以下载，调用为什么收费](#p137)
+
+下载取得模型，调用服务还消耗计算资源。
+
+#### [二、从通用模型到行业服务](#p137)
+
+算力、渠道与行业经验等[互补性资产](#p141)（第141页）影响收益归属。
+
+#### [三、用得越多，赚得越多吗](#p137)
+
+每多服务一批客户，新增收入能否覆盖新增成本？
+
+### 可持续经营
+
+付费的客户　购买可靠服务与长期支持
+
+经营的企业　补偿履约成本，安排预算
+
+共同的上游　获得人手、设施与稳定承诺
+
+- 付费的客户 → 经营的企业　以服务换收入
+
+- 经营的企业 → 共同的上游　以分担保维护
+
+> 客户续订了三年，支撑服务的上游项目能否据此多聘一名维护者？
+
+- [联读 第五章](../05/manuscript.md#p112)
+
+<a id="p135"></a>
+
+<a id="s6-1"></a>
+
+## 135　6.1 开源软件可以分享，客户为何付费
+
+企业靠订阅服务取得收入，上游项目能否持续发展，还要看受益各方怎样分担维护。
+
+- [研读](#p139)（第139页）
+
+软件可以自由分享，企业为什么还愿意年年向红帽续订？跟着一笔订单，依次看需求识别、产品开发、服务交付、收入取得和成本核算。率先写出程序的企业，未必最有条件把它变成客户长期信赖的服务。利润究竟在哪个环节形成？
+
+### 一、红帽的订阅生意
+
+- 联读　[开源商业模式](#p139)（第139页）　[互补性资产](#p141)（第141页）
+
+**基本判断**　红帽客户愿意续订，关键在于软件交付以后仍能获得哪些保障。
+
+**知识要点**　分清开源组件、经过整合的发行版和有期限的订阅服务，逐项交代更新、支持与服务保障。
+
+**学理阐释**　持续测试、专业支持和交付网络把可共享的软件变成客户可预期的服务。配套能力影响企业从创新中取得的收益。
+
+**取材线索**　并读红帽订阅说明、生命周期政策和服务条款，查到期后哪些服务发生变化。另找上游投入的独立依据。
+
+### 二、谁在用，谁付费，谁承担成本
+
+- 联读　[价值实现](../../current/front/glossary.md#p29)（第29页）　[分工与协作](../04/manuscript.md#p105)（第105页）
+
+**基本判断**　沿着使用关系找价值，沿着付款关系找收入，常会找到不同的人。
+
+**知识要点**　识别使用部门、采购主体、合同相对方、实际交付者与上游维护者，列清各自交付和取得了什么。
+
+**学理阐释**　分工让服务可以从程序开发中独立出来。解决问题的劳动可能分散在多处，客户支付的款项却按合同归集。
+
+**取材线索**　选已公开的政企采购公告与验收材料，逐项对应采购标的、使用单位、承诺主体和分包范围，标明未披露成本。
+
+### 三、企业开源盈利的五个环节
+
+- 联读　[开源商业模式](#p139)（第139页）　[互补性资产](#p141)（第141页）
+
+**基本判断**　一门开源生意能否持续，要把收到的钱追到履行承诺所需的全部成本。
+
+**知识要点**　按识别需求、开发产品、交付服务、取得收入、核算成本五环节，分别列明客户、责任人和费用。
+
+**学理阐释**　研发或渠道上的优势只有转成客户愿意付费的服务，才有机会形成收入。长期支持和共同维护的支出还会改变利润。
+
+**取材线索**　用同一产品同一期间的需求、交付、收入与成本资料核对五个环节。只有合同额时不推算利润。
+
+> 决策思考　一份订阅保障了客户的服务，怎样查明它是否也保障了上游项目的延续？
+
+- 联读　[14.1 企业参与开源的四种方式](../14/manuscript.md#p242)（第242页）　[书内参阅](#p140)（第140页）
+
+<a id="p136"></a>
+
+<a id="s6-2"></a>
+
+## 136　6.2 企业采用开源的成本与收益
+
+- [研读](#p143)（第143页）
+
+集团准备推广开放模型。自行部署要建队伍，购买服务要付费，两种办法都离不开上游维护。模型处理文本的用量常按词元计算。即使每百万词元的价格降了一半，若要反复调用、人工核验，办成一件事究竟省了多少钱？
+
+### 一、自己做，还是请别人做
+
+- 联读　[企业开源战略](../14/manuscript.md#p246)（第246页）　[交易成本](#p143)（第143页）
+
+**基本判断**　自建与外购的分界，往往取决于哪些判断必须掌握在企业自己手里。
+
+**知识要点**　在相同服务水平和期限下，列明开发、采购、培训、运维、监督、迁移和退出安排。
+
+**学理阐释**　需求经常变化、交付质量难预先写清时，反复谈判和监督会增加外购成本。稳定的专业分工也可能节约内部投入。
+
+**取材线索**　找同一业务的自建预算和外购报价，再查变更单与迁移工时，补上最初报价没有覆盖的事项。
+
+### 二、受益企业如何分担上游维护成本
+
+- 联读　[利益协调](#p145)（第145页）　[集体行动](#p147)（第147页）
+
+**基本判断**　共同受益并不保证共同出资。维护能否延续，要看承诺如何分担和兑现。
+
+**知识要点**　比较派驻维护者、联合测试、年度赞助与共同采购，说明分担依据、期限、退出和接替办法。
+
+**学理阐释**　每家企业都有等待同行先出资的理由。可核实的履约记录和稳定预期，能减少先投入者独担成本的顾虑。
+
+**取材线索**　把资助名单与同一时期的维护投入配对，查经费是否到账、人员是否到岗，以及主要出资者退出后的安排。
+
+### 三、模型开源背后的词元经济学
+
+- 联读　[生产条件](../05/manuscript.md#p126)（第126页）　[交易成本](#p143)（第143页）
+
+**基本判断**　词元单价下降，办成一件合格业务的成本仍可能上升。
+
+**知识要点**　区分输入与输出用量、重复调用、人工核验和固定投入，以验收合格的任务数为核算分母。
+
+**学理阐释**　使用外部服务省去部分自建开支，也带来甄选、验收和更换供应者的费用。核算时须同推理所耗算力分列。
+
+**取材线索**　抽取同类任务的调用账单、重试次数和验收工时，按同一质量门槛重算单件成本，保留失败任务的耗费。
+
+> 决策思考　自行部署和购买服务的账都算过之后，还有哪些共同依赖的工作无人承诺承担？
+
+- 联读　[5.4 收益分配与开源创新的持续投入](../05/manuscript.md#p116)（第116页）　[书内参阅](#p145)（第145页）
+
+<a id="p137"></a>
+
+<a id="s6-3"></a>
+
+## 137　6.3 开放大模型，企业靠什么盈利
+
+- [研读](#p141)（第141页）
+
+模型可以下载，客户为什么还愿意付费？从一个通用模型到可以稳定交付的行业服务，企业要组织算力，积累行业经验，还得对错误及时作出响应。当调用量翻了一番，服务收入和履约成本哪一项增长更快，决定着这门生意能走多远。
+
+### 一、模型可以下载，调用为什么收费
+
+- 联读　[开源商业模式](#p139)（第139页）　[公共品与外部性](../05/manuscript.md#p120)（第120页）
+
+**基本判断**　取得模型可以不花钱，每多完成一次推理仍要占用计算资源。
+
+**知识要点**　分清可复制的参数、按量计费的计算服务和保障响应时间的容量预留，说明客户实际购买的对象。
+
+**学理阐释**　知识能够共享，满负荷的设备却会发生争用。服务商要为高峰配置能力，这笔成本不会随权重开放而消失。
+
+**取材线索**　对照同版模型的下载条款、在线服务价目和响应承诺，按相同负载比较按量付费与自备设备。
+
+### 二、从通用模型到行业服务
+
+- 联读　[价值实现](../../current/front/glossary.md#p29)（第29页）　[互补性资产](#p141)（第141页）
+
+**基本判断**　通用模型越容易取得，理解行业、兑现服务承诺的本领就越值得考察。
+
+**知识要点**　从行业数据使用条件、业务流程、效果验收和错误处置入手，辨认谁能把通用能力转成可交付的服务。
+
+**学理阐释**　掌握领域知识、销售渠道和长期服务能力的企业，能降低客户应用中的不确定性，也可能因此取得更多收入。
+
+**取材线索**　选同一模型在两个业务场景的采购与验收文件，找出行业适配增加了哪些工作、客户为哪项结果付款。
+
+### 三、用得越多，赚得越多吗
+
+- 联读　[开源商业模式](#p139)（第139页）　[互补性资产](#p141)（第141页）
+
+**基本判断**　调用量增长能否带来利润，要看新增收入能否覆盖随之增加的履约成本。
+
+**知识要点**　分清固定投入、随调用增长的开支与扩容时集中发生的支出，区分客户数、调用数和付费任务数。
+
+**学理阐释**　共享设施可以摊薄固定投入。接近容量上限时，企业补充设备和专家服务的代价可能超过新增收入。
+
+**取材线索**　比较扩容前后两个期间的付费量、折扣、设备利用率和复核成本。只有公开定价时仅作情景测算。
+
+> 决策思考　当模型调用量翻番，哪些收入可持续，哪些新增成本会首先出现？
+
+- 联读　[8.4 开源评价如何影响贡献与资源分配](../08/manuscript.md#p170)（第170页）　[书内参阅](#p141)（第141页）
+
+<a id="p138"></a>
+
+## 138　共同需要怎样成为长期投入
+
+#### [基本原理与方法](../../current/front/introduction.md#p17)
 
 一家企业愿意出钱解决客户今天遇到的问题，却未必愿意独自承担许多企业今后都需要的工作。企业明知一项技术很重要，仍可能等着别人先投入。这种情形同企业能否从开源中取得收入有关，也同各家企业怎样看待彼此的责任有关。
 
-#### 从客户付费追到共同维护
+### 从客户付费追到共同维护
 
 客户购买一项服务，往往看中的是有人了解自己的业务，能够在约定的时间内解决问题。实现这项服务还要有熟悉技术的人员、试验条件和长期积累的信誉。企业所掌握的这些互补性资产，影响它能否在共同成果之上形成自己的经营优势。
 
 沿着一笔收入的用途往下看，解决个别客户的问题和改进大家都使用的技术，可能需要不同的预算。把改进送回共同版本，今天要多做说明和验证，今后却可能免去每次更新时分别修改的劳动。能否把日后的节约算到今天作决定的部门，往往影响企业的选择。
 
-#### 从一家企业的选择看多家企业的合作
+### 从一家企业的选择看多家企业的合作
 
 当许多企业都将受益时，每家企业都要估量其余各方愿意承担多少。别人已经投入，自己或许可以少出一点。也可能正因为有人先提供了可靠的试验条件，自己的投入才值得。这两种作用方向相反，只有查明各方的工作怎样衔接，才容易判断哪一种占了上风。
 
@@ -52,25 +254,21 @@
 
 开源商业模式能否持续，要看企业怎样为客户创造价值。它能否支持共同事业，还要看企业取得收入的办法，同它赖以经营的共同生产条件之间，建立了怎样的联系。
 
-联读　[利益协调](../06/manuscript.md#c40) · [集体行动](../06/manuscript.md#t13) · [卷首导论](../../current/front/introduction.md)
+- 联读　[利益协调 145](#p145)　[集体行动 147](#p147)　[卷首导论 17](../../current/front/introduction.md#p17)
 
-<a id="s6-1"></a>
-
-## 6.1　开源产品与服务的收入来源
-
-<a id="p113"></a>
+<a id="p139"></a>
 
 <a id="c27"></a>
 
-### 开源商业模式
+## 139　开源商业模式
 
-**C27　｜　核心概念　｜　合订稿第 113 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源商业模式（Open Source Business Model）是指企业围绕开源成果组织产品与服务、取得收入并维持经营的方式。说明一种商业模式，需要交代企业服务于哪些客户，满足何种需要，凭借什么条件交付产品或服务，以及收入从何而来、成本由哪些部分构成。
 
 取得开源软件的人可以按许可条件自行修改和再分发软件。客户可以自行取得和使用程序，也可以请其他企业提供服务。同一技术基础上，客户选择向哪家企业付费，取决于采用不同办法所能得到的产品质量、交付时间和服务保障，以及为此要付出的代价。
 
-#### 客户购买的产品与服务
+### 客户购买的产品与服务
 
 企业可以把不同来源的软件组成一个能够共同运行的系统，这项工作称为系统集成（system integration）。客户购买集成后的产品，要求各部分配合工作。选择合适的版本，检验各部分之间的连接，并对系统的整体性能负责，都是产品交付的一部分。
 
@@ -78,7 +276,7 @@
 
 订阅（subscription）是客户按约定期限付费以获得产品或服务的一种方式。同样按年付费，客户得到的可以是经过验证的软件更新，也可以是技术支持或持续运行的服务。收费周期只说明付款安排，所承诺的服务内容决定企业要长期保持哪些能力。
 
-#### 经营成本与维护投入
+### 经营成本与维护投入
 
 企业可以把产品开发和通用功能检验的费用分摊到多个客户的订单上。增加一位客户，复制软件的费用通常很低，但熟悉客户的工作环境、处理专有配置和提供现场服务仍需追加劳动。客户需求的差异越大，能够分摊的费用占比就可能越低。
 
@@ -90,16 +288,17 @@
 
 #### 参阅
 
-- [L227　Teece，Business Models, Business Strategy and Innovation，2010 年，Long Range Planning 43。](https://doi.org/10.1016/j.lrp.2009.07.003)
-- [L71　A. Bonaccorsi 等，Entry Strategies Under Competing Standards: Hybrid Business Models in the Open Source Software Industry，2006 年，Management Science 52(7), 1085–1098。](https://doi.org/10.1287/mnsc.1060.0547)
+- [Teece，Business Models, Business Strategy and Innovation，2010 年，Long Range Planning 43。](https://doi.org/10.1016/j.lrp.2009.07.003)
 
-<a id="p114"></a>
+- [A. Bonaccorsi 等，Entry Strategies Under Competing Standards: Hybrid Business Models in the Open Source Software Industry，2006 年，Management Science 52(7), 1085–1098。](https://doi.org/10.1287/mnsc.1060.0547)
 
-### 开源商业模式（续）
+<a id="p140"></a>
 
-**C27　｜　核心概念　｜　合订稿第 114 页**
+## 140　开源商业模式（续）
 
-#### 谁使用，谁付费，谁承担成本
+#### [核心概念](../../current/front/matrix.md#p26)
+
+### 谁使用，谁付费，谁承担成本
 
 一项开源成果的使用者、获得经营收益的企业和实际付费的客户可能分属不同群体。用户能够直接取得基础程序，仍可能需要可靠的安装、运行保障和持续更新。付费者购买的可以是按时完成的工作、稳定可用的条件，或者由专业组织承担的一部分风险。
 
@@ -109,7 +308,7 @@
 
 有些企业把开放的共同部分同另行提供的扩展功能结合。还有些权利人在条件具备时，以不同许可向使用者提供同一成果。前者涉及产品由哪些部分组成，后者涉及同一部分按哪些条件提供。研究商业模式时必须先把交易对象分清。
 
-#### 经营的持续性与共同成果的持续性
+### 经营的持续性与共同成果的持续性
 
 商业模式要说明企业能否反复向客户提供所需的产品并补偿成本。企业开源战略还要处理哪些技术应当长期掌握、哪些工作值得共同投入以及哪些依赖需要调整。参与开源有利于企业学习，并不要求每一项贡献都能单独对应一笔收入。
 
@@ -121,24 +320,27 @@
 
 #### 参阅
 
-- [L213　Linus Dahlander、Mats G. Magnusson，Relationships between Open Source Software Companies and Communities: Observations from Nordic Firms，2005 年，Research Policy 34(4)，481–493。](https://doi.org/10.1016/j.respol.2005.02.003)
-- [L124　Joel West、Scott Gallagher，Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software，2006 年，R&D Management 36(3)，319–331。](https://doi.org/10.1111/j.1467-9310.2006.00436.x)
-- [L461　Jon Perr 等，Open for Business: Emerging Business Models in Open Source Software，2010 年，International Journal of Technology Management 52(3/4)，432–456。](https://www.inderscience.com/info/inarticle.php?artid=35984)
-- [L561　Red Hat，订阅模式常见问题。](https://www.redhat.com/en/about/subscription-model-faq)
+- [Linus Dahlander、Mats G. Magnusson，Relationships between Open Source Software Companies and Communities: Observations from Nordic Firms，2005 年，Research Policy 34(4)，481–493。](https://doi.org/10.1016/j.respol.2005.02.003)
 
-<a id="p115"></a>
+- [Joel West、Scott Gallagher，Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software，2006 年，R&D Management 36(3)，319–331。](https://doi.org/10.1111/j.1467-9310.2006.00436.x)
+
+- [Jon Perr 等，Open for Business: Emerging Business Models in Open Source Software，2010 年，International Journal of Technology Management 52(3/4)，432–456。](https://www.inderscience.com/info/inarticle.php?artid=35984)
+
+- [Red Hat，订阅模式常见问题。](https://www.redhat.com/en/about/subscription-model-faq)
+
+<a id="p141"></a>
 
 <a id="t15"></a>
 
-### 互补性资产
+## 141　互补性资产
 
-**T15　｜　重点学理　｜　合订稿第 115 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 互补性资产（Complementary Assets）是指一项创新投入商业应用时，需要同创新技术配合使用的其他资源和能力。创新管理和战略管理学者戴维·蒂斯研究技术创新的收益归属时，用这一概念解释为什么率先取得技术突破的企业，有时只能得到较少的经营收益。
 
 技术从研制成功到为客户所用，通常还要经过生产、销售、交付和服务等环节。掌握技术的企业未必拥有这些环节所需的设备、渠道和专业队伍。创新者能否从技术进步中取得收益，同技术被模仿的难易程度有关，也同创新者取得这些资产的条件有关。
 
-#### 技术与资产之间的依赖关系
+### 技术与资产之间的依赖关系
 
 有些资产不经特别改造就能用于多种技术的商业化，称为通用性资产。当市场上有多家供应者能够提供相近的服务，创新者可以比较价格和质量，选择交易对象。更换供应者的代价越小，原有供应者单方面提高报价的余地通常也越小。
 
@@ -146,7 +348,7 @@
 
 当技术的应用和配套资产的利用彼此高度依赖时，这类资产具有共同专用性。一方减少投入，另一方的投资也会受损。双方因而有理由事先约定投入规模、使用条件和收益分配办法，或在同一组织内安排相互配合的活动。
 
-#### 采用同一开源技术的企业
+### 采用同一开源技术的企业
 
 开源许可使不同企业有权利用同一套代码。客户要把软件投入生产，还需要有人熟悉其业务要求，了解各部分怎样配合，并能在运行条件变化时及时调整。企业长期积累的集成知识、检验设施和服务网络，由此成为与开源技术配合的资产。
 
@@ -156,21 +358,21 @@
 
 #### 参阅
 
-- [L46　David J. Teece，Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy，1986 年，Research Policy 15(6), 285–305。](https://doi.org/10.1016/0048-7333%2886%2990027-2)
+- [David J. Teece，Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public Policy，1986 年，Research Policy 15(6), 285–305。](https://doi.org/10.1016/0048-7333%2886%2990027-2)
 
-<a id="p116"></a>
+<a id="p142"></a>
 
-### 互补性资产（续）
+## 142　互补性资产（续）
 
-**T15　｜　重点学理　｜　合订稿第 116 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 为什么率先创新和取得收益可以分离
+### 为什么率先创新和取得收益可以分离
 
 蒂斯分析创新者的收益时，把仿制的难易、技术设计趋于稳定的程度以及配套资产的控制结合起来。某项创新容易被其他人掌握时，谁有能力迅速制造、交付和服务，谁就更有可能使技术进入市场。即便创新本身受到保护，缺少关键配套也会使创新者依赖掌握这些条件的合作方。
 
 配套能力很容易从市场上取得时，企业可以在多个供应者之间选择。为一种技术专门建成的配套设施，改作他用可能损失很大。若创新者也难以离开这套设施，双方就形成相互依赖。它们有理由在投入以前商定将来怎样调整合作。
 
-#### 开放基础技术以后竞争在哪里展开
+### 开放基础技术以后竞争在哪里展开
 
 开源许可预先允许他人利用有关技术，能够减少取得基础知识的一部分障碍。同行仍要形成对用户需要的理解，掌握可靠运行和长期支持的办法。某些配套能力在工作中逐渐积累，公开程序并不会使这些经验同时转移。
 
@@ -182,28 +384,27 @@
 
 #### 参阅
 
-- [L243　Arora & Ceccagnoli，Patent Protection, Complementary Assets, and Firms’ Incentives for Technology Licensing，2006 年，Management Science 52(2)。](https://doi.org/10.1287/mnsc.1050.0437)
-- [L143　Ron Adner、Rahul Kapoor，Value Creation in Innovation Ecosystems: How the Structure of Technological Interdependence Affects Firm Performance in New Technology Generations，2010 年，Strategic Management Journal 31(3)，306–333。](https://doi.org/10.1002/smj.821)
-- [L71　A. Bonaccorsi 等，Entry Strategies Under Competing Standards: Hybrid Business Models in the Open Source Software Industry，2006 年，Management Science 52(7), 1085–1098。](https://doi.org/10.1287/mnsc.1060.0547)
-- [L218　Joachim Henkel，Selective Revealing in Open Innovation Processes: The Case of Embedded Linux，2006 年，Research Policy 35(7)，953–969。](https://doi.org/10.1016/j.respol.2006.04.010)
+- [Arora & Ceccagnoli，Patent Protection, Complementary Assets, and Firms’ Incentives for Technology Licensing，2006 年，Management Science 52(2)。](https://doi.org/10.1287/mnsc.1050.0437)
 
-<a id="s6-2"></a>
+- [Ron Adner、Rahul Kapoor，Value Creation in Innovation Ecosystems: How the Structure of Technological Interdependence Affects Firm Performance in New Technology Generations，2010 年，Strategic Management Journal 31(3)，306–333。](https://doi.org/10.1002/smj.821)
 
-## 6.2　企业采用开源的成本与收益
+- [A. Bonaccorsi 等，Entry Strategies Under Competing Standards: Hybrid Business Models in the Open Source Software Industry，2006 年，Management Science 52(7), 1085–1098。](https://doi.org/10.1287/mnsc.1060.0547)
 
-<a id="p117"></a>
+- [Joachim Henkel，Selective Revealing in Open Innovation Processes: The Case of Embedded Linux，2006 年，Research Policy 35(7)，953–969。](https://doi.org/10.1016/j.respol.2006.04.010)
+
+<a id="p143"></a>
 
 <a id="t16"></a>
 
-### 交易成本
+## 143　交易成本
 
-**T16　｜　重点学理　｜　合订稿第 117 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 交易成本（Transaction Costs）是指为达成和执行交易而耗费的资源，包括搜寻信息、协商条件、监督履行和调整约定所付出的代价。新制度经济学用这一概念研究人们怎样组织相互依赖的经济活动，解释市场交易、企业内部组织和长期合作各自适用的条件。
 
 经济学家罗纳德·科斯从企业的存在入手研究这个问题。通过市场组织生产，要查明有关价格，为不同任务寻找交易对象，逐项商定条件。企业以雇用关系把一部分任务纳入内部安排，可以省去反复签约的费用，同时也要承担管理和协调的成本。
 
-#### 交易条件的变化与调整
+### 交易条件的变化与调整
 
 签约时，双方很难预见合作期间可能发生的全部变化，也很难把每一种情形下应当采取的行动一一写清。合同无法对所有可能发生的情况作出明确约定，这称为合同的不完全性。新情况出现以后，双方仍需交换信息，商议原有约定如何调整。
 
@@ -211,7 +412,7 @@
 
 一旦某一方难以转向其他交易对象，对方就可能借重新协商之机提出对自己更有利的条件。双方预先约定怎样处理变更、怎样核定追加费用和移交工作，虽然增加了前期协商的成本，却可能减轻以后反复争议和中断合作造成的损失。
 
-#### 开源软件的采用与共建
+### 开源软件的采用与共建
 
 企业可以无偿取得开源软件，选用以前仍要查明其来源、许可条件和维护状况。委托他人交付时，要商定哪些工作由供应者承担，如何验收。编写适配程序是直接生产活动，双方为划定适配范围、确认责任所做的协商则属于交易活动。
 
@@ -221,15 +422,15 @@
 
 #### 参阅
 
-- [L37　Ronald H. Coase，The Nature of the Firm，1937 年，Economica 4(16), 386–405。](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x)
+- [Ronald H. Coase，The Nature of the Firm，1937 年，Economica 4(16), 386–405。](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x)
 
-<a id="p118"></a>
+<a id="p144"></a>
 
-### 交易成本（续）
+## 144　交易成本（续）
 
-**T16　｜　重点学理　｜　合订稿第 118 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 长期依赖为什么改变组织选择
+### 长期依赖为什么改变组织选择
 
 在威廉姆森的分析中，要把资产专用性同交易频率、未来变化的不确定性放在一起考察。交易反复发生，各方就有机会分摊建立长期规则的费用。将来要调整的事项越难在订约时一一写明，临时协商的余地越大，谁能决定调整就越重要。
 
@@ -237,7 +438,7 @@
 
 这种成本还会影响企业在组织边界上的选择。依赖关系稳定而工作容易描述时，分次购买较为方便。需要经常协同调整时，持续合作可以减少反复谈判，却要求各方建立共同的决定程序。
 
-#### 开源改变了哪些费用
+### 开源改变了哪些费用
 
 通用的公开许可减少逐项商谈使用条件的需要。可以取得源代码，也为更换服务提供者留下了可能。能否真正更换，还取决于改动记录、部署知识、数据格式和专业人才。只有在这些条件允许工作迁移时，技术上的可接手性才会降低对原提供者的依赖。
 
@@ -249,28 +450,27 @@
 
 #### 参阅
 
-- [L137　Williamson，The Economics of Organization: The Transaction Cost Approach，1981 年，American Journal of Sociology 87(3)。](https://doi.org/10.1086/227496)
-- [L38　Ronald H. Coase，The Problem of Social Cost，1960 年，Journal of Law and Economics 3, 1–44。](https://doi.org/10.1086/466560)
-- [L250　Hauge 等，Adoption of Open Source Software in Software-Intensive Organizations: A Systematic Literature Review，2010 年，Information and Software Technology 52。](https://doi.org/10.1016/j.infsof.2010.05.008)
-- [L218　Joachim Henkel，Selective Revealing in Open Innovation Processes: The Case of Embedded Linux，2006 年，Research Policy 35(7)，953–969。](https://doi.org/10.1016/j.respol.2006.04.010)
+- [Williamson，The Economics of Organization: The Transaction Cost Approach，1981 年，American Journal of Sociology 87(3)。](https://doi.org/10.1086/227496)
 
-<a id="s6-3"></a>
+- [Ronald H. Coase，The Problem of Social Cost，1960 年，Journal of Law and Economics 3, 1–44。](https://doi.org/10.1086/466560)
 
-## 6.3　企业收益如何支持上游维护
+- [Hauge 等，Adoption of Open Source Software in Software-Intensive Organizations: A Systematic Literature Review，2010 年，Information and Software Technology 52。](https://doi.org/10.1016/j.infsof.2010.05.008)
 
-<a id="p119"></a>
+- [Joachim Henkel，Selective Revealing in Open Innovation Processes: The Case of Embedded Linux，2006 年，Research Policy 35(7)，953–969。](https://doi.org/10.1016/j.respol.2006.04.010)
+
+<a id="p145"></a>
 
 <a id="c40"></a>
 
-### 利益协调
+## 145　利益协调
 
-**C40　｜　核心概念　｜　合订稿第 119 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 利益协调（Alignment of Interests）是指参与者在利益和责任有差异的条件下，通过协商和规则，调整各方的投入、受益以及风险和责任的分担方式，使彼此的行动能够相互配合的过程。各方可以在一定范围内形成共同利益，同时保留各自不同的目标。
 
 在开源生产中，提供共同技术基础的项目处于上游，采用这一成果开发产品或提供服务的企业处于下游。上下游都需要软件稳定运行，但企业着重保障客户正在使用的版本，项目维护者还要兼顾其他使用者的需要和共同版本今后的演进。
 
-#### 受益范围与责任范围
+### 受益范围与责任范围
 
 下游企业可以因一项改进而增加销售收入，完成改进所需的部分劳动却可能由上游承担。企业也可能先行承担开发费用，其他使用者在改进公开以后同样受益。投入与受益的范围不一致，影响各方对工作次序、费用和完成期限的选择。
 
@@ -278,7 +478,7 @@
 
 收益分配侧重说明各方按照何种关系取得多少收益。利益协调还涉及生产开始以前各方愿意承担什么义务，以及条件发生变化时如何调整。即使收益归属已经明确，提供服务的期限、任务的先后和风险的承担仍可能需要协商。
 
-#### 企业资源与共同维护
+### 企业资源与共同维护
 
 企业从经营中取得的资金要经过预算安排，才可能用于购买维护服务或资助上游工作。企业也可以安排职工在工作时间内参加评审，或为上游提供检验设备。资金归谁支配，职工的工作由谁安排，决定了哪些承诺能够付诸实施。
 
@@ -288,21 +488,21 @@
 
 #### 参阅
 
-- [L124　Joel West、Scott Gallagher，Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software，2006 年，R&D Management 36(3)，319–331。](https://doi.org/10.1111/j.1467-9310.2006.00436.x)
+- [Joel West、Scott Gallagher，Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software，2006 年，R&D Management 36(3)，319–331。](https://doi.org/10.1111/j.1467-9310.2006.00436.x)
 
-<a id="p120"></a>
+<a id="p146"></a>
 
-### 利益协调（续）
+## 146　利益协调（续）
 
-**C40　｜　核心概念　｜　合订稿第 120 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
-#### 不同利益怎样进入同一安排
+### 不同利益怎样进入同一安排
 
 参与同一项目的各方可以在共同技术上有一致利益，在发布时间、兼容范围和资源使用上又存在差异。短期内希望尽快采用新功能的一方，可能同时依赖其他人长期照管旧版。只列出各自支持的目标，往往难以解释为什么在实际决定上仍会出现分歧。
 
 利益协调要把各方重视的结果同它们能够承担的工作联系起来。约定共同维护的最低范围，可以使使用者据此安排自己的投入。允许各方另行发展有差异的功能，则可以减少必须共同决定的事项。两种办法分别处理共同需要和自主选择。
 
-#### 协调、分配与治理
+### 协调、分配与治理
 
 收益分配考察既有成果带来的利益落在谁手里。利益协调还会发生在投入以前。各方对未来收益的预期，影响今天愿意拿出多少时间、接受哪些限制以及为其他人准备什么条件。对将来风险怎样分担的理解，也会反过来改变参与意愿。
 
@@ -316,24 +516,27 @@
 
 #### 参阅
 
-- [L20　E. von Hippel、G. von Krogh，Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science，2003 年，Organization Science 14(2), 209–223。](https://doi.org/10.1287/orsc.14.2.209.14992)
-- [L213　Linus Dahlander、Mats G. Magnusson，Relationships between Open Source Software Companies and Communities: Observations from Nordic Firms，2005 年，Research Policy 34(4)，481–493。](https://doi.org/10.1016/j.respol.2005.02.003)
-- [L169　Siobhán O’Mahony、Beth A. Bechky，Boundary Organizations: Enabling Collaboration among Unexpected Allies，2008 年，Administrative Science Quarterly 53(3)，422–459。](https://doi.org/10.2189/asqu.53.3.422)
-- [L464　Anh Nguyen Duc 等，Coopetition of Software Firms in Open Source Software Ecosystems，2017年，arXiv 1711.07049。](https://arxiv.org/abs/1711.07049)
+- [E. von Hippel、G. von Krogh，Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science，2003 年，Organization Science 14(2), 209–223。](https://doi.org/10.1287/orsc.14.2.209.14992)
 
-<a id="p121"></a>
+- [Linus Dahlander、Mats G. Magnusson，Relationships between Open Source Software Companies and Communities: Observations from Nordic Firms，2005 年，Research Policy 34(4)，481–493。](https://doi.org/10.1016/j.respol.2005.02.003)
+
+- [Siobhán O’Mahony、Beth A. Bechky，Boundary Organizations: Enabling Collaboration among Unexpected Allies，2008 年，Administrative Science Quarterly 53(3)，422–459。](https://doi.org/10.2189/asqu.53.3.422)
+
+- [Anh Nguyen Duc 等，Coopetition of Software Firms in Open Source Software Ecosystems，2017 年，arXiv 1711.07049。](https://arxiv.org/abs/1711.07049)
+
+<a id="p147"></a>
 
 <a id="t13"></a>
 
-### 集体行动
+## 147　集体行动
 
-**T13　｜　统领学理　｜　合订稿第 121 页**
+#### [统领学理](../../current/front/matrix.md#p27)
 
 集体行动（Collective Action）是指人们为了实现共同利益而相互配合、共同承担一定成本的行动。政治学和制度经济学研究集体行动，试图说明有着共同利益的人为什么有时能联合起来提供大家所需要的成果，有时却难以组织起必要的投入。
 
 曼瑟尔·奥尔森从个人承担的费用和取得的利益之间的关系分析这一问题。一项工作完成后，全体成员所得的好处加在一起，可能远远超过完成工作的费用。但任何一个成员独自承担全部费用，从中得到的好处却可能不足以补偿自己的支出。
 
-#### 分散的受益与合作的形成
+### 分散的受益与合作的形成
 
 当一项成果很难只供出资者使用时，成员还可以选择等待别人先投入，自己在成果产生后同样受益。能够分担成本的人有意让别人承担成本而自己享受共同利益，这种行为通常称为搭便车（free riding）。许多人作出相同选择，就可能出现共同需要的成果供给不足。
 
@@ -341,7 +544,7 @@
 
 埃莉诺·奥斯特罗姆的研究指出，人们还会根据对他人行为的预期决定是否合作。愿意在别人履行承诺时也承担相应义务，称为有条件的合作。反复交往使参加者有机会了解彼此以往的表现，逐步形成信任，互惠的预期可以支持进一步的合作。
 
-#### 开源成果的共同维护
+### 开源成果的共同维护
 
 软件副本可以由许多人同时使用，增加使用者通常不会使原有代码耗损。检验新版本、评审修改和修复缺陷所需的劳动时间却很有限。即使各家企业都希望这些工作得到保障，也可能因为等待其他受益者先投入而耽误必要的维护。
 
@@ -351,21 +554,21 @@
 
 #### 参阅
 
-- [L138　Olson，The Logic of Collective Action，1965 年，Harvard University Press。](https://ndlsearch.ndl.go.jp/books/R100000002-I000006290545)
+- [Olson，The Logic of Collective Action，1965 年，Harvard University Press。](https://ndlsearch.ndl.go.jp/books/R100000002-I000006290545)
 
-<a id="p122"></a>
+<a id="p148"></a>
 
-### 集体行动（续）
+## 148　集体行动（续）
 
-**T13　｜　统领学理　｜　合订稿第 122 页**
+#### [统领学理](../../current/front/matrix.md#p27)
 
-#### 相同的利益为何产生不同的行动
+### 相同的利益为何产生不同的行动
 
 个人决定是否承担一项共同任务，还会考虑自己的投入能不能改变结果。若一项工作必须凑足一定数量的专业人员才能开始，即使每个人都愿意承担一部分，也可能因为无法确信别人会参加而暂缓行动。这种相互等待，同有意把代价留给别人的情形需要分开。
 
 奥尔森讨论的选择性激励，把某些额外的利益或约束直接同成员是否参加联系起来。奥斯特罗姆对实际制度的研究进一步表明，重复交往、能够核实的承诺和共同参与制定规则，也会影响人们怎样判断他人是否值得信任。
 
-#### 知识共享与维护劳动的供给
+### 知识共享与维护劳动的供给
 
 一项开源成果可以向公众提供，同时由少数组织约定分担持续验证的费用。使用者取得副本的范围与出资者相互作出承诺的范围可以不同。把两者分开，有助于理解为什么广泛开放和有组织的长期投入能够同时存在。
 
@@ -379,7 +582,10 @@
 
 #### 参阅
 
-- [L139　Ostrom，Governing the Commons，1990 年，Cambridge University Press。](https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79)
-- [L229　Ostrom，A Behavioral Approach to the Rational Choice Theory of Collective Action，1998 年，American Political Science Review 92(1)。](https://doi.org/10.2307/2585925)
-- [L195　Bessen，Open Source Software: Free Provision of Complex Public Goods，2006 年，Elsevier。](https://scholarship.law.bu.edu/faculty_scholarship/3170/)
-- [L476　Annamaria Conti 等，Incentivizing Innovation in Open Source: Evidence from the GitHub Sponsors Program，2023 年，NBER Working Paper 31668。](https://www.nber.org/system/files/working_papers/w31668/w31668.pdf#page=2)
+- [Ostrom，Governing the Commons，1990 年，Cambridge University Press。](https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79)
+
+- [Ostrom，A Behavioral Approach to the Rational Choice Theory of Collective Action，1998 年，American Political Science Review 92(1)。](https://doi.org/10.2307/2585925)
+
+- [Bessen，Open Source Software: Free Provision of Complex Public Goods，2006 年，Elsevier。](https://scholarship.law.bu.edu/faculty_scholarship/3170/)
+
+- [Annamaria Conti 等，Incentivizing Innovation in Open Source: Evidence from the GitHub Sponsors Program，2023 年，NBER Working Paper 31668。](https://www.nber.org/system/files/working_papers/w31668/w31668.pdf#page=2)

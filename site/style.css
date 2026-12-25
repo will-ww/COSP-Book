@@ -489,3 +489,46 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line
  .dzBars>div{grid-template-columns:56px 1fr 76px;gap:8px;font-size:13px}
  .dz .dzFoot{font-size:13px}
 }
+
+/* Reflow the printed edition while keeping every leaf addressable. */
+.bookText .leaf {display:flow-root;padding-top:1.2em;scroll-margin-top:1em}
+.bookText .leaf p,.bookText .leaf blockquote{font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif;color:#22362f;line-height:2;text-align:justify}
+.bookText .leaf h2{font-size:1.28em;margin:0 3.6em .9em 0}
+.bookText .leaf h3,.bookText .leaf h4{color:#193f36;margin:1.55em 0 .5em;line-height:1.65}
+.bookText .leaf h4{font-size:1em}
+.bookText .leaf .folio{float:right;font-size:.76em;font-weight:600;color:#567369;text-decoration:none;letter-spacing:0}
+.bookText .leaf strong,.bookText .leaf blockquote{color:#205c4f;font-weight:700}
+.bookText .leaf blockquote{margin:1.4em 0;padding-left:1.15em;border-left:3px solid #b37551}
+.bookText .leaf aside,.bookText .guideRefs,.bookText .jump,.bookText .chapterTurn{color:#52635e;font-size:.85em;line-height:1.8;margin:.65em 0}
+.bookText .leaf aside{padding-inline-start:.85em;border-left:2px solid #d6e4dd}
+.bookText .guideRefs,.bookText .jump,.bookText .featuredRead{background:#f3f7f5;padding:1em 1.25em;margin-top:1em;border-radius:6px}
+.bookText .featuredRead{border-left:3px solid #b2764a;color:#193f36}
+.bookText .partHead{font-size:1.37em;margin-top:2.6em}
+.bookText .tocEntry,.bookText .chapterTurn{display:flex;justify-content:space-between;align-items:baseline;gap:1em;margin:.45em 0}
+.bookText .tocEntry span{font-size:.8em;font-variant-numeric:tabular-nums;color:#506b66}
+.bookText .chapterTurn{border-top:1px solid #afc7bd;padding-top:1.25em;margin-top:2.5em;flex-wrap:wrap}
+.bookText .leaf figure{margin:1.5em 0;padding:0}
+.bookText .leaf figcaption{color:#193f36;font-weight:700;border-bottom:1px solid #b0c6bd;padding-bottom:.4em}
+.bookText .leaf figcaption small{font-weight:400;font-size:.8em;color:#48645b}
+.bookText .leaf img{display:block;max-width:100%;height:auto;margin:0}
+.bookText .scrollTable{max-width:100%;overflow:auto;margin:1.6em 0;border-top:2px solid #34665a;border-bottom:1px solid #34665a}
+.bookText .leaf table{width:100%;border-collapse:collapse;margin:0;text-align:left;line-height:1.7;font-size:.87em}
+.bookText .leaf th,.bookText .leaf td{white-space:normal;min-width:7em;vertical-align:top;padding:.85em .65em;border-bottom:1px solid #dbe5e1;color:#24423b}
+.bookText .leaf th{font-weight:650;color:#174539}
+.bookText .leaf thead th{background:#ecf3ef}
+.bookText .leaf th[scope=row]{background:#f6f9f8}
+@media(max-width:620px){
+ .bookText .leaf h2{font-size:1.16em}
+ .bookText .leaf th,.bookText .leaf td{padding:.65em .55em;min-width:8em}
+ .bookText .leaf th:first-child{position:sticky;left:0;min-width:6em;box-shadow:1px 0 #dbe5e1}
+ .bookText .jump{padding:.75em}
+ .bookText .leaf figcaption small{display:block}
+}
+@media print{.bookText nav,.bookText .chapterTurn,.bookText .guideRefs{display:none}.bookText .scrollTable{overflow:visible}.bookText tr,.bookText blockquote,.bookText figure{break-inside:avoid}}
+@media(max-width:620px){
+ .bookText .leaf:is(#p304,#p305) :is(table,tbody,tr,td,th){display:block;min-width:0;width:100%}
+ .bookText .leaf:is(#p304,#p305) thead{clip-path:inset(50%);position:absolute;height:1px;width:1px;overflow:hidden}
+ .bookText .leaf:is(#p304,#p305) th:first-child{position:static;background:#e9f2ef;font-size:1.08em;box-shadow:none}
+ .bookText .leaf:is(#p304,#p305) td::before{content:attr(data-title);display:block;font-weight:700;font-size:.9em;color:#427067}
+ .bookText .leaf:is(#p304,#p305) td{padding:.52em .65em}
+}

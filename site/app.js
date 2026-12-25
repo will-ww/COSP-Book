@@ -1,12 +1,35 @@
 'use strict';
-const {records,items,sections,policies,links,readingIds=[]}=window.CATALOG;
+const {records,items,sections,policies,links,readingIds=[],primer}=window.CATALOG;
 const reading=new Set(readingIds);
-const proseLink=(path,label)=>'<a class="ghost" href="reading/'+path+'">'+label+'</a>';
+const proseLink=(path,label,cls='ghost')=>'<a class="'+cls+'" href="reading/'+h(path)+'">'+label+'</a>';
 const group=(xs,k='id')=>new Map(xs.map(x=>[x[k],x]));
-const bookLinks=()=>reading.size?'<div class="buttons bookLinks">'+
- proseLink('index.html','读本目录')+proseLink('introduction.html','认识开源的基本原理与方法')+
- proseLink('shelf.html','榕下书架 · 18 种')+'<a class="ghost" href="cases/index.html">全书案例与出处</a>'+hit('stories','开源数据故事库','ghost')+hit('topic/data','数据与指标库','ghost')+hit('archive','全文库与补件','ghost')+'</div>':'';
-const methodLink=n=>proseLink('method-'+String(n).padStart(2,'0')+'.html','第 '+n+' 章 · 基本原理与方法');
+// Section numbers belong to an edition. Only the editorial crosswalk connects them.
+const bookParts=primer?.parts||[],bookChapters=bookParts.flatMap(part=>part.chapters);
+const bookSections=bookChapters.flatMap(ch=>ch.sections.map(s=>({...s,n:ch.n})));
+const bookSummary=()=> '五篇十六章 · '+bookSections.length+' 节 · 148 目 · '+primer.pages+' 页';
+const chapterPath=(n,page)=>'ch'+String(n).padStart(2,'0')+'.html#p'+page;
+const currentTag=s=>proseLink(chapterPath(s.n,s.page),h(s.id+' '+s.title),'tag');
+const relatedSections=ids=>bookSections.filter(s=>s.related.some(id=>ids.includes(id)));
+const oldIndex=(label='前版资料索引 · '+sections.length+' 节',cls='ghost')=>hit('chapters',label,cls,{edition:'247'});
+const companionLink=(code,label)=>{
+ const page=primer?.readingPages?.[code];
+ if(!page&&!reading.has(code))return '';
+ return proseLink(code+'.html',label+(page?' · 第 '+page+' 页':''));
+};
+const bookLinks=()=>primer?'<div class="buttons bookLinks">'+proseLink('index.html',icon('book')+'读本全文 · '+primer.pages+' 页','btn')+
+ hit('chapters','按章阅读','ghost')+proseLink('introduction.html','导论 · 基本原理与方法')+
+ proseLink('shelf.html','榕下书架 · 18 种')+oldIndex()+hit('archive','全文库与补件','ghost')+'</div>':'';
+const bookFeature=()=>primer?'<section class="panel">'+
+ rowHead('开源通识读本',hit('chapters','按章阅读 '+arrow,'more'))+
+ '<p>'+pill('新版评审稿')+'　'+bookSummary()+'</p>'+
+ '<p>开源如何将人类知识的积累，转化为社会创新能力的积累？</p>'+
+ '<div class="buttons bookLinks">'+proseLink('index.html',icon('book')+'阅读全文','btn')+
+ proseLink('introduction.html#p21','导论 · 开源创新的基本规律')+
+ proseLink('afterword2.html#p304','五种网络各能说明什么')+
+ proseLink('afterword2.html#p305','从网络的位置，到作出选择的能力')+
+ proseLink('shelf.html','榕下书架')+'</div>'+
+ '<div class="tags">'+oldIndex(undefined,'tag')+'<a class="tag" href="cases/index.html">前版案例与出处</a>'+
+ hit('archive','全文库与补件','tag')+'</div></section>':'';
 const R=group(records), I=group(items,'key'), S=group(sections), P=group(policies), T=group(TOPICS), A=group(PATHS);
 const distinct=xs=>Array.from(new Set(xs)), chapters=distinct(sections.map(x=>x.chapter)), parts=distinct(sections.map(x=>x.part));
 const families=distinct(records.map(x=>x.family)),types=distinct(items.map(x=>x.typ));
@@ -51,8 +74,12 @@ const go=(dest,o)=>{let s=route(dest,o);if(location.hash===s)render();else locat
 const hit=(dest,label,cls='',o={})=>'<a class="'+cls+'" href="'+h(route(dest,o))+'">'+label+'</a>';
 const pill=(label='')=>'<span class="pill">'+h(label)+'</span>';
 const ik=id=>I.has(id)?hit('item/'+id,h(I.get(id).name),'tag'):'';
-const sk=id=>S.has(id)?hit('section/'+id,h(id+' '+S.get(id).title),'tag'):'';
+const sk=id=>S.has(id)?hit('section/'+id,h('前版 '+id+' '+S.get(id).title),'tag'):'';
 const tags=(ids,fn)=>'<div class="tags">'+join(ids,fn)+'</div>';
+const relatedReading=ids=>{
+ const related=relatedSections(ids);
+ return related.length?'<div class="matches"><b>新版读本联读</b>'+tags(related,currentTag)+'</div>':'';
+};
 const rowHead=(title,more='')=>'<div class="rowHead"><h2>'+title+'</h2>'+more+'</div>';
 const block=(title,body,more='')=>'<section class="block">'+rowHead(title,more)+body+'</section>';
 const panel=(title,body)=>'<section class="panel"><h3>'+h(title)+'</h3>'+body+'</section>';
@@ -78,14 +105,14 @@ const shelf=()=>StoryDesk.entry()+dataEntry()+'<div class="features">'+covers.jo
 const paths=()=>'<div class="paths">'+join(PATHS,x=>hit('path/'+x.id,icon(x.id,26)+'<strong>'+x.name+'</strong><span>'+x.title+'</span>'+arrow))+'</div>';
 function home(){
   const pins=[['C39',16,42,'#57d7ff'],['C51',48,15,'#ab94ff'],['C57',80,27,'#46caff'],['C58',67,70,'#d195fe'],['C60',29,82,'#69ecd5']];
-  const stats=[[records.length,'资料','library'],[items.length,'知识条目','map'],[links.length,'知识与资料关联','map'],[sections.length,'读本小节','chapters']];
+  const stats=[[records.length,'资料','library'],[items.length,'知识条目','map'],[links.length,'知识与资料关联','map'],[primer?bookSections.length:sections.length,primer?'新版读本小节':'资料索引','chapters']];
   return '<div class="space"><div class="wrap hero"><div class="universe"><canvas id="galaxy" aria-hidden="true"></canvas>'+
   join(pins,([id,x,y,c])=>'<a class="pin" href="#/item/'+id+'" style="left:'+x+'%;top:'+y+'%;--pin:'+c+'"><i></i><span>'+h(I.get(id).name)+'</span></a>')+
   '<button id="motion" aria-label="暂停星图">'+icon('pause',16)+'</button></div><div class="heroText"><div class="kicker"><i></i> OPEN SOURCE ATLAS</div><h1>探索<span>开源世界</span></h1>'+
   '<p>从经典研究、政策法规与项目原件，读懂开源如何运行。</p>'+search()+
   '<div class="popular">探索主题'+join(['能力建设','开源运营','OpenRank','开放权重'],q=>hit('library',q,'',{q}))+
   '</div></div><div class="stats">'+join(stats,([n,t,u])=>hit(u,'<b>'+n.toLocaleString('en-US')+'</b><span>'+t+'</span>'))+'</div></div></div>'+
-  '<div class="wrap landing">'+bookLinks()+block('精选专题',shelf(),hit('topics','全部专题 '+arrow,'more'))+
+  '<div class="wrap landing">'+bookFeature()+block('精选专题',shelf(),hit('topics','全部专题 '+arrow,'more'))+
   block('按用途找资料',paths(),hit('chapters','按读本章节浏览 '+arrow,'more'))+
   '<div class="homeGrid">'+block('从一份原件开始',list(['L501','L62','L420','L500'].map(id=>R.get(id))),hit('library','进入资料库 '+arrow,'more'))+
   '<div class="invite"><span class="overline">CONTRIBUTE</span><h2>一起补全这条线索</h2><p>一篇研究可以同时影响多个判断。先从技术标准这组材料入手，核对一页原文，说明它适用于什么条件。</p>'+hit('record/L141','L141 · Standardization, Compatibility, and Innovation '+next,'sample')+hit('join','查看共建任务 '+arrow,'btn')+'</div></div></div>';
@@ -201,7 +228,7 @@ function newsPage(registry=false){
  }else if(!registry&&status==='历史归档'){
   intro='<p class="newsHint">保留原刊名、期号和当时的讨论。引用政策、许可或项目现状时，请另查最新原件。</p>';
  }
- if(section)intro+='<div class="tags">'+jump({sec:''},h(section.id+' '+section.title)+' ×','tag picked')+'</div>';
+ if(section)intro+='<div class="tags">'+jump({sec:''},h('前版资料索引 '+section.id+' '+section.title)+' ×','tag picked')+'</div>';
  const emptyState='<div class="empty">'+(s?.status==='仅订阅'?'目前只有订阅入口。'+hit('news','查阅公开活动新闻','more',{source:'events'}):
   '未找到相符记录。'+hit(dest,'清除筛选','more'))+'</div>';
  const body=!current.length?emptyState:registry?'<div class="sourceGrid">'+join(series,sourceCard)+'</div>':
@@ -237,7 +264,7 @@ function issuePage(r){
   archiveInfo(r)+'<dl class="facts">'+dt('主办或编发',s.publisher)+dt('期次或报道期',r.period)+dt('日期说明',displayDate(r))+
   dt('初编依据',newsLabels[r.level]+' · '+s.status)+dt('整理时点',s.checked)+'</dl>'+
   panel('收录范围与来源','<p>'+h(s.coverage)+'</p><div class="sourceTools">'+seriesLink(s)+sourceLinks(s)+'</div>')+
-  block('关联读本章节',tags(issueSections(r),sk))+
+  relatedReading(issueSections(r))+block('关联资料索引',tags(issueSections(r),sk))+
   '<div class="buttons">'+(i+1<rows.length?hit('issue/'+rows[i+1].id,'前一条','ghost'):'')+
   (i?hit('issue/'+rows[i-1].id,'后一条','ghost'):'')+hit('news','浏览本刊','ghost',{source:s.id})+propose('更正资料',r.id+'　'+r.title,'更正或补充','more')+'</div>','reading');
 }
@@ -304,7 +331,7 @@ function archiveLine(r){
  (r.need?'<p class="arcNeed">待补　'+h(r.need)+'</p>':'')+
  '<div class="sourceTools">'+ext(r.url,'原始出处','more')+
  (d.length===1&&d[0].origin?ext(d[0].origin,d[0].type==='pdf'?'PDF 来源':'取文来源','more'):'')+
- (r.sections.length?'<small>关联 '+h(r.sections.slice(0,5).join('、'))+(r.sections.length>5?' 等 '+r.sections.length+' 节':'')+'</small>':'')+
+ (r.sections.length?'<small>前版索引 '+h(r.sections.slice(0,5).join('、'))+(r.sections.length>5?' 等 '+r.sections.length+' 节':'')+'</small>':'')+
  '</div></div></article>';
 }
 let localDocs=null;
@@ -381,7 +408,7 @@ function archivePage(){
  const tabs='<div class="arcTabs">'+join(Object.keys(filters),k=>change({view:k},filters[k]+' <small>'+count(k)+'</small>',view===k?'chosen':''))+'</div>';
  const select='<div class="selects">'+pick('cat','全部类别',['资讯',...families],v('cat'))+
   pick('src','全部资讯源',sources.map(s=>s.id),v('src'),id=>feeds.get(id).name)+
-  pick('ch','全部章节',chapters,v('ch'),c=>'第 '+c+' 章')+hit('archive','重置','more')+'</div>';
+  pick('ch','前版资料章节',chapters,v('ch'),c=>'前版第 '+c+' 章')+hit('archive','重置','more')+'</div>';
  const stats=[[archives.length,'条编目',''],[archive.docs.length,'份 Markdown',''],[sourceCount,'份 PDF 原件','pdf'],[archives.filter(r=>r.need).length,'条待补','need']];
  const intro='<div class="arcHero"><div class="overline">OPEN SOURCE ATLAS　/　'+h(archive.date)+'</div><h1>全文库与补件</h1>'+
   '<p>从书目或刊期追到原件。公开目录展示来源和保存进度，编写组可在本机检索正文。</p>'+
@@ -401,7 +428,8 @@ function library(){
  const v=k=>params.get(k)||'', q=v('q').trim(),tokens=q.split(/\s+/).map(fmt).filter(Boolean);
  const exact=fmt(q), valid=s=>tokens.every(t=>s.includes(t)), kw=x=>valid(fmt(x));
  const relevant=items.filter(x=>q&&kw([x.key,x.name,x.eq,x.q,x.definition].join(' '))).sort((a,b)=>Number(fmt(b.name).includes(exact))-Number(fmt(a.name).includes(exact)));
- const sc=sections.filter(x=>q&&kw([x.id,x.title,x.question,x.chapterTitle].join(' ')));
+ const sc=S.has(q)?[S.get(q)]:sections.filter(x=>q&&kw([x.id,x.title,x.question,x.chapterTitle].join(' ')));
+ const matches=bookSections.filter(s=>q&&(/^\d+\.\d+$/.test(q)?q===s.id:kw(s.id+' '+s.title)));
  const exactId=records.find(r=>fmt(r.id)===exact||(r.pcode&&fmt(r.pcode)===exact)||(r.doi&&fmt(r.doi)===exact));
  const ranked=r=>[r.id,P.get(r.id)?.key,r.doi,r.title].some(x=>fmt(x)===exact)?5:fmt(r.title).includes(exact)?4:fmt(r.author).includes(exact)?3:2;
  current=records.filter(r=>(!v('family')||v('family')===r.family)&&(!v('level')||v('level')===r.level)&&(!v('kind')||v('kind')===r.kind)&&(!v('ch')||r.sections.some(s=>s.split('.')[0]===v('ch')))&&(!v('sec')||r.sections.includes(v('sec')))&&(!v('saved')||memo.has(r.id))&&(exactId?r.id===exactId.id:S.has(q)?r.sections.includes(q):I.has(q.toUpperCase())?r.related.includes(q.toUpperCase()):valid(bag.get(r.id))));
@@ -409,11 +437,14 @@ function library(){
  const m=Math.ceil(current.length/12),n=Math.max(1,Math.min(m,parseInt(v('page'))||1));
  const change=(o,t,active=false)=>hit('library',t,active?'chosen':'',{...Object.fromEntries(params),page:'',...o});
  const f='<div class="filters">'+join(['',...families],k=>change({family:k,saved:''},(k||'全部资料')+' <small>'+records.filter(r=>!k||r.family===k).length+'</small>',!v('saved')&&v('family')===k))+change({saved:1,family:''},icon('bookmark',16)+'书架 '+memo.size,!!v('saved'))+'</div>';
- const select='<div class="selects">'+pick('kind','全部类型',distinct(records.map(x=>x.kind)),v('kind'))+pick('ch','全部章节',chapters,v('ch'),k=>'第 '+k+' 章')+
+ const select='<div class="selects">'+pick('kind','全部类型',distinct(records.map(x=>x.kind)),v('kind'))+pick('ch','前版资料章节',chapters,v('ch'),k=>'前版第 '+k+' 章')+
  pick('level','查阅层次',distinct(records.map(x=>x.level)),v('level'))+pick('sort','默认排序',['year'],v('sort'),()=>'年份从新到旧')+hit('library','重置','more')+'</div>';
- const focus=!v('saved')&&(relevant.length||sc.length)?'<div class="matches"><b>相关知识与章节</b>'+tags(relevant.slice(0,8).map(x=>x.key),ik)+tags(sc.slice(0,3).map(x=>x.id),sk)+'</div>':'';
+ const focus=!v('saved')&&(matches.length||relevant.length||sc.length)?'<div class="matches">'+
+ (matches.length?'<b>新版读本</b>'+tags(matches.slice(0,5),currentTag):'')+
+ (relevant.length?'<b>相关知识</b>'+tags(relevant.slice(0,8).map(x=>x.key),ik):'')+
+ (sc.length?'<b>前版资料索引</b>'+tags(sc.slice(0,3).map(x=>x.id),sk):'')+'</div>':'';
  return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+StoryDesk.refs('q',q)+newsMatches(q,tokens)+dataRelated(q)+f+select+
- (v('sec')?change({sec:''},'第 '+h(v('sec'))+' 节 ×'):'')+focus+
+ (v('sec')?change({sec:''},'前版资料索引 '+h(v('sec'))+' ×')+relatedReading([v('sec')]):'')+focus+
  '<div class="results"><strong>'+current.length+' 条结果</strong>'+(v('saved')?'<span>书架只保存在当前浏览器</span>':'')+(current.length?button('export',icon('download',16)+' 导出 JSON','bare'):'')+'</div>'+
  (current.length?list(current.slice((n-1)*12,n*12)):empty(v('saved')&&!memo.size?'点击资料右侧的书签图标，把想读的资料收到书架。':undefined))+
  (m>1?'<div class="pager">'+(n>1?change({page:n-1},'上一页'):'')+join(distinct([1,n-1,n,n+1,m]).filter(i=>i>0&&i<=m).sort((a,b)=>a-b),i=>change({page:i},i,i===n))+(n<m?change({page:n+1},'下一页'):'')+'</div>':''),'reading');
@@ -437,12 +468,12 @@ function graph(x){
 function atlas(id){
  const x=I.get(id)||I.get('C57');
  return wrap(plain('知识图谱','沿着相同的参考资料，看看不同的概念与学理怎样联系起来。','KNOWLEDGE MAP')+
- graph(x)+'<details class="inspect"><summary>查看与“'+h(x.name)+'”共读的具体资料</summary>'+join(neighbors(x),({y,ids})=>'<div class="relatedRow">'+ik(y.key)+join(ids,id=>hit('record/'+id,id,'more'))+'</div>')+'</details>'+block('知识条目','<div class="selects"><input type="search" id="filterI" placeholder="筛选名称或编号" aria-label="筛选名称或编号">'+pick('typ','全部类别',types,'')+pick('ch','全部章节',chapters,'',k=>'第 '+k+' 章')+'</div><div id="ig"></div>',hit('chapters','按章阅读 '+arrow,'more')));
+ graph(x)+'<details class="inspect"><summary>查看与“'+h(x.name)+'”共读的具体资料</summary>'+join(neighbors(x),({y,ids})=>'<div class="relatedRow">'+ik(y.key)+join(ids,id=>hit('record/'+id,id,'more'))+'</div>')+'</details>'+block('知识条目','<div class="selects"><input type="search" id="filterI" placeholder="筛选名称或编号" aria-label="筛选名称或编号">'+pick('typ','全部类别',types,'')+pick('ch','前版资料章节',chapters,'',k=>'前版第 '+k+' 章')+'</div><div id="ig"></div>',hit('chapters','按章阅读 '+arrow,'more')));
 }
 function drawItems(){
  const q=fmt($('#filterI').value),typ=$('[name=typ]').value,ch=$('[name=ch]').value;
  let a=items.filter(x=>(!typ||x.typ===typ)&&(!ch||x.s.split('.')[0]===ch)&&fmt(x.key+x.name+x.eq+x.definition).includes(q));
- $('#ig').innerHTML=a.length?'<div class="igrid">'+join(a,x=>'<div class="inode"><div class="meta">'+h(x.typ)+' · '+x.key+'</div>'+
+ $('#ig').innerHTML=a.length?'<div class="igrid">'+join(a,x=>'<div class="inode"><div class="meta">'+h(x.typ)+' · '+(S.has(x.key)?'前版资料号 ':'')+x.key+'</div>'+
  hit('item/'+x.key,h(x.name),'refTitle')+hit('map/'+x.key,icon('graph',18)+' 查看关联','more')+'</div>')+'</div>':empty('未匹配到条目，可尝试更短的关键词。');
 }
 const propose=(action,ref,label='提交建议',cls='ghost')=>hit('propose',h(label)+arrow,cls,{action,ref});
@@ -450,20 +481,40 @@ function itemPage(x){
  const groupList=gs=>'<div class="list">'+join(gs,y=>line(R.get(y.id),y.role))+'</div>';
  const more=distinct([...x.additionalResearch,...x.additionalEvidence]);
  const near=neighbors(x).slice(0,8);
- return wrap(bread([['map','知识图谱']],x.key)+plain(x.name,x.eq,x.typ+'   /   '+x.key)+(x.q?'<h2 class="question">'+h(x.q)+'</h2>':'')+
+ return wrap(bread([['map','知识图谱']],x.key)+plain(x.name,x.eq,x.typ+'   /   '+(S.has(x.key)?'前版资料号 ':'')+x.key)+(x.q?'<h2 class="question">'+h(x.q)+'</h2>':'')+
  '<div class="definition">'+h(x.definition||x.disc)+'</div>'+(x.disc&&x.definition?'<p>'+h(x.disc)+'</p>':'')+
  tags([x.s],sk)+(x.seeAlso.length?'<div class="tags">联读 '+join(x.seeAlso,ik)+'</div>':'')+
- '<div class="buttons">'+(reading.has(x.key)?proseLink(x.key+'.html',x.typ==='综合应用'?'阅读综合论述':'阅读合订本释义'):'')+hit('map/'+x.key,'在图谱中查看','ghost')+propose('补充证据',x.key,'补充资料','btn')+'</div>'+
+ '<div class="buttons">'+companionLink(x.key,x.typ==='综合应用'?'阅读同题综合论述':'阅读合订本释义')+hit('map/'+x.key,'在图谱中查看','ghost')+propose('补充证据',x.key,'补充资料','btn')+'</div>'+
+ relatedReading([x.s])+
  block('经典研究','<p class="caption">经典研究和直接配读有交叉，两组共 '+x.nDistinct+' 条不同资料。查阅层次为“题录”或“题录导读”的资料需要回到原文核验。</p>'+groupList(x.classic))+
  block('直接配读',groupList(x.direct))+(more.length?block('补充研究与原件',list(more.map(id=>R.get(id)))):'')+
  (near.length?block('共读资料的条目',join(near,({y,ids})=>'<div class="relatedRow">'+ik(y.key)+join(ids,id=>hit('record/'+id,id,'more'))+'</div>')):'')
  ,'reading');
 }
 function chaptersPage(){
- return wrap(plain('按章阅读','依照增订资源库的章节索引，查找概念、学理和原始材料。','READING GUIDE')+bookLinks()+
+ if(!primer||params.get('edition')==='247')return legacyIndex();
+ const card=ch=>panel(ch.title,
+   '<div class="tags">'+proseLink(chapterPath(ch.n,ch.page),'章图 · 第 '+ch.page+' 页','tag')+
+   proseLink(chapterPath(ch.n,ch.method),'基本原理与方法 · 第 '+ch.method+' 页','tag')+'</div>'+
+   join(ch.sections,s=>proseLink(chapterPath(ch.n,s.page),'<span>'+h(s.id+'　'+s.title)+'</span><small class="more">第 '+s.page+' 页 '+next+'</small>','chapter'))+
+   '<details class="inspect"><summary>查阅本章选材与出处</summary>'+
+   join(ch.sections,s=>'<div class="relatedRow"><strong>'+h(s.id)+'</strong>'+join(s.related,sk)+'</div>')+'</details>');
+ return wrap(plain('按章阅读','《开源通识读本》现行评审稿　'+bookSummary(),primer.edition)+
+ '<div class="buttons">'+proseLink('index.html',icon('book')+'读本目录','btn')+
+ proseLink('introduction.html','认识开源的基本原理与方法')+proseLink('shelf.html','榕下书架')+oldIndex()+'</div>'+
+ '<p class="caption">点选节题进入正文。各章的选材与出处按主题关联前版资料索引，前后两版的节号可能不同。</p>'+
+ join(bookParts,(part,i)=>block(h(part.title),join(part.chapters,card),proseLink('part'+(i+1)+'.html','篇图 '+arrow,'more')))+
+ block('卷末联读','<div class="buttons">'+proseLink('conclusion.html','结论 · 开源与人类创新组织方式的演化')+
+ proseLink('afterword2.html','后记二 · 从协作网络看开源')+
+ proseLink('afterword2.html#p304','五种网络各能说明什么')+proseLink('afterword2.html#p305','从网络的位置，到作出选择的能力')+'</div>'),'reading');
+}
+function legacyIndex(){
+ return wrap(plain('前版资料索引','保留原有 '+sections.length+' 节的选材、案例和引用关系。节号沿用前版，查阅新版请按题名进入正文。','SOURCE INDEX · 247')+
+ '<div class="buttons">'+(primer?hit('chapters','新版读本 · '+bookSections.length+' 节','btn'):'')+
+ '<a class="ghost" href="cases/index.html">前版案例与出处</a>'+hit('archive','全文库与补件','ghost')+'</div>'+
  join(parts,(part,i)=>block('第'+['一','二','三','四','五'][i]+'篇　'+h(part),join(chapters.filter(k=>sections.find(s=>s.chapter===k).part===part),k=>{
    const a=sections.filter(s=>s.chapter===k);
-   return panel('第 '+k+' 章　'+a[0].chapterTitle,methodLink(k)+join(a,x=>hit('section/'+x.id,'<span>'+x.id+'　'+h(x.title)+'</span>'+next,'chapter')));
+   return panel('第 '+k+' 章　'+a[0].chapterTitle,join(a,x=>hit('section/'+x.id,'<span>'+x.id+'　'+h(x.title)+'</span>'+next,'chapter')));
  }))) ,'reading');
 }
 function sectionPage(x){
@@ -471,15 +522,16 @@ function sectionPage(x){
  const all=records.filter(r=>r.sections.includes(x.id));
  const leading=distinct([...x.priorityNew,...x.primary,...x.policy.map(id=>policies.find(p=>p.key===id)?.id)]).filter(z=>R.has(z));
  const rest=all.filter(r=>!leading.includes(r.id)),seq=sections.indexOf(x),adj=k=>sections[k];
- return wrap(bread([['chapters','按章阅读']],x.id)+plain(x.title,x.question,'第 '+x.chapter+' 章   /   '+x.id)+
+ return wrap(bread([['chapters?edition=247','前版资料索引']],x.id)+plain(x.title,x.question,'前版资料索引   /   '+x.id)+
+ relatedReading([x.id])+
  tags([...x.groups,...x.extended],ik)+
- '<div class="buttons">'+methodLink(x.chapter)+'<a class="ghost" href="cases/index.html#s'+x.id.replace('.','-')+'">本节案例与出处</a>'+(reading.has(x.id)?proseLink(x.id+'.html','阅读本节综合论述'):'')+
- (x.id==='8.1'?proseLink('T41.html','与 7.3 合讲 · 信息不对称与信号传递'):'')+hit('library','筛选本节 '+all.length+' 条资料','btn',{sec:x.id})+propose('补充证据','第 '+x.id+' 节','补充本节资料')+'</div>'+
+ '<div class="buttons"><a class="ghost" href="cases/index.html#s'+x.id.replace('.','-')+'">前版案例与出处</a>'+companionLink(x.id,'同题综合论述')+
+ (x.id==='8.1'?companionLink('T41','信息不对称与信号传递'):'')+hit('library','筛选相关资料 · '+all.length+' 条','btn',{sec:x.id})+propose('补充证据','前版资料索引 '+x.id,'补充资料')+'</div>'+
  StoryDesk.refs('sec',x.id)+
  (sectionFeeds.length?block('相关资讯源',tags(sectionFeeds,s=>hit('news',h(s.name),'tag',{source:s.id,sec:x.id})),hit('news','按刊期查找 '+arrow,'more',{sec:x.id})):'')+
  (leading.length?block('优先查阅',list(leading.map(id=>R.get(id)))):'')+
  (rest.length?block('相关研究与材料',list(rest)):'')+
- '<div class="rowHead">'+(adj(seq-1)?hit('section/'+adj(seq-1).id,'上一节 '+adj(seq-1).id,'more'):'')+(adj(seq+1)?hit('section/'+adj(seq+1).id,'下一节 '+adj(seq+1).id+arrow,'more'):'')+'</div>','reading');
+ '<div class="rowHead">'+(adj(seq-1)?hit('section/'+adj(seq-1).id,'上一条索引 '+adj(seq-1).id,'more'):'')+(adj(seq+1)?hit('section/'+adj(seq+1).id,'下一条索引 '+adj(seq+1).id+arrow,'more'):'')+'</div>','reading');
 }
 const dt=(k,v)=>v?'<div><dt>'+h(k)+'</dt><dd>'+h(v)+'</dd></div>':'';
 // Dedicated reading room for source material. It has no chapter or narrative assignments.
@@ -651,8 +703,9 @@ function recordPage(r){
  archiveInfo(r)+'<dl class="facts">'+dt('初编查阅层次',r.level+(r.level.startsWith('题录')?'　请先核对原文，再引用研究结论。':''))+dt('原件定位',r.locator)+dt('查阅方向',r.scope)+dt('使用边界',r.limit)+dt('DOI',r.doi)+dt('目录记录日期',r.accessed)+'</dl>'+
  (p?panel(p.key+' · '+p.type,'<dl class="facts">'+dt('版本与时期',p.period)+dt('查找位置',p.match)+dt('适用范围',p.scope)+dt('复核提示',p.review)+'</dl><p class="caption">引用前请到发布机关确认现行文本和适用日期。</p>'):'')+
  (used.length?block('如何使用这条资料',join(used,y=>'<div class="relatedRow">'+ik(y.item)+'<span>'+h([y.classicRole,y.directRole].filter(Boolean).join(' · ')||y.role)+'</span></div>')):'')+
- (r.topic==='data'?StoryDesk.refs('src',r.id)+dataEntry():'')+(r.sections.length?block('相关章节',tags(r.sections,sk)):'')+(mentions.length?block('专题与选材路径',join(mentions,y=>hit((y.parts?'topic/':'path/')+y.id,h(y.title)+next,'chapter'))):'')+
- panel('参与维护','<p>修订本条可能影响 '+used.length+' 个知识条目和 '+r.sections.length+' 节。请附可复查的页码、条文或记录。</p><div class="buttons">'+join(['补充证据','更正资料','推荐展示','替换或撤下'],a=>propose(a,r.id,a))+'</div>')+
+ (r.topic==='data'?StoryDesk.refs('src',r.id)+dataEntry():'')+relatedReading(r.sections)+
+ (r.sections.length?block('前版选材与出处',tags(r.sections,sk),oldIndex('全部索引 '+arrow,'more')):'')+(mentions.length?block('专题与选材路径',join(mentions,y=>hit((y.parts?'topic/':'path/')+y.id,h(y.title)+next,'chapter'))):'')+
+ panel('参与维护','<p>修订本条可能影响 '+used.length+' 个知识条目和 '+r.sections.length+' 条前版资料索引。请附可复查的页码、条文或记录。</p><div class="buttons">'+join(['补充证据','更正资料','推荐展示','替换或撤下'],a=>propose(a,r.id,a))+'</div>')+
  '<div class="buttons">'+button('prev',icon('back')+' 返回')+hit('library','浏览全部','more')+'</div>','reading');
 }
 function guides(){
@@ -664,8 +717,9 @@ function guide(x){
  return wrap(bread([['topics','专题导读']],x.category||x.name)+plain(x.title,x.intro,x.category||x.name)+
  (topic?'<div class="definition">'+h(x.lead)+'</div>'+join(x.parts,(p,i)=>block(day(i)+'　'+h(p.title),'<p class="story">'+h(p.body)+'</p>'+refs(p.refs))):
  block('选材建议',refs(x.refs)))+
- panel('你也可以试试','<p>'+h(x.challenge)+'</p><div class="buttons">'+propose('补充证据',x.title,'提供线索','btn')+(x.url?ext(x.url,x.id==='travel'?'去看游学记':'查看读本目录','ghost'):'')+'</div>')+
- block('继续探索',tags(x.items,ik)+tags(x.sections,sk),hit('topics','全部专题 '+arrow,'more')),'reading');
+ panel('你也可以试试','<p>'+h(x.challenge)+'</p><div class="buttons">'+propose('补充证据',x.title,'提供线索','btn')+
+ (x.id==='book'&&primer?proseLink('index.html','查看新版读本')+oldIndex():x.url?ext(x.url,x.id==='travel'?'去看游学记':'查看读本目录','ghost'):'')+'</div>')+
+ block('继续探索',tags(x.items,ik)+relatedReading(x.sections)+tags(x.sections,sk),hit('topics','全部专题 '+arrow,'more')),'reading');
 }
 
 const actions=['推荐新资料','补充证据','更正资料','推荐展示','替换或撤下'];
@@ -701,7 +755,8 @@ function preview(ev){
 }
 function about(){
  return wrap(plain('收录说明','开源知识库面向所有想了解、讲解和研究开源的人。','ABOUT THE ATLAS')+
- panel('资料从哪里来','<p>本版以 2026 年 12 月 21 日《开源通识读本》五篇十六章三条线索合订本为依据，收录研究与论述、项目原件、法律政策与标准。读本、百科、课程、专题报告和《开源游学记》可共用题录与编号。五条选材路径供创作者使用。</p>')+
+ (primer?panel('读本与资料索引','<p>《开源通识读本》现行评审稿共 '+primer.pages+' 页，五篇十六章、'+bookSections.length+' 节、148 目。前版的 '+sections.length+' 节资料索引沿用原编号，保留选材、案例与证据之间的联系。新版联读按主题对应，同号章节的内容可能不同。</p>'+bookLinks()):'')+
+ panel('资料从哪里来','<p>资料库收录研究与论述、项目原件、法律政策与标准。读本、百科、课程、专题报告和《开源游学记》可共用题录与编号。五条选材路径供创作者使用。</p>')+
  panel('知识条目与配读','<p>本版包含 '+join(types,t=>items.filter(y=>y.typ===t).length+' 个'+t+'、').slice(0,-1)+'。这是增订资源库的口径，仓库中的历次编写工作本另行留存。每个条目至少对应五条经典研究。直接配读回答具体问题，可以与经典研究交叉。一个条目与一份资料只计一次关联。</p><p>首页星系为主题索引示意。知识图谱中的连接由共读资料计算，不代表因果或评价排名。</p>')+
  panel('全文归档与原件核查','<p>原件与 Markdown 分开保存。可按资料号、来源、章节和补件状态筛选。内部索引只在本机读取。案例和现场须先核对库内原文、版本与页段。</p>'+hit('archive','全文库与补件 '+arrow,'more'))+
  panel('资讯与历史资料','<p>资讯按来源和刊期单列。原刊、发布页、转载与只核到目录的记录分开标注。历史归档用于考察当时的讨论。可按年份、刊型、语言与查阅层次检索。</p>'+newsSwitch())+

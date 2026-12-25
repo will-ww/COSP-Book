@@ -1,62 +1,163 @@
-# 五篇十六章三条线索合订本
+# 开源通识读本　全球视野下的中国开源之路
 
-五篇十六章 · 247 页合订本　｜　57 节 · 38 个核心概念（含 7 个统领概念） · 28 项重点学理（含 9 项统领学理） · 16 页基本原理与方法 · 17 节综合论述
+五篇十六章　·　49 节　·　148 目　·　38 个核心概念　·　28 项重点学理
 
-印本标识 `COSP-20261222-247`　·　[版本与书签](workbook.json)　·　[十六章联读表](methods.md)
+**[在线阅读](https://will-ww.github.io/COSP-Book/reading/)　·　[全书三级目录](../../docs/outline.md)　·　[版本与 426 个书签](workbook.json)　·　[上一版与取材索引](workbook-247.md)**
 
-印本保留在仓外。下表指向可公开的正文，章次、节次和页码与本轮通过稿对应。序言按授权范围保留导读。
+本版标识 `COSP-20261225-308`。正文按合订本页码定位。两篇推荐序保留导读，PDF 与印前文件按原有方式单独交付。
+
+[开源创新的基本规律](front/introduction.md#p21)　·　[五种网络各能说明什么](front/afterword2.md#p304)　·　[从网络的位置，到作出选择的能力](front/afterword2.md#p305)
 
 ## 卷首
 
-第 4 页 [写给读者](front/readers.md) · 第 5、7 页 [两篇推荐序导读](front/README.md) · 第 9 页 [前言](front/preface.md) · 第 12 页 [全书目录](../../docs/outline.md) · 第 14 页 [如何使用本书](front/guide.md) · 第 16 页 [联读表](methods.md)
+[榕下共读](front/opening.md#p2)　·　[写给读者](front/readers.md#p4)　·　[推荐序导读](front/forewords.md#p5)　·　[前言](front/preface.md#p9)　·　[目录](front/contents.md#p12)　·　[阅读导引](front/guide.md#p14)　·　[联读表](methods.md#p16)　·　[导论](front/introduction.md#p17)　·　[全书知识总图](front/map.md#p23)　·　[思想线](front/map.md#p24)　·　[开源知识树](front/matrix.md#p25)　·　[概念矩阵](front/matrix.md#p26)　·　[学理矩阵](front/matrix.md#p27)　·　[开源知识体系](front/glossary.md#p28)　·　[页码索引](front/glossary.md#p32)
 
-第 17—22 页 [导论　认识开源的基本原理与方法](front/introduction.md) · 第 23 页 [开源知识树](figures/theory.svg) · 第 24—30 页 [概念](concepts.md)与[学理](../../docs/theory-matrix.md)
+## [第一篇 认识开源](front/part1.md#p33)
 
-## 认识开源
+### [第一章 开源为什么成为国家创新的重要议题](../chapters/01/manuscript.md#p34)　·　[基本原理与方法](../chapters/01/manuscript.md#p38)
 
-| 章首页 | 章题 | 基本原理与方法 | 节次 |
-| --- | --- | --- | --- |
-| 31 | [1　开源为什么成为国家创新的重要议题](../chapters/01/manuscript.md) | [32　共同的起点与不同的创造](../chapters/01/manuscript.md#p32) | [1.1](../chapters/01/manuscript.md#s1-1)、[1.2](../chapters/01/manuscript.md#s1-2)、[1.3](../chapters/01/manuscript.md#s1-3) |
-| 47 | [2　开源是什么，又不是什么](../chapters/02/manuscript.md) | [48　谁有权改进，谁决定采纳](../chapters/02/manuscript.md#p48) | [2.1](../chapters/02/manuscript.md#s2-1)、[2.2](../chapters/02/manuscript.md#s2-2)、[2.3](../chapters/02/manuscript.md#s2-3)、[2.4](../chapters/02/manuscript.md#s2-4) |
-| 59 | [3　全球开源的演进与中国开源的成长](../chapters/03/manuscript.md) | [60　从采用一种办法到提出新的问题](../chapters/03/manuscript.md#p60) | [3.1](../chapters/03/manuscript.md#s3-1)、[3.2](../chapters/03/manuscript.md#s3-2)、[3.3](../chapters/03/manuscript.md#s3-3)、[3.4](../chapters/03/manuscript.md#s3-4) |
-| 77 | [4　谁在开源生态中发挥作用](../chapters/04/manuscript.md) | [78　谁先知道问题，谁能使它得到解决](../chapters/04/manuscript.md#p78) | [4.1](../chapters/04/manuscript.md#s4-1)、[4.2](../chapters/04/manuscript.md#s4-2)、[4.3](../chapters/04/manuscript.md#s4-3)、[4.4](../chapters/04/manuscript.md#s4-4) |
+[1.1　从开源成果到产业创新能力](../chapters/01/manuscript.md#p35)　35
 
-## 理解价值
+[1.2　开源项目如何组织跨机构创新](../chapters/01/manuscript.md#p36)　36
 
-| 章首页 | 章题 | 基本原理与方法 | 节次 |
-| --- | --- | --- | --- |
-| 93 | [5　开源如何创造和分配价值](../chapters/05/manuscript.md) | [94　社会节约的劳动怎样回到共同生产](../chapters/05/manuscript.md#p94) | [5.1](../chapters/05/manuscript.md#s5-1)、[5.2](../chapters/05/manuscript.md#s5-2)、[5.3](../chapters/05/manuscript.md#s5-3)、[5.4](../chapters/05/manuscript.md#s5-4) |
-| 111 | [6　开源如何形成可持续商业模式](../chapters/06/manuscript.md) | [112　共同需要怎样成为长期投入](../chapters/06/manuscript.md#p112) | [6.1](../chapters/06/manuscript.md#s6-1)、[6.2](../chapters/06/manuscript.md#s6-2)、[6.3](../chapters/06/manuscript.md#s6-3) |
-| 123 | [7　开源如何进入重点产业](../chapters/07/manuscript.md) | [124　可以分别改进的部分，为什么还要共同验证](../chapters/07/manuscript.md#p124) | [7.1](../chapters/07/manuscript.md#s7-1)、[7.2](../chapters/07/manuscript.md#s7-2)、[7.3](../chapters/07/manuscript.md#s7-3) |
-| 137 | [8　如何正确衡量开源价值](../chapters/08/manuscript.md) | [138　评价怎样改变人们共同从事的工作](../chapters/08/manuscript.md#p138) | [8.1](../chapters/08/manuscript.md#s8-1)、[8.2](../chapters/08/manuscript.md#s8-2)、[8.3](../chapters/08/manuscript.md#s8-3)、[8.4](../chapters/08/manuscript.md#s8-4) |
+[1.3　开源软件、模型与数据如何成为产业创新的基石](../chapters/01/manuscript.md#p37)　37
 
-## 读懂治理
+### [第二章 开源是什么，又不是什么](../chapters/02/manuscript.md#p53)　·　[基本原理与方法](../chapters/02/manuscript.md#p58)
 
-| 章首页 | 章题 | 基本原理与方法 | 节次 |
-| --- | --- | --- | --- |
-| 147 | [9　开源社区如何组织共同决策](../chapters/09/manuscript.md) | [148　不同意见怎样成为共同判断的依据](../chapters/09/manuscript.md#p148) | [9.1](../chapters/09/manuscript.md#s9-1)、[9.2](../chapters/09/manuscript.md#s9-2)、[9.3](../chapters/09/manuscript.md#s9-3) |
-| 157 | [10　开源的法律基础与知识产权](../chapters/10/manuscript.md) | [158　沿着成果的来路辨认权利与责任](../chapters/10/manuscript.md#p158) | [10.1](../chapters/10/manuscript.md#s10-1)、[10.2](../chapters/10/manuscript.md#s10-2)、[10.3](../chapters/10/manuscript.md#s10-3)、[10.4](../chapters/10/manuscript.md#s10-4) |
-| 167 | [11　为什么需要开源基金会](../chapters/11/manuscript.md) | [168　承诺怎样越过组织的变动](../chapters/11/manuscript.md#p168) | [11.1](../chapters/11/manuscript.md#s11-1)、[11.2](../chapters/11/manuscript.md#s11-2)、[11.3](../chapters/11/manuscript.md#s11-3) |
+[2.1　从自由软件到开源定义](../chapters/02/manuscript.md#p54)　54
 
-## 中国实践与国际合作
+[2.2　免费又公开源码，就算开源吗](../chapters/02/manuscript.md#p55)　55
 
-| 章首页 | 章题 | 基本原理与方法 | 节次 |
-| --- | --- | --- | --- |
-| 177 | [12　中国开源发展的政策与全球路径](../chapters/12/manuscript.md) | [178　在世界的共同创造中发展自己的能力](../chapters/12/manuscript.md#p178) | [12.1](../chapters/12/manuscript.md#s12-1)、[12.2](../chapters/12/manuscript.md#s12-2)、[12.3](../chapters/12/manuscript.md#s12-3) |
-| 187 | [13　开放原子国际开源基金会的制度探索与实践](../chapters/13/manuscript.md) | [188　公共组织怎样从共同实践中学习](../chapters/13/manuscript.md#p188) | [13.1](../chapters/13/manuscript.md#s13-1)、[13.2](../chapters/13/manuscript.md#s13-2)、[13.3](../chapters/13/manuscript.md#s13-3) |
-| 195 | [14　企业开源战略与产业生态](../chapters/14/manuscript.md) | [196　企业为什么愿意扩大对方的选择](../chapters/14/manuscript.md#p196) | [14.1](../chapters/14/manuscript.md#s14-1)、[14.2](../chapters/14/manuscript.md#s14-2)、[14.3](../chapters/14/manuscript.md#s14-3)、[14.4](../chapters/14/manuscript.md#s14-4) |
+[2.3　开源许可证中的权利与义务](../chapters/02/manuscript.md#p56)　56
 
-## 开放创新与公共行动
+[2.4　内容、数据、硬件与模型的开放边界](../chapters/02/manuscript.md#p57)　57
 
-| 章首页 | 章题 | 基本原理与方法 | 节次 |
-| --- | --- | --- | --- |
-| 207 | [15　人工智能时代的开放创新](../chapters/15/manuscript.md) | [208　技术进步给谁增加了创造的机会](../chapters/15/manuscript.md#p208) | [15.1](../chapters/15/manuscript.md#s15-1)、[15.2](../chapters/15/manuscript.md#s15-2)、[15.3](../chapters/15/manuscript.md#s15-3)、[15.4](../chapters/15/manuscript.md#s15-4) |
-| 219 | [16　开源的制度建设与共同行动](../chapters/16/manuscript.md) | [220　从共同需要出发，判断公共行动的范围](../chapters/16/manuscript.md#p220) | [16.1](../chapters/16/manuscript.md#s16-1)、[16.2](../chapters/16/manuscript.md#s16-2)、[16.3](../chapters/16/manuscript.md#s16-3)、[16.4](../chapters/16/manuscript.md#s16-4) |
+### [第三章 全球开源的演进与中国开源的成长](../chapters/03/manuscript.md#p69)　·　[基本原理与方法](../chapters/03/manuscript.md#p74)
+
+[3.1　从程序共享到自由软件运动](../chapters/03/manuscript.md#p70)　70
+
+[3.2　开源社区的兴起与全球协作](../chapters/03/manuscript.md#p71)　71
+
+[3.3　开源如何改变企业创新](../chapters/03/manuscript.md#p72)　72
+
+[3.4　中国如何在开源合作中积累创新能力](../chapters/03/manuscript.md#p73)　73
+
+### [第四章 谁在创造和维护开源世界](../chapters/04/manuscript.md#p91)　·　[基本原理与方法](../chapters/04/manuscript.md#p96)
+
+[4.1　使用者、贡献者与项目维护者](../chapters/04/manuscript.md#p92)　92
+
+[4.2　开源产业链上的分工与协作](../chapters/04/manuscript.md#p93)　93
+
+[4.3　高校与科研机构如何在开源中育人](../chapters/04/manuscript.md#p94)　94
+
+[4.4　公共机构、基金会与平台各司何职](../chapters/04/manuscript.md#p95)　95
+
+## [第二篇 理解价值](front/part2.md#p111)
+
+### [第五章 开源如何创造和分配价值](../chapters/05/manuscript.md#p112)　·　[基本原理与方法](../chapters/05/manuscript.md#p117)
+
+[5.1　开源成果的公共品属性与价值](../chapters/05/manuscript.md#p113)　113
+
+[5.2　劳动节约与商品价值的形成](../chapters/05/manuscript.md#p114)　114
+
+[5.3　谁掌握开源创新的生产条件](../chapters/05/manuscript.md#p115)　115
+
+[5.4　收益分配与开源创新的持续投入](../chapters/05/manuscript.md#p116)　116
+
+### [第六章 开源如何形成可持续商业模式](../chapters/06/manuscript.md#p134)　·　[基本原理与方法](../chapters/06/manuscript.md#p138)
+
+[6.1　开源软件可以分享，客户为何付费](../chapters/06/manuscript.md#p135)　135
+
+[6.2　企业采用开源的成本与收益](../chapters/06/manuscript.md#p136)　136
+
+[6.3　开放大模型，企业靠什么盈利](../chapters/06/manuscript.md#p137)　137
+
+### [第七章 开源如何进入重点产业](../chapters/07/manuscript.md#p149)　·　[基本原理与方法](../chapters/07/manuscript.md#p153)
+
+[7.1　开源硬件如何走进芯片产业](../chapters/07/manuscript.md#p150)　150
+
+[7.2　企业如何验证和选用开源成果](../chapters/07/manuscript.md#p151)　151
+
+[7.3　从软件供应链到模型供应链](../chapters/07/manuscript.md#p152)　152
+
+### [第八章 如何正确衡量开源价值](../chapters/08/manuscript.md#p166)　·　[基本原理与方法](../chapters/08/manuscript.md#p171)
+
+[8.1　如何衡量开源贡献与项目影响力](../chapters/08/manuscript.md#p167)　167
+
+[8.2　开源经济价值能算清吗](../chapters/08/manuscript.md#p168)　168
+
+[8.3　从开源发展目标到开源发展指数](../chapters/08/manuscript.md#p169)　169
+
+[8.4　开源评价如何影响贡献与资源分配](../chapters/08/manuscript.md#p170)　170
+
+## [第三篇 读懂治理](front/part3.md#p180)
+
+### [第九章 谁有权决定开源项目的方向](../chapters/09/manuscript.md#p181)　·　[基本原理与方法](../chapters/09/manuscript.md#p185)
+
+[9.1　开源社区的决策权从何而来](../chapters/09/manuscript.md#p182)　182
+
+[9.2　带上你的智能体来参与议事吧](../chapters/09/manuscript.md#p183)　183
+
+[9.3　开源社区共同治理的典型模式与实践](../chapters/09/manuscript.md#p184)　184
+
+### [第十章 开源合作中的知识产权与法律责任](../chapters/10/manuscript.md#p194)　·　[基本原理与方法](../chapters/10/manuscript.md#p197)
+
+[10.1　著作权、专利权与商标权各保护什么](../chapters/10/manuscript.md#p195)　195
+
+[10.2　开源许可与合规责任](../chapters/10/manuscript.md#p196)　196
+
+### [第十一章 为什么需要开源基金会](../chapters/11/manuscript.md#p206)　·　[基本原理与方法](../chapters/11/manuscript.md#p209)
+
+[11.1　中立治理如何赢得多方信任](../chapters/11/manuscript.md#p207)　207
+
+[11.2　全球开源基金会与项目自治](../chapters/11/manuscript.md#p208)　208
+
+## [第四篇 中国实践与国际合作](front/part4.md#p218)
+
+### [第十二章 中国开源的制度建设与全球路径](../chapters/12/manuscript.md#p219)　·　[基本原理与方法](../chapters/12/manuscript.md#p222)
+
+[12.1　中国开源体系的形成](../chapters/12/manuscript.md#p220)　220
+
+[12.2　中国开源的全球贡献](../chapters/12/manuscript.md#p221)　221
+
+### [第十三章 开放原子国际开源基金会的制度探索](../chapters/13/manuscript.md#p231)　·　[基本原理与方法](../chapters/13/manuscript.md#p234)
+
+[13.1　开放原子如何组织产业协作](../chapters/13/manuscript.md#p232)　232
+
+[13.2　开放原子开源项目全景图](../chapters/13/manuscript.md#p233)　233
+
+### [第十四章 企业如何形成开源战略与组织能力](../chapters/14/manuscript.md#p241)　·　[基本原理与方法](../chapters/14/manuscript.md#p245)
+
+[14.1　企业参与开源的四种方式](../chapters/14/manuscript.md#p242)　242
+
+[14.2　企业开源战略的形成](../chapters/14/manuscript.md#p243)　243
+
+[14.3　开源与技术标准的相互促进](../chapters/14/manuscript.md#p244)　244
+
+## [第五篇 开放创新与公共行动](front/part5.md#p256)
+
+### [第十五章 人工智能时代的开放创新](../chapters/15/manuscript.md#p257)　·　[基本原理与方法](../chapters/15/manuscript.md#p262)
+
+[15.1　开放权重与开源人工智能的区别](../chapters/15/manuscript.md#p258)　258
+
+[15.2　大模型开源开放分级与评估](../chapters/15/manuscript.md#p259)　259
+
+[15.3　人与智能体的共智协作](../chapters/15/manuscript.md#p260)　260
+
+[15.4　从数字公共品到人工智能普惠](../chapters/15/manuscript.md#p261)　261
+
+### [第十六章 从国家创新战略到开源共同行动](../chapters/16/manuscript.md#p273)　·　[基本原理与方法](../chapters/16/manuscript.md#p276)
+
+[16.1　国家如何支持开源创新](../chapters/16/manuscript.md#p274)　274
+
+[16.2　中国开源创新社会工程](../chapters/16/manuscript.md#p275)　275
 
 ## 卷末
 
-结论第 229—233 页，榕下书架第 234—237 页，后记一第 238—242 页，后记二第 243—247 页。
+[结论](front/conclusion.md#p285)　·　[问题索引](front/questions.md#p290)　·　[榕下书架](front/bookshelf.md#p293)　·　[后记一](front/afterword.md#p297)　·　[后记二](front/afterword2.md#p302)　·　[五种网络](front/afterword2.md#p304)　·　[相关学理](front/afterword2.md#p305)
 
-[结论　开源与人类创新组织方式的演化](front/conclusion.md) · [榕下书架](front/bookshelf.md) · [后记一　从中国实践出发，建构开源知识体系](front/afterword.md) · [后记二　从协作网络看开源](front/afterword2.md)
+## 原件核验
 
-原件核验用 `python tools/baseline.py --check --proof 文件路径`。前版标识与摘要见版本记录。
+`python tools/baseline.py --check --proof 文件路径`
+
+SHA-256　`96b5bc8706ae1411562afb76d338e477314d8b368f118f5bb1941ef5392b3041`

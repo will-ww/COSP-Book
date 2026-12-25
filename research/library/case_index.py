@@ -10,8 +10,8 @@ from reading_pages import EDITION, link
 
 SOURCE = Path(__file__).with_name("cases") / "index.json"
 SLOTS = ("case", "scene", "story")
-EXTRA = {"导论 19": "introduction.html#p19", "导论 20": "introduction.html#p20",
-         "结论 231": "conclusion.html#p231"}
+EXTRA = {"导论 19": "introduction-247.html#p19", "导论 20": "introduction-247.html#p20",
+         "结论 231": "conclusion-247.html#p231"}
 
 
 def check(index, data):
@@ -125,7 +125,7 @@ def render(index, data):
 <article><h1>全书案例与出处</h1>
 <p class="count">五篇十六章　·　57 节　·　联读候选，待独立复核</p>
 <p>同一项成果怎样把人联系起来，谁又能发起下一次合作？沿八条线索读下去，留心每一步换了什么问题，需要什么证据。点节点回到对应小节，点编号查看出处。</p>
-<p class="caption">''' + escape(EDITION) + '''　·　<a href="sections.csv" download>下载逐节表 CSV</a>　·　<a href="index.json" download>下载完整索引 JSON</a></p>
+<p class="caption">''' + escape(EDITION) + '''　·　<a href="sections.csv" download>下载 57 节资料索引 CSV</a>　·　<a href="index.json" download>下载完整索引 JSON</a></p>
 <div class="jump">''']
     out.extend(link("#r" + str(n), r["name"]) for n, r in enumerate(index["routes"], 1))
     out.append('</div><h2>跨章联读</h2>')

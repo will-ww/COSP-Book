@@ -14,11 +14,11 @@
 > 知识体系是骨架，政策是坐标，数据是证据，案例是辅助解释。
 
 - 面向政府决策部门、企业管理者与法务合规人员、高校师生、国际组织与开源社区。同一套正文无需编程基础。采用教科书的连续讲解，先理清概念、原理、成立条件和跨章联系，再选材料。篇幅服从知识难度。
-- 以 [247 页通过稿](book/current/workbook.md)为基准。五篇十六章、57 节，38 个核心概念中有 7 个统领概念，28 项重点学理中有 9 项统领学理。另设 17 个联读词和 2 项章内工具。保留原榕树和双矩阵，目录两页行距协调，“能力建设”与树根留白。原编号和旧版证据可追溯。
-- **通识性优先、学理性贯穿、案例支撑论述。** 按[十六章联读表](book/current/methods.md)对读概念、学理和本章的“基本原理与方法”。章首页后各有一页方法，写明怎样从合作关系查证选择与能力的变化。十七节综合论述在节内展开。常用写法见[宪法第三条](docs/constitution.md#第三条贯穿全书的三条线索)及[工作单](docs/chapter-workbook.md)。
-- 章稿沿用 `book/chapters/NN/manuscript.md`，保留页码锚点与编号。7.3 与 8.1 共讲 T41，只计一次。12.3 主讲能力建设，13.3 主讲开源运营。书架和资料共用 L 编号。改稿后按[网站说明](site/README.md)构建并检查网页，勿修改旧版 `research/library/reading/` 作为现行正文。
+- 以 [308 页合订本](book/current/workbook.md)为当前底稿。五篇十六章、49 节、148 目。保留 38 个核心概念、28 项重点学理、17 个联读词和 2 项工具。用 [工作本清单](book/current/workbook.json) 核对 426 个书签与页码。前版的 57 节取材索引和原资料号继续使用，跨版依清单中的 related 查找。
+- **通识性优先、学理性贯穿、案例支撑论述。** 按[十六章联读表](book/current/methods.md)对读概念、学理和本章的“基本原理与方法”。各章逐节导读后各有一页方法，写明怎样从合作关系查证选择与能力的变化。十七节综合论述在节内展开。常用写法见[宪法第三条](docs/constitution.md#第三条贯穿全书的三条线索)及[工作单](docs/chapter-workbook.md)。
+- 章稿沿用 `book/chapters/NN/manuscript.md`，保留页码锚点与编号。前版 manuscript-247.md 保留原有引用。现行版依三级目录与问题索引定位。书架和资料共用 L 编号。改稿后按[网站说明](site/README.md)构建并检查网页，勿修改旧版 `research/library/reading/` 作为现行正文。
 - 按 [研究规范](research/README.md)追溯原件、观察范围和反证。公开仓库只放可公开的内容，内部稿件、签字、受限资料和印样在仓外流转。
-- 修改 `book/current/data/` 下的 JSON 或 `research/` 的来源、证据原始记录后，执行 `python tools/baseline.py` 与 `python tools/baseline.py --check`。文献变更另运行 <code>python research/literature/catalog.py</code> 及其 <code>--check</code> 检查。单章预览用 `python tools/baseline.py --chapter 5`。另运行 `python book/print-baseline/check.py` 核查历史版式。正文写入各章的 manuscript.md，勿直接在生成的 README 或空白取材表上提交正文。
+- 修改前版资料分工 `book/current/data/` 下的 JSON 或 `research/` 的来源、证据原始记录后，执行 `python tools/baseline.py` 与 `python tools/baseline.py --check`。文献变更另运行 <code>python research/literature/catalog.py</code> 及其 <code>--check</code> 检查。单章预览用 `python tools/baseline.py --chapter 5`。另运行 `python book/print-baseline/check.py` 核查历史版式。正文写入各章的 manuscript.md，勿直接在生成的 README 或空白取材表上提交正文。
 - 用有时代感、认知冲突和现实意义的真实案例解释难点。新增及修订的案例、现场和引语只取自[资源库可核对的原件](research/library/fulltext/README.md)。记录编号、版本、页段及对应 S、E 记录。不得编造、拼接或用 AI 生成经历、动作、对白和动机。缺证留在工作单，不写入正文。旧稿复审时逐项回查。压缩操作细节，保留影响判断的技术事实。暂去案例和提示，检查正文能否独立讲清知识。
 - 读本的数据案例、数据故事及其图表只从[数据与指标库](research/library/data/README.md)取证。限定全球报告 L614 / S71、中国报告 L615 / S72 和 OpenDigger L616 / S73。核对原件版次、底表和页段或快照、平台与对象、统计期、单位、分母和计算过程。按原表区分实测、估计、试算和建议。缺值留空，不拼接同名仓库，不跨期替换，未核实不入稿。
 - 逐篇回读，核查原件、数据、授权和跨章一致性。AI 输出不能充当证据或真人审读意见。重要变更写入[修订记录](docs/editorial-history.md)。

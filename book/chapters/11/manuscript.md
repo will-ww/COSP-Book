@@ -1,48 +1,180 @@
-# 第十一章　为什么需要开源基金会
+# 第十一章 为什么需要开源基金会
 
-[十六章联读](../../current/methods.md) · [本章工作页](README.md)
+<a id="p206"></a>
 
-<a id="p167"></a>
+## 206　第十一章 为什么需要开源基金会
 
-**为什么有些协作需要跨越单一组织的承诺？**
+> 发起方愿意让共同规则约束自己，竞争对手才更有把握把明天的产品建在这里。
 
-当共同资产、品牌与长期投入可能受单一主体变化影响时，基金会能够提供相对稳定的治理和服务。效果取决于实际授权、资产安排和退出机制。
+- 基本判断　[知识要点](../../current/front/questions.md#p290)　[学理阐释](../../current/front/questions.md#p292)　跨章联读
 
-**[11.1　中立治理如何建立多方信任](#s11-1)**
+### [11.1 中立治理如何赢得多方信任](#p207)
 
-辨认各方担心哪些单方变更，再判断独立托管、权限划分与透明程序能否降低这些风险。中立性要看关键利益发生冲突时，谁有权改变规则和资产用途。
+- [研读](#p210)（第210页）　中立治理　放下控制能换来什么？
 
-取材　对读托管前后关键资产的登记和变更规则，核实能否单方处置。
+合作方的专门投入一旦作出，就很难转作他用。限制事后单方改变规则的空间，能够增加今天投入的信心。
 
-**[11.2　开源基金会的治理模式与适用条件](#s11-2)**
+#### [一、谁来保管大家共同使用的资产](#p207)
 
-比较 Apache、Eclipse 和 Linux Foundation 对项目自治与公共服务的安排。以违反行为准则的投诉为例，谁来受理，谁须回避？要知道一项事务由基金会还是项目负责，除了查授权，还要看实际的处理程序和申诉途径。
+[开源基金会](#p210)（第210页）在受托范围内管理共同资产。应查清托付了什么、谁可以使用、何时可以改变用途。
 
-取材　对读出资、资产托管、项目治理和行为准则文件，查申诉与执行记录。
+#### [二、谁能改变共同的规则](#p207)
 
-**[11.3　项目准入、孵化、毕业与归档](#s11-3)**
+[可信承诺](#p212)（第212页）要经得起利益变化的考验。关键在于谁能修订规则、谁能提出异议并要求复核。
 
-从准入、孵化到毕业、归档，逐阶段核对身份、托管、测试与发布服务。开源运营由谁协调？原支持者退出后，谁有权接手？基金会可以协调服务。能否兑现长期承诺，要看记录能否迁移、权限能否移交、版本能否重新验证和发布。
+#### [三、企业为什么愿意向开源基金会捐赠](#p207)
 
-取材　对读服务约定、权限变更与恢复记录，再查下一轮维护的设备和工时从何而来。
+企业让渡一部分单方控制，可能换来更多伙伴在同一技术基础上开发产品、分担长期维护。
 
-**章末回看**　若同一方仍能单独改变关键资产用途，托管是否增加了可信度？第十三章用实际组织的授权和服务记录检验。
+### [11.2 全球开源基金会与项目自治](#p208)
 
-<a id="p168"></a>
+- [研读](#p214)（第214页）　共同服务　哪些事情值得合办？
 
-## 承诺怎样越过组织的变动
+项目各有技术方向，法律、设施和运营服务却有相通之处。集中提供这些条件，能使规模较小的社区也有自主协作的机会。
 
-**基本原理与方法　｜　合订稿第 168 页**
+#### [一、项目自治需要哪些共同服务](#p208)
+
+共同建设[开源社区基础设施](../../current/front/glossary.md#p30)（第30页），可以降低各项目重复投入的成本。技术路线的决定权须另查章程。
+
+#### [二、项目准入、孵化、毕业与归档](#p208)
+
+准入看能否承担承诺，孵化看能否形成能力，毕业看自治条件，归档还要交代用户如何接续。
+
+#### [三、全球开源基金会的发展格局](#p208)
+
+比较各地基金会，先看受托资产、代表产生办法和项目自治范围，再看它们支撑了哪些合作。
+
+### 跨越任期的承诺
+
+受托的基金会　依约管理共同资产和公共服务
+
+自治的项目社区　依章程作出专业判断并承担责任
+
+- 受托的基金会 → 自治的项目社区　提供长期保障
+
+- 自治的项目社区 → 受托的基金会　以实践检验共同规则
+
+> 一次捐赠之后，原发起方还能单独改变哪些条件？后来者有什么保障？
+
+- [联读 第十三章](../13/manuscript.md#p231)
+
+<a id="p207"></a>
+
+<a id="s11-1"></a>
+
+## 207　11.1 中立治理如何赢得多方信任
+
+发起者愿意让共同规则约束自己，才有可能换来竞争对手的长久投入。
+
+- [研读](#p210)（第210页）
+
+企业愿意出资支持基金会，还可能把多年经营的开源项目和商标托付出去。为什么有时候放下一部分控制权，反而能扩大影响？设身处地为竞争对手想一想。它准备把下一代产品建立在这个项目之上，当然要知道共同资产由谁保管，发起方能否单独改变规则。
+
+### 一、谁来保管大家共同使用的资产
+
+- 联读　[开源基金会](#p210)（第210页）　[可信承诺](#p212)（第212页）
+
+**基本判断**　共同资产交给谁保管，影响各方今天敢不敢围绕它作长期投入。
+
+**知识要点**　把名称、商标、域名、代码权益与资金分别列明，查清所有、受托管理、使用和处置的权限。
+
+**学理阐释**　专用投入作出以后，合作方更换基础技术的代价会上升。预先约束资产处置权，可以降低日后单方变更条件的风险。
+
+**取材线索**　对照捐赠文件、权属登记和资产使用规则，说明哪些权利已转移、哪些只是委托管理、哪些仍归贡献者。
+
+### 二、谁能改变共同的规则
+
+- 联读　[制度安排](../09/manuscript.md#p186)（第186页）　[可信承诺](#p212)（第212页）
+
+**基本判断**　基金会能否保持中立，利益发生冲突时的修规程序最有说明力。
+
+**知识要点**　查明谁能提案、谁有票、何时回避、怎样公布结果及如何复议，分清一般决定与修改章程的条件。
+
+**学理阐释**　稳定预期来自约束各方的修订程序。规则要能纠错，也要防止占优势的一方临时改变对自己不利的条件。
+
+**取材线索**　并读两版章程和修订说明，追查受影响成员能否提前获知、提出异议并获得回应。只有章程时限定于制度设计。
+
+### 三、企业为什么愿意向开源基金会捐赠
+
+- 联读　[开源基金会](#p210)（第210页）　[集体行动](../06/manuscript.md#p147)（第147页）
+
+**基本判断**　企业让出部分单方控制权，可能换来竞争伙伴对共同基础的长期投入。
+
+**知识要点**　区分捐赠资金、托管项目与转移特定资产，说明企业保留的经营空间及新承担的共同责任。
+
+**学理阐释**　当参与者相信投入不会被一方独占，联合维护更有吸引力。谁分担工作、谁能参与决定，仍需落实到规则中。
+
+**取材线索**　对读捐赠前后的项目授权、外部维护者名单与联合投入，检查新增工作是否来自捐赠方之外的独立组织。
+
+> 决策思考　发起企业改组或退出以后，其他参与者仍可依靠哪些制度安排继续工作？
+
+- 联读　[13.1 开放原子如何组织产业协作](../13/manuscript.md#p232)（第232页）　[书内参阅](#p212)（第212页）
+
+<a id="p208"></a>
+
+<a id="s11-2"></a>
+
+## 208　11.2 全球开源基金会与项目自治
+
+- [研读](#p214)（第214页）
+
+产业联盟正在选择一家基金会托管项目。牵头企业关心技术路线由谁决定，中小企业在意能得到哪些服务，行业用户还想知道，项目一旦归档，自己有多少准备时间。沿着从准入到归档的过程比较各国基金会，才能看清哪些事宜由项目自治，哪些事值得共同承担。
+
+### 一、项目自治需要哪些共同服务
+
+- 联读　[开源社区基础设施](../../current/front/glossary.md#p30)（第30页）　[知识公地治理](../09/manuscript.md#p192)（第192页）
+
+**基本判断**　共同服务做得好，能让更多项目集中精力作专业判断。
+
+**知识要点**　区分代码托管、存档、法务、行为申诉等公共服务与技术路线、评审和发布等项目事务。
+
+**学理阐释**　共同设施降低重复建设的代价。使用者能参与制定服务规则并监督执行，设施才更能适应不同项目的需要。
+
+**取材线索**　选两项共用服务查使用规则与申诉流程，拿一项涉及技术意见和行为争议的记录核对由谁分别处理。
+
+### 二、项目准入、孵化、毕业与归档
+
+- 联读　[开源运营](../13/manuscript.md#p239)（第239页）　[实践与能力积累](../12/manuscript.md#p225)（第225页）
+
+**基本判断**　项目从准入到毕业，要说明队伍学会了什么。走向归档，还要交代使用者怎么办。
+
+**知识要点**　按具体基金会的办法，辨明准入所需权属、孵化期间的能力培养、毕业评审和归档后的支持边界。
+
+**学理阐释**　承接评审、主持发布和培养新人，是队伍从依靠外部指导走向自治的学习过程。停止维护仍可留下供后来者接手的知识。
+
+**取材线索**　分别查孵化评审、毕业公告与归档通知，核对人员接替和历史材料去向。注明各阶段是否出自同一制度。
+
+### 三、全球开源基金会的发展格局
+
+- 联读　[开源基金会](#p210)（第210页）　[知识公地治理](../09/manuscript.md#p192)（第192页）
+
+**基本判断**　比较各国基金会，关键在于不同安排各能支撑怎样的合作。
+
+**知识要点**　以受托资产、代表产生、资金来源、项目自治和共同服务为比较项，明确基金会与所属项目的统计单位。
+
+**学理阐释**　知识的形成与保存依赖参与者、资源和规则的配合。同名机构的职责可能不同，同一服务也可由不同层级承担。
+
+**取材线索**　同年对读 Apache、Eclipse、Linux 基金会与开放原子的章程和年报，说明样本边界，不以项目数代表全球格局。
+
+> 决策思考　基金会保障了共同服务，项目还保有多大自主权，退出时谁能把成果接下去？
+
+- 联读　[13.2 开放原子开源项目全景图](../13/manuscript.md#p233)（第233页）　[书内参阅](#p216)（第216页）
+
+<a id="p209"></a>
+
+## 209　承诺怎样越过组织的变动
+
+#### [基本原理与方法](../../current/front/introduction.md#p17)
 
 一项技术逐渐成为许多产品的基础以后，参加合作的企业就会作出一些不易撤回的安排。培养专门人才、改变生产流程、承诺若干年的服务，都意味着今天的选择要在以后的工作中才能见到成效。此时，企业关心的还有未来的决定将由谁作出。
 
-#### 从今天的投入看明天的权力
+### 从今天的投入看明天的权力
 
 一项合作开始时，发起者有充分的理由欢迎更多人参加。等到各方已投入大量劳动，改变技术方向需要付出很高的代价，发起者面临的选择也许已经不同。即使今天的人愿意守约，后来接任的人也可能有别的打算。
 
 要判断一项承诺是否可信，可以把时间推到各方已经投入以后。假如原发起者改变经营方向，谁还能使用原有成果，谁能代表项目继续发布，谁有权修改原来的规则？把这些事项分开，就能看出已有许可保障了什么，哪些事情仍须组织上的安排。
 
-#### 同一项事业可以有几种接续办法
+### 同一项事业可以有几种接续办法
 
 有些合作依靠参加者之间持续的互惠维持，有些合作需要合同明确期限和责任。还有一些事务涉及不断变化的参加者，难以由最初几方一次约定周全。基金会受托管理共同资产、提供公共服务和维护议事程序，为这类合作提供了一种选择。
 
@@ -52,19 +184,15 @@
 
 共同事业能够经受变化，靠的是参加者有所更替时，仍有人能够查明原来的承诺，有条件继续履行，也有办法在原有条件消失时同受影响的人重新商量。
 
-联读　[开源基金会](../11/manuscript.md#c30) · [可信承诺](../11/manuscript.md#t20) · [卷首导论](../../current/front/introduction.md)
+- 联读　[开源基金会 210](#p210)　[可信承诺 212](#p212)　[卷首导论 17](../../current/front/introduction.md#p17)
 
-<a id="s11-1"></a>
-
-## 11.1　中立治理如何建立多方信任
-
-<a id="p169"></a>
+<a id="p210"></a>
 
 <a id="c30"></a>
 
-### 开源基金会
+## 210　开源基金会
 
-**C30　｜　核心概念　｜　合订稿第 169 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源基金会（Open Source Foundation）是为开源项目提供资产托管、治理支持或其他公共服务的非营利组织。它可以受托管理一个项目的资产，也可以为多个项目共同筹集经费、提供技术设施和法律服务。各基金会承担的职责依其章程和具体协议而定。
 
@@ -72,13 +200,13 @@
 
 基金会作为一个能够独立承担责任的组织，可以在人员更替时继续履行约定。几个项目共同使用一套服务，还可以分担聘用专职人员和维持设施的费用。基金会能否长期提供这些服务，仍取决于经费来源和实际承担工作的人。
 
-#### 共同资产的托管
+### 共同资产的托管
 
 资产托管是依照约定将特定资产交由专门机构管理。项目的商标、域名和用于支持开发的资金可以分别作出安排。协议需要明确交付的资产、交付后权利的归属、受托人可以决定的事项以及解除托管的条件。
 
 开源软件的著作权可以分属许多贡献者。基金会取得项目商标的权利，可以依据商标规则管理项目名称和标识的使用。这项权利并不使基金会同时取得全部代码的著作权，也不能据此推断基金会有权决定项目的技术方向。
 
-#### 基金会与项目的权限划分
+### 基金会与项目的权限划分
 
 在实行项目自治的安排中，项目依照授权自行处理技术事务。基金会的理事会可以负责预算和资产管理，项目的技术机构则负责审查修改和批准发布。处在两者权限交界处的事项，还需要规定由谁受理、如何协商以及争议交由谁复核。
 
@@ -88,15 +216,15 @@
 
 #### 参阅
 
-- [L168　Siobhán O’Mahony，Guarding the Commons: How Community Managed Software Projects Protect Their Work，2003 年，Research Policy 32(7)，1179–1198。](https://doi.org/10.1016/S0048-7333%2803%2900048-9)
+- [Siobhán O’Mahony，Guarding the Commons: How Community Managed Software Projects Protect Their Work，2003 年，Research Policy 32(7)，1179–1198。](https://doi.org/10.1016/S0048-7333%2803%2900048-9)
 
-<a id="p170"></a>
+<a id="p211"></a>
 
-### 开源基金会（续）
+## 211　开源基金会（续）
 
-**C30　｜　核心概念　｜　合订稿第 170 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
-#### 公共组织为什么能够连接不同主体
+### 公共组织为什么能够连接不同主体
 
 开源基金会可以在企业、个人和研究机构之间承担共同事务。各方的目标未必相同，却都可能需要一处能够长期保存资产、履行约定和提供公共服务的组织。把一部分事务交由共同认可的机构处理，有助于减少每次合作都要重新商谈的工作。
 
@@ -104,7 +232,7 @@
 
 基金会与资助者也有不同身份。捐赠可以增加共同事务能够使用的资源，资金是否附有用途约定、捐赠者能否参与某类决定，仍须由相应文件和程序确定。
 
-#### 中立性怎样体现在组织安排中
+### 中立性怎样体现在组织安排中
 
 中立性要相对于具体事项来说明。管理共同标识的人能否单独把它交给某一成员专用，主要出资者能否单方面改变项目的规则，具有竞争关系的机构能否按同样条件提出方案，各自体现了中立性的一个方面。
 
@@ -116,18 +244,21 @@
 
 #### 参阅
 
-- [L169　Siobhán O’Mahony、Beth A. Bechky，Boundary Organizations: Enabling Collaboration among Unexpected Allies，2008 年，Administrative Science Quarterly 53(3)，422–459。](https://doi.org/10.2189/asqu.53.3.422)
-- [L170　Siobhán O’Mahony，The Governance of Open Source Initiatives: What Does It Mean to Be Community Managed?，2007 年，Journal of Management & Governance 11(2)。](https://doi.org/10.1007/s10997-007-9024-7)
-- [L171　de Laat，Governance of Open Source Software: State of the Art，2007 年，Journal of Management and Governance 11。](https://doi.org/10.1007/s10997-007-9022-9)
-- [L482　Dirk Riehle、Sebastian Berschneider，A Model of Open Source Developer Foundations，2012年，IFIP OSS 2012，15–28。](https://dl.ifip.org/db/conf/oss/oss2012/RiehleB12.pdf#page=1)
+- [Siobhán O’Mahony、Beth A. Bechky，Boundary Organizations: Enabling Collaboration among Unexpected Allies，2008 年，Administrative Science Quarterly 53(3)，422–459。](https://doi.org/10.2189/asqu.53.3.422)
 
-<a id="p171"></a>
+- [Siobhán O’Mahony，The Governance of Open Source Initiatives: What Does It Mean to Be Community Managed?，2007 年，Journal of Management & Governance 11(2)。](https://doi.org/10.1007/s10997-007-9024-7)
+
+- [de Laat，Governance of Open Source Software: State of the Art，2007 年，Journal of Management and Governance 11。](https://doi.org/10.1007/s10997-007-9022-9)
+
+- [Dirk Riehle、Sebastian Berschneider，A Model of Open Source Developer Foundations，2012 年，IFIP OSS 2012，15–28。](https://dl.ifip.org/db/conf/oss/oss2012/RiehleB12.pdf#page=1)
+
+<a id="p212"></a>
 
 <a id="t20"></a>
 
-### 可信承诺
+## 212　可信承诺
 
-**T20　｜　重点学理　｜　合订稿第 171 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 可信承诺（Credible Commitment）是指作出承诺的一方在事后仍有充分理由履行约定，因而另一方在事前有根据相信约定会得到履行。新制度经济学用它解释长期交易中的投资行为，政治经济学用它研究掌握公共权力的一方怎样使自己作出的承诺得到信任。
 
@@ -135,7 +266,7 @@
 
 因此，承诺的可信程度要从履行承诺时的处境来判断。作出承诺时的意愿可以是真诚的，履约时所面临的选择却可能已经改变。能否预先辨明这种变化，是研究长期合作的一个重要起点。
 
-#### 专用性投资与履约约束
+### 专用性投资与履约约束
 
 经济学把用于特定合作关系、改作他用时价值会明显降低的投入称为专用性投资（relationship-specific investment）。投入的专用性越强，投资者在合作中断时可能遭受的损失越大。投资完成以后，投资者重新协商条件的地位也可能因此减弱。
 
@@ -143,7 +274,7 @@
 
 约束本身也有适用条件。依靠声誉维持合作，要求其他参与者能够观察到违约行为，并在以后的合作中据此作出选择。依靠正式程序约束决策者，则要求监督者能够取得信息，并有能力纠正违反规则的决定。
 
-#### 开源项目中的长期合作
+### 开源项目中的长期合作
 
 围绕一项共同成果积累的专门知识和协作经验，未必能够全部转用于其他项目。即使参与者可以保留并继续使用已经取得的代码，长期合作所形成的共同声誉和组织联系也很难随代码一同转移。各方因而还会关心未来的决策权如何行使。
 
@@ -151,15 +282,15 @@
 
 #### 参阅
 
-- [L45　D. C. North、B. R. Weingast，Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England，1989 年，Journal of Economic History 49(4), 803–832。](https://doi.org/10.1017/S0022050700009451)
+- [D. C. North、B. R. Weingast，Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England，1989 年，Journal of Economic History 49(4), 803–832。](https://doi.org/10.1017/S0022050700009451)
 
-<a id="p172"></a>
+<a id="p213"></a>
 
-### 可信承诺（续）
+## 213　可信承诺（续）
 
-**T20　｜　重点学理　｜　合订稿第 172 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 承诺的时间结构
+### 承诺的时间结构
 
 政治经济学中的可信承诺研究关心掌握权力的一方，为什么会在条件改变后继续接受原来的约束。诺思和温加斯考察限制单方行动的制度怎样影响公众预期。威廉姆森研究交易双方怎样通过专门安排，使背离合作的代价进入今天的选择。
 
@@ -167,7 +298,7 @@
 
 信任可以来自对人的了解，也可以来自对制度的判断。把两者分开，才能看清合作伙伴更换负责人以后，哪些预期仍有规则支持，哪些还需要通过新的交往重新建立。
 
-#### 约束改变规则的权力
+### 约束改变规则的权力
 
 开源许可可以为已经取得的成果提供一定的利用依据。项目名称、未来版本的形成、共同设施的使用和外部提议的受理，还要依靠其他约定。把这些事项分别交给哪些人处理，决定了同一方有多大可能同时改变多项合作条件。
 
@@ -179,30 +310,29 @@
 
 #### 参阅
 
-- [L175　Williamson，Credible Commitments: Using Hostages to Support Exchange，1983 年，American Economic Review 73(4)。](https://ios23.classes.ryansafner.com/files/readings/Williamson-1983.pdf#page=1)
-- [L248　North，Institutions and Credible Commitment，1994 年。](https://dlc.dlib.indiana.edu/dlc/items/5aeaa448-7c7d-4c6e-88a4-29b4e9fd8130)
-- [L168　Siobhán O’Mahony，Guarding the Commons: How Community Managed Software Projects Protect Their Work，2003 年，Research Policy 32(7)，1179–1198。](https://doi.org/10.1016/S0048-7333%2803%2900048-9)
-- [L483　Mahasweta Chakraborti 等，Do We Run How We Say We Run? Formalization and Practice of Governance in OSS Communities，2023 年，arXiv 2309.14245。](https://arxiv.org/abs/2309.14245)
+- [Williamson，Credible Commitments: Using Hostages to Support Exchange，1983 年，American Economic Review 73(4)。](https://ios23.classes.ryansafner.com/files/readings/Williamson-1983.pdf#page=1)
 
-<a id="s11-2"></a>
+- [North，Institutions and Credible Commitment，1994 年。](https://dlc.dlib.indiana.edu/dlc/items/5aeaa448-7c7d-4c6e-88a4-29b4e9fd8130)
 
-## 11.2　开源基金会的治理模式与适用条件
+- [Siobhán O’Mahony，Guarding the Commons: How Community Managed Software Projects Protect Their Work，2003 年，Research Policy 32(7)，1179–1198。](https://doi.org/10.1016/S0048-7333%2803%2900048-9)
 
-<a id="p173"></a>
+- [Mahasweta Chakraborti 等，Do We Run How We Say We Run? Formalization and Practice of Governance in OSS Communities，2023 年，arXiv 2309.14245。](https://arxiv.org/abs/2309.14245)
 
-### 共同机构怎样同项目分工
+<a id="p214"></a>
 
-**11.2　｜　综合论述　｜　合订稿第 173 页**
+## 214　共同机构怎样同项目分工
+
+#### [综合论述](#p207)
 
 一个项目里的技术分歧，最了解情况的人往往就在项目中。许多项目分别遇到的资产保管、纠纷处理和公共服务问题，又有相通之处。哪些事务留给项目自己办，哪些交由共同机构办理，是理解不同开源基金会治理方式的一个起点。
 
-#### 项目自治所依靠的条件
+### 项目自治所依靠的条件
 
 Apache 软件基金会的项目管理委员会承担相应项目的管理职责。参加者怎样成为能够承担更多责任的成员，哪些事项需要表决，版本怎样获得发布的认可，都有相应的安排。项目在基金会共同规则下组织工作，也要就受托的事务向基金会负责。
 
 把决定留在熟悉情况的人中间，便于利用他们在长期工作中积累的知识。这种安排同时要求大家能够了解决定是怎样作出的，哪些人应当说明理由。项目中意见相持不下，或作出决定的人自己牵涉其中，还需要有别的途径处理。
 
-#### 共同服务的范围
+### 共同服务的范围
 
 不同项目分别办理同类事务，需要各自学习、维护一套做法。由共同机构承担一部分工作，可以利用已有的经验，使新项目不必事事从头摸索。反过来，办理事务的人离具体工作远了，也可能不容易了解一个项目特有的困难。
 
@@ -214,16 +344,17 @@ Eclipse 基金会在共同的项目治理安排之外，还设有专门处理行
 
 #### 参阅
 
-- [L565　Apache 软件基金会，Project Management Committee Guide，项目管理委员会的职责。](https://www.apache.org/dev/pmc.html)
-- [L171　de Laat，Governance of Open Source Software: State of the Art，2007 年，Journal of Management and Governance 11。](https://doi.org/10.1007/s10997-007-9022-9)
+- [Apache 软件基金会，Project Management Committee Guide，项目管理委员会的职责。](https://www.apache.org/dev/pmc.html)
 
-<a id="p174"></a>
+- [de Laat，Governance of Open Source Software: State of the Art，2007 年，Journal of Management and Governance 11。](https://doi.org/10.1007/s10997-007-9022-9)
 
-### 从一项申诉看治理的分工
+<a id="p215"></a>
 
-**11.2　｜　综合论述　｜　合订稿第 174 页**
+## 215　从一项申诉看治理的分工
 
-#### 熟悉情况与保持公正
+#### [综合论述](#p207)
+
+### 熟悉情况与保持公正
 
 参加讨论的人受到不当对待，可能既需要有人及时制止，也需要有一个能够公正审查的地方。技术上最熟悉争议的人有时恰好是当事人。把行为准则的执行同技术问题的裁决分开，可以使有意见的人知道，两件事情各应当怎样反映。
 
@@ -233,7 +364,7 @@ Eclipse 基金会的行为委员会依照章程承担实施社区行为准则的
 
 Linux 基金会体系内的云原生计算基金会（CNCF）公开说明了行为准则事件的报告途径，并设有可供联系的申诉专员。由这里可以了解该社区成员怎样寻求帮助，其他组织的安排仍应查阅各自的文件。
 
-#### 选择办法的依据
+### 选择办法的依据
 
 能在项目内及时办妥的事，逐一交给外部机构，可能耽误处置。涉及几个项目的共同问题，若各自处理，又可能使同一位参加者在不同地方得到很不相同的对待。适合哪一种分工，与事实分布在哪里、利害关系有多大、受影响的人能否找到可信的复核途径有关。
 
@@ -241,23 +372,21 @@ Linux 基金会体系内的云原生计算基金会（CNCF）公开说明了行�
 
 #### 参阅
 
-- [L95　Apache 软件基金会，ASF Code of Conduct，执行与回避。](https://apache.org/foundation/policies/conduct)
-- [L330　Eclipse Foundation，Eclipse Foundation Conduct Committee Charter。](https://www.eclipse.org/org/documents/eclipse-foundation-conduct-committee-charter.pdf#page=1)
-- [L569　CNCF，CNCF Ombudsperson，行为准则事务的协助与报告。](https://www.cncf.io/ombudsperson/)
+- [Apache 软件基金会，ASF Code of Conduct，执行与回避。](https://apache.org/foundation/policies/conduct)
 
-<a id="s11-3"></a>
+- [Eclipse Foundation，Eclipse Foundation Conduct Committee Charter。](https://www.eclipse.org/org/documents/eclipse-foundation-conduct-committee-charter.pdf#page=1)
 
-## 11.3　项目准入、孵化、毕业与归档
+- [CNCF，CNCF Ombudsperson，行为准则事务的协助与报告。](https://www.cncf.io/ombudsperson/)
 
-<a id="p175"></a>
+<a id="p216"></a>
 
-### 项目进入基金会以后
+## 216　项目进入基金会以后
 
-**11.3　｜　综合论述　｜　合订稿第 175 页**
+#### [综合论述](#p207)
 
 一个项目交由基金会托管，通常已有自己的参加者、成果和工作习惯。双方首先要弄清，原有的哪些事务仍由项目承担，哪些要由共同机构接手。准入、孵化、毕业和归档，是一些基金会用来区分不同阶段的制度安排。各阶段的名称和条件由相应机构规定。
 
-#### 从准入到孵化
+### 从准入到孵化
 
 准入时需要说明托管的对象和范围。原有成果分别来自哪些人，谁有权就有关资产作出安排，哪些服务仍由发起单位提供？这些事项若没有说清，后来的人即使愿意承担工作，也可能得不到实际需要的权限。
 
@@ -267,7 +396,7 @@ Linux 基金会体系内的云原生计算基金会（CNCF）公开说明了行�
 
 社区更换维护者时，接任者既要取得以往的记录，又要获得履行职责所需的操作权限。管理人员据此调整账户授权，撤销离任者不再需要的权限。接任者能否重建并检验已有版本，是判断交接是否完成的一项实际依据。
 
-#### 毕业意味着什么
+### 毕业意味着什么
 
 毕业表示项目经过相应的审查，达到了该机构规定的阶段性要求。由谁审查、依据什么材料、以后仍须履行哪些义务，需要按各自的规定了解。用户能把它用到什么地方，仍须就预定用途进行检验。
 
@@ -275,16 +404,17 @@ Linux 基金会体系内的云原生计算基金会（CNCF）公开说明了行�
 
 #### 参阅
 
-- [L302　开放原子国际开源基金会，开源项目，孵化、毕业与归档。](https://openatom.org/projects)
-- [L110　Karl Fogel，Producing Open Source Software，第 2 版，第 3、4、7 章。](https://www.producingoss.com/en/producingoss.html)
+- [开放原子国际开源基金会，开源项目，孵化、毕业与归档。](https://openatom.org/projects)
 
-<a id="p176"></a>
+- [Karl Fogel，Producing Open Source Software，第 2 版，第 3、4、7 章。](https://www.producingoss.com/en/producingoss.html)
 
-### 工作告一段落，责任怎样接续
+<a id="p217"></a>
 
-**11.3　｜　综合论述　｜　合订稿第 176 页**
+## 217　工作告一段落，责任怎样接续
 
-#### 归档也是一种公共服务
+#### [综合论述](#p207)
+
+### 归档也是一种公共服务
 
 项目可能完成了原定的任务，可能有了更适合的替代办法，也可能一时找不到人手继续维护。直到此时，还有人依靠早期版本开展工作。对这些人来说，及时知道哪些服务将停止，原来的材料到哪里查找，同当初知道怎样采用它一样重要。
 
@@ -292,7 +422,7 @@ Apache 软件基金会设有专门的归档安排，称为 Apache Attic。人们
 
 一份旧的发布文件仍能取得，只说明当时交付的内容还在。后来的人要从中继续工作，可能还需要当初所用的工具、检验条件和选择的理由。保存这些条件要花费劳动，保存到什么程度，须在工作尚有人熟悉时作出安排。
 
-#### 能否在别处继续工作
+### 能否在别处继续工作
 
 平台把许多工具和使用者组织在一起，可以向不同社区提供相似的服务。社区基础设施的范围则由工作需要决定。它可以分布在多个平台上，还可能包括由参加者共同维护的设备和资料。平台经营者、服务付费者和项目决定者也可以各不相同。
 
@@ -304,6 +434,8 @@ Apache 软件基金会设有专门的归档安排，称为 Apache Attic。人们
 
 #### 参阅
 
-- [L526　Apache Software Foundation，The Apache Attic，项目归档与服务说明。](https://attic.apache.org/)
-- [L176　Star & Ruhleder，Steps Toward an Ecology of Infrastructure: Design and Access for Large Information Spaces，1996 年，Information Systems Research 7(1)。](https://doi.org/10.1287/isre.7.1.111)
-- [L70　Nadia Eghbal，Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure，2016年，Ford Foundation。](https://www.fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/)
+- [Apache Software Foundation，The Apache Attic，项目归档与服务说明。](https://attic.apache.org/)
+
+- [Star & Ruhleder，Steps Toward an Ecology of Infrastructure: Design and Access for Large Information Spaces，1996 年，Information Systems Research 7(1)。](https://doi.org/10.1287/isre.7.1.111)
+
+- [Nadia Eghbal，Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure，2016 年，Ford Foundation。](https://www.fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure/)

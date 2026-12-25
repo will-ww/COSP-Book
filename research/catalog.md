@@ -1,5 +1,7 @@
 # 证据示范与原文定位
 
+247 页版资料索引。节号及正文链接均对应[原工作本](../book/current/workbook-247.md)。
+
 [如何入库](README.md) · [政治经济学分析](political-economy.md)
 
 S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题录及核读范围。[第一轮正文](../book/current/round1.md)对应 E04 至 E16。
@@ -52,7 +54,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S14　Open Source Initiative　The Open Source Definition](https://opensource.org/osd)
 
-[C01　返回正文](../book/chapters/02/manuscript.md#c01) · [L14](literature/README.md#l14)　[L98](literature/README.md#l98)　[L15](literature/README.md#l15)
+[C01　返回正文](../book/chapters/02/manuscript-247.md#c01) · [L14](literature/README.md#l14)　[L98](literature/README.md#l98)　[L15](literature/README.md#l15)
 
 ## E05
 
@@ -66,7 +68,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S34　About the Apache HTTP Server Project](https://httpd.apache.org/ABOUT_APACHE)
 
-[C02　返回正文](../book/chapters/01/manuscript.md#c02) · [L76](literature/README.md#l76)　[L35](literature/README.md#l35)
+[C02　返回正文](../book/chapters/01/manuscript-247.md#c02) · [L76](literature/README.md#l76)　[L35](literature/README.md#l35)
 
 ## E06
 
@@ -80,7 +82,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S60　[5.0] [FEATURE] decal](https://github.com/apache/echarts/pull/13304)
 
-[C03　返回正文](../book/chapters/03/manuscript.md#c03) · [L102](literature/README.md#l102)　[L18](literature/README.md#l18)　[L77](literature/README.md#l77)　[L100](literature/README.md#l100)　[L101](literature/README.md#l101)　[L78](literature/README.md#l78)　[L87](literature/README.md#l87)
+[C03　返回正文](../book/chapters/03/manuscript-247.md#c03) · [L102](literature/README.md#l102)　[L18](literature/README.md#l18)　[L77](literature/README.md#l77)　[L100](literature/README.md#l100)　[L101](literature/README.md#l101)　[L78](literature/README.md#l78)　[L87](literature/README.md#l87)
 
 ## E07
 
@@ -94,7 +96,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S38　Apache Flink CDC Release 3.2.0, release candidate #0](https://www.mail-archive.com/search?f=1&l=dev%40flink.apache.org&o=newest&q=from%3A%22Xiqian+YU%22)
 
-[C04　返回正文](../book/chapters/09/manuscript.md#c04) · [L80](literature/README.md#l80)　[L81](literature/README.md#l81)　[L82](literature/README.md#l82)　[L34](literature/README.md#l34)
+[C04　返回正文](../book/chapters/09/manuscript-247.md#c04) · [L80](literature/README.md#l80)　[L81](literature/README.md#l81)　[L82](literature/README.md#l82)　[L34](literature/README.md#l34)
 
 ## E08
 
@@ -108,7 +110,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S32　“香山”入选2022年度国际体系结构领域12项精选工作（IEEE Micro Top Picks）](https://ict.cas.cn/xwgg/jssxw/202604/t20260422_8189987.html)
 
-[C05　返回正文](../book/chapters/01/manuscript.md#c05) · [L74](literature/README.md#l74)　[L73](literature/README.md#l73)　[L19](literature/README.md#l19)　[L99](literature/README.md#l99)
+[C05　返回正文](../book/chapters/01/manuscript-247.md#c05) · [L74](literature/README.md#l74)　[L73](literature/README.md#l73)　[L19](literature/README.md#l19)　[L99](literature/README.md#l99)
 
 ## E09
 
@@ -122,7 +124,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S36　Aria · Best Practices](https://echarts.apache.org/handbook/en/best-practices/aria/)
 
-[C06　返回正文](../book/chapters/05/manuscript.md#c06) · [L78](literature/README.md#l78)　[L50](literature/README.md#l50)
+[C06　返回正文](../book/chapters/05/manuscript-247.md#c06) · [L78](literature/README.md#l78)　[L50](literature/README.md#l50)
 
 ## E10
 
@@ -136,7 +138,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S33　协同仿真框架（DiffTest）](https://docs.xiangshan.cc/zh-cn/latest/tools/difftest/)
 
-[T01　返回正文](../book/chapters/01/manuscript.md#t01) · [L75](literature/README.md#l75)　[L99](literature/README.md#l99)　[L73](literature/README.md#l73)　[L74](literature/README.md#l74)
+[T01　返回正文](../book/chapters/01/manuscript-247.md#t01) · [L75](literature/README.md#l75)　[L99](literature/README.md#l99)　[L73](literature/README.md#l73)　[L74](literature/README.md#l74)
 
 ## E11
 
@@ -150,7 +152,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S34　About the Apache HTTP Server Project](https://httpd.apache.org/ABOUT_APACHE)
 
-[T02　返回正文](../book/chapters/01/manuscript.md#t02) · [L76](literature/README.md#l76)　[L36](literature/README.md#l36)　[L75](literature/README.md#l75)
+[T02　返回正文](../book/chapters/01/manuscript-247.md#t02) · [L76](literature/README.md#l76)　[L36](literature/README.md#l36)　[L75](literature/README.md#l75)
 
 ## E12
 
@@ -164,7 +166,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S37　Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 
-[T05　返回正文](../book/chapters/02/manuscript.md#t05) · [L79](literature/README.md#l79)　[L16](literature/README.md#l16)
+[T05　返回正文](../book/chapters/02/manuscript-247.md#t05) · [L79](literature/README.md#l79)　[L16](literature/README.md#l16)
 
 ## E13
 
@@ -178,7 +180,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S02　马克思《资本论》第一卷　协作](https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm)
 
-[T10　返回正文](../book/chapters/05/manuscript.md#t10) · [L02](literature/README.md#l02)　[L31](literature/README.md#l31)　[L09](literature/README.md#l09)　[L99](literature/README.md#l99)
+[T10　返回正文](../book/chapters/05/manuscript-247.md#t10) · [L02](literature/README.md#l02)　[L31](literature/README.md#l31)　[L09](literature/README.md#l09)　[L99](literature/README.md#l99)
 
 ## E14
 
@@ -192,7 +194,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S41　2021 end-of-the-year fundraiser!](https://www.python.org/psf/donations/2021-q4-drive/)
 
-[T12　返回正文](../book/chapters/05/manuscript.md#t12) · [L83](literature/README.md#l83)　[L103](literature/README.md#l103)　[L03](literature/README.md#l03)　[L04](literature/README.md#l04)
+[T12　返回正文](../book/chapters/05/manuscript-247.md#t12) · [L83](literature/README.md#l83)　[L103](literature/README.md#l103)　[L03](literature/README.md#l03)　[L04](literature/README.md#l04)
 
 ## E15
 
@@ -206,7 +208,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S40　Apache Corporate Governance · PMCs](https://www.apache.org/foundation/governance/pmcs.html)
 
-[T20　返回正文](../book/chapters/11/manuscript.md#t20) · [L82](literature/README.md#l82)　[L81](literature/README.md#l81)　[L45](literature/README.md#l45)
+[T20　返回正文](../book/chapters/11/manuscript-247.md#t20) · [L82](literature/README.md#l82)　[L81](literature/README.md#l81)　[L45](literature/README.md#l45)
 
 ## E16
 
@@ -220,7 +222,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S05　习近平《不断开拓当代中国马克思主义政治经济学新境界》](https://www.qstheory.cn/dukan/qs/2020-08/15/c_1126365995.htm)
 
-[T25　返回正文](../book/chapters/16/manuscript.md#t25) · [L05](literature/README.md#l05)　[L13](literature/README.md#l13)　[L84](literature/README.md#l84)
+[T25　返回正文](../book/chapters/16/manuscript-247.md#t25) · [L05](literature/README.md#l05)　[L13](literature/README.md#l13)　[L84](literature/README.md#l84)
 
 ## E17
 
@@ -234,7 +236,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S62　Capacity Development: A UNDP Primer](https://www.undp.org/sites/g/files/zskgke326/files/publications/CDG_PrimerReport_final_web.pdf)
 
-[C60　返回正文](../book/chapters/12/manuscript.md#c60) · [L501](literature/README.md#l501)　[L324](literature/README.md#l324)　[L502](literature/README.md#l502)　[L323](literature/README.md#l323)　[L503](literature/README.md#l503)　[L504](literature/README.md#l504)
+[C60　返回正文](../book/chapters/12/manuscript-247.md#c60) · [L501](literature/README.md#l501)　[L324](literature/README.md#l324)　[L502](literature/README.md#l502)　[L323](literature/README.md#l323)　[L503](literature/README.md#l503)　[L504](literature/README.md#l504)
 
 ## E18
 
@@ -308,7 +310,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S68　Apache Flink 1.11.0 发布说明](https://flink.apache.org/2020/07/06/apache-flink-1.11.0-release-announcement/)
 
-[T21　返回正文](../book/chapters/12/manuscript.md#t21) · [L574](literature/README.md#l574)
+[T21　返回正文](../book/chapters/12/manuscript-247.md#t21) · [L574](literature/README.md#l574)
 
 ## E24
 
@@ -322,7 +324,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S69　Easley & Kleinberg · Networks, Crowds, and Markets · Matching Markets](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch10.pdf)
 
-[T04　返回正文](../book/chapters/05/manuscript.md#t04) · [L607](literature/README.md#l607)
+[T04　返回正文](../book/chapters/05/manuscript-247.md#t04) · [L607](literature/README.md#l607)
 
 ## E25
 
@@ -336,7 +338,7 @@ S 编号标识原件，E 编号指向可核查的判断，L 编号链接至题�
 
 原件 [S70　项目历程与往期回顾](https://ysyx.oscc.cc/project/intro-past.html)
 
-[T40　返回正文](../book/chapters/12/manuscript.md#t40) · [L571](literature/README.md#l571)
+[T40　返回正文](../book/chapters/12/manuscript-247.md#t40) · [L571](literature/README.md#l571)
 
 ## 资料目录
 

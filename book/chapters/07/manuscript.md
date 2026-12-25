@@ -1,48 +1,250 @@
-# 第七章　开源如何进入重点产业
+# 第七章 开源如何进入重点产业
 
-[十六章联读](../../current/methods.md) · [本章工作页](README.md)
+<a id="p149"></a>
 
-<a id="p123"></a>
+## 149　第七章 开源如何进入重点产业
 
-**共享的技术怎样成为产业的生产能力？**
+> 选型时就要验证接手的能力。产业链上的共同依赖，常在维护中断时才显现。
 
-共同设计减少重复投入，专业分工扩大创新空间。产业能力最终体现在各方能否把共同成果集成为可验证、可交付、可接续的生产系统。
+- 基本判断　[知识要点](../../current/front/questions.md#p290)　[学理阐释](../../current/front/questions.md#p292)　跨章联读
 
-**[7.1　开源软件与开放硬件如何协同](#s7-1)**
+### [7.1 开源硬件如何走进芯片产业](#p150)
 
-从 RISC-V 指令集架构看软硬件怎样遵守同一规范。再读香山的设计代码与许可，分清技术标准与具体实现。遵循公开规范的处理器可以有不同实现。判断硬件是否开源，要查设计是否可改、许可是否允许制造和分发。
+- [研读](#p154)（第154页）　从设计到制造　规范等于芯片吗？
 
-取材　对照 RISC-V 指令集规范、香山处理器设计文件与对应许可。
+共同接口允许不同设计并行发展。设计能否用于生产，还需软硬件各方验证。
 
-**[7.2　开源成果的工程验证与产业选型](#s7-2)**
+#### [一、从 RISC-V 规范到香山处理器](#p150)
 
-共同版本得到认可，说明它通过了项目规定的检验。进入产业还需要不同企业完成适配、联合验证和交付。产业协同与协同生产相联系，特别关心分属不同主体的产品和长期责任能否衔接。
+RISC-V 是指令集规范，香山是具体的[开源硬件](#p154)（第154页）设计。
 
-取材　对照版本、工况与服务期限，区分上游合入、联合验证和客户验收。
+#### [二、图纸公开之后，离造出芯片还有多远](#p150)
 
-**[7.3　开源供应链中的依赖、风险与责任](#s7-3)**
+[模块化](#p156)（第156页）允许局部改进，制造和检验仍需配套能力。
 
-物料清单说明产品包含哪些组件，维护记录说明改进发生在哪里。确认使用者能够得到更新，还要考察谁掌握信息，谁有权组织检验、交付和部署，以及未完成的工作由谁接手。
+#### [三、智能体如何助力软硬件协同](#p150)
 
-取材　对照同一版本的清单、修复公告和部署记录，核查每一步由谁接手。
+智能体可比对设计与测试结果，实物表现仍待验证。
 
-**章末回看**　对照同类生产任务的质量、周期、技能和资源消耗。即使技术采用率上升，也须排除设备更新等因素，才能讨论新质生产力。
+### [7.2 企业如何验证和选用开源成果](#p151)
 
-<a id="p124"></a>
+- [研读](#p159)（第159页）　产业选型　五年后谁能接手？
 
-## 可以分别改进的部分，为什么还要共同验证
+企业选择长期技术伙伴，应把日常服务和服务中断后的接替能力一起验证。
 
-**基本原理与方法　｜　合订稿第 124 页**
+#### [一、选择一项技术，也选择了一批伙伴](#p151)
+
+[产业协同](../../current/front/glossary.md#p29)（第29页）要把产品周期和伙伴的支持期限对照起来。
+
+#### [二、选开源软件，先看谁在长期维护](#p151)
+
+核实[开源软件](../02/manuscript.md#p61)（第61页）的维护记录、接续人选和替代路径。
+
+#### [三、选开放模型，大家究竟关注什么](#p151)
+
+用真实任务比较效果、成本、许可和更换伙伴的余地。
+
+### [7.3 从软件供应链到模型供应链](#p152)
+
+- [研读](#p160)（第160页）　共同依赖　影响会传到哪里？
+
+从组件追到版本和业务。换成模型，还要追问训练材料从哪里来、来历能否查证。
+
+#### [一、不同行业背后的同一款开源成果](#p152)
+
+沿[开源供应链](#p160)（第160页）核对共同依赖，落实各环节[责任划分](#p162)（第162页）。
+
+#### [二、软件供应链上，一个漏洞的影响究竟有多大](#p152)
+
+[软件物料清单](../../current/front/glossary.md#p29)（第29页）能查版本，影响程度还要看实际用法。
+
+#### [三、模型供应链上，训练材料从哪里来](#p152)
+
+用[信息不对称与信号传递](#p164)（第164页）分析训练材料的来源证据。
+
+### 产业的依赖
+
+共同设计　辨清规范、实现与配套
+
+业务验证　用本行业任务验证适用性
+
+责任安排　落实持续维护与替换能力
+
+- 共同设计 → 业务验证　走进生产
+
+- 业务验证 → 责任安排　追查依赖
+
+> 一项基础成果停止更新，哪些业务最先受影响，谁已验证过替代方案？
+
+- [联读 第十四章](../14/manuscript.md#p241)
+
+<a id="p150"></a>
+
+<a id="s7-1"></a>
+
+## 150　7.1 开源硬件如何走进芯片产业
+
+选择一项技术，也就选择了长期依赖的伙伴。关键时刻能否接手，需要在选型时验证。
+
+- [研读](#p154)（第154页）
+
+RISC-V 规定软件和处理器怎样打交道，香山给出一种具体的处理器设计。各家企业可以沿不同路线开发芯片，却要让软硬件彼此配合。智能体能提前发现哪些不一致？哪些验证仍须由芯片厂商和应用企业共同完成？
+
+### 一、从 RISC-V 规范到香山处理器
+
+- 联读　[开源硬件](#p154)（第154页）　[模块化](#p156)（第156页）
+
+**基本判断**　读懂一套指令集规范和掌握一款处理器设计，是两种不同的能力。
+
+**知识要点**　以 RISC-V 和香山为线索，分清共同规范、具体实现与制成的芯片，分别查明公开了什么。
+
+**学理阐释**　接口稳定，软件与硬件就有条件分别演进。同一规范允许多种实现，各自的性能和可靠性仍须独立验证。
+
+**取材线索**　把 RISC-V 规范、香山设计说明和验证报告对应起来，注明每份材料能支持哪一级判断。
+
+### 二、图纸公开之后，离造出芯片还有多远
+
+- 联读　[开源硬件](#p154)（第154页）　[模块化](#p156)（第156页）　[互补性资产](../06/manuscript.md#p141)（第141页）
+
+**基本判断**　获得设计缩短了探索的路程，试制和量产还有各自的门槛。
+
+**知识要点**　说明模块怎样分头改进，哪些环节须联合验证，再从试制到稳定供货查明各方承担的工作。
+
+**学理阐释**　关键设备、工艺经验和验证能力若只集中在少数环节，更多团队拿到图纸也未必能独立完成试制。
+
+**取材线索**　对照香山与“一生一芯”的试验条件，查清首轮试制借助哪些平台，哪些资料尚不足以判断量产能力。
+
+### 三、智能体如何助力软硬件协同
+
+- 联读　[产业协同](../../current/front/glossary.md#p29)（第29页）　[分工与协作](../04/manuscript.md#p105)（第105页）
+
+**基本判断**　智能体可以扩大软硬件联合检验的范围，工程判断仍须经得起实测。
+
+**知识要点**　区分提出测试条件、比对结果、定位差异和确认实物表现，交代软件团队与硬件团队的交接责任。
+
+**学理阐释**　有共同的参照，各方才容易拆开任务。若多个智能体沿用同一错误参照，重复检验也可能漏掉同一问题。
+
+**取材线索**　先查香山的对照检验方法。另找有人工复核记录的智能体辅助试验，比较误报和漏报，不把两案拼作一案。
+
+> 决策思考　从一份公开规范到可以稳定供货的芯片，哪些工作能分别完成，哪些条件要共同建设？
+
+- 联读　[14.3 开源与技术标准的相互促进](../14/manuscript.md#p244)（第244页）　[书内参阅](#p159)（第159页）
+
+<a id="p151"></a>
+
+<a id="s7-2"></a>
+
+## 151　7.2 企业如何验证和选用开源成果
+
+- [研读](#p159)（第159页）
+
+集团选择一款长期使用的软件，往往要追问五年后谁来维护。选择一个开放模型，业务部门在意它能否解决行业难题，财务部门关心每次办理的成本，管理层还要考虑能否更换合作伙伴。哪些问题必须在大规模推广前用自己的业务验证？
+
+### 一、选择一项技术，也选择了一批伙伴
+
+- 联读　[产业协同](../../current/front/glossary.md#p29)（第29页）　[可信承诺](../11/manuscript.md#p212)（第212页）
+
+**基本判断**　技术选型也在选择伙伴间要共同履行的长期承诺。
+
+**知识要点**　把上游发布节奏、供应商支持期限、企业产品寿命和用户迁移窗口列在同一条时间轴上。
+
+**学理阐释**　提前说明停止支持的条件和过渡责任，能降低企业投入专用设备、培训和适配后受制于人的风险。
+
+**取材线索**　比较候选项目的支持政策与历次停服通知，沿一次延期或迁移查明谁兑现了承诺、谁补上了空档。
+
+### 二、选开源软件，先看谁在长期维护
+
+- 联读　[开源软件](../02/manuscript.md#p61)（第61页）　[信息不对称与信号传递](#p164)（第164页）
+
+**基本判断**　判断项目能否长期维护，一次关键人员离开后的交接，往往比热闹的活动记录更有说服力。
+
+**知识要点**　查清稳定版本由谁维护、问题由谁复核、替补人员是否获得实际权限，以及企业能否自行接续。
+
+**学理阐释**　公开承诺很容易作出。跨版本持续修订、独立评审和成功交接需要长期投入，因而更能显示真实能力。
+
+**取材线索**　从连续发布记录查找维护者变化，核对交接前后重要问题的解决时间。把自动更新从人工处理记录中分开。
+
+### 三、选开放模型，大家究竟关注什么
+
+- 联读　[开放权重](../../current/front/glossary.md#p30)（第30页）　[交易成本](../06/manuscript.md#p143)（第143页）
+
+**基本判断**　选择开放模型，要把眼前的任务表现同日后改换方案的代价一起衡量。
+
+**知识要点**　在相同业务负荷下核查模型版本、许可、效果、算力消耗、人工复核与退出条件。
+
+**学理阐释**　评测与迁移的代价越高，初次试用的低价越难代表长期成本。保留独立测试集能减少反复甄选的支出。
+
+**取材线索**　用同批经授权的行业任务盲测候选版本，记录失败与返工，再做一次替换试验，报告适用范围。
+
+> 决策思考　产品的承诺期比上游支持期长，企业凭什么保证几年后还有人能够接手？
+
+- 联读　[14.2 企业开源战略的形成](../14/manuscript.md#p243)（第243页）　[书内参阅](#p159)（第159页）
+
+<a id="p152"></a>
+
+<a id="s7-3"></a>
+
+## 152　7.3 从软件供应链到模型供应链
+
+- [研读](#p160)（第160页）
+
+一款基础软件出了问题，最先需要查清的，是哪些产品用了它，哪些关键业务会受影响，谁能及时完成修复。换成由多个模型和多批材料共同形成的系统，追溯还要走得更远。掌握依赖关系，是企业与行业主管部门判断风险范围的起点。
+
+### 一、不同行业背后的同一款开源成果
+
+- 联读　[开源供应链](#p160)（第160页）　[责任划分](#p162)（第162页）　[模块化](#p156)（第156页）
+
+**基本判断**　不同产品分开采购，仍可能依赖同一项基础成果。
+
+**知识要点**　从直接采用的部件追到间接依赖，查明同一组件经过哪些产品进入各行业，谁有责任跟踪版本变化。
+
+**学理阐释**　模块可以反复组合，既节省开发，也会让原本分散的业务共享一处薄弱环节。供应商数量因此不足以说明风险分散。
+
+**取材线索**　选两个行业的公开产品清单，沿依赖关系查到同一组件和实际版本，保留名称相同却版本不同的对照。
+
+### 二、软件供应链上，一个漏洞的影响究竟有多大
+
+- 联读　[软件物料清单](../../current/front/glossary.md#p29)（第29页）　[分工与协作](../04/manuscript.md#p105)（第105页）
+
+**基本判断**　查出产品含有某个组件，只是判断影响范围的起点。
+
+**知识要点**　用软件物料清单核实版本，再查实际部署、受影响功能和业务后果，分别落实通报、更新和恢复责任。
+
+**学理阐释**　维护者能改正程序，供应商能交付更新，运营单位掌握业务状态。责任划分要与各方能掌握的信息和行动能力相称。
+
+**取材线索**　沿 OpenSSL 公开通告、厂商更新与公共服务恢复公告核对三个日期，分列潜在影响、确认受影响和恢复范围。
+
+### 三、模型供应链上，训练材料从哪里来
+
+- 联读　[责任划分](#p162)（第162页）　[信息不对称与信号传递](#p164)（第164页）
+
+**基本判断**　训练材料的来路能追到哪一步，关系到采用者能把哪些判断交给别人复核。
+
+**知识要点**　沿基础模型、后续训练和衍生版本核对数据说明、来源记录和授权依据，把未披露与确认未使用分开。
+
+**学理阐释**　发布者比使用者掌握更多训练信息。能由外部材料交叉核对的来源声明，比无法查证的概括承诺更有辨别力。
+
+**取材线索**　取同一模型家族的技术报告、数据说明与衍生模型卡，逐层注明直接证据、发布者陈述和无法核实的部分。
+
+> 决策思考　同一项上游变化波及多个行业时，谁通知、谁修复、谁确认业务已经恢复？
+
+- 联读　[10.2 开源许可与合规责任](../10/manuscript.md#p196)（第196页）　[书内参阅](../16/manuscript.md#p283)（第283页）
+
+<a id="p153"></a>
+
+## 153　可以分别改进的部分，为什么还要共同验证
+
+#### [基本原理与方法](../../current/front/introduction.md#p17)
 
 一项技术进入产业以后，分工有两种看似相反的要求。设计者希望改进一个部分时，尽可能少地牵动其他部分。使用者却要确信，来自不同企业的各个部分放到一起，仍能在他的生产条件下可靠地工作。产业协作的许多制度，正是在这两方面的要求下形成的。
 
-#### 分工的界限由什么决定
+### 分工的界限由什么决定
 
 模块化设计把相互影响较多的工作放在一起，把其余部分必须共同遵守的要求写清楚。这样，不同团队可以分别选择实现办法。只要约定的条件得到满足，一方的改进就有可能为另一方留下继续选择的余地。
 
 这种独立性有一定的范围。把同一份硬件设计用在不同的制造条件下，能耗、成本和可靠性都可能有差别。过去可以忽略的相互作用，在新的用途下或许十分重要。此时，各方需要重新认识原来划定的分工界限。
 
-#### 从使用要求向前追，从技术改变向后查
+### 从使用要求向前追，从技术改变向后查
 
 从用户希望达到的结果向前追，查明哪些要求由一方负责，哪些必须由几方合在一起试验。再从一项改动向后查，看原来哪些检验仍然有效，哪些下游产品须重新核实。两条线索相交的地方，往往就是最需要共同验证的地方。
 
@@ -52,25 +254,21 @@
 
 共同的知识基础越完备，分散探索的余地可能越大。使不同探索的成果能够重新结合，则要靠共同约定、相互检验和有依据的责任划分。这三方面的工作也构成产业能力的一部分。
 
-联读　[开源硬件](../07/manuscript.md#c42) · [模块化](../07/manuscript.md#t17) · [卷首导论](../../current/front/introduction.md)
+- 联读　[开源硬件 154](#p154)　[模块化 156](#p156)　[卷首导论 17](../../current/front/introduction.md#p17)
 
-<a id="s7-1"></a>
-
-## 7.1　开源软件与开放硬件如何协同
-
-<a id="p125"></a>
+<a id="p154"></a>
 
 <a id="c42"></a>
 
-### 开源硬件
+## 154　开源硬件
 
-**C42　｜　核心概念　｜　合订稿第 125 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源硬件（Open Source Hardware）是指公开便于修改的设计资料，并通过许可允许任何人研究、修改、分享设计以及制造、使用、分发和销售相应实物的硬件。许可的范围包括依据原设计和修改后的设计制成的实物。
 
 硬件从设计到制成实物，经历了两种性质不同的活动。设计者确定各部分的构造和连接方式，制造者运用材料、设备和工艺把设计制成实物。同一份设计可以由多人反复利用，每件实物的生产仍要耗用材料和劳动。
 
-#### 技术规范与具体设计
+### 技术规范与具体设计
 
 接口（interface）是系统中不同部分相互作用的边界。接口规范约定各部分通过这一边界传递哪些信息、遵循什么规则。只要符合约定，各部分就有可能在内部构造不同的情况下相互配合，从而为软硬件的分工创造条件。
 
@@ -78,7 +276,7 @@
 
 不同设计者依据同一规范开发的处理器，可以采用不同的内部构造。软件开发者由此可以面向一类设备编写程序，硬件开发者也可以继续改进设计。即使软件已经能在某款处理器上运行，也不能由此推知公众有权取得、修改和分享该款处理器的设计。
 
-#### 设计开放的范围与制造条件
+### 设计开放的范围与制造条件
 
 判断一项硬件设计的开放程度，首先要辨明公开材料的用途。供阅读的图像可以展示设计结果，供生产设备使用的文件可以指导加工。修改设计则需要取得设计人员通常用来编辑和保存设计的源文件，其中保留了各部分之间的构造关系。
 
@@ -90,17 +288,19 @@
 
 #### 参阅
 
-- [L91　Open Source Hardware Association，Open Source Hardware Definition 1.0，第 1、3 条。](https://oshwa.org/definition/)
-- [L316　RISC-V International，RISC-V 常见问题。](https://riscv.org/about/faq/)
-- [L313　香山项目组，香山处理器设计与许可文件，OpenXiangShan。](https://github.com/OpenXiangShan/XiangShan)
+- [Open Source Hardware Association，Open Source Hardware Definition 1.0，第 1、3 条。](https://oshwa.org/definition/)
 
-<a id="p126"></a>
+- [RISC-V International，RISC-V 常见问题。](https://riscv.org/about/faq/)
 
-### 开源硬件（续）
+- [香山项目组，香山处理器设计与许可文件，OpenXiangShan。](https://github.com/OpenXiangShan/XiangShan)
 
-**C42　｜　核心概念　｜　合订稿第 126 页**
+<a id="p155"></a>
 
-#### 设计资料为什么要便于修改
+## 155　开源硬件（续）
+
+#### [核心概念](../../current/front/matrix.md#p26)
+
+### 设计资料为什么要便于修改
 
 一件实物可以按尺寸测量，也可以根据外观绘成图纸。设计者在工作中使用的材料还可能保留各个部分的参数关系、约束和层次。改变一处尺寸，其他部分怎样随之变化，往往要借助这些关系才能重新确定。因此，开放设计所要提供的，是适于继续设计的材料。
 
@@ -108,7 +308,7 @@
 
 设计之间能否互相利用，又取决于资料能否由不同工具读取和修改。文件可以查阅，若关键参数只能依靠难以取得的专用工具改变，后来者仍会面对很高的实际门槛。判断权利范围和判断使用条件须同时进行。
 
-#### 设计的开放与实物的可获得性
+### 设计的开放与实物的可获得性
 
 一份设计可以同时由许多人研究。一件已经制成的实物却要占用材料、设备和工时，同一批实物能够供应的数量有限。增加一份设计副本和增加一件合格产品的成本有不同的来源。两者的差异，解释了开放设计与有偿制造为什么可以并存。
 
@@ -120,24 +320,27 @@
 
 #### 参阅
 
-- [L215　Raasch 等，On the Open Design of Tangible Goods，2009 年，R&D Management 39(4)。](https://doi.org/10.1111/j.1467-9310.2009.00567.x)
-- [L161　Asanovic & Patterson，Instruction Sets Should Be Free: The Case for RISC-V，2014 年，UC Berkeley EECS-2014-146。](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-146.html)
-- [L345　von Hippel & Katz，Shifting Innovation to Users via Toolkits，2002 年，Management Science 48(7)。](https://doi.org/10.1287/mnsc.48.7.821.2817)
-- [L467　Jérémy Bonvoisin 等，Standardisation of Practices in Open Source Hardware，2020 年，arXiv 2004.07143。](https://arxiv.org/abs/2004.07143)
+- [Raasch 等，On the Open Design of Tangible Goods，2009 年，R&D Management 39(4)。](https://doi.org/10.1111/j.1467-9310.2009.00567.x)
 
-<a id="p127"></a>
+- [Asanovic & Patterson，Instruction Sets Should Be Free: The Case for RISC-V，2014 年，UC Berkeley EECS-2014-146。](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-146.html)
+
+- [von Hippel & Katz，Shifting Innovation to Users via Toolkits，2002 年，Management Science 48(7)。](https://doi.org/10.1287/mnsc.48.7.821.2817)
+
+- [Jérémy Bonvoisin 等，Standardisation of Practices in Open Source Hardware，2020 年，arXiv 2004.07143。](https://arxiv.org/abs/2004.07143)
+
+<a id="p156"></a>
 
 <a id="t17"></a>
 
-### 模块化
+## 156　模块化
 
-**T17　｜　重点学理　｜　合订稿第 127 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 模块化（Modularity）是指把复杂系统划分为若干内部关联紧密、彼此通过明确的接口相联系的部分，使各部分能够在一定范围内独立设计、修改和替换。承担相对独立功能的部分称为模块（module）。
 
 系统工程研究模块化，目的在于控制复杂系统中一处设计变动对其他部分的影响。组织设计研究进而考察，技术上能够分开处理的工作，何时可交给不同团队承担。
 
-#### 设计决策之间的依赖
+### 设计决策之间的依赖
 
 一项设计决定改变以后，另一项设计也必须随之调整，两者之间就存在依赖。划分模块的一项基本原则，是把经常需要一同改变的决定尽量放在同一模块内，把其他模块必须知道的条件明确规定在接口中。模块之间需要相互调整的事项越少，独立修改的余地就越大。
 
@@ -145,7 +348,7 @@
 
 相互依赖的工作经过这样的划分，不同团队就可以事先商定各自提供的功能和检验方法，并行开展工作。各方节省了反复协调内部细节的时间，同时也要为确定接口、维持兼容和检验组合效果付出成本。
 
-#### 开源协作中的独立改进与整体验证
+### 开源协作中的独立改进与整体验证
 
 在软硬件协作中，软件设计者可以依据处理器的指令规范编写程序，硬件设计者则可以改变处理器内部执行指令的方法。只要原有约定仍然成立，内部构造的改变就不要求软件设计者重新编写程序。
 
@@ -155,15 +358,15 @@
 
 #### 参阅
 
-- [L133　Parnas，On the Criteria to Be Used in Decomposing Systems into Modules，1972 年，Communications of the ACM 15(12)。](https://doi.org/10.1145/361598.361623)
+- [Parnas，On the Criteria to Be Used in Decomposing Systems into Modules，1972 年，Communications of the ACM 15(12)。](https://doi.org/10.1145/361598.361623)
 
-<a id="p128"></a>
+<a id="p157"></a>
 
-### 模块化（续）
+## 157　模块化（续）
 
-**T17　｜　重点学理　｜　合订稿第 128 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 划分模块本身也需要共同劳动
+### 划分模块本身也需要共同劳动
 
 帕纳斯提出，划分系统时应当关注哪些设计决定可能改变，把依赖同一决定的工作尽量放在一起。这样，改变决定时，需要同时协调的范围就有可能缩小。按实际执行的先后次序划分，反而可能使同一个容易变化的设计散布在许多部分。
 
@@ -171,7 +374,7 @@
 
 接口一旦成为许多模块共同依赖的条件，修改它反而需要更广泛的协商。这解释了为什么一个项目可以对局部实现容许多种尝试，对影响所有人的公共接口却要求更充分的论证。
 
-#### 试验的选择空间
+### 试验的选择空间
 
 有了相对独立的模块，参与者可以各自尝试新的办法，再把其中合适的实现纳入整体。一种局部方案失败，未必要求其余工作从头再来。若几种设计能够在相同条件下检验，选择的依据也就更容易向其他参加者说明。
 
@@ -183,20 +386,19 @@
 
 #### 参阅
 
-- [L134　Baldwin & Clark，Design Rules, Vol. 1: The Power of Modularity，2000 年，MIT Press。](https://mitpress.mit.edu/9780262538206/design-rules-volume-1/)
-- [L136　Sanchez & Mahoney，Modularity, Flexibility, and Knowledge Management in Product and Organization Design，1996 年，Strategic Management Journal 17。](https://doi.org/10.1002/smj.4250171107)
-- [L48　C. Y. Baldwin、K. B. Clark，The Architecture of Participation: Does Code Architecture Mitigate Free Riding in the Open Source Development Model?，2006 年，Management Science 52(7), 1116–1127。](https://doi.org/10.1287/mnsc.1060.0546)
-- [L463　Alan MacCormack 等，Exploring the Structure of Complex Software Designs: An Empirical Study of Open Source and Proprietary Code，2006 年，Management Science 52(7)，1015–1030。](https://cir.nii.ac.jp/crid/1360292621244471936)
+- [Baldwin & Clark，Design Rules, Vol. 1: The Power of Modularity，2000 年，MIT Press。](https://mitpress.mit.edu/9780262538206/design-rules-volume-1/)
 
-<a id="s7-2"></a>
+- [Sanchez & Mahoney，Modularity, Flexibility, and Knowledge Management in Product and Organization Design，1996 年，Strategic Management Journal 17。](https://doi.org/10.1002/smj.4250171107)
 
-## 7.2　开源成果的工程验证与产业选型
+- [C. Y. Baldwin、K. B. Clark，The Architecture of Participation: Does Code Architecture Mitigate Free Riding in the Open Source Development Model?，2006 年，Management Science 52(7), 1116–1127。](https://doi.org/10.1287/mnsc.1060.0546)
 
-<a id="p129"></a>
+- [Alan MacCormack 等，Exploring the Structure of Complex Software Designs: An Empirical Study of Open Source and Proprietary Code，2006 年，Management Science 52(7)，1015–1030。](https://cir.nii.ac.jp/crid/1360292621244471936)
 
-### 共同设计怎样进入生产
+<a id="p158"></a>
 
-**7.2　｜　综合论述　｜　合订稿第 129 页**
+## 158　共同设计怎样进入生产
+
+#### [综合论述](#p150)
 
 产业协同（Industrial Collaboration）在本书中指产业中不同主体围绕共同技术基础，协调研发、适配、验证、交付和维护等分工的过程。
 
@@ -204,7 +406,7 @@
 
 协同生产关注不同参与者的劳动怎样汇入一项共同成果。产业协同还要考察各方利用这项成果分别开发的产品能否配合使用，以及产品投入运行以后，相关机构能否按照约定分工提供服务。
 
-#### 从共同设计到联合验证
+### 从共同设计到联合验证
 
 把一项技术用于特定的设备和工作环境，往往需要调整原有设计或运行条件，这一过程称为适配（adaptation）。其中有些调整只适用于特定产品，有些则涉及多方都要遵守的技术约定。区别两者，有助于确定哪些问题需要由各方共同解决。
 
@@ -212,7 +414,7 @@
 
 验证所得的结论有明确的适用范围。记录部件版本、运行条件、检验方法和判定依据，其他机构才能判断哪些结果可供沿用。产品用途发生变化时，还须确认原来的要求能否反映新的使用需要。
 
-#### 产业选型与长期分工
+### 产业选型与长期分工
 
 技术选型是根据预定用途和可供选择的方案，确定采用何种技术的过程。采用开源成果可以减少重复开发，仍要投入适配、检验和维护所需的劳动。只有在工作任务和质量要求可比的条件下，才能判断不同方案各自需要多少资源。
 
@@ -222,22 +424,23 @@
 
 #### 参阅
 
-- [L198　Gereffi 等，The Governance of Global Value Chains，2005 年，Review of International Political Economy 12(1)。](https://doi.org/10.1080/09692290500049805)
-- [L143　Ron Adner、Rahul Kapoor，Value Creation in Innovation Ecosystems: How the Structure of Technological Interdependence Affects Firm Performance in New Technology Generations，2010 年，Strategic Management Journal 31(3)，306–333。](https://doi.org/10.1002/smj.821)
+- [Gereffi 等，The Governance of Global Value Chains，2005 年，Review of International Political Economy 12(1)。](https://doi.org/10.1080/09692290500049805)
 
-<a id="p130"></a>
+- [Ron Adner、Rahul Kapoor，Value Creation in Innovation Ecosystems: How the Structure of Technological Interdependence Affects Firm Performance in New Technology Generations，2010 年，Strategic Management Journal 31(3)，306–333。](https://doi.org/10.1002/smj.821)
 
-### 选择一项技术还要选择什么
+<a id="p159"></a>
 
-**7.2　｜　综合论述　｜　合订稿第 130 页**
+## 159　选择一项技术还要选择什么
 
-#### 从共同成果到相互配套的产品
+#### [综合论述](#p150)
+
+### 从共同成果到相互配套的产品
 
 产业分工中的企业要协调两种时间。一种是共同技术的更新周期，另一种是各家产品的生产和使用周期。前者要给新的改进留下空间，后者要让已有设备按期得到维护。两者能否衔接，取决于各方能否及早说明将要改变的条件，并就过渡期限达成约定。
 
 不同企业可以独立选择内部设计，同时对接口和交付条件作出共同约定。在这些共同条件下，企业能够保留自己的技术特点，用户也有机会更换部分产品。共同约定覆盖哪些事项，影响各方能够独立创新的范围，约定之外还存在哪些依赖，则决定了联合检验的重点。
 
-#### 工程验证在产业选型中的作用
+### 工程验证在产业选型中的作用
 
 工程验证把一项技术放到预定的运行条件下，考察功能、性能和可靠性是否达到要求。联合验证进一步把相互依赖的产品放在一起，辨认各自通过单项检验后，组合使用还可能发生哪些变化。
 
@@ -251,27 +454,25 @@
 
 #### 参阅
 
-- [L75　香山项目组，《香山文档》，差分测试（DiffTest）。](https://docs.xiangshan.cc/zh-cn/latest/tools/difftest/)
-- [L136　Sanchez & Mahoney，Modularity, Flexibility, and Knowledge Management in Product and Organization Design，1996 年，Strategic Management Journal 17。](https://doi.org/10.1002/smj.4250171107)
-- [L450　Paul R. Carlile，A Pragmatic View of Knowledge and Boundaries: Boundary Objects in New Product Development，2002 年，Organization Science 13(4)，442–455。](https://pubsonline.informs.org/doi/10.1287/orsc.13.4.442.2953)
+- [香山项目组，《香山文档》，差分测试（DiffTest）。](https://docs.xiangshan.cc/zh-cn/latest/tools/difftest/)
 
-<a id="s7-3"></a>
+- [Sanchez & Mahoney，Modularity, Flexibility, and Knowledge Management in Product and Organization Design，1996 年，Strategic Management Journal 17。](https://doi.org/10.1002/smj.4250171107)
 
-## 7.3　开源供应链中的依赖、风险与责任
+- [Paul R. Carlile，A Pragmatic View of Knowledge and Boundaries: Boundary Objects in New Product Development，2002 年，Organization Science 13(4)，442–455。](https://pubsonline.informs.org/doi/10.1287/orsc.13.4.442.2953)
 
-<a id="p131"></a>
+<a id="p160"></a>
 
 <a id="c33"></a>
 
-### 开源供应链
+## 160　开源供应链
 
-**C33　｜　核心概念　｜　合订稿第 131 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源供应链（Open Source Supply Chain）是指开源成果从开发、集成到产品交付、更新和使用的过程中，各参与方因提供和利用这些成果而形成的供给、依赖与责任关系。
 
 相对于采用一项成果的产品，提供这项成果的项目处于上游，集成和交付产品的机构处于下游。一家机构可以在采用其他项目成果的同时，向更多机构提供自己的成果，因而在不同的供给关系中处于不同的位置。
 
-#### 供给关系与依赖的传递
+### 供给关系与依赖的传递
 
 在通常的商品采购中，采购人可以从合同中查到直接供货人。开源许可证允许取得成果的人依照许可继续分发，项目维护者未必知道哪些产品使用了自己的成果，产品使用者也未必知道所用产品依赖哪些项目。一项产品所依赖的技术来源，因而往往超出直接采购关系所能显示的范围。
 
@@ -279,7 +480,7 @@
 
 这种联系也使改进能够传播。上游修正一项缺陷，许多下游产品都可以从中受益。实际受益的时间却可能相差很大，因为从修正共同成果到改变用户正在使用的产品，还要经过一系列由不同机构完成的工作。
 
-#### 从上游修复到使用方更新
+### 从上游修复到使用方更新
 
 项目维护者可以在共同版本中完成修复。集成者需要核对产品实际采用的版本，判断修复能否直接沿用，检验修改会不会影响其他功能。交付方据此提供适合相应产品的更新，并说明适用范围和使用条件。
 
@@ -289,15 +490,15 @@
 
 #### 参阅
 
-- [L336　Krueger，Software Reuse，1992 年，ACM Computing Surveys 24(2)。](https://doi.org/10.1145/130844.130856)
+- [Krueger，Software Reuse，1992 年，ACM Computing Surveys 24(2)。](https://doi.org/10.1145/130844.130856)
 
-<a id="p132"></a>
+<a id="p161"></a>
 
-### 开源供应链（续）
+## 161　开源供应链（续）
 
-**C33　｜　核心概念　｜　合订稿第 132 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
-#### 从组件目录到供给关系
+### 从组件目录到供给关系
 
 供应链中的“链”表示工作前后相接。实际的软件依赖通常呈现为网络。一项基础组件可以沿着几种不同的组合进入同一产品，也可以同时进入彼此无关的多个产品。看清网络中的共同来源，有助于解释为什么一个上游变化会在许多下游同时产生影响。
 
@@ -305,7 +506,7 @@
 
 各个阶段还可能由不同机构记录。上游确认的是自己发布的版本，集成方知道实际采用的组合，使用机构掌握已经安装的内容。要把三方面材料联系起来，必须有足以互相对应的版本和来源信息。
 
-#### 风险的传递与实际影响
+### 风险的传递与实际影响
 
 出现共同依赖，可以说明哪些主体需要关注同一项变化。影响能否沿着依赖关系实际传递，还取决于相关功能是否启用、哪些版本受到影响、下游是否已经采取其他办法，以及使用环境是否具备相应条件。技术上的相连是进一步判断的起点。
 
@@ -319,30 +520,33 @@
 
 #### 参阅
 
-- [L155　Cox 等，Measuring Dependency Freshness in Software Systems，2015 年，ICSE。](https://ieeexplore.ieee.org/abstract/document/7202955/)
-- [L92　NTIA，The Minimum Elements for a Software Bill of Materials (SBOM)，2021 年，Data Fields。](https://www.ntia.gov/sites/default/files/publications/sbom_minimum_elements_report_0.pdf#page=9)
-- [L61　NIST，Secure Software Development Framework (SSDF) Version 1.1，2022 年，SP 800-218。](https://doi.org/10.6028/NIST.SP.800-218)
-- [L469　Suhaib Mujahid 等，What Are the Characteristics of Highly-Selected Packages? A Case Study on the npm Ecosystem，2022 年，arXiv 2204.04562。](https://arxiv.org/abs/2204.04562)
+- [Cox 等，Measuring Dependency Freshness in Software Systems，2015 年，ICSE。](https://ieeexplore.ieee.org/abstract/document/7202955/)
 
-<a id="p133"></a>
+- [NTIA，The Minimum Elements for a Software Bill of Materials (SBOM)，2021 年，Data Fields。](https://www.ntia.gov/sites/default/files/publications/sbom_minimum_elements_report_0.pdf#page=9)
+
+- [NIST，Secure Software Development Framework (SSDF) Version 1.1，2022 年，SP 800-218。](https://doi.org/10.6028/NIST.SP.800-218)
+
+- [Suhaib Mujahid 等，What Are the Characteristics of Highly-Selected Packages? A Case Study on the npm Ecosystem，2022 年，arXiv 2204.04562。](https://arxiv.org/abs/2204.04562)
+
+<a id="p162"></a>
 
 <a id="c56"></a>
 
-### 责任划分
+## 162　责任划分
 
-**C56　｜　核心概念　｜　合订稿第 133 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 责任划分（Allocation of Responsibilities）是依据法律、约定和组织分工，明确一项事务由谁处理、谁核验、谁对结果作出说明，以及出现缺口时由谁接续或纠正的安排。这里的“责任”包括事前应当承担的职责，也涉及履行情况受到审查时须作出的说明和补救。
 
 开源供应链把原来分布在不同组织中的工作联系起来。编写程序、选择组件、集成产品、交付服务和运行系统的主体可以各不相同。一种技术依赖可以跨越很长的距离，相应的职责却须在每一段关系中分别确定。
 
-#### 职责的来源与范围
+### 职责的来源与范围
 
 项目规则可以规定维护者在什么范围内审查修改，怎样安排版本发布。合同可以约定供应商支持哪些产品，在多长时间内响应。法律还可以针对特定主体和行为规定义务。三者可以同时适用，所针对的对象、期限和后果各有依据。
 
 实际承担过工作，是辨认分工的一条线索。过去曾经自愿回答问题的人，是否还负有保证及时答复的义务，取决于他承担的角色及其依据。把贡献记录直接用作责任清单，容易遗漏作出产品承诺的组织，还可能把未曾承诺的任务加在个人身上。
 
-#### 履行职责所需的条件
+### 履行职责所需的条件
 
 履行一项职责需要相应的知识、权限和资源。上游能够判断哪些源代码需要更改，集成方能够识别哪些产品采用了这些代码，使用机构了解何时可以更新。信息在各方之间流动，行动仍须由掌握相应权限的人作出。
 
@@ -352,15 +556,15 @@
 
 #### 参阅
 
-- [L358　Bovens，Analysing and Assessing Accountability: A Conceptual Framework，2007 年，European Law Journal 13(4)。](https://doi.org/10.1111/j.1468-0386.2007.00378.x)
+- [Bovens，Analysing and Assessing Accountability: A Conceptual Framework，2007 年，European Law Journal 13(4)。](https://doi.org/10.1111/j.1468-0386.2007.00378.x)
 
-<a id="p134"></a>
+<a id="p163"></a>
 
-### 责任划分（续）
+## 163　责任划分（续）
 
-**C56　｜　核心概念　｜　合订稿第 134 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
-#### 致因、职责与问责
+### 致因、职责与问责
 
 致因说明哪些行动或条件使一个结果发生。职责说明在有关行动发生以前，谁应当注意什么、完成什么。问责则涉及行为人须向谁提供信息、说明理由，由谁判断履行情况，以及判断之后可以采取什么措施。三者有联系，却要借助不同的事实来确认。
 
@@ -368,7 +572,7 @@
 
 组织责任也有独立的内容。划分职责、提供培训和保留替补人员的权力，可能集中在某一组织。具体执行人能否履行职责，部分取决于组织事先作出的安排。只审查最后一步操作，就难以发现分工本身的问题。
 
-#### 分工怎样形成可以追问的关系
+### 分工怎样形成可以追问的关系
 
 对一段工作，首先应当能够指出执行者作了什么判断，掌握了哪些材料。还须明确谁有资格要求解释，谁能够检查结果并在发现偏差时作出处理。记录可供查阅，扩大了发现问题的机会。若没有受理、复核和纠正的程序，透明程度提高也可能止于暴露问题。
 
@@ -380,26 +584,27 @@
 
 #### 参阅
 
-- [L359　Thompson，Moral Responsibility of Public Officials: The Problem of Many Hands，1980 年，APSR 74(4)。](https://doi.org/10.2307/1954312)
-- [L360　Nissenbaum，Accountability in a Computerized Society，1996 年，Science and Engineering Ethics 2。](https://doi.org/10.1007/BF02639315)
-- [L361　Fox，The Uncertain Relationship between Transparency and Accountability，2007 年，Development in Practice 17。](https://doi.org/10.1080/09614520701469955)
-- [L497　David Gray Widder、Dawn Nafus，Dislocated Accountabilities in the AI Supply Chain:Modularity and Developers’ Notions of Responsibility，2022 年，arXiv 2209.09780。](https://arxiv.org/abs/2209.09780)
+- [Thompson，Moral Responsibility of Public Officials: The Problem of Many Hands，1980 年，APSR 74(4)。](https://doi.org/10.2307/1954312)
 
-<a id="p135"></a>
+- [Nissenbaum，Accountability in a Computerized Society，1996 年，Science and Engineering Ethics 2。](https://doi.org/10.1007/BF02639315)
+
+- [Fox，The Uncertain Relationship between Transparency and Accountability，2007 年，Development in Practice 17。](https://doi.org/10.1080/09614520701469955)
+
+- [David Gray Widder、Dawn Nafus，Dislocated Accountabilities in the AI Supply Chain: Modularity and Developers’ Notions of Responsibility，2022 年，arXiv 2209.09780。](https://arxiv.org/abs/2209.09780)
+
+<a id="p164"></a>
 
 <a id="t41"></a>
 
-<a id="t29"></a>
+## 164　信息不对称与信号传递
 
-### 信息不对称与信号传递
-
-**T41　｜　重点学理　｜　合订稿第 135 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 信息不对称（Information Asymmetry）是指在同一交易或合作关系中，一方掌握影响决策的某些信息，另一方却难以取得或核实这些信息。信息经济学研究这种差异怎样影响交易对象的选择、合作条件的商定以及约定的履行。
 
 各方都不了解将来会发生什么，属于共同面对的不确定性。只有进一步辨明哪一方对哪些事实知道得更多，并说明另一方为何难以核实，才能判断其中是否存在信息不对称。
 
-#### 质量的辨认与行动的监督
+### 质量的辨认与行动的监督
 
 交易前，提供者通常比购买者更清楚自己所提供产品的质量。购买者若难以识别差别，往往只愿按同类产品的平均质量出价。质量较高而成本也较高的提供者可能因此退出，使市场上剩余产品的平均质量下降。
 
@@ -407,7 +612,7 @@
 
 合作开始后，委托人可能难以观察受托人实际投入的努力。受托人能够享有减少投入的好处，却只承担一部分由此造成的损失，就可能减少本应投入的努力。经济学把这种因行动难以观察而产生的激励问题称为道德风险（moral hazard）。
 
-#### 开源供应链中的信息差异
+### 开源供应链中的信息差异
 
 公开源代码使采用者有机会检验一项技术的实现方法。产品交付方通常还掌握组件的选择、内部修改和集成过程。使用者即使能够查阅各个上游项目的源代码，也很难据此还原交付方最终采用的组合。
 
@@ -419,21 +624,21 @@
 
 #### 参阅
 
-- [L144　Akerlof，The Market for “Lemons”: Quality Uncertainty and the Market Mechanism，1970年，Quarterly Journal of Economics 84(3)。](https://doi.org/10.2307/1879431)
-- [L262　Holmström，Moral Hazard and Observability，1979 年，Bell Journal of Economics 10(1)。](https://doi.org/10.2307/3003320)
-- [L469　Suhaib Mujahid 等，What Are the Characteristics of Highly-Selected Packages? A Case Study on the npm Ecosystem，2022 年，arXiv 2204.04562。](https://arxiv.org/abs/2204.04562)
+- [Akerlof，The Market for “Lemons”: Quality Uncertainty and the Market Mechanism，1970 年，Quarterly Journal of Economics 84(3)。](https://doi.org/10.2307/1879431)
 
-<a id="p136"></a>
+- [Holmström，Moral Hazard and Observability，1979 年，Bell Journal of Economics 10(1)。](https://doi.org/10.2307/3003320)
 
-<a id="t34"></a>
+- [Suhaib Mujahid 等，What Are the Characteristics of Highly-Selected Packages? A Case Study on the npm Ecosystem，2022 年，arXiv 2204.04562。](https://arxiv.org/abs/2204.04562)
 
-### 信息不对称与信号传递（续）
+<a id="p165"></a>
 
-**T41　｜　重点学理　｜　合订稿第 136 页**
+## 165　信息不对称与信号传递（续）
+
+#### [重点学理](../../current/front/matrix.md#p27)
 
 信号传递（Signaling）是指知情一方通过可观察的行动，向另一方传达自身某种难以直接观察的特征的过程。信息经济学研究这种行动在什么条件下能够使不同特征的人彼此区分，进而改变交易双方的决定。
 
-#### 教育经历与能力判断
+### 教育经历与能力判断
 
 经济学家迈克尔·斯彭斯在研究劳动力市场时，考察了雇主依据教育经历判断求职者生产能力的条件。教育可以提高人的生产能力。为单独考察教育传递信息的作用，他先假定受教育不会改变原有的生产能力。
 
@@ -441,7 +646,7 @@
 
 当增加的收入足以补偿能力较强者的成本，却不足以补偿能力较弱者的成本时，两类人会作出不同的选择。在这个模型中，雇主就能从教育经历推断生产能力。若取得资格对两类人都合算，这项资格就难以把他们区分开来。
 
-#### 开源贡献中的能力信号
+### 开源贡献中的能力信号
 
 开源协作使工作过程的一部分可以由外部人员查阅。评审者指出修改方案中的问题，说明问题出现的条件，并给出可以重复的检验办法。这份意见既帮助项目判断是否采纳修改，也向他人提供了判断评审者专业能力的依据。
 
@@ -453,8 +658,8 @@
 
 #### 参阅
 
-- [L145　Spence，Job Market Signaling，1973 年，Quarterly Journal of Economics 87(3)。](https://doi.org/10.2307/1882010)
-- [L146　Connelly 等，Signaling Theory: A Review and Assessment，2011 年，Journal of Management 37(1)。](https://doi.org/10.1177/0149206310388419)
-- [L104　Josh Lerner、Jean Tirole，Some Simple Economics of Open Source，2002 年，Journal of Industrial Economics 50(2)，197–234。](https://doi.org/10.1111/1467-6451.00174)
+- [Spence，Job Market Signaling，1973 年，Quarterly Journal of Economics 87(3)。](https://doi.org/10.2307/1882010)
 
-续读　[8.1　如何用数据衡量开源贡献与项目影响力](../08/manuscript.md#s8-1)
+- [Connelly 等，Signaling Theory: A Review and Assessment，2011 年，Journal of Management 37(1)。](https://doi.org/10.1177/0149206310388419)
+
+- [Josh Lerner、Jean Tirole，Some Simple Economics of Open Source，2002 年，Journal of Industrial Economics 50(2)，197–234。](https://doi.org/10.1111/1467-6451.00174)

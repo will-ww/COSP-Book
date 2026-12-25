@@ -1,54 +1,316 @@
-# 第三章　全球开源的演进与中国开源的成长
+# 第三章 全球开源的演进与中国开源的成长
 
-[十六章联读](../../current/methods.md) · [本章工作页](README.md)
+<a id="p69"></a>
 
-<a id="p59"></a>
+## 69　第三章 全球开源的演进与中国开源的成长
 
-**不同历史条件下，人们为什么改变合作规则？**
+> 自主研究做得越深，越能从别人的成果中发现值得自己追究的问题。
 
-软件生产方式、知识流通和组织规则相互影响。中国参与全球开源的过程，也不断提出如何把外部知识转为自身能力的新问题。
+- 基本判断　[知识要点](../../current/front/questions.md#p290)　[学理阐释](../../current/front/questions.md#p292)　跨章联读
 
-**[3.1　从程序共享到自由软件运动](#s3-1)**
+### [3.1 从程序共享到自由软件运动](#p70)
 
-说明软件生产和销售方式的变化怎样影响程序共享，解释自由软件运动为何强调以许可保障自由。当原本凭习惯就能分享的程序受到限制，人们才更清楚地看见这种自由依赖什么。
+- [研读](#p75)（第75页）　分享的历史　为何要争取自由？
 
-取材　查早期共享声明、限制复制的条款和倡议原文，按日期核实转折。
+过去靠熟人维系的共享，遇到商业限制以后，需要能长期遵循的规则。
 
-**[3.2　开源社区的兴起与全球协作](#s3-2)**
+#### [一、程序员之间的礼物](#p70)
 
-开源社区把分散在不同地区、各有专长的参与者联系起来。谁来检验和整合大家自选的工作？一位陌生人第一次提出不同意见时，得到怎样的回应？这也是观察开源文化的一个起点。
+交换程序，也交换改进它的办法，使用者得以互学。
 
-取材　对读早期通信、修改记录和发布说明，找出谁提出、谁回应、谁验证、谁整合。
+#### [二、斯托曼为何发起 GNU 计划](#p70)
 
-**[3.3　开源的产业化与创新模式演进](#s3-3)**
+GNU 计划回应了用户难以继续分享和改进的处境。
 
-企业可以引入外部知识，也可以让别的机构利用自己的成果。定向合作同样能实现知识流动。要辨认开源创新，先看公众能取得的材料和权利，再看改进是否走进实际使用。原本分属不同领域的知识重新组合，又使哪些新用途成为可能？
+#### [三、自由怎样随程序一起传递](#p70)
 
-取材　对照同一成果的许可、前后版本和应用记录，核实开放怎样促成改进。
+有些许可要求再分发时也保障接收者的相应自由。
 
-**[3.4　中国开源的成长与创新能力积累](#s3-4)**
+### [3.2 开源社区的兴起与全球协作](#p71)
 
-采用相同的技术，机构之间形成的改进能力可能相差很大。既有知识怎样影响新的学习，可以用吸收能力解释。持续教育、共同研究与跨机构实践怎样改善起点，属于能力建设的问题。
+- [研读](#p77)（第77页）　协作的扩大　陌生人怎样共事？
 
-取材　核对采用前的专业积累、参与评审后的改动及独立复验记录。
+意见相左时，社区能否允许各方检验自己的主张，影响今后谁还愿意参加。
 
-**章末回看**　平台上留下的记录增多，可能源于记录工具的变化。还可以从哪些工作和人员的接续中，辨明跨机构协作是否加深？
+#### [一、从同行间的默契到社区规则](#p71)
 
-<a id="p60"></a>
+[开源社区](#p77)（第77页）用公开规则接纳原来互不相识的同行。
 
-## 从采用一种办法到提出新的问题
+#### [二、分歧中的开源文化](#p71)
 
-**基本原理与方法　｜　合订稿第 60 页**
+怎样对待有根据的反对意见，最能显出[开源文化](#p79)（第79页）。
+
+#### [三、没有共同的雇主，何以共同生产](#p71)
+
+[基于公地的同行生产](#p81)（第81页）靠自选任务，也靠有效整合。
+
+### [3.3 开源如何改变企业创新](#p72)
+
+- [研读](#p83)（第83页）　知识的流动　企业为何向外开放？
+
+企业把改进交给同行，也为自己换来更多用途、配套和检验机会。
+
+#### [一、企业为何既引进知识又向外开放](#p72)
+
+[开放式创新](#p85)（第85页）让知识既能进入企业，也能走出企业。
+
+#### [二、开放式创新与开源创新有何不同](#p72)
+
+[开源创新](#p83)（第83页）借开放许可，让未签约的同行也能接续。
+
+#### [三、旧知识的新组合](#p72)
+
+[知识重组](#p87)（第87页）使旧办法在新联系中获得新用途。
+
+### [3.4 中国如何在开源合作中积累创新能力](#p73)
+
+- [研读](#p89)（第89页）　中国的选择　从解题到出题有多远？
+
+吸收外部成果与自主创新相互促进。检验学习成效，要看谁能另立课题。
+
+#### [一、吸收技术的本领从何而来](#p73)
+
+[吸收能力](#p89)（第89页）来自研究积累，影响企业能从外部学到什么。
+
+#### [二、从解题到出题](#p73)
+
+把生产中的例外整理成同行可以检验的新问题。
+
+#### [三、如何建设开源创新能力](#p73)
+
+[能力建设](../12/manuscript.md#p227)（第227页）要使更多团队能够自主选题、组织验证。
+
+### 创新的来路
+
+自主研究　积累辨别技术价值的本领
+
+全球协作　让不同条件下的同行检验改进
+
+- 自主研究 → 全球协作　带着问题参与合作
+
+- 全球协作 → 自主研究　用新发现改写问题
+
+> 怎样辨别中国团队已经有能力提出一个世界同行愿意研究的问题？
+
+- [联读 第十二章](../12/manuscript.md#p219)
+
+<a id="p70"></a>
+
+<a id="s3-1"></a>
+
+## 70　3.1 从程序共享到自由软件运动
+
+自主研究越扎实，越能从他人的成果中发现新的可能，也越有能力提出自己的问题。
+
+- [研读](#p75)（第75页）
+
+软件成为一门独立的生意以前，用户之间交换程序，也交换改进程序的办法。后来，企业可以靠出售软件获利，用户原有的分享习惯却遇上了新的限制。自由软件运动留下的一道长久课题，是怎样让商业经营与后来者继续创新的自由相容。
+
+### 一、程序员之间的礼物
+
+- 联读　[自由软件](../../current/front/glossary.md#p28)（第28页）　[交互学习](../01/manuscript.md#p41)（第41页）
+
+**基本判断**　早期程序员交换的礼物里，还有怎样解决问题的经验。
+
+**知识要点**　还原科研机构、设备厂商和用户团体交换程序的环境，区分同行惯例与明文授权。
+
+**学理阐释**　使用者把改进送回原作者，双方都有机会学到原先不了解的用途。关系延伸到陌生人时，原有默契就有了限度。
+
+**取材线索**　从早期用户组织的程序目录、通信与口述史找一次相互改进，核对当时哪些人有资格取得副本。
+
+### 二、斯托曼为何发起 GNU 计划
+
+- 联读　[自由软件](../../current/front/glossary.md#p28)（第28页）　[权利配置](../02/manuscript.md#p65)（第65页）
+
+**基本判断**　GNU 计划把维护用户自由的主张落实为建设一套可共享系统的行动。
+
+**知识要点**　交代用户修改、共享程序受到的限制，区分 GNU 计划的发起、自由软件组织的工作与许可证的形成。
+
+**学理阐释**　当原有分享依赖于他人的个别同意，开发替代系统并明确授予自由，能改变用户对未来可选办法的预期。
+
+**取材线索**　并读斯托曼的 GNU 计划公告与《GNU 宣言》，按成文时间分清最初动机、建设目标与后来的实现。
+
+### 三、自由怎样随程序一起传递
+
+- 联读　[开源许可证](../02/manuscript.md#p63)（第63页）　[可信承诺](../11/manuscript.md#p212)（第212页）
+
+**基本判断**　一项自由能传多远，要看下一位接收者能依什么条件再次分享。
+
+**知识要点**　以通用公共许可证为线索，讲明在何种再分发情形下应保留相应自由，并与宽松许可比较。
+
+**学理阐释**　把承诺写进后续传递的条件，降低了贡献者对共同成果日后封闭的顾虑。不同许可为后续选择留下的余地不同。
+
+**取材线索**　沿原版、修改版和交付版核对授权声明，查清哪一步适用哪一条款，避免把内部修改等同于公开发布。
+
+> 决策思考　同事之间的一项分享习惯，怎样才能成为后来者也能行使的权利？
+
+- 联读　[2.1 从自由软件到开源定义](../02/manuscript.md#p54)（第54页）　[书内参阅](#p75)（第75页）
+
+<a id="p71"></a>
+
+<a id="s3-2"></a>
+
+## 71　3.2 开源社区的兴起与全球协作
+
+- [研读](#p77)（第77页）
+
+一家龙头企业带着资金和工程师加入国际社区，提出的方案却遭到反对。出资多的一方能不能先行？持不同意见的人有没有机会拿出证据？分歧最能显出一个社区的文化。参与者相信自己的异议会得到认真对待，才愿意把下一轮研发也放到这里。
+
+### 一、从同行间的默契到社区规则
+
+- 联读　[开源社区](#p77)（第77页）　[交易成本](../06/manuscript.md#p143)（第143页）
+
+**基本判断**　协作越过熟人圈子之后，清楚的规则能让新来者少走弯路。
+
+**知识要点**　辨明开源社区与协作平台的区别，说明任务由谁提出、贡献从何处递交、意见由谁答复。
+
+**学理阐释**　公开的参与办法减少了寻找合适伙伴和揣摩评审偏好的时间。规则有人执行，陌生人才有理由持续投入。
+
+**取材线索**　比对社区早期通信、贡献指南及新人的首次评审，核对文档承诺的入口是否真有人接应。
+
+### 二、分歧中的开源文化
+
+- 联读　[开源文化](#p79)（第79页）　[程序正义](../09/manuscript.md#p188)（第188页）
+
+**基本判断**　社区怎样对待有根据的异议，最能显出它珍惜什么。
+
+**知识要点**　区分技术反对、行为争议和利益冲突，说明陈述依据、回应意见与申请复议各有何用。
+
+**学理阐释**　参与者能听到拒绝的理由，也有机会提交新证据，即使意见未被接受，仍可能信任下一次讨论。
+
+**取材线索**　把一份被退回的提案读到最后，查反对理由是否得到答复、原提议者是否再次参与，并保留退出的情形。
+
+### 三、没有共同的雇主，何以共同生产
+
+- 联读　[协同生产](../01/manuscript.md#p47)（第47页）　[基于公地的同行生产](#p81)（第81页）
+
+**基本判断**　共同雇主可以缺席，把分散劳动组织起来的工作不能缺席。
+
+**知识要点**　辨认共享资源、任务自选、同行评审和成果整合，交代志愿参与与企业派员怎样在项目中相遇。
+
+**学理阐释**　参与者按自身知识选择任务，有利于发现专长。任务无法分开或无人整合时，增加参与者也可能增加等候。
+
+**取材线索**　选 Linux 或 Apache 的一次版本发布，从参与单位、审核层次和未入选修改中查找整合成本。
+
+> 决策思考　一项遭到反对的方案，提出者能否凭新证据再次进入讨论？
+
+- 联读　[9.2 带上你的智能体来参与议事吧](../09/manuscript.md#p183)（第183页）　[书内参阅](#p81)（第81页）
+
+<a id="p72"></a>
+
+<a id="s3-3"></a>
+
+## 72　3.3 开源如何改变企业创新
+
+- [研读](#p83)（第83页）
+
+企业引进一项外部技术，能节省一段研发时间。把自己的改进也交给同行，竞争对手同样能从中受益。为什么仍有企业愿意这样做？当更多厂商围绕一项成果开发配套产品，率先开放的企业可能获得一个靠自己很难开拓的市场。
+
+### 一、企业为何既引进知识又向外开放
+
+- 联读　[开源创新](#p83)（第83页）　[开放式创新](#p85)（第85页）
+
+**基本判断**　知识走出企业，也可能给企业带回新市场和新伙伴。
+
+**知识要点**　分清外部成果引入、内部技术向外提供及双方共同开发，分别追踪知识的去向和收益的来路。
+
+**学理阐释**　对外提供基础技术，能吸引同行开发配套产品。新增需求能否惠及首创企业，还取决于其服务和交付能力。
+
+**取材线索**　找同一企业的技术引进与对外发布记录，追查由外部伙伴形成的一项新用途及其后续订单依据。
+
+### 二、开放式创新与开源创新有何不同
+
+- 联读　[开源创新](#p83)（第83页）　[开放式创新](#p85)（第85页）
+
+**基本判断**　企业可以只同选定伙伴合作，开源则给未参加最初谈判的人也留了位置。
+
+**知识要点**　用合作研发、定向许可和开源发布比较参与资格、再利用条件与项目决策权。
+
+**学理阐释**　开放式创新解释知识如何跨越组织边界。开源进一步以事先约定的许可，扩大不必逐一缔约的探索范围。
+
+**取材线索**　对照联合研发协议的公开条款与开源发行版许可，查未签约团队能否自行改进、分享或参与决策。
+
+### 三、旧知识的新组合
+
+- 联读　[共同成果](../01/manuscript.md#p43)（第43页）　[知识重组](#p87)（第87页）
+
+**基本判断**　创新有时始于给一个老办法找到意料之外的新伙伴。
+
+**知识要点**　分辨沿用原有部件、改变部件之间的联系和由此实现的新功能，交代原有方案做不到什么。
+
+**学理阐释**　不常相遇的知识结合起来，可能产生新的用途，也带来未经检验的假设。试验决定哪些组合值得留下。
+
+**取材线索**　查 Flink 吸收企业改进的设计讨论，比较新旧方案应对同一任务的差异，保留未奏效的组合。
+
+> 决策思考　企业把哪些改进交给同行，可能因此获得独自开发时得不到的机会？
+
+- 联读　[14.1 企业参与开源的四种方式](../14/manuscript.md#p242)（第242页）　[书内参阅](#p88)（第88页）
+
+<a id="p73"></a>
+
+<a id="s3-4"></a>
+
+## 73　3.4 中国如何在开源合作中积累创新能力
+
+- [研读](#p89)（第89页）
+
+同样拿到一份全球共享的成果，有的企业能由此提出新问题，有的却要等别人更新。为什么自己的研究做得越深，越能从外部学到东西？回答这个问题，有助于看清中国参与开源合作时，哪些能力需要下长功夫去建设。
+
+### 一、吸收技术的本领从何而来
+
+- 联读　[开源创新](#p83)（第83页）　[吸收能力](#p89)（第89页）
+
+**基本判断**　自主研究做得越扎实，越能看出外部技术在哪些地方值得借鉴。
+
+**知识要点**　把识别知识价值、理解原理和用于新任务分开，说明原有研究、试验设施与人才梯队各起什么作用。
+
+**学理阐释**　先前积累提供辨别新知识的尺度。用相同成果解决不同问题的本领，常在引入技术之前就已有差异。
+
+**取材线索**　选用同一成果、面对相近任务的团队，比较其既有研究与后续自主改进，同时核实资金和人员差别。
+
+### 二、从解题到出题
+
+- 联读　[开源贡献](../04/manuscript.md#p97)（第97页）　[交互学习](../01/manuscript.md#p41)（第41页）
+
+**基本判断**　把本地生产中的例外变成同行能验证的问题，是从解题走向出题的一步。
+
+**知识要点**　从接受任务、报告异常到提出假设、设计比较试验，辨认谁改变了共同研究的方向。
+
+**学理阐释**　提出者交代适用条件，同行从别处带来不同证据，局部经验就有机会转为新的共同问题。
+
+**取材线索**　从中国团队提出的上游议题追到境外同行的复核与修订。仅有转发或致谢时，不推定已有联合研究。
+
+### 三、如何建设开源创新能力
+
+- 联读　[能力建设](../12/manuscript.md#p227)（第227页）　[实践与能力积累](../12/manuscript.md#p225)（第225页）
+
+**基本判断**　能力建设的成效，要在外部帮助减少后的下一次任务中观察。
+
+**知识要点**　区分个人解题、组织接替和跨机构发起合作三种能力，说明带教、试验条件与长期岗位的关系。
+
+**学理阐释**　实践中的判断经过复盘、传授和独立检验，才可能留在队伍里。原有骨干包办关键环节，学习机会就会减少。
+
+**取材线索**　跟踪同一团队连续两轮的任务书、评审主持人和带教名单，查明第二轮谁在独立设题、纠错与组织同行。
+
+> 决策思考　怎样识别中国团队已经有能力提出一个世界同行愿意共同研究的问题？
+
+- 联读　[12.2 中国开源的全球贡献](../12/manuscript.md#p221)（第221页）　[书内参阅](../12/manuscript.md#p230)（第230页）
+
+<a id="p74"></a>
+
+## 74　从采用一种办法到提出新的问题
+
+#### [基本原理与方法](../../current/front/introduction.md#p17)
 
 回顾一项技术的发展，人们很容易按发布时间排列重要成果。另有一些变化发生得较慢，未必能用一个日期标明。原先向外请教的使用者，逐渐能说明一种方法为什么在当地行不通，后来又提出了值得同行共同研究的问题。这样的变化，常常是理解创新史的关键。
 
-#### 知识传到一地以后
+### 知识传到一地以后
 
 一项成果传到新的地方，原有知识便同当地的需要相遇。使用者越了解自己的工作，越有可能觉察到原设计中未经说明的假定。要把这种觉察变成可供讨论的知识，还得找出差异发生的条件，设法使原作者也能检验。
 
 吸收能力的形成同原有积累有关。已经做过相关研究的人，较能看出外来知识的意义。反过来，对外来成果的检验又可能暴露出自己所欠缺的知识，使原来的研究改变方向。判断一个群体学到了什么，可以看它后来怎样处理同过去不完全相同的问题。
 
-#### 历史上的转折怎样辨认
+### 历史上的转折怎样辨认
 
 从早期程序共享到自由软件运动，从开源社区的成长到企业广泛参与，合作所凭借的条件发生了变化。沿着成果的演变，可以查明哪些知识被继承和重新组合。沿着参与者的经历，可以查明谁取得了决定研究方向、组织试验和维护成果的能力。
 
@@ -58,21 +320,17 @@
 
 考察中国开源的成长，值得追溯那些从生产和生活中提出来的问题。它们怎样进入国际同行的研究，又怎样使原来的采用者逐渐成为新办法的提出者和新合作的组织者？这条线索能把中国的实践同全球开源的演进联系起来。
 
-联读　[开源创新](../03/manuscript.md#c03) · [吸收能力](../03/manuscript.md#t03) · [卷首导论](../../current/front/introduction.md)
+- 联读　[开源创新 83](#p83)　[吸收能力 89](#p89)　[卷首导论 17](../../current/front/introduction.md#p17)
 
-<a id="s3-1"></a>
+<a id="p75"></a>
 
-## 3.1　从程序共享到自由软件运动
+## 75　程序共享为什么成为一个问题
 
-<a id="p61"></a>
-
-### 程序共享为什么成为一个问题
-
-**3.1　｜　综合论述　｜　合订稿第 61 页**
+#### [综合论述](#p70)
 
 早期计算机的使用者中，有许多人自己编写程序，也同使用相近设备的同行交换程序。把别人的程序改到适合本单位的条件，再把修改的办法告诉别人，是当时一些研究机构和用户团体中常见的工作方式。使用程序、研究程序和帮助同伴，经常由同一批人来做。
 
-#### 生产和交换方式的改变
+### 生产和交换方式的改变
 
 计算机的应用日益广泛，专门开发和出售软件逐渐成为一项独立的业务。许多原来需要使用单位自己做的工作，可以向专业厂商购买。软件生产的分工有了很大发展。
 
@@ -82,7 +340,7 @@
 
 软件开发有了专门分工，同行之间仍有许多经验值得交换。问题在于，使用者从出售软件的企业那里取得了怎样的权利，又能把自己作出的改进交给谁。原来少数熟人之间凭着默契就能办到的事，在彼此素不相识、利害关系又有差别的人之间，须有一套各方都能了解和遵守的约定。
 
-#### 从个人的愿望到共同的事业
+### 从个人的愿望到共同的事业
 
 1983 年，理查德·斯托曼发表发起 GNU 计划的声明，提出编写一套可以自由分享的操作系统，并邀请其他人参加。要让使用者有条件按自己的意愿使用和改进计算机，许多相互配合的程序都要能以适当的条件取得。
 
@@ -90,16 +348,17 @@
 
 #### 参阅
 
-- [L292　Richard M. Stallman，Initial Announcement of the GNU Project，1983 年。](https://www.gnu.org/gnu/initial-announcement.html)
-- [L98　Richard M. Stallman，The Free Software Definition，Free Software, Free Society，第 3 章。](https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=49)
+- [Richard M. Stallman，Initial Announcement of the GNU Project，1983 年。](https://www.gnu.org/gnu/initial-announcement.html)
 
-<a id="p62"></a>
+- [Richard M. Stallman，The Free Software Definition，Free Software, Free Society，第 3 章。](https://www.gnu.org/philosophy/fsfs/rms-essays.pdf#page=49)
 
-### 自由怎样随程序一起传递
+<a id="p76"></a>
 
-**3.1　｜　综合论述　｜　合订稿第 62 页**
+## 76　自由怎样随程序一起传递
 
-#### 四项自由之间的联系
+#### [综合论述](#p70)
+
+### 四项自由之间的联系
 
 按照 GNU 对自由软件的定义，第一项通常从零开始编号。自由之零是为了任何目的，按照自己的意愿运行程序。它涉及使用的自由，无须先证明某种用途能给作者带来好处。至于程序能否胜任某项工作，则要根据它的实际功能另作判断。
 
@@ -109,7 +368,7 @@
 
 使用者有权把修改保留给自己，也有权把它交给别人。选择分发时，许可可能要求保留声明、同时提供相应源代码或者依照规定的方式使接收者取得源码。何种行为引起何种义务，需要按所用许可的具体条款判断。
 
-#### 从使用者的自由到许可的条件
+### 从使用者的自由到许可的条件
 
 1989 年公布的《GNU 通用公共许可证》第一版，把保障取得者自由的要求写进了再分发条件。作者依照著作权作出许可，并对分发原程序和修改后的程序约定条件。最初没有直接交往的作者和后来者，由此通过相继提供的程序建立起联系。
 
@@ -123,27 +382,25 @@
 
 #### 参阅
 
-- [L98　GNU 工程，《什么是自由软件？》。](https://www.gnu.org/philosophy/free-sw.html)
-- [L555　Free Software Foundation，GNU General Public License，第 1 版，1989 年。](https://www.gnu.org/licenses/old-licenses/gpl-1.0.html)
-- [L556　Open Source Initiative，History of the Open Source Initiative。](https://opensource.org/history)
+- [GNU 工程，《什么是自由软件？》。](https://www.gnu.org/philosophy/free-sw.html)
 
-<a id="s3-2"></a>
+- [Free Software Foundation，GNU General Public License，第 1 版，1989 年。](https://www.gnu.org/licenses/old-licenses/gpl-1.0.html)
 
-## 3.2　开源社区的兴起与全球协作
+- [Open Source Initiative，History of the Open Source Initiative。](https://opensource.org/history)
 
-<a id="p63"></a>
+<a id="p77"></a>
 
 <a id="c14"></a>
 
-### 开源社区
+## 77　开源社区
 
-**C14　｜　核心概念　｜　合订稿第 63 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源社区（Open Source Community）是人们围绕开源成果的使用、维护和改进，在持续交往中形成的协作群体。成员可以来自不同地区和组织。他们在处理共同问题的过程中逐渐形成分工，建立相互联系，并对彼此处理事务的方式形成一定的预期。
 
 同一项软件可以有许多彼此没有联系的使用者。使用者开始交流经验、相互核对问题、共同改进软件，才在使用同一项成果的基础上建立起协作关系。因而，软件的使用范围与社区的成员范围可以有很大差别。一个人的参与程度也会随工作而改变，最初提出问题的人，在反复验证之后可以成为熟悉这类问题的评审者。
 
-#### 共同工作与社区规范
+### 共同工作与社区规范
 
 参与者所掌握的知识各不相同。使用者了解问题出现的条件，开发者熟悉程序的内部构造，长期从事检验的人则了解哪些改动可能影响原有功能。各方对同一项改进的判断可以相互补充，也需要相互验证。
 
@@ -151,7 +408,7 @@
 
 异步交流（asynchronous communication）允许人们在不同时间发出和答复消息。将提议、不同意见和最终决定的理由保存在可查阅的记录中，身处不同时区的人就能在各自的工作时间接续讨论。公开记录还使新成员有机会了解一项规范形成的缘由，即使他们加入社区时最初的参与者已经离开。
 
-#### 社区、项目与协作平台
+### 社区、项目与协作平台
 
 开源项目指围绕特定成果组织的开发和维护活动，社区指参与这些活动而建立联系的人群。一个社区可以同时维护若干相互关联的项目。同一个人也可以参加不同社区的工作，把在一处积累的知识带到另一处。
 
@@ -159,16 +416,17 @@
 
 #### 参阅
 
-- [L117　Georg von Krogh 等，Community, Joining, and Specialization in Open Source Software Innovation，2003 年，Research Policy 32(7)，1217–1241。](https://doi.org/10.1016/S0048-7333%2803%2900050-7)
-- [L120　Ducheneaut，Socialization in an Open Source Software Community: A Socio-Technical Analysis，2005 年，CSCW 14。](https://doi.org/10.1007/s10606-005-9000-1)
+- [Georg von Krogh 等，Community, Joining, and Specialization in Open Source Software Innovation，2003 年，Research Policy 32(7)，1217–1241。](https://doi.org/10.1016/S0048-7333%2803%2900050-7)
 
-<a id="p64"></a>
+- [Ducheneaut，Socialization in an Open Source Software Community: A Socio-Technical Analysis，2005 年，CSCW 14。](https://doi.org/10.1007/s10606-005-9000-1)
 
-### 开源社区（续）
+<a id="p78"></a>
 
-**C14　｜　核心概念　｜　合订稿第 64 页**
+## 78　开源社区（续）
 
-#### 成员身份有怎样的层次
+#### [核心概念](../../current/front/matrix.md#p26)
+
+### 成员身份有怎样的层次
 
 社区的边界可以从交往关系和正式资格两方面观察。参加公开讨论、互相提供帮助、共同使用一套工作方法，会逐渐形成彼此认识的群体。哪些人拥有选举权、发布权或其他正式资格，则须依据成文规则或得到认可的惯例来确定。
 
@@ -176,7 +434,7 @@
 
 社区也有不同于一般用户群的联系。许多人分别下载同一项成果，可以形成范围很大的使用群体。当人们开始相互解答、共同检验和传授知识，形成关于怎样工作的共同预期时，使用者之间才逐步建立起可以接续的协作关系。
 
-#### 共同体中的学习与分歧
+### 共同体中的学习与分歧
 
 新参加者学习社区规范，往往首先接触一项工作被接受或退回的理由。说明理由，使新人逐渐知道什么证据有说服力，哪些影响应当提前考虑。多次参与之后，他也可能修正前辈的判断。社区在这一过程中既传授知识，也更新知识。
 
@@ -188,23 +446,25 @@
 
 #### 参阅
 
-- [L129　Karim R. Lakhani、Eric von Hippel，How Open Source Software Works: “Free” User-to-User Assistance，2003 年，Research Policy 32(6)，923–943。](https://doi.org/10.1016/S0048-7333%2802%2900095-1)
-- [L43　S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
-- [L63　陈光沛、魏江、李拓宇，开源社区：研究脉络、知识框架和研究展望，2021 年，《外国经济与管理》43(2)，84–102。](https://doi.org/10.16538/j.cnki.fem.20200904.402)
+- [Karim R. Lakhani、Eric von Hippel，How Open Source Software Works: “Free” User-to-User Assistance，2003 年，Research Policy 32(6)，923–943。](https://doi.org/10.1016/S0048-7333%2802%2900095-1)
 
-<a id="p65"></a>
+- [S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
+
+- [陈光沛、魏江、李拓宇，开源社区：研究脉络、知识框架和研究展望，2021 年，《外国经济与管理》 43(2)，84–102。](https://doi.org/10.16538/j.cnki.fem.20200904.402)
+
+<a id="p79"></a>
 
 <a id="c61"></a>
 
-### 开源文化
+## 79　开源文化
 
-**C61　｜　核心概念　｜　合订稿第 65 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源文化（Open Source Culture）是开源参与者在长期协作中形成的价值观念和行为习惯。人们怎样看待分享知识，怎样对待不同意见，怎样承认别人的工作，都能使后来者了解，在这里，什么样的行为受到尊重。
 
 一项工作通常有明确的目标和期限。一个社区可能经历许多项工作，成员也在变动。前后参加的人有一些彼此可以理解的做法，他们就有可能在没有事先商定每一步怎样做的情况下，把工作接续起来。
 
-#### 共同工作中的相互期待
+### 共同工作中的相互期待
 
 许多参加者第一次同别人合作，能够提供的往往是自己在使用中发现的困难。他们是否愿意把尚无把握的判断拿出来讨论，同他们预料别人会怎样对待这样的意见有关。
 
@@ -212,7 +472,7 @@
 
 公开说明理由，需要说明者多付出一些时间。参加者来自不同地方，工作经历各不相同，原来只有熟人才能领会的意思，经过说明便可能为更多的人所理解。
 
-#### 习惯和明文规则
+### 习惯和明文规则
 
 共同的习惯可以逐渐写成规则。行为准则对于哪些行为可以接受、遇到侵害如何反映，通常有明文规定。人们从一件事情的实际处理经过中，还能够知道，规定对地位不同的人是否同样有效。
 
@@ -220,16 +480,17 @@
 
 #### 参阅
 
-- [L120　Ducheneaut，Socialization in an Open Source Software Community: A Socio-Technical Analysis，2005 年，CSCW 14。](https://doi.org/10.1007/s10606-005-9000-1)
-- [L222　Benkler & Nissenbaum，Commons-Based Peer Production and Virtue，2006 年，Journal of Political Philosophy 14(4)。](https://doi.org/10.1111/j.1467-9760.2006.00235.x)
+- [Ducheneaut，Socialization in an Open Source Software Community: A Socio-Technical Analysis，2005 年，CSCW 14。](https://doi.org/10.1007/s10606-005-9000-1)
 
-<a id="p66"></a>
+- [Benkler & Nissenbaum，Commons-Based Peer Production and Virtue，2006 年，Journal of Political Philosophy 14(4)。](https://doi.org/10.1111/j.1467-9760.2006.00235.x)
 
-### 开源文化（续）
+<a id="p80"></a>
 
-**C61　｜　核心概念　｜　合订稿第 66 页**
+## 80　开源文化（续）
 
-#### 开源精神在分歧中怎样表现
+#### [核心概念](../../current/front/matrix.md#p26)
+
+### 开源精神在分歧中怎样表现
 
 共同工作的人在许多事情上可以有不同的见解。即使一方提出的办法经过检验确实有效，大家也还要考虑采用它以后给其他人带来的影响。肯把自己的判断交给同伴检验，也肯认真研究别人的反对意见，是开放协作中相互尊重的具体表现。
 
@@ -237,7 +498,7 @@
 
 《大教堂与集市》从作者参加软件开发的经历出发，着重讨论怎样让使用者及早试用，怎样吸取他们的意见。这里有一个常被忽略的条件。别人愿意把发现告诉开发者，同开发者以往怎样对待这些发现有关。接受帮助的方式会影响下一次能得到怎样的帮助。
 
-#### 承认贡献与传授经验
+### 承认贡献与传授经验
 
 共同成果上容易辨认的是最后写定的内容。说明问题、否定一条走不通的路、帮助新人弄清以往的判断，也可能使工作取得很大进展。把这些劳动的来由讲清，对个人是一种承认，对其他人则说明了共同工作还需要哪些本领。
 
@@ -247,23 +508,25 @@
 
 #### 参阅
 
-- [L332　Eric S. Raymond，The Cathedral and the Bazaar，第 7 节。](https://catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s07.html)
-- [L43　S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
-- [L110　Karl Fogel，Producing Open Source Software，第 2 版，第 3、4、7 章。](https://www.producingoss.com/en/producingoss.html)
+- [Eric S. Raymond，The Cathedral and the Bazaar，第 7 节。](https://catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s07.html)
 
-<a id="p67"></a>
+- [S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
+
+- [Karl Fogel，Producing Open Source Software，第 2 版，第 3、4、7 章。](https://www.producingoss.com/en/producingoss.html)
+
+<a id="p81"></a>
 
 <a id="t32"></a>
 
-### 基于公地的同行生产
+## 81　基于公地的同行生产
 
-**T32　｜　重点学理　｜　合订稿第 67 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 基于公地的同行生产（Commons-Based Peer Production）是一种围绕共享资源，由参与者自主选择任务，并按共同规则把分散的劳动成果结合起来的生产方式。法学家约哈伊·本克勒在研究网络环境中的信息生产时提出这一概念，用来解释分属不同机构、彼此并不熟悉的人何以能够共同完成复杂工作。
 
 市场可以通过价格引导人们选择交易对象，企业可以由管理者在组织内部调配人员。信息法和组织研究还关注另一种协调办法。工作内容和所需材料向参与者公开，各人根据自己掌握的知识、可用的时间和对问题的兴趣，判断自己适合承担哪一部分工作。
 
-#### 共享资源与任务选择
+### 共享资源与任务选择
 
 这里的公地（commons）指由参与者按共同规则享用的资源。资源可以有明确的权利人。只要规则允许有关人员直接取用所需材料，他们就有机会在开始工作以前判断自己能否作出改进。这里的“同行”强调参与者之间可以直接合作和相互检验，并不要求所有人具有相同的专业资格。
 
@@ -271,7 +534,7 @@
 
 这种选择还取决于任务怎样划分。任务之间可以相对独立地进行，多人就能同时开展工作。每项任务所需投入的大小称为任务的粒度（granularity）。保留一些用时较短的任务，可以使只能偶尔参加的人也有机会贡献知识。任务划分过细，则可能使说明任务和合并结果所需的劳动显著增加。
 
-#### 分散劳动的检验与整合
+### 分散劳动的检验与整合
 
 在开源社区中，独立完成的修改可能彼此冲突。评审者既要检查每项修改本身，也要检验合并以后原有功能能否正常运行。筛选、检验和合并各项工作的成本，会限制一个项目能够有效接纳的贡献数量。
 
@@ -279,15 +542,15 @@
 
 #### 参阅
 
-- [L86　Yochai Benkler，Coase’s Penguin, or, Linux and The Nature of the Firm，2002 年，Yale Law Journal 112(3)。](https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b)
+- [Yochai Benkler，Coase’s Penguin, or, Linux and The Nature of the Firm，2002 年，Yale Law Journal 112(3)。](https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b)
 
-<a id="p68"></a>
+<a id="p82"></a>
 
-### 基于公地的同行生产（续）
+## 82　基于公地的同行生产（续）
 
-**T32　｜　重点学理　｜　合订稿第 68 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 谁知道哪一项工作值得做
+### 谁知道哪一项工作值得做
 
 本克勒把同行生产同市场定价、企业内部指派相比较。参加者知道自己熟悉哪一部分，手边有什么设备，在哪些情形下遇到了困难。把这些零散信息全部交给一个中心再行分配，需要付出代价。允许参与者直接查看任务并作出选择，有机会利用那些难以向别人完整说明的知识。
 
@@ -295,7 +558,7 @@
 
 市场、企业与同行生产在这里是三种协调方式。企业可以安排雇员参加共同项目，雇员也可以在获准的范围内自主选择任务。劳动有报酬，并不排除其中存在同行生产的关系。
 
-#### 扩大参与何时能够扩大产出
+### 扩大参与何时能够扩大产出
 
 若工作能够分成难度和规模不同的部分，参与者就能按照自己的条件选择。若各部分还可以分别检验，并以较少的额外劳动完成整合，那么增加参与者更可能带来新的有效产出。这一推论同时包含对技术结构和对组织能力的要求。
 
@@ -307,28 +570,27 @@
 
 #### 参阅
 
-- [L222　Benkler & Nissenbaum，Commons-Based Peer Production and Virtue，2006 年，Journal of Political Philosophy 14(4)。](https://doi.org/10.1111/j.1467-9760.2006.00235.x)
-- [L48　C. Y. Baldwin、K. B. Clark，The Architecture of Participation: Does Code Architecture Mitigate Free Riding in the Open Source Development Model?，2006 年，Management Science 52(7), 1116–1127。](https://doi.org/10.1287/mnsc.1060.0546)
-- [L20　E. von Hippel、G. von Krogh，Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science，2003 年，Organization Science 14(2), 209–223。](https://doi.org/10.1287/orsc.14.2.209.14992)
-- [L455　Matthijs den Besten 等，The Allocation of Collaborative Efforts in Open-Source Software，2008年，Information Economics and Policy 20(4)，316–322。](https://www.sciencedirect.com/science/article/pii/S016762450800036X)
+- [Benkler & Nissenbaum，Commons-Based Peer Production and Virtue，2006 年，Journal of Political Philosophy 14(4)。](https://doi.org/10.1111/j.1467-9760.2006.00235.x)
 
-<a id="s3-3"></a>
+- [C. Y. Baldwin、K. B. Clark，The Architecture of Participation: Does Code Architecture Mitigate Free Riding in the Open Source Development Model?，2006 年，Management Science 52(7), 1116–1127。](https://doi.org/10.1287/mnsc.1060.0546)
 
-## 3.3　开源的产业化与创新模式演进
+- [E. von Hippel、G. von Krogh，Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science，2003 年，Organization Science 14(2), 209–223。](https://doi.org/10.1287/orsc.14.2.209.14992)
 
-<a id="p69"></a>
+- [Matthijs den Besten 等，The Allocation of Collaborative Efforts in Open-Source Software，2008 年，Information Economics and Policy 20(4)，316–322。](https://www.sciencedirect.com/science/article/pii/S016762450800036X)
+
+<a id="p83"></a>
 
 <a id="c03"></a>
 
-### 开源创新
+## 83　开源创新
 
-**C03　｜　统领概念　｜　合订稿第 69 页**
+#### [统领概念](../../current/front/matrix.md#p26)
 
 开源创新（Open Source Innovation）是指利用开源成果和相应权利，形成新的或显著改进的产品、服务或方法，并将它们提供给使用者或实际投入使用。
 
 “开源”说明人们可以在什么条件下利用已有成果。“创新”说明人们利用这些条件取得了怎样的新成果。已经开源的成果可以用于日常工作，也可以用于创新。区分这两类用途，需要考察利用这项成果前后发生的变化。
 
-#### 创新的判定
+### 创新的判定
 
 判定创新，首先要确定比较的对象。按照《奥斯陆手册》的通用定义，一项产品或过程是否有显著变化，要同实施创新的个人或组织此前提供的产品或采用的过程相比较。由此，一个组织首次采用某种方法并因此显著改变工作方式，就可能构成该组织的创新，即使其他组织早已采用这种方法。
 
@@ -336,7 +598,7 @@
 
 开源可以使创新者直接研究已有成果的内部构造，比较不同的改进方案，或把分别形成的改进结合起来。认定开源在其中的作用，需要把所用的材料、所行使的权利与新成果的形成过程联系起来。仅有取得开源成果的记录，还不足以说明它对创新作出了何种贡献。
 
-#### 开源创新与开放式创新
+### 开源创新与开放式创新
 
 开放式创新（open innovation）是指组织有目的地引入外部知识，或使内部知识得到外部利用，以推进创新的过程。这里的“开放”是相对于组织边界而言的。知识可以仅在约定的合作方之间流动。开源创新所依据的材料和相应权利则向公众开放。前者着眼于知识怎样跨越组织边界，后者着眼于人们能取得哪些材料、依据哪些权利进行创新。
 
@@ -346,21 +608,21 @@
 
 #### 参阅
 
-- [L18　OECD、Eurostat，Oslo Manual 2018: Guidelines for Collecting, Reporting and Using Data on Innovation，2018 年，第 4 版，第 2 章 §2.99。](https://doi.org/10.1787/9789264304604-en)
+- [OECD、Eurostat，Oslo Manual 2018: Guidelines for Collecting, Reporting and Using Data on Innovation，2018 年，第 4 版，第 2 章 §2.99。](https://doi.org/10.1787/9789264304604-en)
 
-<a id="p70"></a>
+<a id="p84"></a>
 
-### 开源创新（续）
+## 84　开源创新（续）
 
-**C03　｜　统领概念　｜　合订稿第 70 页**
+#### [统领概念](../../current/front/matrix.md#p26)
 
-#### 成果开放与创新发生在不同环节
+### 成果开放与创新发生在不同环节
 
 把一项已有成果按开源条件提供，会改变其他人获得和利用知识的方式。这一步可能为许多后续创新创造条件。要判断它本身是否构成创新，需要进一步说明由此出现了怎样的新产品、新方法或新的组织方式，以及这些改变是否已付诸使用。
 
 采用现有软件，同样可能带来创新。采用者可以沿用原来的全部程序，却重新组织了生产过程。此时有待辨认的是生产方法发生了什么实质变化，开放的材料和权利在这种变化中起了什么作用。只把新写入代码的数量当作尺度，会漏掉这一类变化。
 
-#### 新颖性以谁为参照
+### 新颖性以谁为参照
 
 新颖性还须同实际采用联系起来。一种技术设想可以很新，仍待形成能够交给使用者的产品，或者转化为组织实际采用的过程。研究中公开一项初步发现，和把它发展为可供使用的办法，因而可能形成前后接续的两项工作。
 
@@ -374,24 +636,27 @@
 
 #### 参阅
 
-- [L20　E. von Hippel、G. von Krogh，Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science，2003 年，Organization Science 14(2), 209–223。](https://doi.org/10.1287/orsc.14.2.209.14992)
-- [L85　Eric von Hippel，Democratizing Innovation，2005 年，MIT Press。](https://mitpress.mit.edu/9780262720472/democratizing-innovation/)
-- [L123　Chesbrough，Open Innovation: The New Imperative for Creating and Profiting from Technology，2003 年，Harvard Business School Press。](https://ndlsearch.ndl.go.jp/en/books/R100000002-I026986876)
-- [L124　Joel West、Scott Gallagher，Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software，2006 年，R&D Management 36(3)，319–331。](https://doi.org/10.1111/j.1467-9310.2006.00436.x)
+- [E. von Hippel、G. von Krogh，Open Source Software and the “Private-Collective” Innovation Model: Issues for Organization Science，2003 年，Organization Science 14(2), 209–223。](https://doi.org/10.1287/orsc.14.2.209.14992)
 
-<a id="p71"></a>
+- [Eric von Hippel，Democratizing Innovation，2005 年，MIT Press。](https://mitpress.mit.edu/9780262720472/democratizing-innovation/)
+
+- [Chesbrough，Open Innovation: The New Imperative for Creating and Profiting from Technology，2003 年，Harvard Business School Press。](https://ndlsearch.ndl.go.jp/en/books/R100000002-I026986876)
+
+- [Joel West、Scott Gallagher，Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software，2006 年，R&D Management 36(3)，319–331。](https://doi.org/10.1111/j.1467-9310.2006.00436.x)
+
+<a id="p85"></a>
 
 <a id="t31"></a>
 
-### 开放式创新
+## 85　开放式创新
 
-**T31　｜　重点学理　｜　合订稿第 71 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 开放式创新（Open Innovation）是组织为推进创新，有目的地引入外部知识，或使内部知识在组织之外得到利用的过程。创新管理学者亨利·切斯布罗提出这一概念，用来解释企业如何利用分散在不同机构的知识，以及一项研究成果可以经过哪些途径进入市场。
 
 企业内部研究所产生的知识，未必都适合本企业现有的产品和销售方式。其他机构取得的成果，也可能正好解决本企业研究中的困难。创新管理因而要同时考虑知识从何处取得、由谁继续开发，以及由谁将开发成果提供给使用者。
 
-#### 知识跨越组织边界的方向
+### 知识跨越组织边界的方向
 
 由外向内的知识流动，是指组织把外部形成的知识引入自身的创新过程。外部知识能否发挥作用，取决于组织能否理解它的适用条件，将它与已有知识结合起来，并据此改变原有设计或生产方法。
 
@@ -401,7 +666,7 @@
 
 企业选择向外提供哪些成果，同它准备通过何种产品或服务取得回报密切相关。产品赖以运行的技术基础可以由多方共同开发，各方再独立组织生产和销售，各自承担向使用者交付产品的责任。
 
-#### 企业创新与开源协作
+### 企业创新与开源协作
 
 在开源协作中，企业可以利用公开的技术成果，又可以把内部形成的改进交给其他参与者检验。其他人将改进用于不同条件，发现原有方法的局限，再把检验结果提供给企业。原先向外提供知识的企业，由此也有机会获得自己在内部研究中难以取得的知识。
 
@@ -409,15 +674,15 @@
 
 #### 参阅
 
-- [L123　Chesbrough，Open Innovation: The New Imperative for Creating and Profiting from Technology，2003 年，Harvard Business School Press。](https://ndlsearch.ndl.go.jp/en/books/R100000002-I026986876)
+- [Chesbrough，Open Innovation: The New Imperative for Creating and Profiting from Technology，2003 年，Harvard Business School Press。](https://ndlsearch.ndl.go.jp/en/books/R100000002-I026986876)
 
-<a id="p72"></a>
+<a id="p86"></a>
 
-### 开放式创新（续）
+## 86　开放式创新（续）
 
-**T31　｜　重点学理　｜　合订稿第 72 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 知识流入以后发生了什么
+### 知识流入以后发生了什么
 
 开放式创新研究把发现外部知识与利用外部知识区分开来。企业先要辨认一项成果与自身问题的关系，再把它同已有技术和组织程序结合，最后还要找到实际用途。外部来源增加，前一阶段选择的范围随之扩大，后一阶段筛选与整合的负担也会增加。
 
@@ -425,7 +690,7 @@
 
 一项知识同时流入又流出时，还可能形成联合创新。各方将原有专长带入合作，又把共同形成的认识用于各自的工作。判断这一过程与单纯交换结果的区别，要看研究问题和解决办法是否因彼此参与而发生变化。
 
-#### 选择性开放的原因和限度
+### 选择性开放的原因和限度
 
 开源协作中，企业有时只把具有共同用途的部分交给外界改进。公开这些部分可以吸引互补技术和新的使用者。保留的部分可能承载特定用户的需求，也可能关系到企业怎样取得收益。二者之间的技术依赖会限制企业能把界线画在哪里。
 
@@ -437,22 +702,25 @@
 
 #### 参阅
 
-- [L221　Henry Chesbrough、Marcel Bogers，Explicating Open Innovation，2014 年，New Frontiers in Open Innovation。](https://doi.org/10.1093/acprof:oso/9780199682461.003.0001)
-- [L218　Joachim Henkel，Selective Revealing in Open Innovation Processes: The Case of Embedded Linux，2006 年，Research Policy 35(7)，953–969。](https://doi.org/10.1016/j.respol.2006.04.010)
-- [L124　Joel West、Scott Gallagher，Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software，2006 年，R&D Management 36(3)，319–331。](https://doi.org/10.1111/j.1467-9310.2006.00436.x)
-- [L459　Joel West、Marcel Bogers，Leveraging External Sources of Innovation: A Review of Research on Open Innovation，2014 年，Journal of Product Innovation Management 31(4)，814–831。](https://onlinelibrary.wiley.com/doi/10.1111/jpim.12125)
+- [Henry Chesbrough、Marcel Bogers，Explicating Open Innovation，2014 年，New Frontiers in Open Innovation。](https://doi.org/10.1093/acprof:oso/9780199682461.003.0001)
 
-<a id="p73"></a>
+- [Joachim Henkel，Selective Revealing in Open Innovation Processes: The Case of Embedded Linux，2006 年，Research Policy 35(7)，953–969。](https://doi.org/10.1016/j.respol.2006.04.010)
+
+- [Joel West、Scott Gallagher，Challenges of Open Innovation: The Paradox of Firm Investment in Open-Source Software，2006 年，R&D Management 36(3)，319–331。](https://doi.org/10.1111/j.1467-9310.2006.00436.x)
+
+- [Joel West、Marcel Bogers，Leveraging External Sources of Innovation: A Review of Research on Open Innovation，2014 年，Journal of Product Innovation Management 31(4)，814–831。](https://onlinelibrary.wiley.com/doi/10.1111/jpim.12125)
+
+<a id="p87"></a>
 
 <a id="t39"></a>
 
-### 知识重组
+## 87　知识重组
 
-**T39　｜　重点学理　｜　合订稿第 73 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 知识重组（Knowledge Recombination）是把原来用于不同场合的知识、方法或经验联系起来，形成新的解释、用途或解决办法的过程。一项创新中采用的许多知识，可能早已为人们熟知。把它们放到一起以后能做什么，却常常要经过新的研究才会知道。
 
-#### 一个问题怎样把不同的知识联系起来
+### 一个问题怎样把不同的知识联系起来
 
 知识通常连同产生它的问题一起传授。学会一种方法的人，首先知道在什么情形下可以用它。其他行业即使遇到了相近的困难，因名称、材料和分工不同，也未必容易看出两者的相通之处。
 
@@ -460,7 +728,7 @@
 
 能够同时理解两方面工作的人，往往最先看出这种联系。他可以把在一边提出的问题，换成另一边可以检验的说法。把两边的人请到一起，只是这项工作的开端。
 
-#### 知识的取得与结合
+### 知识的取得与结合
 
 开源使人们有条件查考一项办法的具体构成，了解它同哪些部分一起工作，试着改变其中的一部分。这使许多原先只能向提供者询问的设想，有可能由使用者自己动手检验。
 
@@ -470,16 +738,17 @@
 
 #### 参阅
 
-- [L557　Lee Fleming，Recombinant Uncertainty in Technological Search，2001 年，Management Science 47(1)。](https://doi.org/10.1287/mnsc.47.1.117.10671)
-- [L39　W. M. Cohen、D. A. Levinthal，Absorptive Capacity: A New Perspective on Learning and Innovation，1990 年，Administrative Science Quarterly 35(1), 128–152。](https://doi.org/10.2307/2393553)
+- [Lee Fleming，Recombinant Uncertainty in Technological Search，2001 年，Management Science 47(1)。](https://doi.org/10.1287/mnsc.47.1.117.10671)
 
-<a id="p74"></a>
+- [W. M. Cohen、D. A. Levinthal，Absorptive Capacity: A New Perspective on Learning and Innovation，1990 年，Administrative Science Quarterly 35(1), 128–152。](https://doi.org/10.2307/2393553)
 
-### 知识重组（续）
+<a id="p88"></a>
 
-**T39　｜　重点学理　｜　合订稿第 74 页**
+## 88　知识重组（续）
 
-#### 新颖性和可靠性
+#### [重点学理](../../current/front/matrix.md#p27)
+
+### 新颖性和可靠性
 
 经常一起使用的办法，人们对它们怎样配合已经有很多经验。把不常放在一起的办法结合起来，获得意外发现的机会可能增加，结果也较难预料。弗莱明对专利的研究把这种不确定性作为理解技术探索的一条线索。
 
@@ -487,7 +756,7 @@
 
 在开源项目中，许多参加者可以在同一基础上分别试验。倘若大家所熟悉的材料大体相同，人数增加了，可能尝试的办法仍很相近。来自不同使用环境的参加者，能把原来没有在一起考察过的要求带进共同研究。
 
-#### 从一次结合到新的分工
+### 从一次结合到新的分工
 
 阿里巴巴在使用 Apache Flink 的过程中发展了 Blink。后来向社区贡献有关工作时，项目公开讨论过批量处理与连续处理数据之间的联系。把两类问题放到同一框架下研究，就有可能重新考虑，哪些工作可以共用一套办法，哪些还需要分别处理。
 
@@ -497,27 +766,25 @@
 
 #### 参阅
 
-- [L558　Brian Uzzi 等，Atypical Combinations and Scientific Impact，2013 年，Science 342(6157)。](https://doi.org/10.1126/science.1240474)
-- [L559　Apache Flink，Batch as a Special Case of Streaming and Alibaba’s Contribution of Blink，2019年。](https://flink.apache.org/2019/02/13/batch-as-a-special-case-of-streaming-and-alibabas-contribution-of-blink/)
-- [L348　James G. March，Exploration and Exploitation in Organizational Learning，1991 年，Organization Science 2(1)，1991。](https://doi.org/10.1287/orsc.2.1.71)
+- [Brian Uzzi 等，Atypical Combinations and Scientific Impact，2013 年，Science 342(6157)。](https://doi.org/10.1126/science.1240474)
 
-<a id="s3-4"></a>
+- [Apache Flink，Batch as a Special Case of Streaming and Alibaba’s Contribution of Blink，2019 年。](https://flink.apache.org/2019/02/13/batch-as-a-special-case-of-streaming-and-alibabas-contribution-of-blink/)
 
-## 3.4　中国开源的成长与创新能力积累
+- [James G. March，Exploration and Exploitation in Organizational Learning，1991 年，Organization Science 2(1)，1991。](https://doi.org/10.1287/orsc.2.1.71)
 
-<a id="p75"></a>
+<a id="p89"></a>
 
 <a id="t03"></a>
 
-### 吸收能力
+## 89　吸收能力
 
-**T03　｜　重点学理　｜　合订稿第 75 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 吸收能力（Absorptive Capacity）是一个组织识别外部知识的价值、理解这些知识并将其用于自身工作的能力。组织学习与创新管理研究用这一概念解释，同样有机会接触一项新知识的企业，为什么在利用这项知识的程度上会有显著差别。
 
 科恩和莱文撒尔在研究企业研发投入时指出，研究开发具有两种作用。一方面，研究人员通过自己的工作产生新知识。另一方面，他们在研究中掌握了辨认问题、理解方法和检验结果的本领，这使企业更有能力利用别处产生的知识。
 
-#### 已有知识与组织学习
+### 已有知识与组织学习
 
 先前知识（prior knowledge）是学习者在接触新知识以前已经掌握的相关知识。它使学习者能够从大量外部信息中辨认与当前问题有关的部分，并把新发现同已有判断相比较。理解其中的差异，往往是确定下一步研究方向的起点。
 
@@ -527,7 +794,7 @@
 
 先前的学习还会影响以后的选择。一个组织在某一领域长期缺少研究积累，可能难以及时辨认这个领域新知识的用途，因而错过进一步学习的机会。长期投入研发的意义，也就在于为将来利用尚未出现的知识准备条件。
 
-#### 从采用开源成果到独立改进
+### 从采用开源成果到独立改进
 
 开源使研究者有机会接触既有成果的内部构造。能运行程序，说明具备了一定的使用条件。能独立重复原有检验、说明结论适用的范围，进而在条件改变时调整方法，才为理解和运用其中的知识提供了进一步依据。
 
@@ -535,15 +802,15 @@
 
 #### 参阅
 
-- [L39　W. M. Cohen、D. A. Levinthal，Absorptive Capacity: A New Perspective on Learning and Innovation，1990 年，Administrative Science Quarterly 35(1), 128–152。](https://doi.org/10.2307/2393553)
+- [W. M. Cohen、D. A. Levinthal，Absorptive Capacity: A New Perspective on Learning and Innovation，1990 年，Administrative Science Quarterly 35(1), 128–152。](https://doi.org/10.2307/2393553)
 
-<a id="p76"></a>
+<a id="p90"></a>
 
-### 吸收能力（续）
+## 90　吸收能力（续）
 
-**T03　｜　重点学理　｜　合订稿第 76 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 为什么研究本身也是学习
+### 为什么研究本身也是学习
 
 科恩和莱文撒尔提出，研发投入具有双重作用。研究者在解决自己的问题时，逐渐掌握了一个领域的概念、实验方法和判断依据。这些知识使他们更能看出别人的发现有什么用，也能更快发现不适合直接照搬的部分。
 
@@ -551,7 +818,7 @@
 
 这也使专门知识和共同语言同样重要。成员之间需要保有足够的知识差异，才能带来新的认识，又需要一定的知识重叠，才能互相理解对方所提出的问题。
 
-#### 从个人理解到组织应用
+### 从个人理解到组织应用
 
 接触外部社区的人能读懂技术，不等于负责生产和服务的人也能利用它。把外部发现转化为内部可以检验的方案，需要熟悉双方工作的人解释需求、安排验证，并使验证结果回到设计者手中。内部交流的方式由此成为吸收能力的一部分。
 
@@ -563,7 +830,10 @@
 
 #### 参阅
 
-- [L223　Cohen & Levinthal，Innovation and Learning: The Two Faces of R&D，1989 年，Economic Journal 99(397)。](https://doi.org/10.2307/2233763)
-- [L196　Zahra & George，Absorptive Capacity: A Review, Reconceptualization, and Extension，2002年，Academy of Management Review 27(2)。](https://doi.org/10.5465/AMR.2002.6587995)
-- [L447　Gabriel Szulanski，Exploring Internal Stickiness: Impediments to the Transfer of Best Practice Within the Firm，1996 年，Strategic Management Journal 17，冬季特刊，27–43。](https://onlinelibrary.wiley.com/doi/10.1002/smj.4250171105)
-- [L348　James G. March，Exploration and Exploitation in Organizational Learning，1991 年，Organization Science 2(1)，1991。](https://doi.org/10.1287/orsc.2.1.71)
+- [Cohen & Levinthal，Innovation and Learning: The Two Faces of R&D，1989 年，Economic Journal 99(397)。](https://doi.org/10.2307/2233763)
+
+- [Zahra & George，Absorptive Capacity: A Review, Reconceptualization, and Extension，2002 年，Academy of Management Review 27(2)。](https://doi.org/10.5465/AMR.2002.6587995)
+
+- [Gabriel Szulanski，Exploring Internal Stickiness: Impediments to the Transfer of Best Practice Within the Firm，1996 年，Strategic Management Journal 17，冬季特刊，27–43。](https://onlinelibrary.wiley.com/doi/10.1002/smj.4250171105)
+
+- [James G. March，Exploration and Exploitation in Organizational Learning，1991 年，Organization Science 2(1)，1991。](https://doi.org/10.1287/orsc.2.1.71)

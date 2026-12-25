@@ -1,54 +1,316 @@
-# 第四章　谁在开源生态中发挥作用
+# 第四章 谁在创造和维护开源世界
 
-[十六章联读](../../current/methods.md) · [本章工作页](README.md)
+<a id="p91"></a>
 
-<a id="p77"></a>
+## 91　第四章 谁在创造和维护开源世界
 
-**谁能把分散在各处的经验带进共同成果？**
+> 产业的创新力量，也取决于最早遇到问题的人能否改变下一轮研发。
 
-使用者知道问题怎样发生，研究者和工程师各有所长。要让这些知识汇合，既要有分工和信任，也要有人组织反馈、指导与交接。
+- 基本判断　[知识要点](../../current/front/questions.md#p290)　[学理阐释](../../current/front/questions.md#p292)　跨章联读
 
-**[4.1　贡献者与维护者的分工](#s4-1)**
+### [4.1 使用者、贡献者与项目维护者](#p92)
 
-从使用者亲手做成的改进追溯。谁提出需求，谁提供复现步骤，谁把办法做成可用的工具？使用者熟悉自己的难题，也能从解决问题中直接获益。提出问题、复核和带教都是贡献。判断用户创新，还要看使用者自己创造了什么。
+- [研读](#p97)（第97页）　贡献与责任　谁创造，谁把关？
 
-取材　对照讨论、补丁、评审和合并记录，辨明使用者与维护者各自的工作。
+提出问题、找出办法、决定是否采纳，是三种不同的贡献。角色可以转换，责任要有归属。
 
-**[4.2　企业在开源生态中的作用](#s4-2)**
+#### [一、用户也会发明](#p92)
 
-同一家企业，采用组件时处在下游，向伙伴提供产品时又处在上游。几家企业分别完成设计和适配，整套系统也可能无法运行。怎样分工，怎样共同验证，才能做成各自做不成的事？
+[用户创新](#p103)（第103页）常起于现有产品满足不了的具体需要。
 
-取材　从联合开发记录追到适配修改与验收分工，比较独立完成所需的工时。
+#### [二、没写一行代码，也能成为贡献者吗](#p92)
 
-**[4.3　高校与科研机构的知识创新与人才培养](#s4-3)**
+提出可复核的证据，也是[开源贡献](#p97)（第97页）。
 
-学生能够在陌生任务上选择并检验方法，进而有机会指导后来者，说明学习有了可迁移的成果。能力建设还要让高校、企业和社区有条件长期提供这样的实践机会。
+#### [三、开源产业链的竞争力从何而来](#p92)
 
-取材　对读首轮指导记录、陌生任务的独立复验和下一轮带教记录。
+[项目维护者](#p101)（第101页）靠[持续维护](../01/manuscript.md#p51)（第51页）把一处改进变为多方所用。
 
-**[4.4　公共机构、基金会与平台的职责](#s4-4)**
+#### [四、智能体能否成为新的贡献主体](#p92)
 
-同一批维护者可能同时支撑许多产品。顺着一次改动往下追，哪些项目受影响，谁能调动设备验证它？再往回看，谁保存记录，谁决定共同版本，谁支持长期维护？这些联系使我们看清开源生态中的分工。
+智能体可拟方案，提交方案的[开源贡献者](#p99)（第99页）须复核担责。
 
-取材　对读平台服务清单、基金会章程和委托文件，辨认社区依赖的共用设施。
+### [4.2 开源产业链上的分工与协作](#p93)
 
-**章末回看**　熟人间的信任也可能排斥新人。比较相近质量的提案能否得到解释和指导，再问第五章中这些劳动由谁负担。
+- [研读](#p105)（第105页）　产业分工　经验往哪里走？
 
-<a id="p78"></a>
+产品沿产业链交付，知识也能沿相反方向流动。
 
-## 谁先知道问题，谁能使它得到解决
+#### [一、产品走向下游，经验回到上游](#p93)
 
-**基本原理与方法　｜　合订稿第 78 页**
+[上游与下游](../../current/front/glossary.md#p28)（第28页）的角色随交付对象而变化。
+
+#### [二、协作能做成哪些分头做不成的事](#p93)
+
+[分工与协作](#p105)（第105页）使各方能完成独自做不到的试验。
+
+### [4.3 高校与科研机构如何在开源中育人](#p94)
+
+- [研读](#p107)（第107页）　实践育人　谁学会了判断？
+
+真实任务让学生接受同行检验。能解释取舍、指导后来者，才看得出成长。
+
+#### [一、当智能体先交了卷](#p94)
+
+智能体给出答案后，更要看学生能否识别其局限。
+
+#### [二、从“模拟考题”到“开源真战场”](#p94)
+
+[自我决定理论](#p107)（第107页）提示要看自主、胜任与归属感。
+
+#### [三、贡献导向的开源人才评价](#p94)
+
+评价[开源人才](../../current/front/glossary.md#p30)（第30页），要追到谁采用了他的改进及理由。
+
+### [4.4 公共机构、基金会与平台各司何职](#p95)
+
+- [研读](#p109)（第109页）　公共职责　谁的需要没被听见？
+
+缺少发言记录的使用者，也可能最难承受一项基础服务的中断。
+
+#### [一、协作平台连接了谁](#p95)
+
+平台留下协作记录，却难以覆盖[开源生态](#p109)（第109页）的全部用户。
+
+#### [二、哪些事务值得由基金会统筹](#p95)
+
+由[开源基金会](../11/manuscript.md#p210)（第210页）统筹多个项目反复需要的服务。
+
+#### [三、公共机构怎样听见沉默的大多数](#p95)
+
+从行业依赖和用户走访中辨认没能到场的受益者。
+
+### 协作中的人
+
+使用现场　最早看见异常，了解使用条件
+
+共同项目　检验改动，照顾不同使用者
+
+- 使用现场 → 共同项目　带回问题与证据
+
+- 共同项目 → 使用现场　送回改进与方法
+
+> 当最熟悉项目的人离开，谁能独立判断，还能带出下一批维护者？
+
+- [联读 第八章](../08/manuscript.md#p166)
+
+<a id="p92"></a>
+
+<a id="s4-1"></a>
+
+## 92　4.1 使用者、贡献者与项目维护者
+
+产业的创新力量，既取决于谁能率先解决难题，也取决于谁能让各处的经验彼此相通。
+
+- [研读](#p97)（第97页）
+
+设备企业最早发现故障，软件企业提出改法，维护者却要判断它会不会给其他行业带来新风险。能把这些分散的经验变成全行业都能用的改进，产业链就多了一分竞争力。智能体也开始提交方案以后，怎样辨认贡献，又由谁对结果负责？
+
+### 一、用户也会发明
+
+- 联读　[开源贡献者](#p99)（第99页）　[用户创新](#p103)（第103页）
+
+**基本判断**　最先遇到难题的使用者，也可能最先发明解决办法。
+
+**知识要点**　分清报告需要、改造工具和分享改进，说明使用者掌握了哪些现场知识。
+
+**学理阐释**　需求细节难以传递时，使用者亲自试验可能更省力。预期受益越大，改进动力越强。
+
+**取材线索**　查科学仪器用户的改造记录，对照厂商后来的设计，确认新办法最早由谁提出。
+
+### 二、没写一行代码，也能成为贡献者吗
+
+- 联读　[开源贡献](#p97)（第97页）　[信息不对称与信号传递](../07/manuscript.md#p164)（第164页）
+
+**基本判断**　能让同行改变判断的证据，本身就可以是一项贡献。
+
+**知识要点**　把复现问题、补足说明、评审和带教列入考察，追到工作的实际受益者。
+
+**学理阐释**　可由他人核查的记录能传递能力信息。只数代码改动，会遗漏决定取舍的劳动。
+
+**取材线索**　从一项修正倒查最早的复现材料与评审意见，核对哪些贡献没有出现在代码署名里。
+
+### 三、开源产业链的竞争力从何而来
+
+- 联读　[项目维护者](#p101)（第101页）　[持续维护](../01/manuscript.md#p51)（第51页）　[分工与协作](#p105)（第105页）
+
+**基本判断**　把一地的发现变成各方能放心采用的改进，是产业链的共同本领。
+
+**知识要点**　说明维护者如何整合、企业如何验证，以及持续维护所需的人才怎样培养。
+
+**学理阐释**　下游懂现场，上游能比较不同用户的需要。两端协作才容易识别一处改进可能带来的别处损失。
+
+**取材线索**　并读上游修订与不同厂商的适配报告，追查谁发现冲突、谁协调取舍。
+
+### 四、智能体能否成为新的贡献主体
+
+- 联读　[开源贡献者](#p99)（第99页）　[权利配置](../02/manuscript.md#p65)（第65页）
+
+**基本判断**　智能体能完成一部分创造性工作，贡献的认定与责任的承担仍须分清。
+
+**知识要点**　分别标明生成建议的工具、发出委托的人、复核者和获授权的采纳者。
+
+**学理阐释**　把执行任务的权限与决定是否采用的权限分开，才能把错误追到有能力纠正它的环节。
+
+**取材线索**　核对智能体署名的提交、人工审查与回退记录，辨清谁有权叫停和修正。
+
+> 决策思考　智能体参与后，怎样既识别提出关键证据的人，也找到对共同版本负责的人？
+
+- 联读　[8.1 如何衡量开源贡献与项目影响力](../08/manuscript.md#p167)（第167页）　[书内参阅](#p104)（第104页）
+
+<a id="p93"></a>
+
+<a id="s4-2"></a>
+
+## 93　4.2 开源产业链上的分工与协作
+
+- [研读](#p105)（第105页）
+
+一家企业采购基础软件，向下游交付整套设备，同时又为上游改进软件。它究竟处在产业链的哪一端？沿产品交付的方向看，能看清谁为谁创造价值。沿故障报告返回的方向看，才知道哪些企业有机会把使用经验变成下一代产品的优势。
+
+### 一、产品走向下游，经验回到上游
+
+- 联读　[上游与下游](../../current/front/glossary.md#p28)（第28页）　[交互学习](../01/manuscript.md#p41)（第41页）
+
+**基本判断**　顺着产品交付的方向看分工，逆向追踪一次改进，才能看见产业怎样学习。
+
+**知识要点**　上游与下游是相对于具体成果而言的。设备企业可以是基础软件的使用者，也可以是应用企业的供应者。
+
+**学理阐释**　下游熟悉使用条件，上游接触多种应用。故障信息带着现场依据返回，才可能使上游改变设计，并让其他行业受益。
+
+**取材线索**　以同一版本号串联厂商交付单、用户问题报告、上游修订说明和下游采纳记录，分清有改进、已交付与实际受益三个时点。
+
+### 二、协作能做成哪些分头做不成的事
+
+- 联读　[产业协同](../../current/front/glossary.md#p29)（第29页）　[分工与协作](#p105)（第105页）
+
+**基本判断**　跨企业协作的价值，在各方独自无法完成的工作中最容易看清。
+
+**知识要点**　找出各方专有的设备、样本和判断经验，说明共同约定的接口、试验办法及结果由谁保管。
+
+**学理阐释**　分工使各方积累不同专长。统一校验条件、协调试验次序所需的投入，决定这些专长能否结合成新的产业能力。
+
+**取材线索**　比较联合验证与企业各自验证所能覆盖的设备和场景，核实哪一种条件曾经缺失。再查下一批企业能否沿用这套办法。
+
+> 决策思考　同一批企业既是供应者又是使用者，产业政策应当支持哪些跨企业的共同试验？
+
+- 联读　[7.3 从软件供应链到模型供应链](../07/manuscript.md#p152)（第152页）　[书内参阅](../01/manuscript.md#p48)（第48页）
+
+<a id="p94"></a>
+
+<a id="s4-3"></a>
+
+## 94　4.3 高校与科研机构如何在开源中育人
+
+- [研读](#p107)（第107页）
+
+智能体已经能迅速给出一套方案。企业把真问题交给高校和科研机构，还有什么不可替代的价值？当一线工程师和社区维护者共同担任导师，方案要在生产现场经受检验，我们就有机会看到，谁能发现错误，谁能独立判断，谁能带动同行。
+
+### 一、当智能体先交了卷
+
+- 联读　[开源人才](../../current/front/glossary.md#p30)（第30页）　[实践与能力积累](../12/manuscript.md#p225)（第225页）
+
+**基本判断**　智能体先给出答案以后，学习者能否发现答案的局限更值得考察。
+
+**知识要点**　把任务界定、证据选择、结果核验和独立迁移分开，标注哪些判断由学生本人作出。
+
+**学理阐释**　发现错误并解释原因，能把一次工具使用转为可迁移的经验。换一个条件重做，才看得出经验是否已掌握。
+
+**取材线索**　对读初稿、审查批注和换题后的独立答辩，保留学生质疑并纠正工具建议的原始依据。
+
+### 二、从“模拟考题”到“开源真战场”
+
+- 联读　[开源贡献者](#p99)（第99页）　[自我决定理论](#p107)（第107页）
+
+**基本判断**　真问题的育人价值，来自学习者有机会对真实后果作出判断。
+
+**知识要点**　把产业出题、校企带教、社区评议与现场验证接起来，交代学生能自行决定什么、得到何种反馈。
+
+**学理阐释**　自主选择方法、看见能力增长、得到同行接纳，有助于把课程要求转化为持续参与的意愿。
+
+**取材线索**　沿“一生一芯”查最初参与者到后续助教的角色变化，再用访谈核实自主选择和持续参与的原因。
+
+### 三、贡献导向的开源人才评价
+
+- 联读　[开源人才](../../current/front/glossary.md#p30)（第30页）　[多任务激励](../08/manuscript.md#p178)（第178页）
+
+**基本判断**　按贡献评价人才，要辨明谁使别人的工作有了进展。
+
+**知识要点**　结合问题难度、个人职责、同行采纳理由和带教成效，分清团队成果与个人判断。
+
+**学理阐释**　奖励容易计数的提交，可能把时间从评审和指导中挤走。评价所承认的劳动，会改变下一届学生的选择。
+
+**取材线索**　把评价表与匿名同行意见配对，比较被采纳的常规修改与未获采纳却排除重要风险的建议。
+
+> 决策思考　人才评价若只奖励被采纳的答案，谁还愿意花时间指出答案错在哪里？
+
+- 联读　[8.4 开源评价如何影响贡献与资源分配](../08/manuscript.md#p170)（第170页）　[书内参阅](../12/manuscript.md#p226)（第226页）
+
+<a id="p95"></a>
+
+<a id="s4-4"></a>
+
+## 95　4.4 公共机构、基金会与平台各司何职
+
+- [研读](#p109)（第109页）
+
+一套基础软件即将停止维护。社区里最先发言的往往是有专职团队的大企业，受影响的中小企业和基层单位却可能很少露面。平台能提供哪些线索，基金会能召集哪些伙伴，公共机构又该怎样了解那些没有派代表来的人？
+
+### 一、协作平台连接了谁
+
+- 联读　[开源生态](#p109)（第109页）　[网络效应](../14/manuscript.md#p254)（第254页）
+
+**基本判断**　平台把许多参与者连在一起，平台记录仍有看不见的边界。
+
+**知识要点**　区分注册用户、公开协作者、产品集成商和最终受益者，指出哪些关系须从平台外查明。
+
+**学理阐释**　伙伴增多能扩大获取帮助和寻找配套的机会。私下协作与间接使用未留下记录，平台数据会低估部分联系。
+
+**取材线索**　用 OpenDigger 的项目协作记录与产品依赖清单交叉核对，标注跨平台重名、自动账号和未公开使用。
+
+### 二、哪些事务值得由基金会统筹
+
+- 联读　[开源基金会](../11/manuscript.md#p210)（第210页）　[集体行动](../06/manuscript.md#p147)（第147页）
+
+**基本判断**　多个项目反复需要而各自难以负担的服务，值得考虑共同筹办。
+
+**知识要点**　区分跨项目的法务、品牌、存档与设施服务，以及须由项目承担的技术选择和质量把关。
+
+**学理阐释**　共享服务可以分摊固定成本。若使用者都等待他人出资，稳定供给仍需可执行的费用和责任安排。
+
+**取材线索**　对照基金会服务清单、经费报告和两个项目的实际使用记录，核实谁负担常年支出、哪些决定仍由社区作出。
+
+### 三、公共机构怎样听见沉默的大多数
+
+- 联读　[公共价值](../05/manuscript.md#p118)（第118页）　[公共品与外部性](../05/manuscript.md#p120)（第120页）
+
+**基本判断**　受影响最深的群体，可能最少出现在征询意见的名单上。
+
+**知识要点**　识别间接依赖基础服务的中小企业和基层单位，查明替换成本、服务中断后果与表达渠道。
+
+**学理阐释**　决策者若只看直接付费者的损失，容易低估服务中断波及第三方的代价，公共支持也可能因此错配。
+
+**取材线索**　从停服公告追到行业用户清单，补访没有提交意见的单位，对照迁移工时、替代方案和实际中断时间。
+
+> 决策思考　平台上看不见的使用者，怎样进入基础软件停服或续资的决策？
+
+- 联读　[8.3 从开源发展目标到开源发展指数](../08/manuscript.md#p169)（第169页）　[书内参阅](#p109)（第109页）
+
+<a id="p96"></a>
+
+## 96　谁先知道问题，谁能使它得到解决
+
+#### [基本原理与方法](../../current/front/introduction.md#p17)
 
 许多改进的起点，是使用者发现了一件原来做不到的事。这件事对他十分要紧，在设计者看来却可能只是偶然的情形。两人所知不同，各自作出的判断都有根据。要使分散的经验成为共同的知识，先得了解他们各自站在什么位置。
 
-#### 分工怎样产生新的知识
+### 分工怎样产生新的知识
 
 经常在一种环境中工作的人，知道哪些变化值得留意，哪些误差尚可容许。这些经验很难一次讲清。熟悉原有设计的人，则较能判断改变一处会影响哪些地方。有时，把改进的条件交给使用者，比请他把全部需要事先说明更为有效。用户创新由此有了发生的可能。
 
 从发现问题到解决问题，常常要经过几次来回。有人把偶然出现的困难变成可以重复观察的现象，有人提出解释，另一些人拿不同的经验来检验它。原来各自掌握的知识，在相互纠正中发生了变化。这也是协作能够增进社会生产力的一个原因。
 
-#### 沿着一次判断的改变辨认贡献
+### 沿着一次判断的改变辨认贡献
 
 辨认贡献，可以从最后的决定向前追问。最初准备怎样做？哪一份材料使人改变了主意？谁提供了这份材料，谁又使别人看懂了它的意义？这样追溯，写出最终方案的人同促使方案改变的人都能进入视野。
 
@@ -58,25 +320,21 @@
 
 一个开源生态能否不断发现新的问题，同它能否使原来相距很远的人相互学习有关。贡献者今天得到有根据的回应，明天便更有可能独立判断别人的意见。一个人的成长，也就逐渐扩大了其他人参与合作的机会。
 
-联读　[开源贡献者](../04/manuscript.md#c16) · [用户创新](../04/manuscript.md#t30) · [卷首导论](../../current/front/introduction.md)
+- 联读　[开源贡献者 99](#p99)　[用户创新 103](#p103)　[卷首导论 17](../../current/front/introduction.md#p17)
 
-<a id="s4-1"></a>
-
-## 4.1　贡献者与维护者的分工
-
-<a id="p79"></a>
+<a id="p97"></a>
 
 <a id="c15"></a>
 
-### 开源贡献
+## 97　开源贡献
 
-**C15　｜　核心概念　｜　合订稿第 79 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源贡献（Open Source Contribution）是参与者为改进开源成果或改善共同工作条件所作的、对项目或社区有实际帮助的劳动。这种劳动可以直接改变成果的内容，也可以为其他人发现问题、判断方案和接续工作提供依据。
 
 一项改进从提出到完成，所需的知识往往分散在不同的人手中。使用者最先察觉的异常，可能只有在特定条件下才会出现。把这些条件和操作步骤说明清楚，就使原先只有当事人知道的现象成为其他人能够独立检查的问题。
 
-#### 共同成果形成中的不同劳动
+### 共同成果形成中的不同劳动
 
 其他人依照报告中的条件重复操作，观察能否得到同样结果，这个过程称为复现（reproduction）。复现有助于确定问题发生的范围。在不同条件下得到不同结果，也有助于辨别哪些条件与问题的发生有关。
 
@@ -86,7 +344,7 @@
 
 贡献的成立与创新的成立还有不同的要求。使用者报告问题，可以为项目作出贡献。要把一项改进归为用户创新，还须查明使用者在解决问题时创造了什么，以及新的办法是否已经投入使用。
 
-#### 劳动的作用与活动的记录
+### 劳动的作用与活动的记录
 
 协作工具通常记录谁在何时提交了哪些内容。一次提交可能汇集了多人分别完成的工作，同一项工作也可能分多次提交。面对面指导、共同排查问题和整理讨论结论，还可能只在最后形成的文字中留下部分痕迹。
 
@@ -94,16 +352,17 @@
 
 #### 参阅
 
-- [L129　Karim R. Lakhani、Eric von Hippel，How Open Source Software Works: “Free” User-to-User Assistance，2003 年，Research Policy 32(6)，923–943。](https://doi.org/10.1016/S0048-7333%2802%2900095-1)
-- [L59　CHAOSS，Metric: Types of Contributions。](https://www.chaoss.community/kb/metric-types-of-contributions/)
+- [Karim R. Lakhani、Eric von Hippel，How Open Source Software Works: “Free” User-to-User Assistance，2003 年，Research Policy 32(6)，923–943。](https://doi.org/10.1016/S0048-7333%2802%2900095-1)
 
-<a id="p80"></a>
+- [CHAOSS，Metric: Types of Contributions。](https://www.chaoss.community/kb/metric-types-of-contributions/)
 
-### 开源贡献（续）
+<a id="p98"></a>
 
-**C15　｜　核心概念　｜　合订稿第 80 页**
+## 98　开源贡献（续）
 
-#### 贡献、投入和成果的区别
+#### [核心概念](../../current/front/matrix.md#p26)
+
+### 贡献、投入和成果的区别
 
 投入说明为工作提供了什么条件。劳动者投入时间，组织提供经费、设备和工作机会。贡献则需要辨明这些投入经过怎样的工作，对共同成果或协作条件起了什么作用。投入相当的两项工作，可能因原有知识、协作方式和问题难度不同，带来很不相同的改进。
 
@@ -113,7 +372,7 @@
 
 没有被采纳的提议也可能留下贡献。提出办法的人揭示了原先未被注意的约束，检验者说明它在什么条件下不成立，项目由此修正了原有要求。是否留下可以被其他人利用的认识，决定了这类工作能否越过一次讨论的范围。
 
-#### 可见性与实际作用
+### 可见性与实际作用
 
 记录的产生取决于工具怎样组织工作。有些工具为提交和合并各留一条记录，却把许多轮深入讨论放在同一处。有些工作的直接作用是减少以后的问题。判断得当的评审可能避免一次错误发布，后来的使用者反而很难看见这项劳动。
 
@@ -125,23 +384,25 @@
 
 #### 参阅
 
-- [L121　Gousios 等，An Exploratory Study of the Pull-Based Software Development Model，2014 年，ICSE。](https://doi.org/10.1145/2568225.2568260)
-- [L470　Jean-Gabriel Young 等，Which Contributions Count? Analysis of Attribution in Open Source，2021 年，MSR 2021。](https://bagrow.com/pdf/young2021-which-contributions.pdf#page=1)
-- [L471　John Meluso 等，Invisible Labor in Open Source Software Ecosystems，2024 年，arXiv 2401.06889。](https://arxiv.org/abs/2401.06889)
+- [Gousios 等，An Exploratory Study of the Pull-Based Software Development Model，2014 年，ICSE。](https://doi.org/10.1145/2568225.2568260)
 
-<a id="p81"></a>
+- [Jean-Gabriel Young 等，Which Contributions Count? Analysis of Attribution in Open Source，2021 年，MSR 2021。](https://bagrow.com/pdf/young2021-which-contributions.pdf#page=1)
+
+- [John Meluso 等，Invisible Labor in Open Source Software Ecosystems，2024 年，arXiv 2401.06889。](https://arxiv.org/abs/2401.06889)
+
+<a id="p99"></a>
 
 <a id="c16"></a>
 
-### 开源贡献者
+## 99　开源贡献者
 
-**C16　｜　核心概念　｜　合订稿第 81 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 开源贡献者（Open Source Contributor）是为开源项目或社区作出贡献的个人或组织。认定贡献者，需要说明所指的项目、考察的时期，以及有关个人或组织实际完成的工作。同一项劳动可以涉及多人，同一人也可以在不同项目中承担不同职责。
 
 “使用者”“贡献者”和“维护者”分别描述人与成果之间的不同关系。使用者从成果的功能中受益，贡献者参加了对成果或协作条件有帮助的工作，维护者还持续承担照料项目的职责。三种身份可以同时属于一个人，也可以随参与方式的改变而变化。
 
-#### 共同劳动中的贡献归属
+### 共同劳动中的贡献归属
 
 贡献归属（contribution attribution）指依据工作记录和参与者的说明，辨认一项工作由哪些人或组织完成，以及各方分别起了什么作用。只登记把最终结果交给项目的人，会遗漏提出关键判断、共同撰写和独立验证的其他参与者。
 
@@ -149,7 +410,7 @@
 
 组织可以安排人员、提供设备和经费，承担某项工作的持续投入。个人的贡献说明劳动由谁完成，组织的贡献说明这些劳动由谁组织和支持。同一项工作可以同时反映个人和组织的作用，汇总工作量时则要避免重复计算。
 
-#### 个人身份与组织联系
+### 个人身份与组织联系
 
 协作平台依据账户和署名保存记录。一个人可能使用多个账户，也可能在不同时期改用不同的联系地址。统计在一段时期中作出贡献的人数，需要辨明哪些记录属于同一个人，并说明尚难核实的记录怎样处理。
 
@@ -159,16 +420,17 @@
 
 #### 参阅
 
-- [L117　Georg von Krogh 等，Community, Joining, and Specialization in Open Source Software Innovation，2003 年，Research Policy 32(7)，1217–1241。](https://doi.org/10.1016/S0048-7333%2803%2900050-7)
-- [L120　Ducheneaut，Socialization in an Open Source Software Community: A Socio-Technical Analysis，2005 年，CSCW 14。](https://doi.org/10.1007/s10606-005-9000-1)
+- [Georg von Krogh 等，Community, Joining, and Specialization in Open Source Software Innovation，2003 年，Research Policy 32(7)，1217–1241。](https://doi.org/10.1016/S0048-7333%2803%2900050-7)
 
-<a id="p82"></a>
+- [Ducheneaut，Socialization in an Open Source Software Community: A Socio-Technical Analysis，2005 年，CSCW 14。](https://doi.org/10.1007/s10606-005-9000-1)
 
-### 开源贡献者（续）
+<a id="p100"></a>
 
-**C16　｜　核心概念　｜　合订稿第 82 页**
+## 100　开源贡献者（续）
 
-#### 一个人以什么身份参加
+#### [核心概念](../../current/front/matrix.md#p26)
+
+### 一个人以什么身份参加
 
 贡献者的身份包含几个彼此关联的方面。一个自然人可以使用不同账户，受雇于某个组织，在项目中又承担特定职责。账户帮助辨认活动，雇用关系说明可能的劳动条件，社区角色表明他能否代表项目行事。这些信息各自支持不同的判断。
 
@@ -178,7 +440,7 @@
 
 统计参与人数时需要处理同一人使用多个账户的情形，也须识别多人共享的账户和自动化工具。归并应有可靠依据。不能确定两个账户是否属于同一人时，保留这种不确定性，比根据姓名相似作出肯定判断更能保护贡献者的权益。
 
-#### 个人劳动与组织支持
+### 个人劳动与组织支持
 
 组织为员工提供时间、设备和参与授权，还可以把开源工作列入岗位职责。个人则在具体工作中作出专业判断。把个人列为贡献者，同承认组织提供了劳动条件可以同时成立。若统计目的是估计全部劳动量，两个层次上的记录应当相互对应，避免相加。
 
@@ -190,23 +452,25 @@
 
 #### 参阅
 
-- [L126　Karim R. Lakhani、Robert G. Wolf，Why Hackers Do What They Do: Understanding Motivation and Effort in Free/Open Source Software Projects，2005 年，Perspectives on Free and Open Source Software。](https://ocw.mit.edu/courses/15-352-managing-innovation-emerging-trends-spring-2005/8733c45a525ebcede867a9fb282398ca_lakhaniwolf.pdf)
-- [L438　王哲、李志星、王涛、张洋、周明辉、刘旭东，中国软件开源生态贡献者行为分析，2026 年，中国科学：信息科学 56(7)，1635–1651。](https://files.sciengine.com/pdfs/1674-7267/959A4FFA978F49C3873EC69E467113FB-mark.pdf#page=1)
-- [L470　Jean-Gabriel Young 等，Which Contributions Count? Analysis of Attribution in Open Source，2021 年，MSR 2021。](https://bagrow.com/pdf/young2021-which-contributions.pdf#page=1)
+- [Karim R. Lakhani、Robert G. Wolf，Why Hackers Do What They Do: Understanding Motivation and Effort in Free/Open Source Software Projects，2005 年，Perspectives on Free and Open Source Software。](https://ocw.mit.edu/courses/15-352-managing-innovation-emerging-trends-spring-2005/8733c45a525ebcede867a9fb282398ca_lakhaniwolf.pdf)
 
-<a id="p83"></a>
+- [王哲、李志星、王涛、张洋、周明辉、刘旭东，中国软件开源生态贡献者行为分析，2026 年，中国科学：信息科学 56(7)，1635–1651。](https://files.sciengine.com/pdfs/1674-7267/959A4FFA978F49C3873EC69E467113FB-mark.pdf#page=1)
+
+- [Jean-Gabriel Young 等，Which Contributions Count? Analysis of Attribution in Open Source，2021 年，MSR 2021。](https://bagrow.com/pdf/young2021-which-contributions.pdf#page=1)
+
+<a id="p101"></a>
 
 <a id="c17"></a>
 
-### 项目维护者
+## 101　项目维护者
 
-**C17　｜　核心概念　｜　合订稿第 83 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 项目维护者（Project Maintainer）是持续处理问题、审查改动，并使开源项目能够继续运行和发展的参与者。维护者可以照料整个项目，也可以专门负责其中一部分工作。不同项目对这一角色采用的名称、选任办法和授权范围有所差异。
 
 一项改进通常围绕某个具体需要提出。维护者要把这一需要同项目原有的用途、其他使用者的需要以及今后能够承担的维护工作联系起来。新功能一旦进入共同版本，后续的检验、说明和修订也会随之增加。
 
-#### 维护工作中的判断
+### 维护工作中的判断
 
 维护者首先要判断收到的报告涉及哪一部分成果，所述问题能否复现，现有资料是否足以作出判断。将相互关联的报告放在一起，可以帮助参与者辨认共同原因，也能减少不同人员分别调查同一问题所耗费的劳动。
 
@@ -216,7 +480,7 @@
 
 维护者还要使别人能够接替自己。把关键判断所依据的材料同相应版本一起保存，邀请其他成员参与评审，并让他们逐步独立处理问题，可以使原先集中在个人手中的维护知识得到传授和检验。
 
-#### 工作职责与决定权限
+### 工作职责与决定权限
 
 合入（merge）是把一项修改纳入项目共同维护的版本。发布（release）是按项目程序选定一个版本，以项目名义提供给使用者。评审者可以提出采纳意见，执行合入的人负责改变共同版本，批准发布的人则要判断这一版本是否已经具备对外提供的条件。
 
@@ -224,15 +488,15 @@
 
 #### 参阅
 
-- [L110　Karl Fogel，Producing Open Source Software，第 2 版，第 3、4、7 章。](https://www.producingoss.com/en/producingoss.html)
+- [Karl Fogel，Producing Open Source Software，第 2 版，第 3、4、7 章。](https://www.producingoss.com/en/producingoss.html)
 
-<a id="p84"></a>
+<a id="p102"></a>
 
-### 项目维护者（续）
+## 102　项目维护者（续）
 
-**C17　｜　核心概念　｜　合订稿第 84 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
-#### 维护者与其他参与角色
+### 维护者与其他参与角色
 
 一项贡献完成之后，贡献者可以结束这次参与。维护者同这项成果的联系通常要延续到下一次改动。原来作过的决定当中，哪些仍须遵守，哪些可以重议，哪些会影响其他工作，都需要有人能够在后来者询问时说明理由。
 
@@ -240,7 +504,7 @@
 
 维护权限还受工作范围的限制。独立负责某个模块的人，往往可以决定模块内部的改动。模块向外提供的接口一旦改变，其他模块也可能需要调整。此时就要请依赖这个接口的人共同考察影响，商定先后次序和过渡期限。
 
-#### 技术判断与工作的接续
+### 技术判断与工作的接续
 
 维护者经常掌握一种很难从成品中直接读出的知识。他知道哪些看似多余的安排保护着仍在使用的旧版本，哪些限制来自已经消失的条件。保存取舍的理由，使接手人能够把仍须遵循的约束同可以重新讨论的选择区分开来。
 
@@ -252,24 +516,27 @@
 
 #### 参阅
 
-- [L58　Linux Kernel Documentation，Feature and Driver Maintainers，6.17 版。](https://docs.kernel.org/6.17/maintainer/feature-and-driver-maintainers.html)
-- [L43　S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
-- [L338　David L. Parnas，Software Aging，1994 年，ICSE 1994。](https://doi.org/10.1109/ICSE.1994.296790)
-- [L472　Johan Linåker 等，Sustaining Maintenance Labor for Healthy Open Source Software Projects through Human Infrastructure: A Maintainer Perspective，2024 年，arXiv 2408.06723。](https://arxiv.org/abs/2408.06723)
+- [Linux Kernel Documentation，Feature and Driver Maintainers，6.17 版。](https://docs.kernel.org/6.17/maintainer/feature-and-driver-maintainers.html)
 
-<a id="p85"></a>
+- [S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
+
+- [David L. Parnas，Software Aging，1994 年，ICSE 1994。](https://doi.org/10.1109/ICSE.1994.296790)
+
+- [Johan Linåker 等，Sustaining Maintenance Labor for Healthy Open Source Software Projects through Human Infrastructure: A Maintainer Perspective，2024 年，arXiv 2408.06723。](https://arxiv.org/abs/2408.06723)
+
+<a id="p103"></a>
 
 <a id="t30"></a>
 
-### 用户创新
+## 103　用户创新
 
-**T30　｜　重点学理　｜　合订稿第 85 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 用户创新（User Innovation）是指个人或组织为了从使用中直接获益，自行开发出新的或显著改进的产品或方法，并将其投入使用的过程。创新管理学者冯·希佩尔等人由此考察产品的使用者在什么条件下会亲自解决技术问题，以及这些解决办法怎样传播给更多人。
 
 埃里克·冯·希佩尔在研究创新来源时，按照创新者预期从何处取得主要收益，区分用户与生产者。用户预期从使用改进后的成果中获益，生产者预期从向他人提供有关产品或服务中获益。一家生产企业在改进自己使用的工具时，也可以处于用户的位置。
 
-#### 需求知识与解决问题的能力
+### 需求知识与解决问题的能力
 
 用户在实际工作中了解困难发生的条件，能够判断一个办法在当地是否适用。把这些知识完整地传给另一方，常常需要耗费大量时间和精力。把信息转移到另一处并使接收者能够有效利用它，代价越高，这种信息的黏性（stickiness）就越大。
 
@@ -277,7 +544,7 @@
 
 即使了解需要，用户仍要比较自己预期取得的好处与投入的代价。一项改进只对少数使用者有用，生产者未必能靠销售收回开发费用。对经常受到同一困难影响的用户，亲自解决问题所能节省的劳动却可能足以补偿投入。
 
-#### 开源条件下的用户改进
+### 开源条件下的用户改进
 
 取得源代码和修改权，使具备相应知识的用户能够在自己的使用条件下直接试验，并据实际效果调整方案。用户向项目提供需求和复现材料，可以帮助别人完成改进。认定用户本人实施了创新，还应辨明解决办法中哪些内容由用户开发，以及改进是否已经投入使用。
 
@@ -287,15 +554,15 @@
 
 #### 参阅
 
-- [L132　von Hippel，The Dominant Role of Users in the Scientific Instrument Innovation Process，1976年，Research Policy 5(3)。](https://doi.org/10.1016/0048-7333%2876%2990028-7)
+- [von Hippel，The Dominant Role of Users in the Scientific Instrument Innovation Process，1976 年，Research Policy 5(3)。](https://doi.org/10.1016/0048-7333%2876%2990028-7)
 
-<a id="p86"></a>
+<a id="p104"></a>
 
-### 用户创新（续）
+## 104　用户创新（续）
 
-**T30　｜　重点学理　｜　合订稿第 86 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 创新活动为什么会靠近使用者
+### 创新活动为什么会靠近使用者
 
 冯·希佩尔研究科学仪器等产品时注意到，关于需要的知识和关于技术解决办法的知识，往往掌握在不同主体手中。某些知识很难脱离产生它的工作环境，传给另一方需要大量时间和反复交流。研究者把这种转移代价很高的信息称为黏性信息。
 
@@ -303,7 +570,7 @@
 
 使用和销售是相对于同一项改进而言的两种获益方式。生产企业为改进自己的工艺而开发工具时，相对于这种工具也处在用户的位置。用户创新所说的用户因而可以是个人，也可以是组织。
 
-#### 领先用户及其限度
+### 领先用户及其限度
 
 领先用户在某种需求普遍出现以前就已强烈感到这种需要，并且预期解决它会给自己带来较大收益。这两个条件分别说明为何能够较早接触问题，以及为何愿意自行付出代价。熟练使用现有产品的人，并不必然具备这两个特征。
 
@@ -315,28 +582,27 @@
 
 #### 参阅
 
-- [L130　von Hippel，Lead Users: A Source of Novel Product Concepts，1986 年，Management Science 32(7)。](https://doi.org/10.1287/mnsc.32.7.791)
-- [L224　von Hippel，“Sticky Information” and the Locus of Problem Solving，1994 年，Management Science 40(4)。](https://doi.org/10.1287/mnsc.40.4.429)
-- [L345　von Hippel & Katz，Shifting Innovation to Users via Toolkits，2002 年，Management Science 48(7)。](https://doi.org/10.1287/mnsc.48.7.821.2817)
-- [L85　Eric von Hippel，Democratizing Innovation，2005 年，MIT Press。](https://mitpress.mit.edu/9780262720472/democratizing-innovation/)
+- [von Hippel，Lead Users: A Source of Novel Product Concepts，1986 年，Management Science 32(7)。](https://doi.org/10.1287/mnsc.32.7.791)
 
-<a id="s4-2"></a>
+- [von Hippel，“Sticky Information” and the Locus of Problem Solving，1994 年，Management Science 40(4)。](https://doi.org/10.1287/mnsc.40.4.429)
 
-## 4.2　企业在开源生态中的作用
+- [von Hippel & Katz，Shifting Innovation to Users via Toolkits，2002 年，Management Science 48(7)。](https://doi.org/10.1287/mnsc.48.7.821.2817)
 
-<a id="p87"></a>
+- [Eric von Hippel，Democratizing Innovation，2005 年，MIT Press。](https://mitpress.mit.edu/9780262720472/democratizing-innovation/)
+
+<a id="p105"></a>
 
 <a id="t26"></a>
 
-### 分工与协作
+## 105　分工与协作
 
-**T26　｜　统领学理　｜　合订稿第 87 页**
+#### [统领学理](../../current/front/matrix.md#p27)
 
 分工与协作（Division of Labour and Cooperation）是研究社会劳动怎样组织起来的两个基本范畴。分工指不同劳动者或生产单位分别承担不同的工作。协作指多人按照一定安排，在同一生产过程或相互联系的生产过程中配合劳动。
 
 马克思主义政治经济学研究劳动的结合方式怎样影响生产力。马克思在《资本论》中考察了许多劳动者集中从事同类工作的情形，又分析了工场手工业怎样把产品的制作分成若干专门工序。由此可以分别考察共同劳动和专业分工的作用。
 
-#### 劳动结合产生的生产能力
+### 劳动结合产生的生产能力
 
 多人共同从事同类工作，可以在有限时间内完成一个人来不及完成的任务。这种协作在各人所做的工作尚无专业差别时就可以发生。分工进一步发展，各人连续承担特定工序，可以积累专门技能，减少在不同工作之间转换的时间。
 
@@ -346,7 +612,7 @@
 
 企业内部的分工可以由同一管理机构安排。不同企业的分工还要通过交换和协议等方式建立联系。把这一分析用于跨企业的开源协作，尤其要说明，分别受雇于不同企业的劳动者依据什么安排彼此的工作。
 
-#### 跨企业开发与共同验证
+### 跨企业开发与共同验证
 
 各企业可以把产品中共同需要的部分交由多方合作开发，保留各自的集成和交付工作。负责开发的人说明修改的依据，掌握不同设备和使用条件的人分别检验改动。把采用同一方法得到的检验结果相互比较，有助于发现单个企业在自身条件下难以辨认的限制。
 
@@ -354,15 +620,15 @@
 
 #### 参阅
 
-- [L02　马克思，《资本论》第一卷 协作，1867 年。](https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm)
+- [马克思，《资本论》第一卷 协作，1867 年。](https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm)
 
-<a id="p88"></a>
+<a id="p106"></a>
 
-### 分工与协作（续）
+## 106　分工与协作（续）
 
-**T26　｜　统领学理　｜　合订稿第 88 页**
+#### [统领学理](../../current/front/matrix.md#p27)
 
-#### 个别劳动怎样形成社会生产力
+### 个别劳动怎样形成社会生产力
 
 马克思分析协作时，关心在共同计划下同时劳动的人，为什么能够取得各自分散劳动时难以达到的结果。劳动可以同时在不同地点展开，也可以在一个有限的时间内集中起来。分散的知识和操作彼此配合，还会使原来任何一个人都无法单独完成的任务成为可能。
 
@@ -370,7 +636,7 @@
 
 社会分工使不同生产单位相互依赖，单个生产过程中的分工则使不同操作共同形成一种产品。开源协作可能跨越企业边界，又把不同单位的劳动直接结合到同一项设计上。两种分工在这里有了具体联系。
 
-#### 跨组织协作的条件
+### 跨组织协作的条件
 
 企业内部可以根据岗位分派任务。跨机构开源协作缺少统一的雇用关系，因而要借助共同技术要求、可检验的工作结果和受到承认的决策程序，使许多人的劳动在时间和内容上彼此适合。共同成果在这里既是上一次协作的结果，又是下一次分工的条件。
 
@@ -382,28 +648,27 @@
 
 #### 参阅
 
-- [L219　Thomas W. Malone、Kevin Crowston，The Interdisciplinary Study of Coordination，1994 年，ACM Computing Surveys 26(1)。](https://doi.org/10.1145/174666.174668)
-- [L48　C. Y. Baldwin、K. B. Clark，The Architecture of Participation: Does Code Architecture Mitigate Free Riding in the Open Source Development Model?，2006 年，Management Science 52(7), 1116–1127。](https://doi.org/10.1287/mnsc.1060.0546)
-- [L220　Kevin Crowston 等，Coordination of Free/Libre Open Source Software Development，2005 年，ICIS 2005。](https://aisel.aisnet.org/icis2005/16/)
-- [L135　Conway，How Do Committees Invent?，1968 年，Datamation。](https://www.melconway.com/Home/Committees_Paper.html)
+- [Thomas W. Malone、Kevin Crowston，The Interdisciplinary Study of Coordination，1994 年，ACM Computing Surveys 26(1)。](https://doi.org/10.1145/174666.174668)
 
-<a id="s4-3"></a>
+- [C. Y. Baldwin、K. B. Clark，The Architecture of Participation: Does Code Architecture Mitigate Free Riding in the Open Source Development Model?，2006 年，Management Science 52(7), 1116–1127。](https://doi.org/10.1287/mnsc.1060.0546)
 
-## 4.3　高校与科研机构的知识创新与人才培养
+- [Kevin Crowston 等，Coordination of Free/Libre Open Source Software Development，2005 年，ICIS 2005。](https://aisel.aisnet.org/icis2005/16/)
 
-<a id="p89"></a>
+- [Conway，How Do Committees Invent?，1968 年，Datamation。](https://www.melconway.com/Home/Committees_Paper.html)
+
+<a id="p107"></a>
 
 <a id="t35"></a>
 
-### 自我决定理论
+## 107　自我决定理论
 
-**T35　｜　重点学理　｜　合订稿第 89 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 自我决定理论（Self-Determination Theory）是动机心理学中解释行动意愿及其变化的一种理论。为什么有些事情起初是在外界要求下完成的，后来人们却愿意主动承担？同样的奖励，为什么有时能鼓励人继续投入，有时反而使原来的兴趣减弱？
 
 一个人因为编程本身让他感到有趣而参与，属于内在动机。为了取得能同活动分开的结果，如学分或报酬而参加，属于外在动机。外在动机也有不同程度的自主性。
 
-#### 动机的来源与自主程度
+### 动机的来源与自主程度
 
 理查德·瑞安和爱德华·德西等人提出的自我决定理论（self-determination theory）进一步区分了动机的来源和行动的自主程度。外在动机既可以表现为服从外部要求，也可以表现为本人认同一项工作所能带来的结果，并自愿为此投入劳动。
 
@@ -411,7 +676,7 @@
 
 自我决定理论特别重视三种基本心理需要。自主指感到行动出于自己的意愿。胜任指感到自己能够有效地完成任务。关系需要则表现为希望同他人建立联系，关心他人并得到关心。工作条件怎样影响这三种需要的满足，是理解动机变化的线索。
 
-#### 开源学习中的参与和成长
+### 开源学习中的参与和成长
 
 高校学生参加开源项目时，完成学业要求、掌握专业技能和解决难题的乐趣可以同时发挥作用。随着学生逐步熟悉项目，他们还可能开始重视自己对其他人的帮助。初次参加的理由和长期留下的理由因而可能有所不同。
 
@@ -421,15 +686,15 @@
 
 #### 参阅
 
-- [L363　Ryan & Deci，Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being，2000 年，American Psychologist 55(1)。](https://pubmed.ncbi.nlm.nih.gov/11392867/)
+- [Ryan & Deci，Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being，2000 年，American Psychologist 55(1)。](https://pubmed.ncbi.nlm.nih.gov/11392867/)
 
-<a id="p90"></a>
+<a id="p108"></a>
 
-### 自我决定理论（续）
+## 108　自我决定理论（续）
 
-**T35　｜　重点学理　｜　合订稿第 90 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 外在要求怎样成为自己的选择
+### 外在要求怎样成为自己的选择
 
 自我决定理论把自主理解为人对自己行动的认可。一个人可以主动寻求同伴帮助，也可以自愿接受严格的技术要求。能否独自完成任务和是否出于自己的认可去行动，属于两个问题。
 
@@ -437,7 +702,7 @@
 
 即便一项工作已经得到高度认同，只要行动仍是为了取得同活动本身可以分开的结果，就仍属外在动机。自主程度提高和兴趣本身增强，因而是可以分别发生的变化。
 
-#### 反馈、报酬与持续参与
+### 反馈、报酬与持续参与
 
 同一条评审意见可以让人理解自己的进步，也可以使人感到自己只能服从。指出问题依据、允许解释并使改进的效果可以辨认，有助于形成胜任感。以排斥或羞辱相威胁，则可能同时损害自主感与归属感。
 
@@ -449,22 +714,21 @@
 
 #### 参阅
 
-- [L366　Deci & Ryan，The “What” and “Why” of Goal Pursuits: Human Needs and the Self-Determination of Behavior，2000 年，Psychological Inquiry 11(4)。](https://doi.org/10.1207/S15327965PLI1104_01)
-- [L89　Richard M. Ryan、Edward L. Deci，Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions，2000 年，Contemporary Educational Psychology 25, 54–67。](https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2000_RyanDeci_IntExtDefs.pdf)
-- [L365　Gagné & Deci，Self-Determination Theory and Work Motivation，2005 年，Journal of Organizational Behavior 26。](https://doi.org/10.1002/job.322)
-- [L457　Patrick Mair 等，Motivation, Values, and Work Design as Drivers of Participation in the R Open Source Project for Statistical Computing，2015 年，PNAS 112(48)，14788–14792。](https://pmc.ncbi.nlm.nih.gov/articles/PMC4672828/)
+- [Deci & Ryan，The “What” and “Why” of Goal Pursuits: Human Needs and the Self-Determination of Behavior，2000 年，Psychological Inquiry 11(4)。](https://doi.org/10.1207/S15327965PLI1104_01)
 
-<a id="s4-4"></a>
+- [Richard M. Ryan、Edward L. Deci，Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions，2000 年，Contemporary Educational Psychology 25, 54–67。](https://selfdeterminationtheory.org/wp-content/uploads/2014/04/2000_RyanDeci_IntExtDefs.pdf)
 
-## 4.4　公共机构、基金会与平台的职责
+- [Gagné & Deci，Self-Determination Theory and Work Motivation，2005 年，Journal of Organizational Behavior 26。](https://doi.org/10.1002/job.322)
 
-<a id="p91"></a>
+- [Patrick Mair 等，Motivation, Values, and Work Design as Drivers of Participation in the R Open Source Project for Statistical Computing，2015 年，PNAS 112(48)，14788–14792。](https://pmc.ncbi.nlm.nih.gov/articles/PMC4672828/)
+
+<a id="p109"></a>
 
 <a id="c21"></a>
 
-### 开源生态
+## 109　开源生态
 
-**C21　｜　统领概念　｜　合订稿第 91 页**
+#### [统领概念](../../current/front/matrix.md#p26)
 
 开源生态（Open Source Ecosystem）是参与者、项目与支持组织围绕开源成果，通过技术依赖、资源交换、人才流动和共同规则形成的关系网络。研究一项开源成果的产生和延续，往往需要把考察范围从直接开发它的人群扩大到同它发生联系的其他群体。
 
@@ -472,7 +736,7 @@
 
 考察范围应当随研究的问题确定。沿技术依赖追溯，可以辨认哪些项目共用同一组件。沿人员分工追溯，则可以辨认哪些项目的日常维护实际上依靠同一批人。
 
-#### 项目之间的联系
+### 项目之间的联系
 
 技术依赖使一项修改的影响能够超出原有项目的范围。项目之间还可能因为共同使用一套检验设施而相互联系。前一种联系使有关各方需要了解版本的变化，后一种联系则使它们共同关心设施的使用条件、费用分担和持续运行。
 
@@ -480,7 +744,7 @@
 
 企业在这一网络中既可能是基础成果的使用者，也可能承担共同开发和长期维护。各方的专长只有在实际工作中能够相互配合，才会形成互补关系。一家机构的投入能使另一家机构的成果更容易得到利用，是判断这种关系的重要依据。
 
-#### 共同设施与公共职责
+### 共同设施与公共职责
 
 协作平台为项目提供保存版本、交换意见和检验改动的条件。基金会可以受托管理项目资产、协调经费并提供专业服务。公共机构可以制定有关规则，支持具有广泛用途的基础设施和人才培养。这些职能可以由多类组织分别承担。
 
@@ -488,15 +752,15 @@
 
 #### 参阅
 
-- [L51　K. Manikas、K. M. Hansen，Software Ecosystems – A Systematic Literature Review，2013 年，Journal of Systems and Software 86(5), 1294–1306。](https://doi.org/10.1016/j.jss.2012.12.026)
+- [K. Manikas、K. M. Hansen，Software Ecosystems – A Systematic Literature Review，2013 年，Journal of Systems and Software 86(5), 1294–1306。](https://doi.org/10.1016/j.jss.2012.12.026)
 
-<a id="p92"></a>
+<a id="p110"></a>
 
-### 开源生态（续）
+## 110　开源生态（续）
 
-**C21　｜　统领概念　｜　合订稿第 92 页**
+#### [统领概念](../../current/front/matrix.md#p26)
 
-#### 生态的边界怎样确定
+### 生态的边界怎样确定
 
 从一项技术出发，可以向上追到支撑它的基础组件，向下追到采用它的产品，也可以横向追到共同提供工具和服务的其他项目。沿不同联系划出的范围，分别适合研究技术依赖、产业扩散和组织学习。使用“生态”一词，需要说明哪些联系与当前问题有关。
 
@@ -504,7 +768,7 @@
 
 生态的边界还有时间性。过去共同开发形成的人员联系可能延续很久，技术上的直接依赖却已消失。给出考察时期，才容易判断哪些联系仍在组织现在的工作，哪些只说明以往的来路。
 
-#### 生态与产业链、平台的关系
+### 生态与产业链、平台的关系
 
 产业链强调从投入到生产、流通和使用的分工。生态研究还关心处在相近环节的主体怎样相互补充或彼此替代，以及共用的规则和设施怎样影响进入机会。平台可以承载这些联系中的一部分，同一个生态却可能分布在多个平台之上。
 
@@ -516,7 +780,10 @@
 
 #### 参阅
 
-- [L349　Lungu 等，The Small Project Observatory: Visualizing Software Ecosystems，2010 年，Science of Computer Programming 75(4)。](https://doi.org/10.1016/j.scico.2009.09.004)
-- [L143　Ron Adner、Rahul Kapoor，Value Creation in Innovation Ecosystems: How the Structure of Technological Interdependence Affects Firm Performance in New Technology Generations，2010年，Strategic Management Journal 31(3)，306–333。](https://doi.org/10.1002/smj.821)
-- [L176　Star & Ruhleder，Steps Toward an Ecology of Infrastructure: Design and Access for Large Information Spaces，1996 年，Information Systems Research 7(1)。](https://doi.org/10.1287/isre.7.1.111)
-- [L213　Linus Dahlander、Mats G. Magnusson，Relationships between Open Source Software Companies and Communities: Observations from Nordic Firms，2005 年，Research Policy 34(4)，481–493。](https://doi.org/10.1016/j.respol.2005.02.003)
+- [Lungu 等，The Small Project Observatory: Visualizing Software Ecosystems，2010 年，Science of Computer Programming 75(4)。](https://doi.org/10.1016/j.scico.2009.09.004)
+
+- [Ron Adner、Rahul Kapoor，Value Creation in Innovation Ecosystems: How the Structure of Technological Interdependence Affects Firm Performance in New Technology Generations，2010年，Strategic Management Journal 31(3)，306–333。](https://doi.org/10.1002/smj.821)
+
+- [Star & Ruhleder，Steps Toward an Ecology of Infrastructure: Design and Access for Large Information Spaces，1996 年，Information Systems Research 7(1)。](https://doi.org/10.1287/isre.7.1.111)
+
+- [Linus Dahlander、Mats G. Magnusson，Relationships between Open Source Software Companies and Communities: Observations from Nordic Firms，2005 年，Research Policy 34(4)，481–493。](https://doi.org/10.1016/j.respol.2005.02.003)

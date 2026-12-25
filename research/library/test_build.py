@@ -208,6 +208,16 @@ class CatalogTest(unittest.TestCase):
             self.assertEqual(len(archive["hash"]), 64)
             self.assertGreaterEqual(len(payload.pop("stories")), 100)
             ids = payload.pop("readingIds")
+            edition = payload.pop("primer")
+            self.assertEqual(edition["edition"], "COSP-20261225-308")
+            self.assertEqual(set(edition["readingPages"]), set(ids))
+            chapters = [c for group in edition["parts"] for c in group["chapters"]]
+            sections = [s for ch in chapters for s in ch["sections"]]
+            self.assertEqual((len(chapters), len(sections)), (16, 49))
+            self.assertEqual({key for s in sections for key in s["related"]},
+                             {s["id"] for s in self.data["sections"]})
+            self.assertIn("五、开源创新的基本规律", (out / "reading/introduction.html").read_text(encoding="utf-8"))
+            self.assertEqual((out / "reading/afterword2.html").read_text(encoding="utf-8").count("<table>"), 2)
             self.assertEqual(self.data, payload)
             self.assertEqual(len(set(ids)), 83)
             self.assertEqual(set(ids), {x["key"] for x in payload["items"]

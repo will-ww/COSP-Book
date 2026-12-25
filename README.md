@@ -8,17 +8,23 @@
 
 开放原子国际开源基金会牵头，奇点智能研究院参与。从中国实践出发，建构具有全球解释力的开源知识体系。全书追问，怎样使分散的创新活动形成持续的创新能力，使共同创造的成果能够长期造福社会。
 
-## 五篇十六章 · 三条线索
+## 五篇十六章 · 四十九节 · 一百四十八目
 
-**[247 页通过稿](book/current/workbook.md)　·　[在线阅读](https://will-ww.github.io/COSP-Book/reading/)　·　[十六章联读表](book/current/methods.md)　·　[榕下书架](book/current/front/bookshelf.md)**
+**[308 页合订本](book/current/workbook.md)　·　[在线阅读](https://will-ww.github.io/COSP-Book/reading/)　·　[十六章联读表](book/current/methods.md)　·　[榕下书架](book/current/front/bookshelf.md)**
+
+**开源如何将人类知识的积累，转化为社会创新能力的积累？**
+
+[第 21 页　开源创新的基本规律](https://will-ww.github.io/COSP-Book/reading/introduction.html#p21)　·　[第 304 页　五种网络各能说明什么](https://will-ww.github.io/COSP-Book/reading/afterword2.html#p304)　·　[第 305 页　从网络的位置，到作出选择的能力](https://will-ww.github.io/COSP-Book/reading/afterword2.html#p305)
 
 核心概念帮助读者认识开源世界，重点学理帮助读者理解开源世界如何运行。我们还希望读者获得一种**通过开源认识人类创新活动的思维方式**。这就是第三条线索的用意。
 
-[导论](book/current/front/introduction.md)由知识的积累谈到重新组织知识的自由与能力。每章从一个问题出发，把概念和学理用于判断。例如，[第五章](book/chapters/05/manuscript.md#p94)追问下游节约的劳动怎样回到共同生产，[第十二章](book/chapters/12/manuscript.md#p178)考察合作各方能否逐渐成为新问题的提出者和新合作的组织者。读到[后记二](book/current/front/afterword2.md)，再一起考虑我们愿意建设怎样的协作网络。
+[导论](book/current/front/introduction.md)由知识的积累谈到重新组织知识的自由与能力。每章从一个问题出发，把概念和学理用于判断。例如，[第五章](book/chapters/05/manuscript.md#p117)追问下游节约的劳动怎样回到共同生产，[第十二章](book/chapters/12/manuscript.md#p222)考察合作各方能否逐渐成为新问题的提出者和新合作的组织者。读到[后记二](book/current/front/afterword2.md)，再一起考虑我们愿意建设怎样的协作网络。
 
 ## 开源知识库 · Open Source Atlas
 
-[全书案例与出处](https://will-ww.github.io/COSP-Book/cases/)　·　[八组跨章联读与 57 节索引](research/library/cases/README.md)　·　[下载逐节表](https://will-ww.github.io/COSP-Book/cases/sections.csv)
+[新版按章阅读](https://will-ww.github.io/COSP-Book/#/chapters)使用 49 节目录。[247 页版](book/current/workbook-247.md)的 57 个取材位置保留原编号，按主题与新版互相链接。
+
+[前版案例与出处](https://will-ww.github.io/COSP-Book/cases/)　·　[八组跨章联读与 57 节取材索引](research/library/cases/README.md)　·　[下载逐节表](https://will-ww.github.io/COSP-Book/cases/sections.csv)
 
 [开源数据故事库](https://will-ww.github.io/COSP-Book/#/stories)　·　[100 则故事与原始出处](research/library/stories/README.md)　·　[互动复算](https://will-ww.github.io/COSP-Book/#/stories?show=lab)　·　[下载 Markdown、JSON 和 CSV](https://will-ww.github.io/COSP-Book/stories/COSP-Data-Stories.zip)
 
@@ -38,7 +44,7 @@
 
 [本轮决议](book/current/decisions.md)　·　[卷首与卷末](book/current/front/README.md)　·　[论断与证据](research/catalog.md#e04)　·　[学术文献库](research/literature/README.md)　·　[按节查文献](research/literature/sections.md)
 
-五篇十六章、57 节，38 个核心概念中有 7 个统领概念，28 项重点学理中有 9 项统领学理。另设 17 个联读词和 2 项章内工具。各章的基本原理与方法共 16 页，另有 17 节综合论述。
+五篇十六章、49 节、148 目，38 个核心概念中有 7 个统领概念，28 项重点学理中有 9 项统领学理。另设 17 个联读词和 2 项章内工具。各章的基本原理与方法共 16 页，另有 17 节综合论述。
 
 | 我要做什么 | 从这里开始 | 交付给下一位合作者 |
 | --- | --- | --- |
@@ -49,11 +55,13 @@
 
 ## 认识对象，解释机制
 
-[核心概念与联读词](book/current/concepts.md)　·　[概念矩阵](book/current/data/concepts.csv)　·　[学理分工](docs/theory-matrix.md)　·　[学理矩阵](book/current/data/theories.csv)
+[知识树与章节矩阵](book/current/front/matrix.md)　·　[概念与学理释义](book/current/front/glossary.md)　·　[问题索引](book/current/front/questions.md)
 
-从一项共同成果出发，既要看知识留下了多少，也要看下一次谁能独立判断、验证和接手。选择图中任一节次，可在[章节工作页](book/chapters/README.md)找到取材任务。
+前版资料索引　[核心概念与联读词](book/current/concepts.md)　·　[概念矩阵](book/current/data/concepts.csv)　·　[学理分工](docs/theory-matrix.md)　·　[学理矩阵](book/current/data/theories.csv)
 
-<a href="docs/theory-matrix.md"><img src="book/current/figures/theory.svg" width="540" alt="开源知识树与学理脉络。七个统领概念和九项统领学理同图。"></a>
+从一项共同成果出发，既要看知识留下了多少，也要看下一次谁能独立判断、验证和接手。按[三级目录](docs/outline.md)进入各节，逐目查阅基本判断、知识要点、学理阐释与取材线索。
+
+<a href="book/current/front/matrix.md"><img src="book/current/figures/theory.svg" width="540" alt="开源知识树与学理脉络。七个统领概念和九项统领学理同图。"></a>
 
 ## 大榕书与历次样稿
 

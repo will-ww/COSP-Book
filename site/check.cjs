@@ -97,7 +97,7 @@ function main() {
   for (const id of readingIds) {
     assert(terms.has(id), '释义未在资料目录登记 ' + id);
     const proof = fs.readFileSync(local('reading/' + id + '.html'), 'utf8');
-    assert(proof.includes('COSP-20261222-247') && proof.includes('../#/item/' + id), '缺页或条目链接错误 ' + id);
+    assert(proof.includes('COSP-20261225-308') && proof.includes('../#/item/' + id), '缺页或条目链接错误 ' + id);
     assert([...proof.matchAll(/href="\.\.\/#\/record\/(L\d+)"/g)].filter(m => ids.has(m[1])).length >= 5, '参阅未对齐 ' + id);
   }
   for (let n=1; n<=16; n++) {
@@ -105,9 +105,36 @@ function main() {
     assert(method.includes('基本原理与方法') && method.includes('introduction.html'), '方法页缺失 ' + n);
   }
   local('reading/apache.svg');
-  const intro = fs.readFileSync(local('reading/introduction.html'), 'utf8');
+  const intro = fs.readFileSync(local('reading/introduction-247.html'), 'utf8');
   for (const label of ['谁能和谁合作？','谁向谁学习？','谁能发起下一次合作？','id="p19"','apache.svg','../#/record/L76'])
     assert(intro.includes(label), '导论缺少 ' + label);
+  const edition = window.CATALOG.primer;
+  assert.equal(edition.edition, 'COSP-20261225-308');
+  assert.equal(edition.pages, 308);
+  assert.equal(edition.parts.length, 5);
+  assert.equal(edition.parts.flatMap(p=>p.chapters).length, 16);
+  const newSections = edition.parts.flatMap(p=>p.chapters.flatMap(c=>c.sections));
+  assert.equal(newSections.length, 49);
+  assert.equal(new Set(newSections.map(s=>s.id)).size, 49);
+  for (const row of newSections)
+    assert(row.related.length && row.related.every(s=>numbers.has(s)), '取材索引缺失 '+row.id);
+  const lead = fs.readFileSync(local('reading/introduction.html'),'utf8');
+  assert(lead.includes('id="p21"') && lead.includes('开源创新的基本规律') &&
+         lead.includes('cycle.svg') && (lead.match(/<img /g)||[]).length===1);
+  const closing = fs.readFileSync(local('reading/afterword2.html'),'utf8');
+  for (const t of ['id="p304"','id="p305"','id="p308"','五种网络各能说明什么','从网络的位置，到作出选择的能力','奥斯特罗姆'])
+    assert(closing.includes(t),'后记二缺少 '+t);
+  assert.equal((closing.match(/<table>/g)||[]).length,2);
+  const destinations = new Map();
+  function checkPageUrl(file, url) {
+    const [name, hash] = url.split('#');
+    const dest = name || file;
+    if (!destinations.has(dest)) {
+      const text = fs.readFileSync(local('reading/'+dest),'utf8');
+      destinations.set(dest,new Set([...text.matchAll(/ id="([^"]+)"/g)].map(m=>m[1])));
+    }
+    if (hash) assert(destinations.get(dest).has(hash), file+' 引用的锚点不存在 '+url);
+  }
   const cases = JSON.parse(fs.readFileSync(local('cases/index.json'), 'utf8'));
   const casePage = fs.readFileSync(local('cases/index.html'), 'utf8');
   assert.equal(cases.routes.length, 8);
@@ -129,6 +156,8 @@ function main() {
       if (url.startsWith('https:')) https(url);
       else if (url.startsWith('../#/record/')) assert(ids.has(url.split('/').pop()), file+' 引用错误 '+url);
       else if (url.startsWith('../#/item/')) assert(terms.has(url.split('/').pop()), file+' 条目错误 '+url);
+      else if (url.startsWith('../#/section/')) assert(numbers.has(url.split('/').pop()), file+' 取材位置错误 '+url);
+      else if (/^(?:[a-z0-9.-]+\.html)?#/i.test(url)) checkPageUrl(file,url);
       else if (!['../mark.svg','../style.css','../#/library','../cases/index.html'].includes(url) && !url.startsWith('#'))
         local('reading/'+url.split('#')[0]);
     }
@@ -199,7 +228,7 @@ function main() {
     console.log('站点文件版本 '+version);
   }
   console.log('站点校验通过 · ' + [assets.size+' 个本地资源', ids.size+' 条资料', storyKeys.size+' 则数据故事', terms.size+' 个知识条目',
-    numbers.size+' 节', pairs.size+' 处关联', (window.TOPICS.length+1)+' 个专题',
+    newSections.length+' 节正文', numbers.size+' 个取材索引', pairs.size+' 处关联', (window.TOPICS.length+1)+' 个专题',
     window.PATHS.length+' 条路线', count+' 处导读引用', feeds.size+' 个资讯源', issues.length+' 条资讯', receipts.length+' 份文档状态'].join(' · '));
 }
 

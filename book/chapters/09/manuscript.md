@@ -1,48 +1,250 @@
-# 第九章　开源社区如何组织共同决策
+# 第九章 谁有权决定开源项目的方向
 
-[十六章联读](../../current/methods.md) · [本章工作页](README.md)
+<a id="p181"></a>
 
-<a id="p147"></a>
+## 181　第九章 谁有权决定开源项目的方向
 
-**一张反对票，能让一次发布停下来吗？**
+> 任何人都有可能用证据改变一项决定。谁能代表共同体作决定，须有明确的授权。
 
-Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责人撤回了候选版本。任何人都可能改变一次决定。谁有权正式批准发布，还要看项目如何授权。
+- 基本判断　[知识要点](../../current/front/questions.md#p290)　[学理阐释](../../current/front/questions.md#p292)　跨章联读
 
-**[9.1　开源社区的决策权从何而来](#s9-1)**
+### [9.1 开源社区的决策权从何而来](#p182)
 
-参与者可以凭借许可修改自己的副本。哪些改动进入共同版本，由项目的授权和议事规则决定。独立延续另一条技术路线的自由，又会怎样影响原有决策者对异议的回应？
+- [研读](#p186)（第186页）　权力的来源　出力最多就能拍板？
 
-取材　对读《大教堂与集市》、Flink 章程和项目管理委员会（PMC）的表决规则。
+发起、出资和长期维护都是重要贡献。谁在哪件事上有决定权，要看共同授权。
 
-**[9.2　开源社区怎样议事和表决](#s9-2)**
+#### [一、谁发起，谁出力，谁说了算](#p182)
 
-没人反对就算同意吗？对读《罗伯特议事规则》和 Apache 规则，区分默认同意与正式表决。再读行为准则，看参与者遇到人身攻击时能向谁求助。议事规则说明怎样作决定。行为准则保护参与者。技术异议要公开检验，投诉处理须注意保密和回避。
+[社区治理](../../current/front/glossary.md#p30)（第30页）把提出方案、评审、发布分成不同职责。
 
-取材　对读 openEuler 第一号演进提案、Apache 行为准则和投诉程序，区分两类记录。
+#### [二、决定权从何而来，又受什么约束](#p182)
 
-**[9.3　开源社区共同治理的典型模式与实践](#s9-3)**
+[制度安排](#p186)（第186页）应说明授权范围、任期和纠错办法。
 
-在开源欧拉，谁可以申请成立一个新的工作小组，谁有权批准？在 Apache 项目中，同样一张反对票，对修改代码和正式发布各有什么效力？由一次决定看清参与、授权和监督，再看各方怎样共同照管积累起来的知识。
+#### [三、智能体能够参与社区决策吗](#p182)
 
-取材　对读开源欧拉技术委员会的决定和社区治理制度，查阅 Apache 的表决规则。对比 Flink 发布表决、Python 对 PEP 703 的附条件批准和 Debian 固件议案。
+智能体可整理证据，委托人仍须说明自己的判断。
 
-**章末回看**　技术异议改变了发布进程，是否也意味着提出异议的人具有正式否决权？回到具体提案和表决规则核对。
+### [9.2 带上你的智能体来参与议事吧](#p183)
 
-<a id="p148"></a>
+- [研读](#p188)（第188页）　议事的程序　谁有机会说服别人？
 
-## 不同意见怎样成为共同判断的依据
+能表达、有答复、可复核，持不同意见的人才有理由继续合作。
 
-**基本原理与方法　｜　合订稿第 148 页**
+#### [一、公开议事与平等参与](#p183)
+
+[行为准则](../../current/front/glossary.md#p30)（第30页）保障讨论秩序，[程序正义](#p188)（第188页）要求异议有回应。
+
+#### [二、如何形成共识，何时付诸表决](#p183)
+
+先辨明分歧及其依据，再依事项选择共识或表决。
+
+#### [三、智能体能投票吗](#p183)
+
+多带几个智能体可以多找证据，表决资格仍依规则。
+
+### [9.3 开源社区共同治理的典型模式与实践](#p184)
+
+- [研读](#p190)（第190页）　多方治理　谁决定哪一件事？
+
+技术、预算和监督各有依据。共同治理的难处在于让权力与责任相称。
+
+#### [一、谁定方向，谁管经费，谁来监督](#p184)
+
+[共同治理](#p190)（第190页）要让相关各方能够参与、担责并相互监督。
+
+#### [二、开源欧拉的专业分工与分层授权](#p184)
+
+开源欧拉的技术小组审批与年度预算审定分属不同机构。
+
+#### [三、Apache 的项目自治与共识决策](#p184)
+
+看 Apache 如何按事项处理异议，理解[知识公地治理](#p192)（第192页）。
+
+### 参与和授权
+
+发表意见　用事实和理由影响判断
+
+同一份提案　分清讨论的事项与后果
+
+行使决定权　依授权作取舍并接受复核
+
+- 同一份提案 → 发表意见　凭证据
+
+- 同一份提案 → 行使决定权　凭授权
+
+> 同一张反对票，为什么有时能阻止改动，有时却不能阻止发布？
+
+- [联读 第十一章](../11/manuscript.md#p206)
+
+<a id="p182"></a>
+
+<a id="s9-1"></a>
+
+## 182　9.1 开源社区的决策权从何而来
+
+智能体可以帮助更多人看懂一项提案。决定权如何分配，仍须由承担后果的各方共同约定。
+
+- [研读](#p186)（第186页）
+
+一家企业发起项目，另一家承担大部分维护，第三家带来了最多的用户。三方对下一步往哪里走意见不一，谁有权拍板？如果一项关键改进由智能体提出，社区还得分清谁作出了贡献、谁获得了授权、谁要对决定负责。
+
+### 一、谁发起，谁出力，谁说了算
+
+- 联读　[社区治理](../../current/front/glossary.md#p30)（第30页）　[权利配置](../02/manuscript.md#p65)（第65页）
+
+**基本判断**　发起项目、长期出力和代表社区决定方向，是三种不同的资格。
+
+**知识要点**　把设立项目、提出建议、审核改进、批准发布分别对应到角色和授权文件，说明权限如何取得。
+
+**学理阐释**　把专业判断交给熟悉情况的人，可以提高取舍质量。出资地位若直接支配技术决定，其他参与者就可能减少投入。
+
+**取材线索**　用章程、任命记录与一次争议提案的会议纪要核对实际决定者，不能从赞助方排序推断表决权。
+
+### 二、决定权从何而来，又受什么约束
+
+- 联读　[制度安排](#p186)（第186页）　[可信承诺](../11/manuscript.md#p212)（第212页）
+
+**基本判断**　决定权的分量，也取决于授权在什么情况下可以被收回。
+
+**知识要点**　说明权限范围、任期、利益冲突回避、复议及罢免办法，分辨日常授权与临时委托。
+
+**学理阐释**　事前约定调整权限的条件，能减少掌权者事后单方改变合作条件的机会，保护参与者已投入的时间和专长。
+
+**取材线索**　查授权版本、换届或交接公告及复议记录，核对新旧负责人对同一事项的处理是否受相同规则约束。
+
+### 三、智能体能够参与社区决策吗
+
+- 联读　[责任划分](../07/manuscript.md#p162)（第162页）　[权利配置](../02/manuscript.md#p65)（第65页）
+
+**基本判断**　智能体可以帮助形成意见，意见由谁负责要在委托之初说清。
+
+**知识要点**　把查找材料、拟写提案、表达立场和作出决定分开，标出授权人、审核人及可以撤回委托的人。
+
+**学理阐释**　授予工具处理信息的权限，并不当然授予它代表成员作出承诺的资格。最终决定要能追到获授权的主体。
+
+**取材线索**　对照社区自动化规则和实际提案的签署、修改记录。没有明确委托依据时，将参与决策作为待议问题。
+
+> 决策思考　企业出资、工程师贡献、智能体起草提案，三者各自能据什么参与共同决定？
+
+- 联读　[4.1 使用者、贡献者与项目维护者](../04/manuscript.md#p92)（第92页）　[书内参阅](#p186)（第186页）
+
+<a id="p183"></a>
+
+<a id="s9-2"></a>
+
+## 183　9.2 带上你的智能体来参与议事吧
+
+- [研读](#p188)（第188页）
+
+面对同一份提案，牵头企业可以让智能体梳理历次争议，中小企业也可以请它找出可能受损的利益。双方第一次坐到桌前，就有机会把分歧讲透。可是，一家企业带来十个智能体，能因此多得十张选票吗？影响一项决定的理由可以有很多，表决资格却另有依据。
+
+### 一、公开议事与平等参与
+
+- 联读　[行为准则](../../current/front/glossary.md#p30)（第30页）　[程序正义](#p188)（第188页）
+
+**基本判断**　材料看得见只是开始，受决定影响的人还要有机会说清不同意见。
+
+**知识要点**　说明议题公示、讨论期限、原始材料、行为准则和申诉渠道，辨别维护秩序与裁决专业分歧的界限。
+
+**学理阐释**　提供表达机会、说明取舍理由并允许复核，有助于当事人接受程序。只有发言入口，仍可能遗漏不熟悉规则的成员。
+
+**取材线索**　对读完整讨论与智能体摘要，抽查少数意见、证据出处和更正过程，记录哪些观点在摘要中消失了。
+
+### 二、如何形成共识，何时付诸表决
+
+- 联读　[共同治理](#p190)（第190页）　[程序正义](#p188)（第188页）
+
+**基本判断**　形成共识要处理有依据的分歧。何时表决，应在争议发生前有章可循。
+
+**知识要点**　先分辨事实、利益和价值上的分歧，再说明提案修订、异议处理、表决门槛与结果确认的次序。
+
+**学理阐释**　争论事实时，补充试验可能消除分歧。涉及不同利益的选择，还须依参与者事前认可的办法作出取舍。
+
+**取材线索**　选有反对意见的议案，保留初稿、修订稿和表决记录，查明哪条意见改变了议案、哪项分歧仍在。
+
+### 三、智能体能投票吗
+
+- 联读　[制度安排](#p186)（第186页）　[权利配置](../02/manuscript.md#p65)（第65页）
+
+**基本判断**　成员可以借助多个智能体研究议案，增加工具数量本身不增加表决资格。
+
+**知识要点**　区别辅助分析、受托传递选票和独立享有表决权，逐项说明身份核验、授权范围与责任承担。
+
+**学理阐释**　票数所代表的是共同体认可的权利关系。若可复制的执行工具自行取得票数，算力差异就可能改变代表关系。
+
+**取材线索**　从章程查表决资格与代投规则，再讨论多智能体受同一人委托的情形。把明文规定与制度设想分列。
+
+> 决策思考　智能体降低了发言成本，社区怎样保证异议仍能被听见、被理解、被回应？
+
+- 联读　[15.3 人与智能体的共智协作](../15/manuscript.md#p260)（第260页）　[书内参阅](#p189)（第189页）
+
+<a id="p184"></a>
+
+<a id="s9-3"></a>
+
+## 184　9.3 开源社区共同治理的典型模式与实践
+
+- [研读](#p190)（第190页）
+
+一个产业项目要更换技术路线，技术团队赞成，出资人担心预算失控，用户担心旧产品无人维护。谁定方向，谁管经费，谁监督承诺能否兑现？带着这三个问题看开源欧拉和Apache，就能分辨哪些事适合分层授权，哪些事需要广泛共识。
+
+### 一、谁定方向，谁管经费，谁来监督
+
+- 联读　[共同治理](#p190)（第190页）　[知识公地治理](#p192)（第192页）
+
+**基本判断**　共同治理要回答，谁能决定技术方向，谁能调配经费，二者向谁负责。
+
+**知识要点**　分别查明技术议程、预算审批和监督复核中的提议者、决定者、执行者和受影响者。
+
+**学理阐释**　共享知识还要共同安排用于生产和维护知识的稀缺资源。参与者能查明钱和权怎样使用，才有条件纠正偏差。
+
+**取材线索**　把同一机构的治理章程、年度预算与工作报告摆在一起，选一项决定从提出追到执行和监督。
+
+### 二、开源欧拉的专业分工与分层授权
+
+- 联读　[制度安排](#p186)（第186页）　[分工与协作](../04/manuscript.md#p105)（第105页）
+
+**基本判断**　开源欧拉把专业事务交给熟悉问题的团队，跨团队事项还需共同协调。
+
+**知识要点**　辨明特别兴趣组、技术委员会与预算审定机构的职责，区分成立工作组与为其配置资源。
+
+**学理阐释**　分层授权缩短了专业判断与工作现场的距离。多个小组共用资源时，还须有协调优先次序的安排。
+
+**取材线索**　对读开源欧拉工作组成立提案、技术委员会纪要与年度预算规则，区分获准成立、获得经费和实际开展工作。
+
+### 三、Apache 的项目自治与共识决策
+
+- 联读　[共同治理](#p190)（第190页）　[知识公地治理](#p192)（第192页）
+
+**基本判断**　在 Apache，理解一张反对票的分量，要先问表决的是什么。
+
+**知识要点**　区别项目管理委员会的自治职责、代码改动中的有效技术否决和版本发布的表决条件。
+
+**学理阐释**　异议可能防止错误进入共同成果，也可能延缓交付。按事项设置不同的表决条件，体现对两种代价的权衡。
+
+**取材线索**　并读 Apache 表决规则与一次代码改动、一次发布的讨论，核实投票资格、反对理由及其对结果的影响。
+
+> 决策思考　同样一项反对意见，落在项目立项、修改程序和发布版本上，为什么会有不同的效力？
+
+- 联读　[13.1 开放原子如何组织产业协作](../13/manuscript.md#p232)（第232页）　[书内参阅](#p191)（第191页）
+
+<a id="p185"></a>
+
+## 185　不同意见怎样成为共同判断的依据
+
+#### [基本原理与方法](../../current/front/introduction.md#p17)
 
 人们在一项工作上有了分歧，往往也是各自掌握的知识最有用的时候。提出异议的人也许知道一种很少见的使用条件，赞成原方案的人则熟悉改变方案要付出的代价。怎样使双方都有理由把自己知道的情况讲出来，是共同治理所要解决的一个基本问题。
 
-#### 影响一个决定与作出一个决定
+### 影响一个决定与作出一个决定
 
 一位使用者提供了可以复核的材料，足以使原定的发布推迟。要了解他的贡献，可以追到这项材料被提出以前，看大家原来怎样判断，复核以后又改变了什么。要了解他的权限，则须查明项目怎样规定谁能表决、什么事项可以否决、谁对发布负责。
 
 沿着前一种联系，可以找到影响共同判断的人。沿着后一种联系，可以找到受托作出决定的人。两者相互配合，便有可能使掌握不同知识的人充分参加讨论，又使作出的决定有人负责执行。
 
-#### 程序怎样影响今后还能听到什么意见
+### 程序怎样影响今后还能听到什么意见
 
 一次决定有两方面的后果。方案一经采用，改变了共同成果。意见在讨论中受到怎样的对待，又影响人们今后是否愿意指出问题。一个人即使没有说服同行，如果能够知道哪些理由尚不充分，下次仍有可能带着更好的证据回来。
 
@@ -52,25 +254,21 @@ Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责�
 
 知识公地需要人不断提供新知识，也需要人愿意纠正已有知识。一个共同体怎样对待有根据的异议，关系到它在今后的合作中还能发现多少自己的局限。
 
-联读　[共同治理](../09/manuscript.md#c29) · [程序正义](../09/manuscript.md#t19) · [卷首导论](../../current/front/introduction.md)
+- 联读　[共同治理 190](#p190)　[程序正义 188](#p188)　[卷首导论 17](../../current/front/introduction.md#p17)
 
-<a id="s9-1"></a>
-
-## 9.1　开源社区的决策权从何而来
-
-<a id="p149"></a>
+<a id="p186"></a>
 
 <a id="c04"></a>
 
-### 制度安排
+## 186　制度安排
 
-**C04　｜　核心概念　｜　合订稿第 149 页**
+#### [核心概念](../../current/front/matrix.md#p26)
 
 制度安排（Institutional Arrangement）是人们围绕特定事项，确定各方的权利和责任、协调利益、作出并执行决定的一组规则及其实施办法。
 
 制度经济学区分制度（institution）和组织（organization）。制度规定人们相互交往时可以采取哪些行动，应当承担哪些责任。组织则由为一定目标而共同活动的人组成。同一项制度可以适用于多个组织，一个组织内部也可以同时实行多项制度安排。
 
-#### 规则如何发生作用
+### 规则如何发生作用
 
 规则可以写入法律、合同和章程，也可以表现为参与者在反复交往中形成的惯例。成文规则便于公开查证，惯例使许多日常工作能够依照共同预期进行。两者可能相互补充，也可能发生偏离。比较条文与惯例，可以辨明一项制度在实际交往中怎样运行。
 
@@ -78,7 +276,7 @@ Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责�
 
 制度还规定了改变规则的程序。处理一项事务，决定的是这次处理的结果。改变一项规则，影响的则是以后所有同类事务的处理。受委托处理日常事务的人，并不因此取得单独修改规则的权限。
 
-#### 围绕共同成果的四类安排
+### 围绕共同成果的四类安排
 
 在开源协作中，权利开放使个人和组织能够按公开条件利用已有成果。协同生产把各自完成的工作联系起来。参与者依照分工完成任务，再按共同的检验标准，决定哪些改进可以合并到共同版本中。
 
@@ -90,17 +288,19 @@ Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责�
 
 #### 参阅
 
-- [L34　Douglass C. North，Institutions，1991 年，Journal of Economic Perspectives 5(1), 97–112。](https://doi.org/10.1257/jep.5.1.97)
-- [L351　Crawford & E. Ostrom，A Grammar of Institutions，1995 年，American Political Science Review 89(3)。](https://doi.org/10.2307/2082975)
-- [L350　E. Ostrom，Understanding Institutional Diversity，2005 年，Princeton University Press。](https://press.princeton.edu/books/paperback/9780691122380/understanding-institutional-diversity)
+- [Douglass C. North，Institutions，1991 年，Journal of Economic Perspectives 5(1), 97–112。](https://doi.org/10.1257/jep.5.1.97)
 
-<a id="p150"></a>
+- [Crawford & E. Ostrom，A Grammar of Institutions，1995 年，American Political Science Review 89(3)。](https://doi.org/10.2307/2082975)
 
-### 制度安排（续）
+- [E. Ostrom，Understanding Institutional Diversity，2005 年，Princeton University Press。](https://press.princeton.edu/books/paperback/9780691122380/understanding-institutional-diversity)
 
-**C04　｜　核心概念　｜　合订稿第 150 页**
+<a id="p187"></a>
 
-#### 规则怎样改变人的预期
+## 187　制度安排（续）
+
+#### [核心概念](../../current/front/matrix.md#p26)
+
+### 规则怎样改变人的预期
 
 参加者需要知道自己采取行动以后，别人有理由作出怎样的回应。规则明确了在什么条件下，什么人可以、应当或不得采取何种行动。执行程序则把发现偏差、要求说明和采取补救的办法联系起来。人们能据此安排今天的投入，制度才开始影响长期合作。
 
@@ -110,7 +310,7 @@ Flink CDC 3.2.0 首轮表决中，Yanquan Lv 报告两处问题，发布负责�
 
 Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。要判断一张反对票有什么作用，须分清发起人为什么撤回提议，表决规则又怎样规定通过的条件。
 
-#### 不同层次的决定
+### 不同层次的决定
 
 怎样处理一项具体修改，是日常工作中的决定。以后所有修改都应当经过哪些检验，是制定共同规则的决定。哪些人有资格制定和改变这些规则，又涉及更高一层的授权。区分这些层次，有助于理解为什么一个人可以执行某项程序，却不能自行取消这项程序。
 
@@ -122,28 +322,27 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 #### 参阅
 
-- [L43　S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
-- [L168　Siobhán O’Mahony，Guarding the Commons: How Community Managed Software Projects Protect Their Work，2003 年，Research Policy 32(7)，1179–1198。](https://doi.org/10.1016/S0048-7333%2803%2900048-9)
-- [L562　Apache Flink，开发者邮件列表，Flink CDC 发布表决撤回邮件。](https://www.mail-archive.com/dev%40flink.apache.org/msg77901.html)
-- [L81　Apache 软件基金会，Apache Voting Process。](https://www.apache.org/foundation/voting)
+- [S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
 
-<a id="s9-2"></a>
+- [Siobhán O’Mahony，Guarding the Commons: How Community Managed Software Projects Protect Their Work，2003 年，Research Policy 32(7)，1179–1198。](https://doi.org/10.1016/S0048-7333%2803%2900048-9)
 
-## 9.2　开源社区怎样议事和表决
+- [Apache Flink，开发者邮件列表，Flink CDC 发布表决撤回邮件。](https://www.mail-archive.com/dev@flink.apache.org/msg77901.html)
 
-<a id="p151"></a>
+- [Apache 软件基金会，Apache Voting Process。](https://www.apache.org/foundation/voting)
+
+<a id="p188"></a>
 
 <a id="t19"></a>
 
-### 程序正义
+## 188　程序正义
 
-**T19　｜　重点学理　｜　合订稿第 151 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 程序正义（Procedural Justice）指作出决定所遵循的过程符合公平的要求。法理学研究裁决应当经过哪些步骤，才能使当事人有机会维护自己的权益。社会心理学研究人们根据什么判断一个过程是否公平，以及这种判断怎样影响他们对决定和决策者的态度。
 
 在争议解决研究中，蒂博和沃克区分了当事人对证据呈现过程的影响和对最终决定的影响。当事人可以自己选择提交哪些资料，说明事情的经过，反驳对方的说法，而由第三方作出裁决。即使没有最终决定权，参与者仍会在意自己的意见能否得到认真考虑。
 
-#### 表达机会与公正判断
+### 表达机会与公正判断
 
 陈述机会既与发言的资格有关，也与发言的时机有关。决定作出前，参与者了解拟议方案和理由，才有可能发现遗漏、补充事实。决定作出后，新的陈述能否影响结果，取决于原决定还有没有重新审查的可能。
 
@@ -153,7 +352,7 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 复核是对既有决定的重新审查。保留当时认定的事实、适用的规则和审议过程，审查者就有可能查清争议源于证据遗漏、规则适用有误，还是决定作出后出现了新情况。
 
-#### 开源社区的议事程序
+### 开源社区的议事程序
 
 在允许默认同意的事项上，提案人按约定公布方案，经过规定期限无人提出异议，就可以继续办理。这项程序能够节省逐人征求意见的成本。它的合理性取决于有关人员能否及时接到通知，能否取得判断所需的材料，以及提出异议后能否启动讨论。
 
@@ -161,16 +360,17 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 #### 参阅
 
-- [L231　Thibaut & Walker，Procedural Justice: A Psychological Analysis，1975 年，Lawrence Erlbaum Associates。](https://www.law.virginia.edu/scholarship/publication/w-laurens-walker/1563291)
-- [L167　Tyler & Lind，A Relational Model of Authority in Groups，1992 年，Advances in Experimental Social Psychology 25。](https://doi.org/10.1016/S0065-2601%2808%2960283-X)
+- [Thibaut & Walker，Procedural Justice: A Psychological Analysis，1975 年，Lawrence Erlbaum Associates。](https://www.law.virginia.edu/scholarship/publication/w-laurens-walker/1563291)
 
-<a id="p152"></a>
+- [Tyler & Lind，A Relational Model of Authority in Groups，1992 年，Advances in Experimental Social Psychology 25。](https://doi.org/10.1016/S0065-2601%2808%2960283-X)
 
-### 程序正义（续）
+<a id="p189"></a>
 
-**T19　｜　重点学理　｜　合订稿第 152 页**
+## 189　程序正义（续）
 
-#### 为什么程序本身会影响合作
+#### [重点学理](../../current/front/matrix.md#p27)
+
+### 为什么程序本身会影响合作
 
 程序正义研究中，一条解释路径着眼于人们对结果的影响。能够及时表达意见和补充证据，可以降低重要事实遭到忽略的可能。另一条路径考察个人怎样从受到的对待中理解自己在群体中的地位。得到尊重、能够听到理由，有助于形成自己被当作平等成员对待的认识。
 
@@ -180,7 +380,7 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 对技术选择提出异议，同对参加者所受的对待提出申诉，需要的证据和受理的人可能各不相同。Apache 软件基金会的行为准则专门说明了后一类意见的处理办法。
 
-#### 异议如何成为继续合作的条件
+### 异议如何成为继续合作的条件
 
 在开源社区中，参与者可以选择暂时退出，也可能转向另一条技术路线。处理异议的方式因而既会影响当前一次取舍，也会影响今后是否还有人愿意把不同条件下的证据带回共同讨论。
 
@@ -192,34 +392,33 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 #### 参阅
 
-- [L44　Tom R. Tyler，Governing amid Diversity: The Effect of Fair Decisionmaking Procedures on the Legitimacy of Government，1994 年，Law & Society Review 28(4), 809–831。](https://doi.org/10.2307/3053998)
-- [L43　S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
-- [L350　E. Ostrom，Understanding Institutional Diversity，2005 年，Princeton University Press。](https://press.princeton.edu/books/paperback/9780691122380/understanding-institutional-diversity)
-- [L95　Apache 软件基金会，ASF Code of Conduct，执行与回避。](https://apache.org/foundation/policies/conduct)
+- [Tom R. Tyler，Governing amid Diversity: The Effect of Fair Decisionmaking Procedures on the Legitimacy of Government，1994 年，Law & Society Review 28(4), 809–831。](https://doi.org/10.2307/3053998)
 
-<a id="s9-3"></a>
+- [S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
 
-## 9.3　开源社区共同治理的典型模式与实践
+- [E. Ostrom，Understanding Institutional Diversity，2005 年，Princeton University Press。](https://press.princeton.edu/books/paperback/9780691122380/understanding-institutional-diversity)
 
-<a id="p153"></a>
+- [Apache 软件基金会，ASF Code of Conduct，执行与回避。](https://apache.org/foundation/policies/conduct)
+
+<a id="p190"></a>
 
 <a id="c29"></a>
 
-### 共同治理
+## 190　共同治理
 
-**C29　｜　统领概念　｜　合订稿第 153 页**
+#### [统领概念](../../current/front/matrix.md#p26)
 
 共同治理（Shared Governance）是受共同事项影响的多方依照约定参与决定、分担责任并相互监督的制度安排。
 
 一项软件向公众开放以后，使用者可以在许可范围内修改它。可是，要把自己的改动放进大家都在用的版本，就要考虑其他人的需要。原来能正常工作的设备是否还能用？如果出现新的问题，谁来修复？这些问题使一项技术选择成为一件需要共同商量的事。
 
-#### 哪些事需要共同决定
+### 哪些事需要共同决定
 
 共同维护一项软件，至少涉及三类决定。哪些改动可以进入共同版本，属于技术选择。有限的经费、设备和人力优先投到哪里，涉及资源分配。谁可以代表大家作决定，原有的授权怎样调整，则关系到治理规则。
 
 同一个人可以对其中一类事项有决定权，对另一类只有建议权。以技术专长为依据，把发布前的审查交给长期承担维护的人，有助于保障质量。经费的使用涉及多方投入，还需要相应的预算和监督程序。共同治理要说清各方共同决定什么，也要说清谁可以受托独立判断。受托人作出决定后，还须向参与者说明理由，接受监督。
 
-#### 意见怎样进入决定
+### 意见怎样进入决定
 
 一项建议从提出到落实，要经过几道关口。有人能把困难说出来，有人能把它列入议程，有人负责比较几种做法，还有人接受委托作出决定。会后，谁能查到理由，在出现新证据时要求重新审议？从一项有分歧的提议入手，比单看会议来了多少人，更容易看清各方怎样参与治理。
 
@@ -229,20 +428,25 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 #### 参阅
 
-- [L43　S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
-- [L171　de Laat，Governance of Open Source Software: State of the Art，2007 年，Journal of Management and Governance 11。](https://doi.org/10.1007/s10997-007-9022-9)
-- [L169　Siobhán O’Mahony、Beth A. Bechky，Boundary Organizations: Enabling Collaboration among Unexpected Allies，2008 年，Administrative Science Quarterly 53(3)，422–459。](https://doi.org/10.2189/asqu.53.3.422)
-- [L14　开源促进会（OSI），《开源定义》，第 1—3 条。](https://opensource.org/osd)
-- [L170　Siobhán O’Mahony，The Governance of Open Source Initiatives: What Does It Mean to Be Community Managed?，2007 年，Journal of Management & Governance 11(2)。](https://doi.org/10.1007/s10997-007-9024-7)
-- [L453　Juan Mateos-Garcia、W. Edward Steinmueller，The Institutions of Open Source Software:Examining the Debian Community，2008 年，Information Economics and Policy 20(4)，333–344。](https://www.sciencedirect.com/science/article/abs/pii/S0167624508000346)
+- [S. O’Mahony、F. Ferraro，The Emergence of Governance in an Open Source Community，2007 年，Academy of Management Journal 50(5), 1079–1106。](https://doi.org/10.5465/amj.2007.27169153)
 
-<a id="p154"></a>
+- [de Laat，Governance of Open Source Software: State of the Art，2007 年，Journal of Management and Governance 11。](https://doi.org/10.1007/s10997-007-9022-9)
 
-### 共同治理（续）
+- [Siobhán O’Mahony、Beth A. Bechky，Boundary Organizations: Enabling Collaboration among Unexpected Allies，2008 年，Administrative Science Quarterly 53(3)，422–459。](https://doi.org/10.2189/asqu.53.3.422)
 
-**C29　｜　统领概念　｜　合订稿第 154 页**
+- [开源促进会（OSI），《开源定义》，第 1—3 条。](https://opensource.org/osd)
 
-#### 一个新的工作小组由谁发起
+- [Siobhán O’Mahony，The Governance of Open Source Initiatives: What Does It Mean to Be Community Managed?，2007 年，Journal of Management & Governance 11(2)。](https://doi.org/10.1007/s10997-007-9024-7)
+
+- [Juan Mateos-Garcia、W. Edward Steinmueller，The Institutions of Open Source Software: Examining the Debian Community，2008 年，Information Economics and Policy 20(4)，333–344。](https://www.sciencedirect.com/science/article/abs/pii/S0167624508000346)
+
+<a id="p191"></a>
+
+## 191　共同治理（续）
+
+#### [统领概念](../../current/front/matrix.md#p26)
+
+### 一个新的工作小组由谁发起
 
 2022 年 9 月 7 日，开源欧拉（openEuler）技术委员会全票通过 SUSE 公司的申请，同意成立 RFO 特别兴趣小组，让 Rancher 平台更好地适配 openEuler 操作系统。开源欧拉是开放原子国际开源基金会运营的项目之一。
 
@@ -250,7 +454,7 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 再读社区公布的治理制度，可以看到技术委员会负责审议小组的成立和撤销、协调小组之间的技术合作。项目群的年度预算则由 openEuler 委员会审定。受聘顾问可以列席相应委员会的会议、发表意见，但顾问身份本身不附带投票权。
 
-#### 同一张反对票，分量也会不同
+### 同一张反对票，分量也会不同
 
 在 Apache 软件基金会的项目中，一项代码改动进入正式表决时，有资格的表决者可以提出有技术依据的否决意见。只要这项有效否决尚未撤回，其他人就不能靠增加赞成票使原提案通过。
 
@@ -264,25 +468,29 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 #### 参阅
 
-- [L563　openEuler 社区，《2022 年 9 月运作报告》，技术委员会同意成立 RFO 特别兴趣小组的记录。](https://www.openeuler.org/zh/news/openEuler/2022-09-yuebao/20220927-yuebao)
-- [L30　openEuler 社区，《openEuler 项目群开源治理制度》，第三章。](https://www.openeuler.org/zh/community/charter/)
-- [L564　Apache 软件基金会，Apache Voting Process，代码修改、发布表决与否决规则。](https://www.apache.org/foundation/voting.html)
-- [L565　Apache 软件基金会，Project Management Committee Guide，项目管理委员会的职责。](https://www.apache.org/dev/pmc.html)
-- [L320　开放原子国际开源基金会，《关于我们》，基金会运营项目介绍。](https://www.openatom.org/about)
+- [openEuler 社区，《2022 年 9 月运作报告》，技术委员会同意成立 RFO 特别兴趣小组的记录。](https://www.openeuler.org/zh/news/openEuler/2022-09-yuebao/20220927-yuebao)
 
-<a id="p155"></a>
+- [openEuler 社区，《openEuler 项目群开源治理制度》，第三章。](https://www.openeuler.org/zh/community/charter/)
+
+- [Apache 软件基金会，Apache Voting Process，代码修改、发布表决与否决规则。](https://www.apache.org/foundation/voting.html)
+
+- [Apache 软件基金会，Project Management Committee Guide，项目管理委员会的职责。](https://www.apache.org/dev/pmc.html)
+
+- [开放原子国际开源基金会，《关于我们》，基金会运营项目介绍。](https://www.openatom.org/about)
+
+<a id="p192"></a>
 
 <a id="t33"></a>
 
-### 知识公地治理
+## 192　知识公地治理
 
-**T33　｜　重点学理　｜　合订稿第 155 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
 知识公地治理（Knowledge Commons Governance）是研究人们如何依照共同规则创造、分享、使用和保存知识的一种分析框架。它源于制度分析对共有资源的研究，进而考察分散的知识怎样汇集，又怎样在反复使用和改进中延续。
 
 奥斯特罗姆等人研究共有资源时，关注使用者能否共同制定规则、监督执行并处理分歧。在许多自然资源上，一个人多取用一份，留给其他人的数量就会减少。因而，怎样限制过度取用，是这类资源治理中的一个重要问题。
 
-#### 知识的共享与供给
+### 知识的共享与供给
 
 知识的使用通常具有非竞争性，即一个人运用某项知识，不妨碍其他人同时运用同一项知识。传播还可能使更多人发现其中的错误，补充原先缺失的内容。这些发现能否为更多人所用，又取决于有没有人记录和检验。
 
@@ -292,7 +500,7 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 分析一项安排，需要把资源、参与者和实际采用的规则联系起来。接收哪些材料，谁来检验，检验需要哪些条件，决定了谁的知识有机会进入共同成果。决定的依据是否保存，又影响后来者能否核实、修正和接续使用这些知识。
 
-#### 从开源许可到共同维护
+### 从开源许可到共同维护
 
 开源许可向公众开放研究、修改和再分发成果的权利。项目接受哪些改动进入共同版本，仍要依据社区的审查办法来决定。任何人利用已有成果独立尝试的机会，与社区审查和接纳改进的能力，可以按照不同的速度扩大。
 
@@ -300,15 +508,15 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 #### 参阅
 
-- [L35　C. Hess、E. Ostrom（编），Understanding Knowledge as a Commons: From Theory to Practice，2007 年，MIT Press。](https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/)
+- [C. Hess、E. Ostrom（编），Understanding Knowledge as a Commons: From Theory to Practice，2007 年，MIT Press。](https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/)
 
-<a id="p156"></a>
+<a id="p193"></a>
 
-### 知识公地治理（续）
+## 193　知识公地治理（续）
 
-**T33　｜　重点学理　｜　合订稿第 156 页**
+#### [重点学理](../../current/front/matrix.md#p27)
 
-#### 从资源的使用转向知识的形成
+### 从资源的使用转向知识的形成
 
 奥斯特罗姆研究共有资源时，提出要辨认资源本身的特征、参与群体、实际使用的规则和互动产生的结果。赫斯与奥斯特罗姆把这一思路扩展到知识，弗里施曼等人进一步研究围绕知识创造和分享形成的制度。
 
@@ -316,7 +524,7 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 “公地”在这里指群体依据一定制度共同管理和利用资源的安排。它既可以对公众开放，也可以限定某些管理权限。把公地一概理解为任何人可以不受约束地处置资源，恰好会遗漏这项研究所关注的制度关系。
 
-#### 开放程度怎样同治理条件配合
+### 开放程度怎样同治理条件配合
 
 在一个开源项目中，可以自由取得副本的人、可以提出修改的人和有权发布共同版本的人，范围可以逐次缩小。分析这项安排，要分别考察它能否使外部知识进入、保证共同版本的质量并使决定受到监督。仅仅用参与者多少概括开放程度，会把这些关系合在一起。
 
@@ -328,7 +536,10 @@ Apache Flink 的公开邮件记录了一次由发起人撤回的发布表决。�
 
 #### 参阅
 
-- [L230　Brett M. Frischmann 等编，Governing Knowledge Commons，2014 年，Oxford University Press。](https://doi.org/10.1093/acprof:oso/9780199972036.001.0001)
-- [L139　Ostrom，Governing the Commons，1990 年，Cambridge University Press。](https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79)
-- [L350　E. Ostrom，Understanding Institutional Diversity，2005 年，Princeton University Press。](https://press.princeton.edu/books/paperback/9780691122380/understanding-institutional-diversity)
-- [L168　Siobhán O’Mahony，Guarding the Commons: How Community Managed Software Projects Protect Their Work，2003 年，Research Policy 32(7)，1179–1198。](https://doi.org/10.1016/S0048-7333%2803%2900048-9)
+- [Brett M. Frischmann 等编，Governing Knowledge Commons，2014 年，Oxford University Press。](https://doi.org/10.1093/acprof:oso/9780199972036.001.0001)
+
+- [Ostrom，Governing the Commons，1990 年，Cambridge University Press。](https://www.cambridge.org/core/books/governing-the-commons/7AB7AE11BADA84409C34815CC288CD79)
+
+- [E. Ostrom，Understanding Institutional Diversity，2005 年，Princeton University Press。](https://press.princeton.edu/books/paperback/9780691122380/understanding-institutional-diversity)
+
+- [Siobhán O’Mahony，Guarding the Commons: How Community Managed Software Projects Protect Their Work，2003 年，Research Policy 32(7)，1179–1198。](https://doi.org/10.1016/S0048-7333%2803%2900048-9)

@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 import reading_pages
+import primer
 import data_library
 import story_library
 import case_index
@@ -314,11 +315,14 @@ def build(target=None, source=SOURCE):
         data["stories"] = story_library.compile_stories(data, unique_keys, HIDDEN)
         entries, chapters = reading_pages.readings(data)
         data["readingIds"] = [item["code"] for item in entries]
+        edition, pages = primer.read(data)
+        data["primer"] = {k: edition[k] for k in ("edition", "pages", "parts", "readingPages")}
     else:
         entries = None
     if target is not None:
         if entries is not None:
             reading_pages.build_readings(target, entries, chapters)
+            primer.publish(target / "reading", edition, pages, data, entries)
             story_library.publish(target, data)
             case_index.publish(target, data)
         payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
