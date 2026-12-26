@@ -10,6 +10,7 @@ from urllib.parse import unquote, urlsplit
 
 import reading_pages
 import primer
+import strategy
 import data_library
 import story_library
 import case_index
@@ -323,6 +324,7 @@ def build(target=None, source=SOURCE):
         if entries is not None:
             reading_pages.build_readings(target, entries, chapters)
             primer.publish(target / "reading", edition, pages, data, entries)
+            data["strategy"] = strategy.publish(target / "reading" / "strategy")
             story_library.publish(target, data)
             case_index.publish(target, data)
         payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"), allow_nan=False)

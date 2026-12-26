@@ -16,18 +16,25 @@ const companionLink=(code,label)=>{
  if(!page&&!reading.has(code))return '';
  return proseLink(code+'.html',label+(page?' · 第 '+page+' 页':''));
 };
-const bookLinks=()=>primer?'<div class="buttons bookLinks">'+proseLink('index.html',icon('book')+'读本全文 · '+primer.pages+' 页','btn')+
+// This edition has its own page numbers. Do not reuse the 49-section crosswalk.
+const strategyLink=(page,label,cls='ghost')=>proseLink('strategy/index.html'+(page?'#p'+page:''),label,cls);
+const strategyIndex=Object.entries(window.CATALOG.strategy?.pages||{});
+const bookLinks=()=>primer?'<div class="buttons bookLinks">'+proseLink('index.html',icon('book')+'五篇十六章 · '+primer.pages+' 页','btn')+strategyLink(0,'三篇九章 · 100 页')+
  hit('chapters','按章阅读','ghost')+proseLink('introduction.html','导论 · 基本原理与方法')+
  proseLink('shelf.html','榕下书架 · 18 种')+oldIndex()+hit('archive','全文库与补件','ghost')+'</div>':'';
 const bookFeature=()=>primer?'<section class="panel">'+
  rowHead('开源通识读本',hit('chapters','按章阅读 '+arrow,'more'))+
- '<p>'+pill('新版评审稿')+'　'+bookSummary()+'</p>'+
+ '<p>'+pill('合订评审稿')+'　'+bookSummary()+'</p>'+
  '<p>开源如何将人类知识的积累，转化为社会创新能力的积累？</p>'+
- '<div class="buttons bookLinks">'+proseLink('index.html',icon('book')+'阅读全文','btn')+
+ '<div class="buttons bookLinks">'+proseLink('index.html',icon('book')+'读五篇十六章','btn')+
  proseLink('introduction.html#p21','导论 · 开源创新的基本规律')+
  proseLink('afterword2.html#p304','五种网络各能说明什么')+
  proseLink('afterword2.html#p305','从网络的位置，到作出选择的能力')+
  proseLink('shelf.html','榕下书架')+'</div>'+
+ '<hr class="editionRule"><p>'+pill('印刷本')+'　三篇九章 · 27 节 · 54 目 · 100 页</p>'+
+ '<p>国家为什么要大力发展开源？企业为什么要持续投入？各方怎样依托开放原子共建开源生态？</p>'+
+ '<div class="buttons bookLinks">'+strategyLink(0,icon('book')+'读三篇九章','btn')+
+ strategyLink(6,'全书知识总图')+strategyLink(87,'三个问题的回答')+strategyLink(91,'十组案例对读')+'</div>'+
  '<div class="tags">'+oldIndex(undefined,'tag')+'<a class="tag" href="cases/index.html">前版案例与出处</a>'+
  hit('archive','全文库与补件','tag')+'</div></section>':'';
 const R=group(records), I=group(items,'key'), S=group(sections), P=group(policies), T=group(TOPICS), A=group(PATHS);
@@ -105,7 +112,7 @@ const shelf=()=>StoryDesk.entry()+dataEntry()+'<div class="features">'+covers.jo
 const paths=()=>'<div class="paths">'+join(PATHS,x=>hit('path/'+x.id,icon(x.id,26)+'<strong>'+x.name+'</strong><span>'+x.title+'</span>'+arrow))+'</div>';
 function home(){
   const pins=[['C39',16,42,'#57d7ff'],['C51',48,15,'#ab94ff'],['C57',80,27,'#46caff'],['C58',67,70,'#d195fe'],['C60',29,82,'#69ecd5']];
-  const stats=[[records.length,'资料','library'],[items.length,'知识条目','map'],[links.length,'知识与资料关联','map'],[primer?bookSections.length:sections.length,primer?'新版读本小节':'资料索引','chapters']];
+  const stats=[[records.length,'资料','library'],[items.length,'知识条目','map'],[links.length,'知识与资料关联','map'],[primer?bookSections.length:sections.length,primer?'五篇十六章版小节':'资料索引','chapters']];
   return '<div class="space"><div class="wrap hero"><div class="universe"><canvas id="galaxy" aria-hidden="true"></canvas>'+
   join(pins,([id,x,y,c])=>'<a class="pin" href="#/item/'+id+'" style="left:'+x+'%;top:'+y+'%;--pin:'+c+'"><i></i><span>'+h(I.get(id).name)+'</span></a>')+
   '<button id="motion" aria-label="暂停星图">'+icon('pause',16)+'</button></div><div class="heroText"><div class="kicker"><i></i> OPEN SOURCE ATLAS</div><h1>探索<span>开源世界</span></h1>'+
@@ -429,6 +436,10 @@ function library(){
  const exact=fmt(q), valid=s=>tokens.every(t=>s.includes(t)), kw=x=>valid(fmt(x));
  const relevant=items.filter(x=>q&&kw([x.key,x.name,x.eq,x.q,x.definition].join(' '))).sort((a,b)=>Number(fmt(b.name).includes(exact))-Number(fmt(a.name).includes(exact)));
  const sc=S.has(q)?[S.get(q)]:sections.filter(x=>q&&kw([x.id,x.title,x.question,x.chapterTitle].join(' ')));
+ const strategic=strategyIndex.filter(([n,title])=>q&&(
+   /^\d+\.\d+$/.test(q)?title.startsWith(q+'　'):
+   kw(title+' '+(n==='1'?'三篇九章 印刷本 100 页 COSP-20261226-100 决策 基金会版':''))
+ ));
  const matches=bookSections.filter(s=>q&&(/^\d+\.\d+$/.test(q)?q===s.id:kw(s.id+' '+s.title)));
  const exactId=records.find(r=>fmt(r.id)===exact||(r.pcode&&fmt(r.pcode)===exact)||(r.doi&&fmt(r.doi)===exact));
  const ranked=r=>[r.id,P.get(r.id)?.key,r.doi,r.title].some(x=>fmt(x)===exact)?5:fmt(r.title).includes(exact)?4:fmt(r.author).includes(exact)?3:2;
@@ -439,8 +450,9 @@ function library(){
  const f='<div class="filters">'+join(['',...families],k=>change({family:k,saved:''},(k||'全部资料')+' <small>'+records.filter(r=>!k||r.family===k).length+'</small>',!v('saved')&&v('family')===k))+change({saved:1,family:''},icon('bookmark',16)+'书架 '+memo.size,!!v('saved'))+'</div>';
  const select='<div class="selects">'+pick('kind','全部类型',distinct(records.map(x=>x.kind)),v('kind'))+pick('ch','前版资料章节',chapters,v('ch'),k=>'前版第 '+k+' 章')+
  pick('level','查阅层次',distinct(records.map(x=>x.level)),v('level'))+pick('sort','默认排序',['year'],v('sort'),()=>'年份从新到旧')+hit('library','重置','more')+'</div>';
- const focus=!v('saved')&&(matches.length||relevant.length||sc.length)?'<div class="matches">'+
- (matches.length?'<b>新版读本</b>'+tags(matches.slice(0,5),currentTag):'')+
+ const focus=!v('saved')&&(matches.length||strategic.length||relevant.length||sc.length)?'<div class="matches">'+
+ (matches.length?'<b>五篇十六章</b>'+tags(matches.slice(0,5),currentTag):'')+
+ (strategic.length?'<b>三篇九章</b>'+tags(strategic.slice(0,5),([n,title])=>strategyLink(n,h(title)+' · '+n+' 页','tag')):'')+
  (relevant.length?'<b>相关知识</b>'+tags(relevant.slice(0,8).map(x=>x.key),ik):'')+
  (sc.length?'<b>前版资料索引</b>'+tags(sc.slice(0,3).map(x=>x.id),sk):'')+'</div>':'';
  return wrap(plain('资料库','检索研究、法规和项目记录。每条资料标注查阅层次、适用范围与引用限制。','LIBRARY')+bookLinks()+search(q)+StoryDesk.refs('q',q)+newsMatches(q,tokens)+dataRelated(q)+f+select+
@@ -500,7 +512,7 @@ function chaptersPage(){
    '<details class="inspect"><summary>查阅本章选材与出处</summary>'+
    join(ch.sections,s=>'<div class="relatedRow"><strong>'+h(s.id)+'</strong>'+join(s.related,sk)+'</div>')+'</details>');
  return wrap(plain('按章阅读','《开源通识读本》现行评审稿　'+bookSummary(),primer.edition)+
- '<div class="buttons">'+proseLink('index.html',icon('book')+'读本目录','btn')+
+ '<div class="buttons">'+proseLink('index.html',icon('book')+'五篇十六章目录','btn')+strategyLink(0,'三篇九章印刷本 · 100 页')+
  proseLink('introduction.html','认识开源的基本原理与方法')+proseLink('shelf.html','榕下书架')+oldIndex()+'</div>'+
  '<p class="caption">点选节题进入正文。各章的选材与出处按主题关联前版资料索引，前后两版的节号可能不同。</p>'+
  join(bookParts,(part,i)=>block(h(part.title),join(part.chapters,card),proseLink('part'+(i+1)+'.html','篇图 '+arrow,'more')))+
@@ -718,7 +730,7 @@ function guide(x){
  (topic?'<div class="definition">'+h(x.lead)+'</div>'+join(x.parts,(p,i)=>block(day(i)+'　'+h(p.title),'<p class="story">'+h(p.body)+'</p>'+refs(p.refs))):
  block('选材建议',refs(x.refs)))+
  panel('你也可以试试','<p>'+h(x.challenge)+'</p><div class="buttons">'+propose('补充证据',x.title,'提供线索','btn')+
- (x.id==='book'&&primer?proseLink('index.html','查看新版读本')+oldIndex():x.url?ext(x.url,x.id==='travel'?'去看游学记':'查看读本目录','ghost'):'')+'</div>')+
+ (x.id==='book'&&primer?proseLink('index.html','查看五篇十六章')+strategyLink(0,'查看三篇九章')+oldIndex():x.url?ext(x.url,x.id==='travel'?'去看游学记':'查看读本目录','ghost'):'')+'</div>')+
  block('继续探索',tags(x.items,ik)+relatedReading(x.sections)+tags(x.sections,sk),hit('topics','全部专题 '+arrow,'more')),'reading');
 }
 
@@ -755,7 +767,7 @@ function preview(ev){
 }
 function about(){
  return wrap(plain('收录说明','开源知识库面向所有想了解、讲解和研究开源的人。','ABOUT THE ATLAS')+
- (primer?panel('读本与资料索引','<p>《开源通识读本》现行评审稿共 '+primer.pages+' 页，五篇十六章、'+bookSections.length+' 节、148 目。前版的 '+sections.length+' 节资料索引沿用原编号，保留选材、案例与证据之间的联系。新版联读按主题对应，同号章节的内容可能不同。</p>'+bookLinks()):'')+
+ (primer?panel('读本与资料索引','<p>《开源通识读本》三篇九章印刷本共 100 页。五篇十六章合订评审稿共 '+primer.pages+' 页，'+bookSections.length+' 节、148 目。前版的 '+sections.length+' 节资料索引沿用原编号，保留选材、案例与证据之间的联系。新版联读按主题对应，同号章节的内容可能不同。</p>'+bookLinks()):'')+
  panel('资料从哪里来','<p>资料库收录研究与论述、项目原件、法律政策与标准。读本、百科、课程、专题报告和《开源游学记》可共用题录与编号。五条选材路径供创作者使用。</p>')+
  panel('知识条目与配读','<p>本版包含 '+join(types,t=>items.filter(y=>y.typ===t).length+' 个'+t+'、').slice(0,-1)+'。这是增订资源库的口径，仓库中的历次编写工作本另行留存。每个条目至少对应五条经典研究。直接配读回答具体问题，可以与经典研究交叉。一个条目与一份资料只计一次关联。</p><p>首页星系为主题索引示意。知识图谱中的连接由共读资料计算，不代表因果或评价排名。</p>')+
  panel('全文归档与原件核查','<p>原件与 Markdown 分开保存。可按资料号、来源、章节和补件状态筛选。内部索引只在本机读取。案例和现场须先核对库内原文、版本与页段。</p>'+hit('archive','全文库与补件 '+arrow,'more'))+

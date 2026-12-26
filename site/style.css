@@ -532,3 +532,5 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15px;line
  .bookText .leaf:is(#p304,#p305) td::before{content:attr(data-title);display:block;font-weight:700;font-size:.9em;color:#427067}
  .bookText .leaf:is(#p304,#p305) td{padding:.52em .65em}
 }
+
+.editionRule{margin:1.5rem 0;border:0;border-top:1px solid currentColor;opacity:.19}

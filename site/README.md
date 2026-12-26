@@ -24,7 +24,13 @@
 
 读者用题名、作者、DOI、编号或主题搜资料。书架存在本机，可将筛选结果导出为 JSON。专题和选材路径引用同一份目录。图谱只根据共读资料计算，首页的星系是一幅导览插图。所有页面均有可复制的地址，例如 [L141](https://will-ww.github.io/COSP-Book/#/record/L141)、[开源评价](https://will-ww.github.io/COSP-Book/#/item/C57) 和 [13.3 开源运营](https://will-ww.github.io/COSP-Book/#/section/13.3)。
 
-## 读本联读
+## 两册独立阅读
+
+[三篇九章印刷本](https://will-ww.github.io/COSP-Book/reading/strategy/)保留原印本页码、15 张图版和跨章链接，页码锚点写作 `reading/strategy/index.html#p88`。原件由 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100) 保管。网站以 [strategy.py](../research/library/strategy.py) 校验并生成页面，向站内检索单独提供 `CATALOG.strategy.pages`，不使用五篇十六章版的章节编号和取材映射。
+
+更新本册时，将同一版的 full.md、15 张 plates/*.png 和 edition.json 同步到 research/library/strategy，并更新 strategy.py 中对应的原件提交号。单独检查可执行 `python3 research/library/strategy.py _public/reading/strategy`。全站构建会同时校验两册。
+
+## 五篇十六章联读
 
 [现行阅读目录](https://will-ww.github.io/COSP-Book/reading/)与 [308 页工作本](../book/current/workbook.md)一致。五篇十六章的 49 节、148 目来自各章稿件，可按页回读[开源创新的基本规律](https://will-ww.github.io/COSP-Book/reading/introduction.html#p21)与[后记二联读表](https://will-ww.github.io/COSP-Book/reading/afterword2.html#p304)。卷首、卷末、篇章图的文字版和各章正文均提供页码锚点，推荐序仅提供导读。
 

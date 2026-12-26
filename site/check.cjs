@@ -94,6 +94,19 @@ function main() {
   assert.equal(readingIds.length, 83, '释义数量不符');
   assert.equal(new Set(readingIds).size, 83, '释义编号重复');
   local('reading/index.html');
+  const strategyHTML = fs.readFileSync(local('reading/strategy/index.html'),'utf8');
+  const strategyIndex = window.CATALOG.strategy;
+  assert.equal(strategyIndex.edition, 'COSP-20261226-100');
+  assert.equal(Object.keys(strategyIndex.pages).length, 100);
+  assert.deepEqual([...strategyHTML.matchAll(/<article id="p(\d+)"/g)].map(m=>Number(m[1])),
+                   Array.from({length:100},(_,i)=>i+1));
+  assert.equal((strategyHTML.match(/<figure>/g)||[]).length,15);
+  for(const m of strategyHTML.matchAll(/(?:href|src)="([^"]+)"/g)){
+    const url=m[1];
+    if(url.startsWith('https:')) https(url.replace(/&amp;/g,'&'));
+    else if(url.startsWith('#')) assert(strategyHTML.includes('id="'+url.slice(1)+'"'),url);
+    else if(!['../index.html','../../index.html','../../mark.svg'].includes(url))local('reading/strategy/'+url);
+  }
   for (const id of readingIds) {
     assert(terms.has(id), '释义未在资料目录登记 ' + id);
     const proof = fs.readFileSync(local('reading/' + id + '.html'), 'utf8');

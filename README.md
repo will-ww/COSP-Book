@@ -2,6 +2,17 @@
 
 **全球视野下的中国开源之路**　·　China’s Open Source Primer
 
+## 选择读本
+
+| 版本 | 阅读重点 | 在线阅读 | 原稿与版本记录 |
+| --- | --- | --- | --- |
+| 五篇十六章 · 308 页合订本 | 核心概念、重点学理、基本原理与方法 | [49 节全文](https://will-ww.github.io/COSP-Book/reading/) | [COSP-20261225-308](book/current/workbook.md) |
+| 三篇九章 · 100 页印刷本 | 国家战略、企业与产业、中国实践与共同治理 | [27 节全文](https://will-ww.github.io/COSP-Book/reading/strategy/) | [COSP-20261226-100 与印刷 PDF](https://github.com/will-ww/COSP-Foundation/tree/main/editions/2026-12-26/strategy-100) |
+
+两册独立编排，节号和页码各有所指。本仓库的 [book/current](book/current) 继续维护五篇十六章合订本。三篇九章印刷本由 [COSP-Foundation](https://github.com/will-ww/COSP-Foundation) 维护，在[资源库](https://will-ww.github.io/COSP-Book/#/library)中可按册检索篇章。
+
+## 五篇十六章合订本导读
+
 > 开源是一种围绕共同成果，通过权利开放、协同生产、利益协调和共同治理，组织持续创新的制度安排。
 
 [写给读者](book/current/front/readers.md)　·　[前言](book/current/front/preface.md)　·　[全书目录](docs/outline.md)　·　[卷首导论](book/current/front/introduction.md)　·　[结论](book/current/front/conclusion.md)　·　[后记一](book/current/front/afterword.md)　·　[后记二](book/current/front/afterword2.md)　·　[编写宪法](docs/constitution.md)

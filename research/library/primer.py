@@ -208,7 +208,7 @@ def publish(out, ed, pages, data, entries):
         n = ch['method']
         body = stamp() + '<p>基本原理与方法　·　'+ref(n,'本章全文')+'　·　'+link('introduction.html','卷首导论')+'</p>'
         write_page(out,'method-%02d'%ch['n'],pages[n]['title'],body+rendered[n],bar(ch['n']))
-    body = [stamp(), '<p>五篇十六章，49 节、148 目。沿着核心概念、重点学理和基本原理与方法三条线索，考察开源怎样把知识的积累转化为社会创新能力的积累。</p>',
+    body = [stamp(), '<p class="caption">另册　'+link('strategy/index.html','三篇九章印刷本 · 100 页')+'　两册章节与页码分别编排。</p>', '<p>五篇十六章，49 节、148 目。沿着核心概念、重点学理和基本原理与方法三条线索，考察开源怎样把知识的积累转化为社会创新能力的积累。</p>',
             '<div class="featuredRead"><b>从一次合作出发</b><br>'+
             ref(21,'开源创新的基本规律')+'　·　'+ref(304)+'　·　'+ref(305)+'</div>',
             '<h2>卷首</h2>',jump([2,4,5,9,12,14,16,17,23,24,25,26,27,28,32]),
